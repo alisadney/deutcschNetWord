@@ -9868,18 +9868,7 @@ class Lektion18SentencesScreen extends StatelessWidget {
 class GrammatikLektion18Screen extends StatelessWidget {
 
   final List<LearningItem> words = [
-  LearningItem(
-      primaryText: "1. الفعل weh tun",
-      secondaryText: "يعني يؤلم، ونستخدمه للتعبير عن ألم في جزء من الجسم.",
-    ),
-    LearningItem(
-      primaryText: "Mein Kopf tut mir weh.",
-      secondaryText: "رأسي يؤلمني. (مفرد)",
-    ),
-    LearningItem(
-      primaryText: "Meine Augen tun mir weh.",
-      secondaryText: "عيناي تؤلمانني. (جمع)",
-    ),
+
     LearningItem(
       primaryText: "Was tut dir weh?",
       secondaryText: "ما الذي يؤلمك؟",
@@ -9906,18 +9895,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
   final List<LearningItem> sentences = [
 
    
-    LearningItem(
-      primaryText: "Mein Kopf tut mir weh.",
-      secondaryText: "رأسي يؤلمني. (مفرد)",
-    ),
-    LearningItem(
-      primaryText: "Meine Augen tun mir weh.",
-      secondaryText: "عيناي تؤلمانني. (جمع)",
-    ),
-    LearningItem(
-      primaryText: "Meine Beine tun mir weh.",
-      secondaryText: "ساقاي تؤلمانني.",
-    ),
+  
     LearningItem(
       primaryText: "Mein Bauch tut mir weh.",
       secondaryText: "بطني تؤلمني.",
