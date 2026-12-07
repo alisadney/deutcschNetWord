@@ -8767,412 +8767,404 @@ class Lektion17SentencesScreen extends StatelessWidget {
 // 3. شاشة القواعد (Grammar) - الدرس 17
 // ==========================================
 class GrammatikLektion17Screen extends StatelessWidget {
+
   final List<LearningItem> words = [
-    // =====================================
-    // 1. weh tun
-    // =====================================
+
+    // 1. Modalverben
     LearningItem(
-      primaryText: "1. الفعل weh tun",
-      secondaryText: "يعني يؤلم، ونستخدمه للتعبير عن ألم في جزء من الجسم.",
-    ),
-    LearningItem(
-      primaryText: "Mein Kopf tut mir weh.",
-      secondaryText: "رأسي يؤلمني. (مفرد)",
-    ),
-    LearningItem(
-      primaryText: "Meine Augen tun mir weh.",
-      secondaryText: "عيناي تؤلمانني. (جمع)",
-    ),
-    LearningItem(
-      primaryText: "Was tut dir weh?",
-      secondaryText: "ما الذي يؤلمك؟",
-    ),
-    LearningItem(
-      primaryText: "Was tut Ihnen weh?",
-      secondaryText: "ما الذي يؤلم حضرتك؟ (رسمي)",
-    ),
-    LearningItem(
-      primaryText: "تركيب الجملة",
-      secondaryText: "جزء الجسم + tut / tun + ضمير Dativ + weh.",
-    ),
-    LearningItem(
-      primaryText: "mir",
-      secondaryText: "لي / إياي.",
-    ),
-    LearningItem(
-      primaryText: "dir",
-      secondaryText: "لك / إياك.",
-    ),
-    LearningItem(
-      primaryText: "ihm",
-      secondaryText: "له.",
-    ),
-    LearningItem(
-      primaryText: "ihr",
-      secondaryText: "لها.",
-    ),
-    LearningItem(
-      primaryText: "uns",
-      secondaryText: "لنا.",
-    ),
-    LearningItem(
-      primaryText: "euch",
-      secondaryText: "لكم.",
-    ),
-    LearningItem(
-      primaryText: "ihnen",
-      secondaryText: "لهم.",
-    ),
-    LearningItem(
-      primaryText: "tut",
-      secondaryText: "تأتي مع الفاعل المفرد.",
-    ),
-    LearningItem(
-      primaryText: "tun",
-      secondaryText: "تأتي مع الفاعل الجمع.",
+        primaryText: "➤ 1. الأفعال الناقصة (Modalverben)",
+        secondaryText: "تُستخدم للتعبير عن الرغبة والقدرة والضرورة والسماح والنصيحة. يأتي الفعل الناقص في المركز الثاني، والفعل الأساسي في نهاية الجملة بالمصدر."
     ),
 
-    // =====================================
-    // 2. sollen
-    // =====================================
     LearningItem(
-      primaryText: "2. الفعل sollen",
-      secondaryText: "يعني ينبغي / من المفترض أن، ويستخدم لإعطاء النصائح والتعليمات.",
+        primaryText: "wollen = يريد",
+        secondaryText: "Ich will Schauspieler werden. (أريد أن أصبح ممثلاً)."
     ),
     LearningItem(
-      primaryText: "ich soll",
-      secondaryText: "ينبغي عليّ.",
+        primaryText: "möchten = يود / يرغب",
+        secondaryText: "Ich möchte im Ausland leben. (أود العيش في الخارج)."
     ),
     LearningItem(
-      primaryText: "du sollst",
-      secondaryText: "ينبغي عليك.",
+        primaryText: "können = يستطيع",
+        secondaryText: "Ich kann gut singen. (أستطيع الغناء جيداً)."
     ),
     LearningItem(
-      primaryText: "er / sie / es soll",
-      secondaryText: "ينبغي عليه / عليها.",
+        primaryText: "müssen = يجب",
+        secondaryText: "Ich muss die Aufnahmeprüfung schaffen. (يجب أن أنجح في امتحان القبول)."
     ),
     LearningItem(
-      primaryText: "wir sollen",
-      secondaryText: "ينبغي علينا.",
+        primaryText: "dürfen = يُسمح له",
+        secondaryText: "Ich darf hier nicht rauchen. (لا يُسمح لي بالتدخين هنا)."
     ),
     LearningItem(
-      primaryText: "ihr sollt",
-      secondaryText: "ينبغي عليكم.",
+        primaryText: "sollen = ينبغي",
+        secondaryText: "Du sollst mehr lernen. (ينبغي عليك الدراسة أكثر)."
     ),
     LearningItem(
-      primaryText: "sie sollen",
-      secondaryText: "ينبغي عليهم.",
-    ),
-    LearningItem(
-      primaryText: "Sie sollen",
-      secondaryText: "ينبغي على حضرتك (رسمي).",
-    ),
-    LearningItem(
-      primaryText: "Du sollst zum Arzt gehen.",
-      secondaryText: "ينبغي عليك الذهاب إلى الطبيب.",
-    ),
-    LearningItem(
-      primaryText: "Du sollst eine Tablette nehmen.",
-      secondaryText: "ينبغي عليك تناول قرص.",
-    ),
-    LearningItem(
-      primaryText: "Ich soll zum Arzt gehen.",
-      secondaryText: "ينبغي عليّ الذهاب إلى الطبيب.",
-    ),
-    LearningItem(
-      primaryText: "Er soll Sport treiben.",
-      secondaryText: "ينبغي عليه ممارسة الرياضة.",
-    ),
-    LearningItem(
-      primaryText: "ترتيب الجملة مع sollen",
-      secondaryText: "الفاعل + sollen المصرف + باقي الجملة + الفعل الأصلي في نهاية الجملة بالمصدر.",
+        primaryText: "mögen = يحب",
+        secondaryText: "Ich mag Musik. (أنا أحب الموسيقى)."
     ),
 
-    // =====================================
-    // 3. Imperativ
-    // =====================================
+    // 2. تصريف الأفعال الناقصة
     LearningItem(
-      primaryText: "3. صيغة الأمر Imperativ",
-      secondaryText: "نستخدمها لإعطاء أمر أو نصيحة أو طلب.",
+        primaryText: "➤ 2. تصريف Modalverben",
+        secondaryText: "لاحظ أن ich و er و sie و es يأخذون غالباً نفس صيغة الفعل الناقص."
     ),
     LearningItem(
-      primaryText: "مع du",
-      secondaryText: "نستخدم الفعل بدون الضمير du. مثال: Trink Wasser! = اشرب الماء!",
+        primaryText: "wollen",
+        secondaryText: "ich will / du willst / er will / wir wollen / ihr wollt / sie wollen"
     ),
     LearningItem(
-      primaryText: "مع ihr",
-      secondaryText: "نستخدم الفعل مع t. مثال: Trinkt Wasser! = اشربوا الماء!",
+        primaryText: "möchten",
+        secondaryText: "ich möchte / du möchtest / er möchte / wir möchten / ihr möchtet / sie möchten"
     ),
     LearningItem(
-      primaryText: "مع Sie",
-      secondaryText: "الفعل + Sie. مثال: Trinken Sie Wasser! = اشرب حضرتك الماء!",
+        primaryText: "können",
+        secondaryText: "ich kann / du kannst / er kann / wir können / ihr könnt / sie können"
     ),
     LearningItem(
-      primaryText: "Geh zum Arzt!",
-      secondaryText: "اذهب إلى الطبيب! (du)",
+        primaryText: "müssen",
+        secondaryText: "ich muss / du musst / er muss / wir müssen / ihr müsst / sie müssen"
     ),
     LearningItem(
-      primaryText: "Geht zum Arzt!",
-      secondaryText: "اذهبوا إلى الطبيب! (ihr)",
+        primaryText: "dürfen",
+        secondaryText: "ich darf / du darfst / er darf / wir dürfen / ihr dürft / sie dürfen"
     ),
     LearningItem(
-      primaryText: "Gehen Sie zum Arzt!",
-      secondaryText: "اذهب إلى الطبيب! (Sie رسمي)",
-    ),
-    LearningItem(
-      primaryText: "doch",
-      secondaryText: "تستخدم للتشجيع أو جعل النصيحة أكثر لطفاً.",
-    ),
-    LearningItem(
-      primaryText: "Geh doch zum Arzt!",
-      secondaryText: "اذهب إلى الطبيب من فضلك!",
+        primaryText: "sollen",
+        secondaryText: "ich soll / du sollst / er soll / wir sollen / ihr sollt / sie sollen"
     ),
 
-    // =====================================
-    // 4. gegen + Akkusativ
-    // =====================================
+    // 3. ترتيب الجملة مع Modalverben
     LearningItem(
-      primaryText: "4. حرف الجر gegen",
-      secondaryText: "معناه ضد، ويأتي بعده Akkusativ.",
+        primaryText: "➤ 3. ترتيب الجملة مع الأفعال الناقصة",
+        secondaryText: "الفاعل + الفعل الناقص في المركز الثاني + باقي الجملة + الفعل الأساسي في المصدر في النهاية."
     ),
     LearningItem(
-      primaryText: "gegen Kopfschmerzen",
-      secondaryText: "ضد الصداع.",
+        primaryText: "Ich will viel Geld verdienen.",
+        secondaryText: "أريد كسب الكثير من المال. (will في المركز الثاني و verdienen في النهاية)."
     ),
     LearningItem(
-      primaryText: "gegen Fieber",
-      secondaryText: "ضد الحمى.",
+        primaryText: "Ich möchte Deutsch lernen.",
+        secondaryText: "أود تعلم الألمانية."
     ),
     LearningItem(
-      primaryText: "gegen Halsschmerzen",
-      secondaryText: "ضد آلام الحلق.",
-    ),
-    LearningItem(
-      primaryText: "gegen den Husten",
-      secondaryText: "ضد السعال.",
-    ),
-    LearningItem(
-      primaryText: "Ich nehme Tabletten gegen Kopfschmerzen.",
-      secondaryText: "أتناول أقراصاً ضد الصداع.",
-    ),
-    LearningItem(
-      primaryText: "Was hilft gegen Fieber?",
-      secondaryText: "ما الذي يساعد ضد الحمى؟",
+        primaryText: "Ich muss die Prüfung schaffen.",
+        secondaryText: "يجب أن أنجح في الامتحان."
     ),
 
-    // =====================================
-    // 5. seit + Dativ
-    // =====================================
+    // 4. werden
     LearningItem(
-      primaryText: "5. حرف الجر seit",
-      secondaryText: "يعني منذ، ويستخدم للتعبير عن شيء بدأ في الماضي وما زال مستمراً.",
+        primaryText: "➤ 4. الفعل werden (يصبح)",
+        secondaryText: "يُستخدم للتعبير عن التحول إلى مهنة أو شيء جديد."
     ),
     LearningItem(
-      primaryText: "seit zwei Tagen",
-      secondaryText: "منذ يومين.",
+        primaryText: "ich werde / du wirst / er wird",
+        secondaryText: "أنا أصبح / أنت تصبح / هو يصبح"
     ),
     LearningItem(
-      primaryText: "seit einer Woche",
-      secondaryText: "منذ أسبوع.",
+        primaryText: "wir werden / ihr werdet / sie werden",
+        secondaryText: "نحن نصبح / أنتم تصبحون / هم يصبحون"
     ),
     LearningItem(
-      primaryText: "Ich bin seit gestern krank.",
-      secondaryText: "أنا مريض منذ أمس.",
+        primaryText: "Ich möchte Schauspieler werden.",
+        secondaryText: "أود أن أصبح ممثلاً."
     ),
     LearningItem(
-      primaryText: "Er hat seit zwei Tagen Fieber.",
-      secondaryText: "لديه حمى منذ يومين.",
-    ),
-    LearningItem(
-      primaryText: "ملاحظة: seit + Dativ",
-      secondaryText: "مثال: seit einem Tag / seit einer Woche.",
+        primaryText: "Sie will Sängerin werden.",
+        secondaryText: "هي تريد أن تصبح مغنية."
     ),
 
-    // =====================================
-    // 6. immer noch / nicht mehr
-    // =====================================
+    // 5. mit + Dativ
     LearningItem(
-      primaryText: "6. immer noch",
-      secondaryText: "تعني ما زال / لا يزال، وتدل على استمرار الحالة.",
+        primaryText: "➤ 5. mit + Dativ (مع)",
+        secondaryText: "حرف الجر mit يأخذ دائماً حالة Dativ."
     ),
     LearningItem(
-      primaryText: "Ich bin immer noch krank.",
-      secondaryText: "ما زلت مريضاً.",
+        primaryText: "mit dem / mit der / mit den",
+        secondaryText: "مع الـ (المذكر والمحايد) / مع الـ (المؤنث) / مع الـ (الجمع)."
     ),
     LearningItem(
-      primaryText: "Mein Kopf tut immer noch weh.",
-      secondaryText: "رأسي ما زال يؤلمني.",
+        primaryText: "mit meinem Freund",
+        secondaryText: "مع صديقي."
     ),
     LearningItem(
-      primaryText: "nicht mehr",
-      secondaryText: "تعني لم يعد / لم تعد، وتدل على انتهاء الحالة.",
+        primaryText: "mit meiner Familie",
+        secondaryText: "مع عائلتي."
     ),
     LearningItem(
-      primaryText: "Ich bin nicht mehr krank.",
-      secondaryText: "لم أعد مريضاً.",
+        primaryText: "mit meiner Gitarre",
+        secondaryText: "مع جيتاري."
     ),
     LearningItem(
-      primaryText: "Das Fieber ist nicht mehr so hoch.",
-      secondaryText: "الحمى لم تعد مرتفعة بهذا الشكل.",
+        primaryText: "mit meinen Freunden",
+        secondaryText: "مع أصدقائي."
     ),
 
-    // =====================================
-    // 7. أوقات اليوم
-    // =====================================
+    // 6. ohne + Akkusativ
     LearningItem(
-      primaryText: "7. أوقات اليوم",
-      secondaryText: "morgens = صباحاً، mittags = ظهراً، abends = مساءً.",
+        primaryText: "➤ 6. ohne + Akkusativ (بدون)",
+        secondaryText: "حرف الجر ohne يأخذ دائماً حالة Akkusativ."
     ),
     LearningItem(
-      primaryText: "Morgens trinke ich Tee.",
-      secondaryText: "أشرب الشاي صباحاً.",
+        primaryText: "ohne meinen Freund",
+        secondaryText: "بدون صديقي."
     ),
     LearningItem(
-      primaryText: "Mittags nehme ich eine Tablette.",
-      secondaryText: "أتناول قرصاً وقت الظهر.",
+        primaryText: "ohne meine Familie",
+        secondaryText: "بدون عائلتي."
     ),
     LearningItem(
-      primaryText: "Abends gehe ich schlafen.",
-      secondaryText: "أذهب للنوم مساءً.",
-    ),
-
-    // =====================================
-    // 8. oder
-    // =====================================
-    LearningItem(
-      primaryText: "8. أداة الربط oder",
-      secondaryText: "تعني أو، وتستخدم للاختيار بين شيئين.",
+        primaryText: "ohne mein Handy",
+        secondaryText: "بدون هاتفي."
     ),
     LearningItem(
-      primaryText: "Ich nehme eine Tablette oder gehe zum Arzt.",
-      secondaryText: "أتناول قرصاً أو أذهب إلى الطبيب.",
+        primaryText: "ohne die Kinder",
+        secondaryText: "بدون الأطفال."
     ),
 
-    // =====================================
-    // 9. nicht
-    // =====================================
+    // 7. الأفعال الانعكاسية
     LearningItem(
-      primaryText: "9. أداة النفي nicht",
-      secondaryText: "تعني لا / ليس، وتستخدم لنفي الفعل أو الصفة أو الجملة.",
+        primaryText: "➤ 7. Reflexive Verben (الأفعال الانعكاسية)",
+        secondaryText: "هي أفعال يأتي معها ضمير انعكاسي مثل mich أو dich أو sich."
     ),
     LearningItem(
-      primaryText: "Ich glaube nicht an Naturmedizin.",
-      secondaryText: "أنا لا أؤمن بالطب الطبيعي.",
+        primaryText: "sich anmelden",
+        secondaryText: "يسجل نفسه / يتقدم للتسجيل."
+    ),
+    LearningItem(
+        primaryText: "sich treffen",
+        secondaryText: "يلتقي."
+    ),
+    LearningItem(
+        primaryText: "ich treffe mich / du triffst dich / er trifft sich",
+        secondaryText: "أنا ألتقي / أنت تلتقي / هو يلتقي."
+    ),
+    LearningItem(
+        primaryText: "wir treffen uns / ihr trefft euch / sie treffen sich",
+        secondaryText: "نحن نلتقي / أنتم تلتقون / هم يلتقون."
     ),
 
-    // =====================================
-    // 10. mitbringen
-    // =====================================
+    // 8. التعبير عن الإعجاب
     LearningItem(
-      primaryText: "10. الفعل mitbringen",
-      secondaryText: "يعني يحضر معه، وهو فعل منفصل.",
+        primaryText: "➤ 8. gefallen (يعجب)",
+        secondaryText: "يأتي غالباً مع Dativ للشخص الذي يعجبه الشيء."
     ),
     LearningItem(
-      primaryText: "Was hast du mitgebracht?",
-      secondaryText: "ماذا أحضرت معك؟",
+        primaryText: "Es gefällt mir.",
+        secondaryText: "إنه يعجبني."
     ),
     LearningItem(
-      primaryText: "Ich bringe Tee mit.",
-      secondaryText: "أحضر الشاي معي.",
+        primaryText: "Die Musik gefällt mir sehr gut.",
+        secondaryText: "الموسيقى تعجبني كثيراً."
+    ),
+
+    // 9. بعض التعبيرات المهمة
+    LearningItem(
+        primaryText: "➤ 9. التعبيرات المهمة",
+        secondaryText: ""
+    ),
+    LearningItem(
+        primaryText: "auf jeden Fall",
+        secondaryText: "بالتأكيد."
+    ),
+    LearningItem(
+        primaryText: "auf keinen Fall",
+        secondaryText: "بأي حال من الأحوال."
+    ),
+    LearningItem(
+        primaryText: "vielleicht",
+        secondaryText: "ربما."
+    ),
+    LearningItem(
+        primaryText: "unbedingt",
+        secondaryText: "بشدة / بالتأكيد."
+    ),
+    LearningItem(
+        primaryText: "schon",
+        secondaryText: "بالفعل / منذ الآن (حسب السياق)."
+    ),
+    LearningItem(
+        primaryText: "noch nichts",
+        secondaryText: "لا شيء حتى الآن."
+    ),
+    LearningItem(
+        primaryText: "jeden Morgen",
+        secondaryText: "كل صباح."
+    ),
+    LearningItem(
+        primaryText: "um die Welt",
+        secondaryText: "حول العالم."
     ),
   ];
+
 
   final List<LearningItem> sentences = [
-    // weh tun
+
+    // Modalverben
     LearningItem(
-      primaryText: "Mein Kopf tut mir weh.",
-      secondaryText: "رأسي يؤلمني. (مفرد)",
+        primaryText: "Ich will unbedingt Popstar werden.",
+        secondaryText: "أريد بشدة أن أصبح نجم بوب."
     ),
     LearningItem(
-      primaryText: "Meine Augen tun mir weh.",
-      secondaryText: "عيناي تؤلمانني. (جمع)",
+        primaryText: "Ich möchte einen Studienplatz bekommen.",
+        secondaryText: "أود الحصول على مقعد جامعي."
     ),
     LearningItem(
-      primaryText: "Meine Beine tun mir weh.",
-      secondaryText: "ساقاي تؤلمانني.",
+        primaryText: "Ich muss die Aufnahmeprüfung schaffen.",
+        secondaryText: "يجب أن أنجح في امتحان القبول."
     ),
     LearningItem(
-      primaryText: "Mein Bauch tut mir weh.",
-      secondaryText: "بطني تؤلمني.",
+        primaryText: "Kannst du gut Gitarre spielen?",
+        secondaryText: "هل تستطيع العزف على الجيتار جيداً؟"
+    ),
+    LearningItem(
+        primaryText: "Ich darf heute nicht ins Kino gehen.",
+        secondaryText: "لا يُسمح لي بالذهاب إلى السينما اليوم."
     ),
 
-    // Imperativ
+    // werden
     LearningItem(
-      primaryText: "Gehen Sie zum Arzt!",
-      secondaryText: "اذهب إلى الطبيب! (رسمي)",
+        primaryText: "Ich will Lehrer werden.",
+        secondaryText: "أريد أن أصبح معلماً."
     ),
     LearningItem(
-      primaryText: "Bleiben Sie im Bett!",
-      secondaryText: "ابقَ في السرير! (رسمي)",
-    ),
-    LearningItem(
-      primaryText: "Trink viel Wasser!",
-      secondaryText: "اشرب الكثير من الماء! (غير رسمي)",
-    ),
-    LearningItem(
-      primaryText: "Macht eure Hausaufgaben!",
-      secondaryText: "اعملوا واجبكم! (جمع غير رسمي)",
+        primaryText: "Er wird bald 20 Jahre alt.",
+        secondaryText: "سيبلغ العشرين من عمره قريباً."
     ),
 
-    // sollen
+    // mit + Dativ
     LearningItem(
-      primaryText: "Du sollst viel schlafen.",
-      secondaryText: "ينبغي عليك النوم كثيراً.",
+        primaryText: "Ich fahre mit dem Bus zur Schule.",
+        secondaryText: "أذهب بالحافلة إلى المدرسة."
     ),
     LearningItem(
-      primaryText: "Er soll zum Arzt gehen.",
-      secondaryText: "ينبغي عليه الذهاب إلى الطبيب.",
+        primaryText: "Ich treffe mich mit meinen Freunden.",
+        secondaryText: "ألتقي بأصدقائي."
     ),
     LearningItem(
-      primaryText: "Ihr sollt mehr Wasser trinken.",
-      secondaryText: "ينبغي عليكم شرب المزيد من الماء.",
-    ),
-
-    // gegen
-    LearningItem(
-      primaryText: "Ich nehme Tabletten gegen Halsschmerzen.",
-      secondaryText: "أتناول أقراصاً ضد آلام الحلق.",
+        primaryText: "Ich wohne mit meiner Familie.",
+        secondaryText: "أعيش مع عائلتي."
     ),
     LearningItem(
-      primaryText: "Was hilft gegen Fieber?",
-      secondaryText: "ما الذي يساعد ضد الحمى؟",
+        primaryText: "Ich arbeite mit meinem Mann in einem Büro zusammen.",
+        secondaryText: "أعمل مع زوجي معاً في مكتب."
+    ),
+    LearningItem(
+        primaryText: "Ich frühstücke jeden Morgen mit meiner Kollegin.",
+        secondaryText: "أتناول الإفطار كل صباح مع زميلتي."
     ),
 
-    // seit
+    // ohne + Akkusativ
     LearningItem(
-      primaryText: "Ich bin seit drei Tagen krank.",
-      secondaryText: "أنا مريض منذ ثلاثة أيام.",
+        primaryText: "Ich fahre ohne meinen Freund in den Urlaub.",
+        secondaryText: "أسافر في الإجازة بدون صديقي."
     ),
     LearningItem(
-      primaryText: "Sie hat seit einer Woche Husten.",
-      secondaryText: "هي تعاني من السعال منذ أسبوع.",
-    ),
-
-    // immer noch / nicht mehr
-    LearningItem(
-      primaryText: "Ich bin immer noch krank.",
-      secondaryText: "ما زلت مريضاً.",
+        primaryText: "Wir waren ohne die Kinder im Urlaub.",
+        secondaryText: "كنا في الإجازة بدون الأطفال."
     ),
     LearningItem(
-      primaryText: "Ich bin nicht mehr krank.",
-      secondaryText: "لم أعد مريضاً.",
+        primaryText: "Ohne mein Handy gehe ich nicht aus dem Haus.",
+        secondaryText: "لا أخرج من المنزل بدون هاتفي."
     ),
     LearningItem(
-      primaryText: "Das Fieber ist nicht mehr so hoch.",
-      secondaryText: "الحمى لم تعد مرتفعة بهذا الشكل.",
+        primaryText: "Ich kann das alles ohne Schule und ohne Lehrer machen.",
+        secondaryText: "أستطيع فعل كل ذلك بدون مدرسة وبدون معلم."
     ),
 
-    // mitbringen
+    // الأفعال الانعكاسية
     LearningItem(
-      primaryText: "Was hast du mitgebracht?",
-      secondaryText: "ماذا أحضرت معك؟",
+        primaryText: "Ich treffe mich gerne mit meinen Freunden.",
+        secondaryText: "أحب الالتقاء بأصدقائي."
     ),
     LearningItem(
-      primaryText: "Ich bringe dir einen Tee mit.",
-      secondaryText: "أحضر لك شاياً معي.",
+        primaryText: "Ich möchte mich an einer Schule anmelden.",
+        secondaryText: "أود التسجيل في مدرسة."
+    ),
+
+    // gefallen
+    LearningItem(
+        primaryText: "Es gefällt mir sehr gut.",
+        secondaryText: "إنه يعجبني كثيراً."
+    ),
+
+    // أسئلة مهمة
+    LearningItem(
+        primaryText: "Was willst du werden?",
+        secondaryText: "ماذا تريد أن تصبح؟"
+    ),
+    LearningItem(
+        primaryText: "Was ist dein Traumberuf?",
+        secondaryText: "ما الوظيفة التي تحلم بها؟"
+    ),
+    LearningItem(
+        primaryText: "Was möchtest du am Wochenende machen?",
+        secondaryText: "ماذا تود أن تفعل في عطلة نهاية الأسبوع؟"
+    ),
+    LearningItem(
+        primaryText: "Was kann ich für mein Image tun?",
+        secondaryText: "ماذا يمكنني أن أفعل لتحسين صورتي أمام الناس؟"
+    ),
+    LearningItem(
+        primaryText: "Wie verkaufe ich mich?",
+        secondaryText: "كيف أسوّق لنفسي؟"
+    ),
+    LearningItem(
+        primaryText: "Was ist wirklich wichtig?",
+        secondaryText: "ما المهم حقاً؟"
+    ),
+    LearningItem(
+        primaryText: "Möchtest du ein Taschentuch?",
+        secondaryText: "هل تريد منديلًا ورقياً؟"
+    ),
+    LearningItem(
+        primaryText: "Möchtet ihr ein Stück Kuchen?",
+        secondaryText: "هل تريدون قطعة من الكعك؟"
+    ),
+
+    // جمل إضافية مهمة
+    LearningItem(
+        primaryText: "Ich will nach Deutschland fliegen.",
+        secondaryText: "أريد السفر إلى ألمانيا بالطائرة."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte viele Fremdsprachen lernen.",
+        secondaryText: "أود تعلم الكثير من اللغات الأجنبية."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte viel Geld verdienen.",
+        secondaryText: "أود كسب الكثير من المال."
+    ),
+    LearningItem(
+        primaryText: "Ich finde eine Berufsausbildung wichtig.",
+        secondaryText: "أرى أن التدريب المهني مهم."
+    ),
+    LearningItem(
+        primaryText: "Die Ausbildung dauert drei Jahre.",
+        secondaryText: "يستغرق التدريب ثلاث سنوات."
+    ),
+    LearningItem(
+        primaryText: "Ich habe einen Studienplatz bekommen.",
+        secondaryText: "لقد حصلت على مقعد جامعي."
+    ),
+    LearningItem(
+        primaryText: "Ich habe mein Studium abgeschlossen.",
+        secondaryText: "لقد أنهيت دراستي الجامعية."
+    ),
+    LearningItem(
+        primaryText: "Ich bin schon 25 Jahre alt und habe noch nichts gemacht.",
+        secondaryText: "عمري بالفعل 25 عاماً ولم أفعل شيئاً حتى الآن."
+    ),
+    LearningItem(
+        primaryText: "Ich singe nur auf Deutsch.",
+        secondaryText: "أنا أغني باللغة الألمانية فقط."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte um die Welt segeln.",
+        secondaryText: "أود الإبحار حول العالم."
     ),
   ];
-
 
 
   @override
@@ -9872,16 +9864,15 @@ class Lektion18SentencesScreen extends StatelessWidget {
 // ==========================================
 // 3. شاشة القواعد (Grammar) - الدرس 18
 // ==========================================
-
 class GrammatikLektion18Screen extends StatelessWidget {
   GrammatikLektion18Screen({super.key});
 
   final List<LearningItem> words = [
-    // =====================================
+    // ============================================================
     // 1. weh tun
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "1. الفعل weh tun",
+      primaryText: "➤ 1. الفعل weh tun",
       secondaryText: "يعني يؤلم، ونستخدمه للتعبير عن ألم في جزء من الجسم.",
     ),
     LearningItem(
@@ -9941,11 +9932,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "تأتي مع الفاعل الجمع.",
     ),
 
-    // =====================================
+    // ============================================================
     // 2. sollen
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "2. الفعل sollen",
+      primaryText: "➤ 2. الفعل sollen",
       secondaryText: "يعني ينبغي / من المفترض أن، ويستخدم لإعطاء النصائح والتعليمات.",
     ),
     LearningItem(
@@ -9997,11 +9988,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "الفاعل + sollen المصرف + باقي الجملة + الفعل الأصلي في نهاية الجملة بالمصدر.",
     ),
 
-    // =====================================
+    // ============================================================
     // 3. Imperativ
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "3. صيغة الأمر Imperativ",
+      primaryText: "➤ 3. صيغة الأمر Imperativ",
       secondaryText: "نستخدمها لإعطاء أمر أو نصيحة أو طلب.",
     ),
     LearningItem(
@@ -10037,11 +10028,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "اذهب إلى الطبيب من فضلك!",
     ),
 
-    // =====================================
+    // ============================================================
     // 4. gegen + Akkusativ
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "4. حرف الجر gegen",
+      primaryText: "➤ 4. حرف الجر gegen",
       secondaryText: "معناه ضد، ويأتي بعده Akkusativ.",
     ),
     LearningItem(
@@ -10069,11 +10060,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "ما الذي يساعد ضد الحمى؟",
     ),
 
-    // =====================================
+    // ============================================================
     // 5. seit + Dativ
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "5. حرف الجر seit",
+      primaryText: "➤ 5. حرف الجر seit",
       secondaryText: "يعني منذ، ويستخدم للتعبير عن شيء بدأ في الماضي وما زال مستمراً.",
     ),
     LearningItem(
@@ -10097,11 +10088,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "مثال: seit einem Tag / seit einer Woche.",
     ),
 
-    // =====================================
+    // ============================================================
     // 6. immer noch / nicht mehr
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "6. immer noch",
+      primaryText: "➤ 6. immer noch",
       secondaryText: "تعني ما زال / لا يزال، وتدل على استمرار الحالة.",
     ),
     LearningItem(
@@ -10125,11 +10116,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "الحمى لم تعد مرتفعة بهذا الشكل.",
     ),
 
-    // =====================================
+    // ============================================================
     // 7. أوقات اليوم
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "7. أوقات اليوم",
+      primaryText: "➤ 7. أوقات اليوم",
       secondaryText: "morgens = صباحاً، mittags = ظهراً، abends = مساءً.",
     ),
     LearningItem(
@@ -10145,11 +10136,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "أذهب للنوم مساءً.",
     ),
 
-    // =====================================
+    // ============================================================
     // 8. oder
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "8. أداة الربط oder",
+      primaryText: "➤ 8. أداة الربط oder",
       secondaryText: "تعني أو، وتستخدم للاختيار بين شيئين.",
     ),
     LearningItem(
@@ -10157,11 +10148,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "أتناول قرصاً أو أذهب إلى الطبيب.",
     ),
 
-    // =====================================
+    // ============================================================
     // 9. nicht
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "9. أداة النفي nicht",
+      primaryText: "➤ 9. أداة النفي nicht",
       secondaryText: "تعني لا / ليس، وتستخدم لنفي الفعل أو الصفة أو الجملة.",
     ),
     LearningItem(
@@ -10169,11 +10160,11 @@ class GrammatikLektion18Screen extends StatelessWidget {
       secondaryText: "أنا لا أؤمن بالطب الطبيعي.",
     ),
 
-    // =====================================
+    // ============================================================
     // 10. mitbringen
-    // =====================================
+    // ============================================================
     LearningItem(
-      primaryText: "10. الفعل mitbringen",
+      primaryText: "➤ 10. الفعل mitbringen",
       secondaryText: "يعني يحضر معه، وهو فعل منفصل.",
     ),
     LearningItem(
@@ -10188,6 +10179,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
 
   final List<LearningItem> sentences = [
     // weh tun
+    LearningItem(
+      primaryText: "➤ أمثلة على weh tun",
+      secondaryText: "",
+    ),
     LearningItem(
       primaryText: "Mein Kopf tut mir weh.",
       secondaryText: "رأسي يؤلمني. (مفرد)",
@@ -10207,6 +10202,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
 
     // Imperativ
     LearningItem(
+      primaryText: "➤ أمثلة على صيغة الأمر Imperativ",
+      secondaryText: "",
+    ),
+    LearningItem(
       primaryText: "Gehen Sie zum Arzt!",
       secondaryText: "اذهب إلى الطبيب! (رسمي)",
     ),
@@ -10225,6 +10224,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
 
     // sollen
     LearningItem(
+      primaryText: "➤ أمثلة على الفعل sollen",
+      secondaryText: "",
+    ),
+    LearningItem(
       primaryText: "Du sollst viel schlafen.",
       secondaryText: "ينبغي عليك النوم كثيراً.",
     ),
@@ -10239,6 +10242,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
 
     // gegen
     LearningItem(
+      primaryText: "➤ أمثلة على حرف الجر gegen",
+      secondaryText: "",
+    ),
+    LearningItem(
       primaryText: "Ich nehme Tabletten gegen Halsschmerzen.",
       secondaryText: "أتناول أقراصاً ضد آلام الحلق.",
     ),
@@ -10249,6 +10256,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
 
     // seit
     LearningItem(
+      primaryText: "➤ أمثلة على حرف الجر seit",
+      secondaryText: "",
+    ),
+    LearningItem(
       primaryText: "Ich bin seit drei Tagen krank.",
       secondaryText: "أنا مريض منذ ثلاثة أيام.",
     ),
@@ -10258,6 +10269,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
     ),
 
     // immer noch / nicht mehr
+    LearningItem(
+      primaryText: "➤ أمثلة على immer noch / nicht mehr",
+      secondaryText: "",
+    ),
     LearningItem(
       primaryText: "Ich bin immer noch krank.",
       secondaryText: "ما زلت مريضاً.",
@@ -10272,6 +10287,10 @@ class GrammatikLektion18Screen extends StatelessWidget {
     ),
 
     // mitbringen
+    LearningItem(
+      primaryText: "➤ أمثلة على الفعل mitbringen",
+      secondaryText: "",
+    ),
     LearningItem(
       primaryText: "Was hast du mitgebracht?",
       secondaryText: "ماذا أحضرت معك؟",
