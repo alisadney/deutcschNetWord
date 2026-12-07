@@ -9872,7 +9872,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 1. weh tun
     // =====================================
     LearningItem(
-      primaryText: "1. الفعل weh tun",
+      primaryText: "➤ 1. الفعل weh tun",
       secondaryText: "يعني يؤلم، ونستخدمه للتعبير عن ألم في جزء من الجسم.",
     ),
     LearningItem(
@@ -9936,7 +9936,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 2. sollen
     // =====================================
     LearningItem(
-      primaryText: "2. الفعل sollen",
+      primaryText: "➤ 2. الفعل sollen",
       secondaryText: "يعني ينبغي / من المفترض أن، ويستخدم لإعطاء النصائح والتعليمات.",
     ),
     LearningItem(
@@ -9992,7 +9992,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 3. Imperativ
     // =====================================
     LearningItem(
-      primaryText: "3. صيغة الأمر Imperativ",
+      primaryText: "➤ 3. صيغة الأمر Imperativ",
       secondaryText: "نستخدمها لإعطاء أمر أو نصيحة أو طلب.",
     ),
     LearningItem(
@@ -10032,7 +10032,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 4. gegen + Akkusativ
     // =====================================
     LearningItem(
-      primaryText: "4. حرف الجر gegen",
+      primaryText: "➤ 4. حرف الجر gegen",
       secondaryText: "معناه ضد، ويأتي بعده Akkusativ.",
     ),
     LearningItem(
@@ -10064,7 +10064,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 5. seit + Dativ
     // =====================================
     LearningItem(
-      primaryText: "5. حرف الجر seit",
+      primaryText: "➤ 5. حرف الجر seit",
       secondaryText: "يعني منذ، ويستخدم للتعبير عن شيء بدأ في الماضي وما زال مستمراً.",
     ),
     LearningItem(
@@ -10092,7 +10092,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 6. immer noch / nicht mehr
     // =====================================
     LearningItem(
-      primaryText: "6. immer noch",
+      primaryText: "➤ 6. immer noch / nicht mehr",
       secondaryText: "تعني ما زال / لا يزال، وتدل على استمرار الحالة.",
     ),
     LearningItem(
@@ -10120,7 +10120,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 7. أوقات اليوم
     // =====================================
     LearningItem(
-      primaryText: "7. أوقات اليوم",
+      primaryText: "➤ 7. أوقات اليوم",
       secondaryText: "morgens = صباحاً، mittags = ظهراً، abends = مساءً.",
     ),
     LearningItem(
@@ -10140,7 +10140,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 8. oder
     // =====================================
     LearningItem(
-      primaryText: "8. أداة الربط oder",
+      primaryText: "➤ 8. أداة الربط oder",
       secondaryText: "تعني أو، وتستخدم للاختيار بين شيئين.",
     ),
     LearningItem(
@@ -10152,7 +10152,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 9. nicht
     // =====================================
     LearningItem(
-      primaryText: "9. أداة النفي nicht",
+      primaryText: "➤ 9. أداة النفي nicht",
       secondaryText: "تعني لا / ليس، وتستخدم لنفي الفعل أو الصفة أو الجملة.",
     ),
     LearningItem(
@@ -10164,7 +10164,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 10. mitbringen
     // =====================================
     LearningItem(
-      primaryText: "10. الفعل mitbringen",
+      primaryText: "➤ 10. الفعل mitbringen",
       secondaryText: "يعني يحضر معه، وهو فعل منفصل.",
     ),
     LearningItem(
@@ -10282,4 +10282,3 @@ class GrammatikLektion18Screen extends StatelessWidget {
     );
   }
 }
-
