@@ -9868,39 +9868,408 @@ class Lektion18SentencesScreen extends StatelessWidget {
 class GrammatikLektion18Screen extends StatelessWidget {
 
   final List<LearningItem> words = [
-    // =====================================
-    // 1. weh tun
-    // =====================================
+
+    // 1. Modalverben
     LearningItem(
-      primaryText: "10. الفعل mitbringen",
-      secondaryText: "يعني يحضر معه، وهو فعل منفصل.",
+        primaryText: "➤ 1. الأفعال الناقصة (Modalverbenn)",
+        secondaryText: "تُستخدم للتعبير عن الرغبة والقدرة والضرورة والسماح والنصيحة. يأتي الفعل الناقص في المركز الثاني، والفعل الأساسي في نهاية الجملة بالمصدر."
+    ),
+
+    LearningItem(
+        primaryText: "wollen = يريد",
+        secondaryText: "Ich will Schauspieler werden. (أريد أن أصبح ممثلاً)."
     ),
     LearningItem(
-      primaryText: "Was hast du mitgebracht?",
-      secondaryText: "ماذا أحضرت معك؟",
+        primaryText: "möchten = يود / يرغب",
+        secondaryText: "Ich möchte im Ausland leben. (أود العيش في الخارج)."
     ),
     LearningItem(
-      primaryText: "Ich bringe Tee mit.",
-      secondaryText: "أحضر الشاي معي.",
+        primaryText: "können = يستطيع",
+        secondaryText: "Ich kann gut singen. (أستطيع الغناء جيداً)."
+    ),
+    LearningItem(
+        primaryText: "müssen = يجب",
+        secondaryText: "Ich muss die Aufnahmeprüfung schaffen. (يجب أن أنجح في امتحان القبول)."
+    ),
+    LearningItem(
+        primaryText: "dürfen = يُسمح له",
+        secondaryText: "Ich darf hier nicht rauchen. (لا يُسمح لي بالتدخين هنا)."
+    ),
+    LearningItem(
+        primaryText: "sollen = ينبغي",
+        secondaryText: "Du sollst mehr lernen. (ينبغي عليك الدراسة أكثر)."
+    ),
+    LearningItem(
+        primaryText: "mögen = يحب",
+        secondaryText: "Ich mag Musik. (أنا أحب الموسيقى)."
+    ),
+
+    // 2. تصريف الأفعال الناقصة
+    LearningItem(
+        primaryText: "➤ 2. تصريف Modalverben",
+        secondaryText: "لاحظ أن ich و er و sie و es يأخذون غالباً نفس صيغة الفعل الناقص."
+    ),
+    LearningItem(
+        primaryText: "wollen",
+        secondaryText: "ich will / du willst / er will / wir wollen / ihr wollt / sie wollen"
+    ),
+    LearningItem(
+        primaryText: "möchten",
+        secondaryText: "ich möchte / du möchtest / er möchte / wir möchten / ihr möchtet / sie möchten"
+    ),
+    LearningItem(
+        primaryText: "können",
+        secondaryText: "ich kann / du kannst / er kann / wir können / ihr könnt / sie können"
+    ),
+    LearningItem(
+        primaryText: "müssen",
+        secondaryText: "ich muss / du musst / er muss / wir müssen / ihr müsst / sie müssen"
+    ),
+    LearningItem(
+        primaryText: "dürfen",
+        secondaryText: "ich darf / du darfst / er darf / wir dürfen / ihr dürft / sie dürfen"
+    ),
+    LearningItem(
+        primaryText: "sollen",
+        secondaryText: "ich soll / du sollst / er soll / wir sollen / ihr sollt / sie sollen"
+    ),
+
+    // 3. ترتيب الجملة مع Modalverben
+    LearningItem(
+        primaryText: "➤ 3. ترتيب الجملة مع الأفعال الناقصة",
+        secondaryText: "الفاعل + الفعل الناقص في المركز الثاني + باقي الجملة + الفعل الأساسي في المصدر في النهاية."
+    ),
+    LearningItem(
+        primaryText: "Ich will viel Geld verdienen.",
+        secondaryText: "أريد كسب الكثير من المال. (will في المركز الثاني و verdienen في النهاية)."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte Deutsch lernen.",
+        secondaryText: "أود تعلم الألمانية."
+    ),
+    LearningItem(
+        primaryText: "Ich muss die Prüfung schaffen.",
+        secondaryText: "يجب أن أنجح في الامتحان."
+    ),
+
+    // 4. werden
+    LearningItem(
+        primaryText: "➤ 4. الفعل werden (يصبح)",
+        secondaryText: "يُستخدم للتعبير عن التحول إلى مهنة أو شيء جديد."
+    ),
+    LearningItem(
+        primaryText: "ich werde / du wirst / er wird",
+        secondaryText: "أنا أصبح / أنت تصبح / هو يصبح"
+    ),
+    LearningItem(
+        primaryText: "wir werden / ihr werdet / sie werden",
+        secondaryText: "نحن نصبح / أنتم تصبحون / هم يصبحون"
+    ),
+    LearningItem(
+        primaryText: "Ich möchte Schauspieler werden.",
+        secondaryText: "أود أن أصبح ممثلاً."
+    ),
+    LearningItem(
+        primaryText: "Sie will Sängerin werden.",
+        secondaryText: "هي تريد أن تصبح مغنية."
+    ),
+
+    // 5. mit + Dativ
+    LearningItem(
+        primaryText: "➤ 5. mit + Dativ (مع)",
+        secondaryText: "حرف الجر mit يأخذ دائماً حالة Dativ."
+    ),
+    LearningItem(
+        primaryText: "mit dem / mit der / mit den",
+        secondaryText: "مع الـ (المذكر والمحايد) / مع الـ (المؤنث) / مع الـ (الجمع)."
+    ),
+    LearningItem(
+        primaryText: "mit meinem Freund",
+        secondaryText: "مع صديقي."
+    ),
+    LearningItem(
+        primaryText: "mit meiner Familie",
+        secondaryText: "مع عائلتي."
+    ),
+    LearningItem(
+        primaryText: "mit meiner Gitarre",
+        secondaryText: "مع جيتاري."
+    ),
+    LearningItem(
+        primaryText: "mit meinen Freunden",
+        secondaryText: "مع أصدقائي."
+    ),
+
+    // 6. ohne + Akkusativ
+    LearningItem(
+        primaryText: "➤ 6. ohne + Akkusativ (بدون)",
+        secondaryText: "حرف الجر ohne يأخذ دائماً حالة Akkusativ."
+    ),
+    LearningItem(
+        primaryText: "ohne meinen Freund",
+        secondaryText: "بدون صديقي."
+    ),
+    LearningItem(
+        primaryText: "ohne meine Familie",
+        secondaryText: "بدون عائلتي."
+    ),
+    LearningItem(
+        primaryText: "ohne mein Handy",
+        secondaryText: "بدون هاتفي."
+    ),
+    LearningItem(
+        primaryText: "ohne die Kinder",
+        secondaryText: "بدون الأطفال."
+    ),
+
+    // 7. الأفعال الانعكاسية
+    LearningItem(
+        primaryText: "➤ 7. Reflexive Verben (الأفعال الانعكاسية)",
+        secondaryText: "هي أفعال يأتي معها ضمير انعكاسي مثل mich أو dich أو sich."
+    ),
+    LearningItem(
+        primaryText: "sich anmelden",
+        secondaryText: "يسجل نفسه / يتقدم للتسجيل."
+    ),
+    LearningItem(
+        primaryText: "sich treffen",
+        secondaryText: "يلتقي."
+    ),
+    LearningItem(
+        primaryText: "ich treffe mich / du triffst dich / er trifft sich",
+        secondaryText: "أنا ألتقي / أنت تلتقي / هو يلتقي."
+    ),
+    LearningItem(
+        primaryText: "wir treffen uns / ihr trefft euch / sie treffen sich",
+        secondaryText: "نحن نلتقي / أنتم تلتقون / هم يلتقون."
+    ),
+
+    // 8. التعبير عن الإعجاب
+    LearningItem(
+        primaryText: "➤ 8. gefallen (يعجب)",
+        secondaryText: "يأتي غالباً مع Dativ للشخص الذي يعجبه الشيء."
+    ),
+    LearningItem(
+        primaryText: "Es gefällt mir.",
+        secondaryText: "إنه يعجبني."
+    ),
+    LearningItem(
+        primaryText: "Die Musik gefällt mir sehr gut.",
+        secondaryText: "الموسيقى تعجبني كثيراً."
+    ),
+
+    // 9. بعض التعبيرات المهمة
+    LearningItem(
+        primaryText: "➤ 9. التعبيرات المهمة",
+        secondaryText: ""
+    ),
+    LearningItem(
+        primaryText: "auf jeden Fall",
+        secondaryText: "بالتأكيد."
+    ),
+    LearningItem(
+        primaryText: "auf keinen Fall",
+        secondaryText: "بأي حال من الأحوال."
+    ),
+    LearningItem(
+        primaryText: "vielleicht",
+        secondaryText: "ربما."
+    ),
+    LearningItem(
+        primaryText: "unbedingt",
+        secondaryText: "بشدة / بالتأكيد."
+    ),
+    LearningItem(
+        primaryText: "schon",
+        secondaryText: "بالفعل / منذ الآن (حسب السياق)."
+    ),
+    LearningItem(
+        primaryText: "noch nichts",
+        secondaryText: "لا شيء حتى الآن."
+    ),
+    LearningItem(
+        primaryText: "jeden Morgen",
+        secondaryText: "كل صباح."
+    ),
+    LearningItem(
+        primaryText: "um die Welt",
+        secondaryText: "حول العالم."
     ),
   ];
 
+
   final List<LearningItem> sentences = [
-    // weh tun
+
+    // Modalverben
     LearningItem(
-      primaryText: "Was hast du mitgebracht?",
-      secondaryText: "ماذا أحضرت معك؟",
+        primaryText: "Ich will unbedingt Popstar werden.",
+        secondaryText: "أريد بشدة أن أصبح نجم بوب."
     ),
     LearningItem(
-      primaryText: "Ich bringe dir einen Tee mit.",
-      secondaryText: "أحضر لك شاياً معي.",
+        primaryText: "Ich möchte einen Studienplatz bekommen.",
+        secondaryText: "أود الحصول على مقعد جامعي."
+    ),
+    LearningItem(
+        primaryText: "Ich muss die Aufnahmeprüfung schaffen.",
+        secondaryText: "يجب أن أنجح في امتحان القبول."
+    ),
+    LearningItem(
+        primaryText: "Kannst du gut Gitarre spielen?",
+        secondaryText: "هل تستطيع العزف على الجيتار جيداً؟"
+    ),
+    LearningItem(
+        primaryText: "Ich darf heute nicht ins Kino gehen.",
+        secondaryText: "لا يُسمح لي بالذهاب إلى السينما اليوم."
+    ),
+
+    // werden
+    LearningItem(
+        primaryText: "Ich will Lehrer werden.",
+        secondaryText: "أريد أن أصبح معلماً."
+    ),
+    LearningItem(
+        primaryText: "Er wird bald 20 Jahre alt.",
+        secondaryText: "سيبلغ العشرين من عمره قريباً."
+    ),
+
+    // mit + Dativ
+    LearningItem(
+        primaryText: "Ich fahre mit dem Bus zur Schule.",
+        secondaryText: "أذهب بالحافلة إلى المدرسة."
+    ),
+    LearningItem(
+        primaryText: "Ich treffe mich mit meinen Freunden.",
+        secondaryText: "ألتقي بأصدقائي."
+    ),
+    LearningItem(
+        primaryText: "Ich wohne mit meiner Familie.",
+        secondaryText: "أعيش مع عائلتي."
+    ),
+    LearningItem(
+        primaryText: "Ich arbeite mit meinem Mann in einem Büro zusammen.",
+        secondaryText: "أعمل مع زوجي معاً في مكتب."
+    ),
+    LearningItem(
+        primaryText: "Ich frühstücke jeden Morgen mit meiner Kollegin.",
+        secondaryText: "أتناول الإفطار كل صباح مع زميلتي."
+    ),
+
+    // ohne + Akkusativ
+    LearningItem(
+        primaryText: "Ich fahre ohne meinen Freund in den Urlaub.",
+        secondaryText: "أسافر في الإجازة بدون صديقي."
+    ),
+    LearningItem(
+        primaryText: "Wir waren ohne die Kinder im Urlaub.",
+        secondaryText: "كنا في الإجازة بدون الأطفال."
+    ),
+    LearningItem(
+        primaryText: "Ohne mein Handy gehe ich nicht aus dem Haus.",
+        secondaryText: "لا أخرج من المنزل بدون هاتفي."
+    ),
+    LearningItem(
+        primaryText: "Ich kann das alles ohne Schule und ohne Lehrer machen.",
+        secondaryText: "أستطيع فعل كل ذلك بدون مدرسة وبدون معلم."
+    ),
+
+    // الأفعال الانعكاسية
+    LearningItem(
+        primaryText: "Ich treffe mich gerne mit meinen Freunden.",
+        secondaryText: "أحب الالتقاء بأصدقائي."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte mich an einer Schule anmelden.",
+        secondaryText: "أود التسجيل في مدرسة."
+    ),
+
+    // gefallen
+    LearningItem(
+        primaryText: "Es gefällt mir sehr gut.",
+        secondaryText: "إنه يعجبني كثيراً."
+    ),
+
+    // أسئلة مهمة
+    LearningItem(
+        primaryText: "Was willst du werden?",
+        secondaryText: "ماذا تريد أن تصبح؟"
+    ),
+    LearningItem(
+        primaryText: "Was ist dein Traumberuf?",
+        secondaryText: "ما الوظيفة التي تحلم بها؟"
+    ),
+    LearningItem(
+        primaryText: "Was möchtest du am Wochenende machen?",
+        secondaryText: "ماذا تود أن تفعل في عطلة نهاية الأسبوع؟"
+    ),
+    LearningItem(
+        primaryText: "Was kann ich für mein Image tun?",
+        secondaryText: "ماذا يمكنني أن أفعل لتحسين صورتي أمام الناس؟"
+    ),
+    LearningItem(
+        primaryText: "Wie verkaufe ich mich?",
+        secondaryText: "كيف أسوّق لنفسي؟"
+    ),
+    LearningItem(
+        primaryText: "Was ist wirklich wichtig?",
+        secondaryText: "ما المهم حقاً؟"
+    ),
+    LearningItem(
+        primaryText: "Möchtest du ein Taschentuch?",
+        secondaryText: "هل تريد منديلًا ورقياً؟"
+    ),
+    LearningItem(
+        primaryText: "Möchtet ihr ein Stück Kuchen?",
+        secondaryText: "هل تريدون قطعة من الكعك؟"
+    ),
+
+    // جمل إضافية مهمة
+    LearningItem(
+        primaryText: "Ich will nach Deutschland fliegen.",
+        secondaryText: "أريد السفر إلى ألمانيا بالطائرة."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte viele Fremdsprachen lernen.",
+        secondaryText: "أود تعلم الكثير من اللغات الأجنبية."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte viel Geld verdienen.",
+        secondaryText: "أود كسب الكثير من المال."
+    ),
+    LearningItem(
+        primaryText: "Ich finde eine Berufsausbildung wichtig.",
+        secondaryText: "أرى أن التدريب المهني مهم."
+    ),
+    LearningItem(
+        primaryText: "Die Ausbildung dauert drei Jahre.",
+        secondaryText: "يستغرق التدريب ثلاث سنوات."
+    ),
+    LearningItem(
+        primaryText: "Ich habe einen Studienplatz bekommen.",
+        secondaryText: "لقد حصلت على مقعد جامعي."
+    ),
+    LearningItem(
+        primaryText: "Ich habe mein Studium abgeschlossen.",
+        secondaryText: "لقد أنهيت دراستي الجامعية."
+    ),
+    LearningItem(
+        primaryText: "Ich bin schon 25 Jahre alt und habe noch nichts gemacht.",
+        secondaryText: "عمري بالفعل 25 عاماً ولم أفعل شيئاً حتى الآن."
+    ),
+    LearningItem(
+        primaryText: "Ich singe nur auf Deutsch.",
+        secondaryText: "أنا أغني باللغة الألمانية فقط."
+    ),
+    LearningItem(
+        primaryText: "Ich möchte um die Welt segeln.",
+        secondaryText: "أود الإبحار حول العالم."
     ),
   ];
+
 
   @override
   Widget build(BuildContext context) {
     return CombinedLearningWidget(
-      categoryTitle: "قواعد الدرس 18 - الأمر، النصائح، والألم",
+      categoryTitle: "قواعد الدرس 17 - الأفعال الناقصة وحروف الجر والأفعال الانعكاسية",
       words: words,
       sentences: sentences,
     );
