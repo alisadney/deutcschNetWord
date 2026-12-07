@@ -9868,50 +9868,37 @@ class Lektion18SentencesScreen extends StatelessWidget {
 class GrammatikLektion18Screen extends StatelessWidget {
 
   final List<LearningItem> words = [
-
-    // 1. Modalverben
-    LearningItem(
-        primaryText: "➤ 1. الأفعال الناقصة (Modalverbenn)",
-        secondaryText: "تُستخدم للتعبير عن الرغبة والقدرة والضرورة والسماح والنصيحة. يأتي الفعل الناقص في المركز الثاني، والفعل الأساسي في نهاية الجملة بالمصدر."
-    ),
-
-    LearningItem(
-        primaryText: "wollen = يريد",
-        secondaryText: "Ich will Schauspieler werden. (أريد أن أصبح ممثلاً)."
+  LearningItem(
+      primaryText: "1. الفعل weh tun",
+      secondaryText: "يعني يؤلم، ونستخدمه للتعبير عن ألم في جزء من الجسم.",
     ),
     LearningItem(
-        primaryText: "möchten = يود / يرغب",
-        secondaryText: "Ich möchte im Ausland leben. (أود العيش في الخارج)."
+      primaryText: "Mein Kopf tut mir weh.",
+      secondaryText: "رأسي يؤلمني. (مفرد)",
     ),
     LearningItem(
-        primaryText: "können = يستطيع",
-        secondaryText: "Ich kann gut singen. (أستطيع الغناء جيداً)."
+      primaryText: "Meine Augen tun mir weh.",
+      secondaryText: "عيناي تؤلمانني. (جمع)",
     ),
     LearningItem(
-        primaryText: "müssen = يجب",
-        secondaryText: "Ich muss die Aufnahmeprüfung schaffen. (يجب أن أنجح في امتحان القبول)."
+      primaryText: "Was tut dir weh?",
+      secondaryText: "ما الذي يؤلمك؟",
     ),
     LearningItem(
-        primaryText: "dürfen = يُسمح له",
-        secondaryText: "Ich darf hier nicht rauchen. (لا يُسمح لي بالتدخين هنا)."
+      primaryText: "Was tut Ihnen weh?",
+      secondaryText: "ما الذي يؤلم حضرتك؟ (رسمي)",
     ),
     LearningItem(
-        primaryText: "sollen = ينبغي",
-        secondaryText: "Du sollst mehr lernen. (ينبغي عليك الدراسة أكثر)."
+      primaryText: "تركيب الجملة",
+      secondaryText: "جزء الجسم + tut / tun + ضمير Dativ + weh.",
     ),
     LearningItem(
-        primaryText: "mögen = يحب",
-        secondaryText: "Ich mag Musik. (أنا أحب الموسيقى)."
-    ),
-
-    // 2. تصريف الأفعال الناقصة
-    LearningItem(
-        primaryText: "➤ 2. تصريف Modalverben",
-        secondaryText: "لاحظ أن ich و er و sie و es يأخذون غالباً نفس صيغة الفعل الناقص."
+      primaryText: "mir",
+      secondaryText: "لي / إياي.",
     ),
     LearningItem(
-        primaryText: "wollen",
-        secondaryText: "ich will / du willst / er will / wir wollen / ihr wollt / sie wollen"
+      primaryText: "dir",
+      secondaryText: "لك / إياك.",
     ),
     LearningItem(
         primaryText: "möchten",
