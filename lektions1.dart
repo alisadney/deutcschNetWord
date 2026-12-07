@@ -9865,7 +9865,6 @@ class Lektion18SentencesScreen extends StatelessWidget {
 // 3. شاشة القواعد (Grammar) - الدرس 18
 // ==========================================
 class GrammatikLektion18Screen extends StatelessWidget {
-  GrammatikLektion18Screen({super.key});
 
   final List<LearningItem> words = [
 
