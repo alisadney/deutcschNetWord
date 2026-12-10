@@ -1716,7 +1716,7 @@ class GrammatikLektion5ScreenDwa extends StatelessWidget {
   final List<LearningItem> words = [
     // 1 - أسئلة وصف الصورة
     LearningItem(
-      primaryText: "➤ 1. أسئلة وصف الصورة - Ein Bild beschreiben",
+      primaryText: "أسئلة وصف الصورة - Ein Bild beschreiben➤",
       secondaryText: "نستخدم هذه الأسئلة عندما نريد وصف صورة أو معرفة ما يحدث فيها.",
     ),
     LearningItem(
@@ -10446,7 +10446,7 @@ class GrammatikLektion18Screen extends StatelessWidget {
     // 1. weh tun
     // =====================================
     LearningItem(
-      primaryText: "➤ 1. الفعل weh tun",
+      primaryText: " 1. الفعل weh tun➤",
       secondaryText: "يعني يؤلم، ونستخدمه للتعبير عن ألم في جزء من الجسم.",
     ),
     LearningItem(
@@ -11269,7 +11269,7 @@ class GrammatikLektion19Screen extends StatelessWidget {
   final List<LearningItem> words = [
     // 1. Präteritum: sein
     LearningItem(
-      primaryText: "➤ 1. الماضي البسيط Präteritum مع sein",
+      primaryText: " 1. الماضي البسيط Präteritum مع sein➤",
       secondaryText: "نستخدم war وwas للتحدث عن حالة أو وصف أو مكان في الماضي. وهو شائع جدًا مع الفعل sein.",
     ),
     LearningItem(
@@ -11971,12 +11971,11 @@ class Lektion20SentencesScreen extends StatelessWidget {
 // ==========================================
 
 class GrammatikLektion20Screen extends StatelessWidget {
-  GrammatikLektion20Screen({super.key});
 
   final List<LearningItem> words = [
     // 1. Imperativ overview
     LearningItem(
-      primaryText: "➤ 1. صيغة الأمر Imperativ",
+      primaryText: " 1. صيغة الأمر Imperativ➤",
       secondaryText: "نستخدم صيغة الأمر لإعطاء تعليمات أو طلبات أو نصائح لشخص. في هذا الدرس نركز على ثلاث صيغ: du للمفرد، ihr للجمع غير الرسمي، وSie للاحترام.",
     ),
     LearningItem(
