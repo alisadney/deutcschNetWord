@@ -11263,7 +11263,6 @@ class Lektion19SentencesScreen extends StatelessWidget {
 // ==========================================
 
 class GrammatikLektion19Screen extends StatelessWidget {
-  GrammatikLektion19Screen({super.key});
 
   final List<LearningItem> words = [
     // 1. Präteritum: sein
@@ -11281,7 +11280,7 @@ class GrammatikLektion19Screen extends StatelessWidget {
           "sie / Sie sind → sie / Sie waren",
     ),
     LearningItem(
-      primaryText: "Ich war gestern auf einer Party.",
+      primaryText: "➤Ich war gestern auf einer Party.",
       secondaryText: "كنت أمس في حفلة.",
     ),
     LearningItem(
