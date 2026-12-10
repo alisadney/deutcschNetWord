@@ -1347,193 +1347,767 @@ class GrammtekLektion1A1_1Screen4 extends StatelessWidget {
 //////////////555555
 
 
-class Lektion1A1_1CardsScreenDwa5 extends StatelessWidget {
+// ============================================================
+// Lektion 5 - Dinge und Personen beschreiben
+// المفردات + الجمل + القواعد والتدريبات
+//
+// يعتمد على مكونات المشروع المستخدمة في الدروس السابقة:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa,
+// CombinedLearningWidget, ColorManager.
+//
+// ملاحظة: إذا كانت أسماء الكلاسات موجودة بالفعل في المشروع
+// غيّر أسماء الكلاسات هنا لتجنب تكرار الأسماء.
+// ============================================================
+
+
+// ============================================================
+// 1. شاشة المفردات والعبارات
+// ============================================================
+
+class Lektion5CardsScreenDwa extends StatelessWidget {
+  Lektion5CardsScreenDwa({super.key});
+
   final List<LearningCard> Cards = [
+    // الأشخاص
+    LearningCard(primaryText: "der Mann", secondaryText: "الرجل"),
+    LearningCard(primaryText: "die Frau", secondaryText: "المرأة"),
+    LearningCard(primaryText: "das Kind", secondaryText: "الطفل"),
+    LearningCard(primaryText: "die Kinder", secondaryText: "الأطفال"),
+    LearningCard(primaryText: "der Lehrer", secondaryText: "المعلم"),
+    LearningCard(primaryText: "die Lehrerin", secondaryText: "المعلمة"),
+    LearningCard(primaryText: "der Journalist", secondaryText: "الصحفي"),
+    LearningCard(primaryText: "die Journalistin", secondaryText: "الصحفية"),
+    LearningCard(primaryText: "die Dame", secondaryText: "السيدة"),
+    LearningCard(primaryText: "die Person", secondaryText: "الشخص"),
 
-    // 👜 الأدوات والأشياء الشخصية
-    LearningCard(primaryText: "der Bleistift", secondaryText: "قلم رصاص"),
-    LearningCard(primaryText: "der Fotoapparat", secondaryText: "الكاميرا"),
-    LearningCard(primaryText: "der Kugelschreiber", secondaryText: "القلم الجاف"),
-    LearningCard(primaryText: "der Schlüssel", secondaryText: "المفتاح"),
-    LearningCard(primaryText: "die Flasche", secondaryText: "الزجاجة"),
-    LearningCard(primaryText: "die Tasche", secondaryText: "الحقيبة"),
-    LearningCard(primaryText: "die Kette", secondaryText: "السلسلة"),
-    LearningCard(primaryText: "das Feuerzeug", secondaryText: "الولاعة"),
-    LearningCard(primaryText: "das Buch", secondaryText: "الكتاب"),
-    LearningCard(primaryText: "der Kuli", secondaryText: "القلم (اختصار Kugelschreiber)"),
-    LearningCard(primaryText: "die Seife", secondaryText: "الصابون"),
+    // الأشياء والأماكن
+    LearningCard(primaryText: "der Tisch", secondaryText: "الطاولة"),
+    LearningCard(primaryText: "das Bett", secondaryText: "السرير"),
+    LearningCard(primaryText: "das Auto", secondaryText: "السيارة"),
+    LearningCard(primaryText: "das Bild", secondaryText: "الصورة"),
+    LearningCard(primaryText: "der Stift", secondaryText: "القلم"),
     LearningCard(primaryText: "die Brille", secondaryText: "النظارة"),
-    LearningCard(primaryText: "die Designerbrille", secondaryText: "النظارة المصممة"),
     LearningCard(primaryText: "die Uhr", secondaryText: "الساعة"),
+    LearningCard(primaryText: "der Schirm", secondaryText: "المظلة"),
+    LearningCard(primaryText: "die Seife", secondaryText: "الصابون"),
+    LearningCard(primaryText: "das Streichholz", secondaryText: "عود الثقاب"),
+    LearningCard(primaryText: "die Geldbörse", secondaryText: "محفظة النقود"),
+    LearningCard(primaryText: "die Praxis", secondaryText: "العيادة"),
+    LearningCard(primaryText: "der Arzt", secondaryText: "الطبيب"),
+    LearningCard(primaryText: "der Augenarzt", secondaryText: "طبيب العيون"),
 
-    // 🧱 المواد المصنوعة منها الأشياء
-    LearningCard(primaryText: "der Kunststoff", secondaryText: "البلاستيك"),
-    LearningCard(primaryText: "das Papier", secondaryText: "الورق"),
-    LearningCard(primaryText: "das Leder", secondaryText: "الجلد"),
-    LearningCard(primaryText: "das Metall", secondaryText: "المعدن"),
+    // المواد
+    LearningCard(primaryText: "das Material", secondaryText: "المادة / الخامة"),
+    LearningCard(primaryText: "der Kunststoff", secondaryText: "البلاستيك الصناعي"),
+    LearningCard(primaryText: "das Plastik", secondaryText: "البلاستيك"),
     LearningCard(primaryText: "das Glas", secondaryText: "الزجاج"),
     LearningCard(primaryText: "das Holz", secondaryText: "الخشب"),
-    LearningCard(primaryText: "das Plastik", secondaryText: "البلاستيك (مرادف)"),
-    LearningCard(primaryText: "der Stoff", secondaryText: "القماش"),
-    LearningCard(primaryText: "Holz", secondaryText: "خشب"),
-    LearningCard(primaryText: "Papier", secondaryText: "ورق"),
-    LearningCard(primaryText: "Glas", secondaryText: "زجاج"),
-    LearningCard(primaryText: "Plastik", secondaryText: "بلاستيك"),
-    LearningCard(primaryText: "Metall", secondaryText: "معدن"),
-    LearningCard(primaryText: "Kunststoff", secondaryText: "بلاستيك"),
+    LearningCard(primaryText: "das Metall", secondaryText: "المعدن"),
 
-    // 🔤 أدوات وقواعد
-    LearningCard(primaryText: "der Artikel", secondaryText: "أداة التعريف (مذكر)"),
-    LearningCard(primaryText: "die Artikel", secondaryText: "أداة التعريف (جمع)"),
-    LearningCard(primaryText: "das Pronomen", secondaryText: "الضمير"),
-    LearningCard(primaryText: "ein / eine", secondaryText: "أداة نكرة (مذكر/مؤنث)"),
-    LearningCard(primaryText: "kein / keine", secondaryText: "أداة نفي (مذكر/مؤنث)"),
-    LearningCard(primaryText: "der Gegenstand", secondaryText: "الشيء، الغرض"),
-
-    // 🗂️ مفردات متنوعة
-    LearningCard(primaryText: "die Geldbörse", secondaryText: "محفظة النقود"),
-    LearningCard(primaryText: "der Regenschirm", secondaryText: "المظلة"),
-    LearningCard(primaryText: "das Streichholz", secondaryText: "عود الثقاب"),
-    LearningCard(primaryText: "das Foto", secondaryText: "الصورة"),
-    LearningCard(primaryText: "die Beschreibung", secondaryText: "الوصف"),
-    LearningCard(primaryText: "der Buchstabe", secondaryText: "الحرف الأبجدي"),
-    LearningCard(primaryText: "buchstabieren", secondaryText: "يتهجأ"),
-    LearningCard(primaryText: "das Material", secondaryText: "المادة"),
-    LearningCard(primaryText: "die Produktinformation", secondaryText: "معلومات المنتج"),
-
-    // 🎨 ألوان
-    LearningCard(primaryText: "die Farbe", secondaryText: "اللون"),
-    LearningCard(primaryText: "schwarz", secondaryText: "أسود"),
-    LearningCard(primaryText: "weiß", secondaryText: "أبيض"),
-    LearningCard(primaryText: "blau", secondaryText: "أزرق"),
+    // الألوان
     LearningCard(primaryText: "rot", secondaryText: "أحمر"),
-    LearningCard(primaryText: "orange", secondaryText: "برتقالي"),
-    LearningCard(primaryText: "grün", secondaryText: "أخضر"),
     LearningCard(primaryText: "gelb", secondaryText: "أصفر"),
     LearningCard(primaryText: "braun", secondaryText: "بني"),
-    LearningCard(primaryText: "dunkelgrün", secondaryText: "أخضر غامق"),
-    LearningCard(primaryText: "modische Farben", secondaryText: "ألوان عصرية"),
+    LearningCard(primaryText: "weiß", secondaryText: "أبيض"),
+    LearningCard(primaryText: "schwarz", secondaryText: "أسود"),
+    LearningCard(primaryText: "blau", secondaryText: "أزرق"),
+    LearningCard(primaryText: "orange", secondaryText: "برتقالي"),
+    LearningCard(primaryText: "grün", secondaryText: "أخضر"),
+    LearningCard(primaryText: "hell", secondaryText: "فاتح"),
+    LearningCard(primaryText: "dunkel", secondaryText: "غامق"),
 
-    // 📐 أشكال وخصائص
-    LearningCard(primaryText: "die Form", secondaryText: "الشكل"),
-    LearningCard(primaryText: "eckig", secondaryText: "مربع"),
-    LearningCard(primaryText: "rund", secondaryText: "دائري"),
-    LearningCard(primaryText: "sehr eckig", secondaryText: "مربع جدًا"),
-    LearningCard(primaryText: "sehr elegant", secondaryText: "أنيق جدًا"),
-    LearningCard(primaryText: "extrem sportlich", secondaryText: "رياضي جدًا"),
-    LearningCard(primaryText: "sehr leicht", secondaryText: "خفيف جدًا"),
-    LearningCard(primaryText: "sehr praktisch", secondaryText: "عملي جدًا"),
-    LearningCard(primaryText: "passend", secondaryText: "مناسب"),
+    // الأشكال والصفات
+    LearningCard(primaryText: "rund", secondaryText: "دائري / مستدير"),
+    LearningCard(primaryText: "eckig", secondaryText: "ذو زوايا"),
+    LearningCard(primaryText: "schön", secondaryText: "جميل"),
+    LearningCard(primaryText: "nett", secondaryText: "لطيف"),
+    LearningCard(primaryText: "freundlich", secondaryText: "ودود"),
+    LearningCard(primaryText: "praktisch", secondaryText: "عملي"),
+    LearningCard(primaryText: "verheiratet", secondaryText: "متزوج"),
+    LearningCard(primaryText: "teuer", secondaryText: "غالي"),
+    LearningCard(primaryText: "billig", secondaryText: "رخيص"),
 
-    // 🔁 الأضداد والمفاهيم
-    LearningCard(primaryText: "schwer", secondaryText: "ثقيل / صعب"),
-    LearningCard(primaryText: "einfach", secondaryText: "سهل / بسيط"),
-    LearningCard(primaryText: "genau", secondaryText: "بالضبط"),
-    LearningCard(primaryText: "dort", secondaryText: "هناك"),
-    LearningCard(primaryText: "hier", secondaryText: "هنا"),
-    LearningCard(primaryText: "schwach", secondaryText: "ضعيف"),
-    LearningCard(primaryText: "stark", secondaryText: "قوي"),
-
-    // ⚙️ الأشكال الهندسية
-    LearningCard(primaryText: "der Kreis", secondaryText: "الدائرة"),
-    LearningCard(primaryText: "das Oval", secondaryText: "البيضاوي"),
-    LearningCard(primaryText: "das Quadrat", secondaryText: "المربع"),
-    LearningCard(primaryText: "das Rechteck", secondaryText: "المستطيل"),
-    LearningCard(primaryText: "der Stern", secondaryText: "النجم"),
-
-    // 📘 قواعد نحوية
-    LearningCard(primaryText: "das Gespräch", secondaryText: "المحادثة (مفرد)"),
-    LearningCard(primaryText: "die Gespräche", secondaryText: "المحادثات (جمع)"),
-
-    // 🛠️ أفعال مستخدمة
-    LearningCard(primaryText: "zeichnen", secondaryText: "يرسم"),
-    LearningCard(primaryText: "mischen", secondaryText: "يخلط"),
+    // السعر والعدد والحروف
+    LearningCard(primaryText: "der Preis", secondaryText: "السعر"),
+    LearningCard(primaryText: "kosten", secondaryText: "يكلّف"),
+    LearningCard(primaryText: "die Zahl", secondaryText: "الرقم"),
+    LearningCard(primaryText: "die Zahlen", secondaryText: "الأرقام"),
+    LearningCard(primaryText: "der Buchstabe", secondaryText: "الحرف"),
+    LearningCard(primaryText: "die Buchstaben", secondaryText: "الحروف"),
+    LearningCard(primaryText: "das Bild", secondaryText: "الصورة"),
+    LearningCard(primaryText: "sehen", secondaryText: "يرى"),
+    LearningCard(primaryText: "passieren", secondaryText: "يحدث"),
+    LearningCard(primaryText: "arbeiten", secondaryText: "يعمل"),
+    LearningCard(primaryText: "glauben", secondaryText: "يعتقد"),
     LearningCard(primaryText: "beschreiben", secondaryText: "يصف"),
-
-    // 🛍️ مصطلحات الشراء والعروض
-    LearningCard(primaryText: "Unser Super-Preise", secondaryText: "أسعارنا الممتازة"),
-    LearningCard(primaryText: "Frühjahrs-Aktion", secondaryText: "عرض الربيع"),
-    LearningCard(primaryText: "nur 179 Euro", secondaryText: "فقط 179 يورو"),
-    LearningCard(primaryText: "ohne Gläser", secondaryText: "بدون عدسات"),
-    LearningCard(primaryText: "auf Lager", secondaryText: "متوفر في المخزن"),
+    LearningCard(primaryText: "es gibt", secondaryText: "يوجد / هناك"),
+    LearningCard(primaryText: "auf dem Bild", secondaryText: "في الصورة"),
+    LearningCard(primaryText: "beim Arzt", secondaryText: "عند الطبيب"),
+    LearningCard(primaryText: "beim Augenarzt", secondaryText: "عند طبيب العيون"),
   ];
 
   @override
   Widget build(BuildContext context) {
     return LearningCardsScreenDwa(
-      categoryTitle: "مفردات الدرس - الأثاث والتسوق",
+      categoryTitle: "مفردات الدرس 5 - وصف الأشخاص والأشياء",
       cards: Cards,
     );
   }
 }
 
 
+// ============================================================
+// 2. شاشة الجمل الكاملة والترجمة
+// ============================================================
 
-class Lektion1A1_1SintinceScreenDwa5 extends StatelessWidget {
+class Lektion5SentencesScreenDwa extends StatelessWidget {
+  Lektion5SentencesScreenDwa({super.key});
+
   final List<ItemCard> sentences = [
+    // أسئلة وصف الصورة
+    ItemCard(
+      english: "Was gibt es auf dem Bild?",
+      arabic: "ماذا يوجد في الصورة؟",
+    ),
+    ItemCard(
+      english: "Was seht ihr auf dem Bild?",
+      arabic: "ماذا ترون في الصورة؟",
+    ),
+    ItemCard(
+      english: "Was passiert hier?",
+      arabic: "ماذا يحدث هنا؟",
+    ),
+    ItemCard(
+      english: "Was machen die Personen?",
+      arabic: "ماذا يفعل الأشخاص؟",
+    ),
+    ItemCard(
+      english: "Wer ist das? Das ist Nicole.",
+      arabic: "من هذه؟ هذه نيكول.",
+    ),
+    ItemCard(
+      english: "Was ist das? Das ist ein Tisch.",
+      arabic: "ما هذا؟ هذه طاولة.",
+    ),
 
-    // ✅ وصف المواد والأشياء
-    ItemCard(english: "Die Flasche ist aus Glas.", arabic: "الزجاجة مصنوعة من الزجاج."),
-    ItemCard(english: "Der Schlüssel ist aus Metall.", arabic: "المفتاح مصنوع من المعدن."),
-    ItemCard(english: "Das Buch ist aus Papier.", arabic: "الكتاب مصنوع من الورق."),
-    ItemCard(english: "Die Tasche ist aus Leder.", arabic: "الحقيبة مصنوعة من الجلد."),
-    ItemCard(english: "Die Kette ist aus Metall.", arabic: "السلسلة مصنوعة من المعدن."),
+    // وصف ما يوجد في الصورة
+    ItemCard(
+      english: "Auf dem Bild gibt es eine Frau.",
+      arabic: "توجد امرأة في الصورة.",
+    ),
+    ItemCard(
+      english: "Die Frau ist in der Praxis.",
+      arabic: "المرأة في العيادة.",
+    ),
+    ItemCard(
+      english: "Die Frau arbeitet in der Praxis.",
+      arabic: "المرأة تعمل في العيادة.",
+    ),
+    ItemCard(
+      english: "Die Frau ist beim Arzt.",
+      arabic: "المرأة عند الطبيب.",
+    ),
+    ItemCard(
+      english: "Die Frau ist beim Augenarzt.",
+      arabic: "المرأة عند طبيب العيون.",
+    ),
+    ItemCard(
+      english: "Auf dem Bild gibt es Zahlen und Buchstaben.",
+      arabic: "توجد أرقام وحروف في الصورة.",
+    ),
 
-    // ✅ السؤال عن الأشياء
-    ItemCard(english: "Was ist das?", arabic: "ما هذا؟"),
-    ItemCard(english: "Das ist ein Fotoapparat.", arabic: "هذه كاميرا."),
-    ItemCard(english: "Das ist eine Flasche.", arabic: "هذه زجاجة."),
-    ItemCard(english: "Ist das eine Brille?", arabic: "هل هذه نظارة؟"),
-    ItemCard(english: "Nein, das ist keine Brille.", arabic: "لا، هذه ليست نظارة."),
-    ItemCard(english: "Wer ist das?", arabic: "من هذه؟"),
-    ItemCard(english: "Das ist Frau Paulig.", arabic: "هذه السيدة بوليج."),
+    // أدوات التعريف والأسماء
+    ItemCard(
+      english: "Der Mann ist nett und freundlich.",
+      arabic: "الرجل لطيف وودود.",
+    ),
+    ItemCard(
+      english: "Die Kinder sind freundlich.",
+      arabic: "الأطفال ودودون.",
+    ),
+    ItemCard(
+      english: "Die Frau ist schön.",
+      arabic: "المرأة جميلة.",
+    ),
+    ItemCard(
+      english: "Das Auto ist rot.",
+      arabic: "السيارة حمراء.",
+    ),
+    ItemCard(
+      english: "Die Autos sind schön.",
+      arabic: "السيارات جميلة.",
+    ),
 
-    // ✅ وصف الألوان والأشكال
-    ItemCard(english: "Die Uhr ist blau.", arabic: "الساعة زرقاء."),
-    ItemCard(english: "Das ist eine rote Brille.", arabic: "هذه نظارة حمراء."),
-    ItemCard(english: "Die Lampe ist gelb.", arabic: "المصباح أصفر."),
-    ItemCard(english: "Der Stuhl ist grün.", arabic: "الكرسي أخضر."),
-    ItemCard(english: "Das Bett ist braun.", arabic: "السرير بني."),
-    ItemCard(english: "Die Brille ist eckig.", arabic: "النظارة مربعة."),
-    ItemCard(english: "Das ist ein Kreis.", arabic: "هذه دائرة."),
-    ItemCard(english: "Das ist ein Quadrat.", arabic: "هذا مربع."),
+    // Was ist das? - التعريف بالأشياء
+    ItemCard(
+      english: "Was ist das? Das ist ein Tisch.",
+      arabic: "ما هذا؟ هذه طاولة.",
+    ),
+    ItemCard(
+      english: "Was ist das? Das ist ein Stift.",
+      arabic: "ما هذا؟ هذا قلم.",
+    ),
+    ItemCard(
+      english: "Was ist das? Das ist ein Bild.",
+      arabic: "ما هذا؟ هذه صورة.",
+    ),
+    ItemCard(
+      english: "Was ist das? Das ist eine Brille.",
+      arabic: "ما هذا؟ هذه نظارة.",
+    ),
+    ItemCard(
+      english: "Was ist das? Das ist ein F.",
+      arabic: "ما هذا؟ هذا حرف F.",
+    ),
+    ItemCard(
+      english: "Was ist das? Das ist ein W.",
+      arabic: "ما هذا؟ هذا حرف W.",
+    ),
 
-    // ✅ عبارات المحادثة اليومية
-    ItemCard(english: "Entschuldigung, wie heißt das auf Deutsch?", arabic: "عفوًا، ما اسم هذا بالألمانية؟"),
-    ItemCard(english: "Wie bitte?", arabic: "ماذا قلت؟"),
-    ItemCard(english: "Noch einmal, bitte.", arabic: "مرة أخرى من فضلك."),
-    ItemCard(english: "Wie schreibt man das?", arabic: "كيف تكتب هذا؟"),
-    ItemCard(english: "U – H – R.", arabic: "يو - ها - إر."),
-    ItemCard(english: "Danke.", arabic: "شكرًا."),
-    ItemCard(english: "Bitteschön.", arabic: "على الرحب."),
-    ItemCard(english: "Das finde ich super.", arabic: "أجد هذا رائعًا."),
-    ItemCard(english: "Kein Problem.", arabic: "لا مشكلة."),
+    // التخمين والتعبير عن الرأي
+    ItemCard(
+      english: "Ich glaube, das ist ein F.",
+      arabic: "أعتقد أن هذا حرف F.",
+    ),
+    ItemCard(
+      english: "Ja, das glaube ich auch.",
+      arabic: "نعم، أعتقد ذلك أيضًا.",
+    ),
+    ItemCard(
+      english: "Nein, das ist eine 6.",
+      arabic: "لا، هذا رقم 6.",
+    ),
+    ItemCard(
+      english: "Nein, das ist ein T.",
+      arabic: "لا، هذا حرف T.",
+    ),
+    ItemCard(
+      english: "Ich glaube, das ist eine 8.",
+      arabic: "أعتقد أن هذا رقم 8.",
+    ),
 
-    // ✅ تمارين تهجئة وتوضيح
-    ItemCard(english: "Wie buchstabiert man 'Bleistift'?", arabic: "كيف تتهجى كلمة 'قلم رصاص'؟"),
-    ItemCard(english: "B-L-E-I-S-T-I-F-T.", arabic: "ب - ل - أ - ي - س - ت - إ - ف - ت."),
-    ItemCard(english: "Zeichnen Sie eine Brille.", arabic: "ارسم نظارة."),
-    ItemCard(english: "Schreiben Sie eine Produktinformation.", arabic: "اكتب معلومات عن المنتج."),
-    ItemCard(english: "Produkte beschreiben.", arabic: "صف المنتجات."),
-    ItemCard(english: "Markieren Sie den richtigen Artikel.", arabic: "حدد أداة التعريف الصحيحة."),
-    ItemCard(english: "Ordnen Sie die Farben zu.", arabic: "رتب الألوان."),
-    ItemCard(english: "Ergänzen Sie das Wort.", arabic: "أكمل الكلمة."),
+    // النفي باستخدام nicht
+    ItemCard(
+      english: "Ich bin nicht verheiratet.",
+      arabic: "أنا لست متزوجًا.",
+    ),
+    ItemCard(
+      english: "Das Auto ist nicht schön.",
+      arabic: "السيارة ليست جميلة.",
+    ),
+    ItemCard(
+      english: "Das Bett ist nicht praktisch.",
+      arabic: "السرير ليس عمليًا.",
+    ),
+    ItemCard(
+      english: "Ich komme heute nicht.",
+      arabic: "لن آتي اليوم.",
+    ),
+
+    // وصف الأشياء: المادة واللون والشكل
+    ItemCard(
+      english: "Die Brille ist aus Kunststoff.",
+      arabic: "النظارة مصنوعة من البلاستيك الصناعي.",
+    ),
+    ItemCard(
+      english: "Die Brille ist aus Glas.",
+      arabic: "النظارة مصنوعة من الزجاج.",
+    ),
+    ItemCard(
+      english: "Die Brille ist aus Holz.",
+      arabic: "النظارة مصنوعة من الخشب.",
+    ),
+    ItemCard(
+      english: "Die Brille ist aus Metall.",
+      arabic: "النظارة مصنوعة من المعدن.",
+    ),
+    ItemCard(
+      english: "Die Brille ist rund und schwarz.",
+      arabic: "النظارة مستديرة وسوداء.",
+    ),
+    ItemCard(
+      english: "Die Brille ist eckig und dunkelbraun.",
+      arabic: "النظارة ذات زوايا وبنية داكنة.",
+    ),
+    ItemCard(
+      english: "Die Tasche ist hellblau.",
+      arabic: "الحقيبة زرقاء فاتحة.",
+    ),
+    ItemCard(
+      english: "Das Auto ist dunkelgrün.",
+      arabic: "السيارة خضراء داكنة.",
+    ),
+
+    // السعر
+    ItemCard(
+      english: "Was kostet die Brille?",
+      arabic: "كم سعر النظارة؟",
+    ),
+    ItemCard(
+      english: "Wie viel kostet die Brille?",
+      arabic: "كم تكلّف النظارة؟",
+    ),
+    ItemCard(
+      english: "Die Brille kostet 50 Euro.",
+      arabic: "سعر النظارة 50 يورو.",
+    ),
+
+    // الضمائر الشخصية مع الأشياء
+    ItemCard(
+      english: "Das ist eine Uhr. Sie ist braun.",
+      arabic: "هذه ساعة. هي بنية اللون.",
+    ),
+    ItemCard(
+      english: "Das ist ein Schirm. Er ist grün.",
+      arabic: "هذه مظلة. هي خضراء اللون.",
+    ),
+    ItemCard(
+      english: "Das ist eine Seife. Sie ist gelb.",
+      arabic: "هذا صابون. لونه أصفر.",
+    ),
+    ItemCard(
+      english: "Das ist ein Streichholz. Es ist rot.",
+      arabic: "هذا عود ثقاب. لونه أحمر.",
+    ),
+    ItemCard(
+      english: "Das ist eine Geldbörse. Sie ist blau.",
+      arabic: "هذه محفظة نقود. لونها أزرق.",
+    ),
+
+    // حوار قصير
+    ItemCard(
+      english: "A: Was ist das? B: Das ist eine Brille.",
+      arabic: "أ: ما هذا؟ ب: هذه نظارة.",
+    ),
+    ItemCard(
+      english: "A: Aus welchem Material ist die Brille? B: Sie ist aus Glas.",
+      arabic: "أ: من أي مادة صُنعت النظارة؟ ب: إنها مصنوعة من الزجاج.",
+    ),
+    ItemCard(
+      english: "A: Welche Farbe hat die Brille? B: Sie ist schwarz.",
+      arabic: "أ: ما لون النظارة؟ ب: لونها أسود.",
+    ),
+    ItemCard(
+      english: "A: Was kostet die Brille? B: Sie kostet 50 Euro.",
+      arabic: "أ: كم سعر النظارة؟ ب: سعرها 50 يورو.",
+    ),
   ];
 
   @override
   Widget build(BuildContext context) {
     return GenericListScreenDwa(
-      title: "جمل الدرس - الأثاث والتسوق",
+      title: "جمل الدرس 5 - السؤال ووصف الأشخاص والأشياء",
       items: sentences,
       primaryColor: ColorManager.celestial2,
-      secondaryColor: Color(0xFF203A43),
+      secondaryColor: const Color(0xFF203A43),
     );
   }
 }
 
 
+// ============================================================
+// 3. شاشة القواعد والتدريبات
+// ============================================================
 
+class GrammatikLektion5ScreenDwa extends StatelessWidget {
+  GrammatikLektion5ScreenDwa({super.key});
 
+  final List<LearningItem> words = [
+    // 1 - أسئلة وصف الصورة
+    LearningItem(
+      primaryText: "➤ 1. أسئلة وصف الصورة - Ein Bild beschreiben",
+      secondaryText: "نستخدم هذه الأسئلة عندما نريد وصف صورة أو معرفة ما يحدث فيها.",
+    ),
+    LearningItem(
+      primaryText: "Was gibt es auf dem Bild?",
+      secondaryText: "ماذا يوجد في الصورة؟\n"
+          "Auf dem Bild gibt es eine Frau.\n"
+          "توجد امرأة في الصورة.",
+    ),
+    LearningItem(
+      primaryText: "Was seht ihr auf dem Bild?",
+      secondaryText: "ماذا ترون في الصورة؟\n"
+          "Ich sehe einen Mann und ein Auto.\n"
+          "أرى رجلًا وسيارة.",
+    ),
+    LearningItem(
+      primaryText: "Was passiert hier?",
+      secondaryText: "ماذا يحدث هنا؟\n"
+          "Die Frau arbeitet.\n"
+          "المرأة تعمل.",
+    ),
+    LearningItem(
+      primaryText: "Was machen die Personen?",
+      secondaryText: "ماذا يفعل الأشخاص؟\n"
+          "Die Personen sprechen miteinander.\n"
+          "الأشخاص يتحدثون مع بعضهم.",
+    ),
+
+    // 2 - Wer / Was
+    LearningItem(
+      primaryText: "➤ 2. الفرق بين Wer? و Was?",
+      secondaryText: "Wer نستخدمها للسؤال عن الأشخاص، أما Was فنستخدمها للسؤال عن الأشياء أو الأغراض.",
+    ),
+    LearningItem(
+      primaryText: "Wer ist das?",
+      secondaryText: "من هذا؟\n"
+          "Das ist Paco. = هذا باكو.\n"
+          "Das ist Nicole. = هذه نيكول.",
+    ),
+    LearningItem(
+      primaryText: "Was ist das?",
+      secondaryText: "ما هذا؟\n"
+          "Das ist ein Tisch. = هذه طاولة.\n"
+          "Das ist ein Bett. = هذا سرير.",
+    ),
+    LearningItem(
+      primaryText: "قاعدة سهلة للحفظ",
+      secondaryText: "Wer = شخص / إنسان.\n"
+          "Was = شيء / غرض.\n"
+          "Wer ist das? → Das ist eine Frau.\n"
+          "Was ist das? → Das ist ein Auto.",
+    ),
+
+    // 3 - أدوات التعريف
+    LearningItem(
+      primaryText: "➤ 3. أدوات التعريف Der bestimmte Artikel",
+      secondaryText: "في اللغة الألمانية لكل اسم جنس نحوي، ولذلك يجب حفظ الاسم مع أداة التعريف الخاصة به.",
+    ),
+    LearningItem(
+      primaryText: "Maskulin - مذكر",
+      secondaryText: "أداة التعريف: der\n"
+          "أمثلة:\n"
+          "der Mann = الرجل\n"
+          "der Lehrer = المعلم\n"
+          "der Journalist = الصحفي\n"
+          "der Beruf = المهنة",
+    ),
+    LearningItem(
+      primaryText: "Feminin - مؤنث",
+      secondaryText: "أداة التعريف: die\n"
+          "أمثلة:\n"
+          "die Frau = المرأة\n"
+          "die Dame = السيدة\n"
+          "die Journalistin = الصحفية\n"
+          "die Lehrerin = المعلمة",
+    ),
+    LearningItem(
+      primaryText: "Neutral - محايد",
+      secondaryText: "أداة التعريف: das\n"
+          "أمثلة:\n"
+          "das Kind = الطفل\n"
+          "das Auto = السيارة\n"
+          "das Mädchen = الفتاة",
+    ),
+    LearningItem(
+      primaryText: "Plural - الجمع",
+      secondaryText: "أداة التعريف في الجمع: die\n"
+          "أمثلة:\n"
+          "die Frauen = النساء\n"
+          "die Kinder = الأطفال\n"
+          "die Häuser = المنازل\n"
+          "die Berufe = المهن",
+    ),
+
+    // 4 - أدوات النكرة
+    LearningItem(
+      primaryText: "➤ 4. أدوات النكرة Der unbestimmte Artikel",
+      secondaryText: "نستخدم أدوات النكرة عندما نتحدث عن شخص أو شيء غير محدد. في حالة المفرد نستخدم ein أو eine، أما الجمع فلا توجد له أداة نكرة.",
+    ),
+    LearningItem(
+      primaryText: "المذكر der → ein",
+      secondaryText: "ein Job = وظيفة.\n"
+          "ein Beruf = مهنة.\n"
+          "ein Journalist = صحفي.",
+    ),
+    LearningItem(
+      primaryText: "المحايد das → ein",
+      secondaryText: "ein Auto = سيارة.\n"
+          "ein Kind = طفل.\n"
+          "ein Mädchen = فتاة.",
+    ),
+    LearningItem(
+      primaryText: "المؤنث die → eine",
+      secondaryText: "eine Frau = امرأة.\n"
+          "eine Dame = سيدة.\n"
+          "eine Lehrerin = معلمة.",
+    ),
+    LearningItem(
+      primaryText: "الجمع die → بدون أداة نكرة",
+      secondaryText: "لا نستخدم ein أو eine مع الجمع.\n"
+          "Autos = سيارات.\n"
+          "Berufe = مهن.\n"
+          "Häuser = منازل.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة على Was ist das?",
+      secondaryText: "Das ist ein Tisch. = هذه طاولة.\n"
+          "Das ist ein Stift. = هذا قلم.\n"
+          "Das ist ein Bild. = هذه صورة.\n"
+          "Das ist eine Brille. = هذه نظارة.",
+    ),
+
+    // 5 - الصفات بعد sein
+    LearningItem(
+      primaryText: "➤ 5. وصف الأشخاص والأشياء بالصفات",
+      secondaryText: "عندما تأتي الصفة بعد فعل sein، لا نضيف إليها نهاية. الصفة تظل كما هي مع المذكر والمؤنث والمحايد والجمع.",
+    ),
+    LearningItem(
+      primaryText: "Der Mann ist nett.",
+      secondaryText: "الرجل لطيف.",
+    ),
+    LearningItem(
+      primaryText: "Die Kinder sind freundlich.",
+      secondaryText: "الأطفال ودودون.",
+    ),
+    LearningItem(
+      primaryText: "Die Frau ist schön.",
+      secondaryText: "المرأة جميلة.",
+    ),
+    LearningItem(
+      primaryText: "Das Auto ist rot.",
+      secondaryText: "السيارة حمراء.",
+    ),
+    LearningItem(
+      primaryText: "Die Autos sind schön.",
+      secondaryText: "السيارات جميلة.",
+    ),
+    LearningItem(
+      primaryText: "ملحوظة مهمة",
+      secondaryText: "مع المفرد نستخدم ist، ومع الجمع نستخدم sind.\n"
+          "Das Auto ist rot.\n"
+          "Die Autos sind rot.",
+    ),
+
+    // 6 - الحروف والأرقام والتخمين
+    LearningItem(
+      primaryText: "➤ 6. التعبير عن الاعتقاد والتخمين",
+      secondaryText: "نستخدم Ich glaube, ... عندما نريد أن نقول: أعتقد أن...",
+    ),
+    LearningItem(
+      primaryText: "Ich glaube, das ist ein F.",
+      secondaryText: "أعتقد أن هذا حرف F.",
+    ),
+    LearningItem(
+      primaryText: "Ja, das glaube ich auch.",
+      secondaryText: "نعم، أعتقد ذلك أيضًا.",
+    ),
+    LearningItem(
+      primaryText: "Nein, das ist eine 6.",
+      secondaryText: "لا، هذا رقم 6.",
+    ),
+    LearningItem(
+      primaryText: "ملاحظة على الأرقام",
+      secondaryText: "بعض الأرقام في الألمانية لها أداة تختلف حسب طريقة نطق الاسم. في أمثلة الدرس: eine 6 و eine 8.",
+    ),
+
+    // 7 - nicht
+    LearningItem(
+      primaryText: "➤ 7. النفي باستخدام nicht",
+      secondaryText: "نستخدم nicht لنفي الأفعال والصفات والجمل، وكذلك لنفي أجزاء الجملة التي لا نستخدم معها kein.",
+    ),
+    LearningItem(
+      primaryText: "nicht + Adjektiv",
+      secondaryText: "عندما ننفي صفة، تأتي nicht قبل الصفة غالبًا.\n"
+          "Das Auto ist nicht schön.\n"
+          "السيارة ليست جميلة.",
+    ),
+    LearningItem(
+      primaryText: "نفي الجملة مع sein",
+      secondaryText: "Ich bin nicht verheiratet.\n"
+          "أنا لست متزوجًا.\n"
+          "Das Bett ist nicht praktisch.\n"
+          "السرير ليس عمليًا.",
+    ),
+    LearningItem(
+      primaryText: "نفي الفعل",
+      secondaryText: "عندما ننفي الفعل، تأتي nicht غالبًا في نهاية الجملة إذا لم يوجد جزء آخر يتطلب موقعًا مختلفًا.\n"
+          "Ich komme heute nicht.\n"
+          "أنا لن آتي اليوم.",
+    ),
+    LearningItem(
+      primaryText: "الفرق بين nicht و kein",
+      secondaryText: "nicht تنفي الفعل أو الصفة أو الجملة.\n"
+          "kein تنفي الاسم الذي يأتي مع أداة نكرة أو بدون أداة.\n"
+          "Das Auto ist nicht schön. = السيارة ليست جميلة.\n"
+          "Das ist kein Auto. = هذه ليست سيارة.",
+    ),
+
+    // 8 - وصف الأشياء
+    LearningItem(
+      primaryText: "➤ 8. وصف الأشياء Gegenstände beschreiben",
+      secondaryText: "يمكننا وصف أي شيء من خلال أربعة عناصر: المادة المصنوع منها، اللون، الشكل، والسعر.",
+    ),
+    LearningItem(
+      primaryText: "أولًا: المادة Material",
+      secondaryText: "Die Brille ist aus Kunststoff. = النظارة من البلاستيك الصناعي.\n"
+          "Die Brille ist aus Glas. = النظارة من الزجاج.\n"
+          "Die Brille ist aus Holz. = النظارة من الخشب.\n"
+          "Die Brille ist aus Plastik. = النظارة من البلاستيك.\n"
+          "Die Brille ist aus Metall. = النظارة من المعدن.",
+    ),
+    LearningItem(
+      primaryText: "قاعدة aus + Dativ",
+      secondaryText: "نستخدم aus للتعبير عن المادة التي صُنع منها الشيء، ويأتي بعدها الاسم في حالة Dativ. أسماء المواد في هذه الأمثلة تأتي غالبًا بدون أداة تعريف.\n"
+          "aus Glas / aus Holz / aus Metall / aus Plastik.",
+    ),
+    LearningItem(
+      primaryText: "ثانيًا: اللون Die Farbe",
+      secondaryText: "rot = أحمر\n"
+          "gelb = أصفر\n"
+          "braun = بني\n"
+          "weiß = أبيض\n"
+          "schwarz = أسود\n"
+          "blau = أزرق\n"
+          "orange = برتقالي\n"
+          "grün = أخضر.",
+    ),
+    LearningItem(
+      primaryText: "الألوان الفاتحة والغامقة",
+      secondaryText: "hell = فاتح.\n"
+          "dunkel = غامق.\n"
+          "hellrot = أحمر فاتح.\n"
+          "hellgrün = أخضر فاتح.\n"
+          "hellblau = أزرق فاتح.\n"
+          "dunkelgrün = أخضر غامق.\n"
+          "dunkelbraun = بني غامق.",
+    ),
+    LearningItem(
+      primaryText: "ثالثًا: الشكل Die Form",
+      secondaryText: "rund = دائري / مستدير.\n"
+          "eckig = ذو زوايا.\n"
+          "Die Brille ist rund. = النظارة مستديرة.\n"
+          "Die Brille ist eckig. = النظارة ذات زوايا.",
+    ),
+    LearningItem(
+      primaryText: "رابعًا: السعر Der Preis",
+      secondaryText: "Was kostet die Brille? = كم سعر النظارة؟\n"
+          "Wie viel kostet die Brille? = كم تكلّف النظارة؟\n"
+          "Die Brille kostet 50 Euro. = سعر النظارة 50 يورو.",
+    ),
+
+    // 9 - الضمائر الشخصية مع الأشياء
+    LearningItem(
+      primaryText: "➤ 9. الضمائر الشخصية للأشياء Personalpronomen",
+      secondaryText: "بعد ذكر الاسم، يمكننا استخدام ضمير بدلًا منه. نختار الضمير حسب جنس الاسم في الألمانية، وليس حسب الترجمة العربية.",
+    ),
+    LearningItem(
+      primaryText: "المذكر der → er",
+      secondaryText: "Der Schirm → Er.\n"
+          "Das ist ein Schirm. Er ist grün.\n"
+          "هذه مظلة. هي خضراء.",
+    ),
+    LearningItem(
+      primaryText: "المؤنث die → sie",
+      secondaryText: "Die Uhr → Sie.\n"
+          "Das ist eine Uhr. Sie ist braun.\n"
+          "هذه ساعة. هي بنية.",
+    ),
+    LearningItem(
+      primaryText: "المحايد das → es",
+      secondaryText: "Das Streichholz → Es.\n"
+          "Das ist ein Streichholz. Es ist rot.\n"
+          "هذا عود ثقاب. لونه أحمر.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة كاملة",
+      secondaryText: "Das ist eine Seife. Sie ist gelb. = هذا صابون. لونه أصفر.\n"
+          "Das ist eine Geldbörse. Sie ist blau. = هذه محفظة نقود. لونها أزرق.",
+    ),
+    LearningItem(
+      primaryText: "جدول الضمائر حسب جنس الاسم",
+      secondaryText: "der → er\n"
+          "die → sie\n"
+          "das → es\n"
+          "Plural die → sie",
+    ),
+
+    // 10 - تكوين وصف كامل
+    LearningItem(
+      primaryText: "➤ 10. تكوين وصف كامل لشيء",
+      secondaryText: "لما نوصف شيئًا، نقدر نرتب الكلام كالتالي: اسم الشيء + اللون + الشكل + المادة + السعر.",
+    ),
+    LearningItem(
+      primaryText: "مثال لوصف النظارة",
+      secondaryText: "Das ist eine Brille. Sie ist schwarz und rund. Sie ist aus Kunststoff und kostet 50 Euro.\n"
+          "هذه نظارة. لونها أسود وشكلها دائري. وهي مصنوعة من البلاستيك وسعرها 50 يورو.",
+    ),
+    LearningItem(
+      primaryText: "مثال لوصف الحقيبة",
+      secondaryText: "Das ist eine Tasche. Sie ist dunkelbraun und eckig. Sie ist aus Leder und kostet 40 Euro.\n"
+          "هذه حقيبة. لونها بني غامق وشكلها ذو زوايا. وهي مصنوعة من الجلد وسعرها 40 يورو.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(
+      primaryText: "Wer ist das? Das ist Nicole. Sie ist Ärztin.",
+      secondaryText: "من هذه؟ هذه نيكول. إنها طبيبة.",
+    ),
+    LearningItem(
+      primaryText: "Was ist das? Das ist ein Tisch. Er ist braun.",
+      secondaryText: "ما هذا؟ هذه طاولة. لونها بني.",
+    ),
+    LearningItem(
+      primaryText: "Auf dem Bild gibt es eine Frau und zwei Kinder.",
+      secondaryText: "توجد امرأة وطفلان في الصورة.",
+    ),
+    LearningItem(
+      primaryText: "Die Frau ist in der Praxis und arbeitet.",
+      secondaryText: "المرأة في العيادة وتعمل.",
+    ),
+    LearningItem(
+      primaryText: "Der Mann ist nett, und die Kinder sind freundlich.",
+      secondaryText: "الرجل لطيف والأطفال ودودون.",
+    ),
+    LearningItem(
+      primaryText: "Das Auto ist nicht rot. Es ist dunkelgrün.",
+      secondaryText: "السيارة ليست حمراء. إنها خضراء داكنة.",
+    ),
+    LearningItem(
+      primaryText: "Das ist keine Uhr, sondern eine Geldbörse.",
+      secondaryText: "هذه ليست ساعة، بل محفظة نقود.",
+    ),
+    LearningItem(
+      primaryText: "Die Brille ist aus Metall. Sie ist rund und schwarz.",
+      secondaryText: "النظارة مصنوعة من المعدن. وهي مستديرة وسوداء.",
+    ),
+    LearningItem(
+      primaryText: "Die Tasche ist aus Leder. Sie ist braun und sehr schön.",
+      secondaryText: "الحقيبة مصنوعة من الجلد. لونها بني وهي جميلة جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Das Bett ist nicht praktisch, aber sehr schön.",
+      secondaryText: "السرير ليس عمليًا، لكنه جميل جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Wie viel kostet die Uhr? Sie kostet 25 Euro.",
+      secondaryText: "كم سعر الساعة؟ سعرها 25 يورو.",
+    ),
+    LearningItem(
+      primaryText: "Ich glaube, das ist ein F. Ja, das glaube ich auch.",
+      secondaryText: "أعتقد أن هذا حرف F. نعم، أعتقد ذلك أيضًا.",
+    ),
+    LearningItem(
+      primaryText: "Das ist ein Streichholz. Es ist rot und klein.",
+      secondaryText: "هذا عود ثقاب. لونه أحمر وحجمه صغير.",
+    ),
+    LearningItem(
+      primaryText: "Das ist eine Seife. Sie ist gelb und riecht gut.",
+      secondaryText: "هذه قطعة صابون. لونها أصفر ورائحتها جميلة.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "قواعد الدرس 5 - السؤال والنفي ووصف الأشخاص والأشياء",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
 
 
 ///////////////
@@ -10277,6 +10851,1503 @@ class GrammatikLektion18Screen extends StatelessWidget {
   Widget build(BuildContext context) {
     return CombinedLearningWidget(
       categoryTitle: "قواعد الدرس 18 - الأمر، النصائح، والألم",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
+
+
+// ==========================================
+// Lektion 19 - Der hatte doch keinen Bauch!
+// أضف هذا الجزء بجوار كود الدرس 18.
+// يعتمد على الكلاسات الموجودة بالفعل في المشروع:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa,
+// CombinedLearningWidget, ColorManager.
+// ==========================================
+
+
+// ==========================================
+// 1. شاشة المفردات - Lektion 19
+// ==========================================
+
+class Lektion19CardsScreen extends StatelessWidget {
+  Lektion19CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // 1. الشكل الخارجي
+    LearningCard(primaryText: "das Aussehen", secondaryText: "المظهر / الشكل الخارجي"),
+    LearningCard(primaryText: "der Bauch", secondaryText: "البطن / الكرش"),
+    LearningCard(primaryText: "der Bart", secondaryText: "اللحية / الدقن"),
+    LearningCard(primaryText: "die Brille", secondaryText: "النظارة"),
+    LearningCard(primaryText: "die Haare", secondaryText: "الشعر"),
+    LearningCard(primaryText: "das Haar", secondaryText: "شعرة واحدة"),
+    LearningCard(primaryText: "die Locke", secondaryText: "خصلة شعر مجعدة"),
+    LearningCard(primaryText: "die Locken", secondaryText: "الشعر المجعد / الخصلات"),
+
+    // 2. ألوان الشعر وأشكاله
+    LearningCard(primaryText: "lange Haare", secondaryText: "شعر طويل"),
+    LearningCard(primaryText: "kurze Haare", secondaryText: "شعر قصير"),
+    LearningCard(primaryText: "blonde Haare", secondaryText: "شعر أشقر"),
+    LearningCard(primaryText: "braune Haare", secondaryText: "شعر بني"),
+    LearningCard(primaryText: "schwarze Haare", secondaryText: "شعر أسود"),
+    LearningCard(primaryText: "graue Haare", secondaryText: "شعر رمادي / أبيض"),
+    LearningCard(primaryText: "glatte Haare", secondaryText: "شعر ناعم / أملس"),
+    LearningCard(primaryText: "lockige Haare", secondaryText: "شعر مجعد"),
+
+    // 3. وصف الجسم والمظهر
+    LearningCard(primaryText: "dick", secondaryText: "بدين / تخين"),
+    LearningCard(primaryText: "schlank", secondaryText: "رشيق / نحيف"),
+    LearningCard(primaryText: "dünn", secondaryText: "رفيع / نحيف"),
+    LearningCard(primaryText: "hübsch", secondaryText: "جميل / جميلة"),
+    LearningCard(primaryText: "hässlich", secondaryText: "قبيح / قبيحة"),
+
+    // 4. صفات الشخصية والانطباع
+    LearningCard(primaryText: "sympathisch", secondaryText: "محبوب / يبعث على الارتياح"),
+    LearningCard(primaryText: "unsympathisch", secondaryText: "غير محبوب / غير مريح"),
+    LearningCard(primaryText: "nett", secondaryText: "لطيف"),
+    LearningCard(primaryText: "freundlich", secondaryText: "ودود"),
+    LearningCard(primaryText: "unfreundlich", secondaryText: "غير ودود"),
+    LearningCard(primaryText: "glücklich", secondaryText: "سعيد"),
+    LearningCard(primaryText: "unglücklich", secondaryText: "تعيس / غير سعيد"),
+    LearningCard(primaryText: "fröhlich", secondaryText: "مرح / مبتهج"),
+    LearningCard(primaryText: "traurig", secondaryText: "حزين"),
+    LearningCard(primaryText: "interessant", secondaryText: "مثير للاهتمام"),
+    LearningCard(primaryText: "uninteressant", secondaryText: "غير مثير للاهتمام"),
+    LearningCard(primaryText: "langweilig", secondaryText: "ممل"),
+    LearningCard(primaryText: "komisch", secondaryText: "غريب / مضحك حسب السياق"),
+
+    // 5. الأشخاص والعلاقات والمناسبات
+    LearningCard(primaryText: "die Person", secondaryText: "الشخص"),
+    LearningCard(primaryText: "der Freund", secondaryText: "الصديق"),
+    LearningCard(primaryText: "die Freundin", secondaryText: "الصديقة"),
+    LearningCard(primaryText: "der Partner", secondaryText: "الشريك"),
+    LearningCard(primaryText: "die Partnerin", secondaryText: "الشريكة"),
+    LearningCard(primaryText: "die Party", secondaryText: "الحفلة"),
+    LearningCard(primaryText: "das Kaufhaus", secondaryText: "المتجر الكبير / المول"),
+    LearningCard(primaryText: "der Nachbar", secondaryText: "الجار"),
+    LearningCard(primaryText: "die Nachbarin", secondaryText: "الجارة"),
+    LearningCard(primaryText: "das Baby", secondaryText: "الطفل الرضيع"),
+    LearningCard(primaryText: "das Café", secondaryText: "المقهى"),
+
+    // 6. أفعال الدرس
+    LearningCard(primaryText: "erkennen", secondaryText: "يتعرف على / يميز"),
+    LearningCard(primaryText: "gefallen", secondaryText: "يعجب شخصًا"),
+    LearningCard(primaryText: "bekommen", secondaryText: "يحصل على / ينجب"),
+    LearningCard(primaryText: "vergessen", secondaryText: "ينسى"),
+    LearningCard(primaryText: "sich entschuldigen", secondaryText: "يعتذر"),
+    LearningCard(primaryText: "gehören", secondaryText: "ينتمي إلى / يخص"),
+    LearningCard(primaryText: "sich beschweren", secondaryText: "يشتكي"),
+    LearningCard(primaryText: "aussehen", secondaryText: "يبدو / يظهر بمظهر"),
+    LearningCard(primaryText: "beschreiben", secondaryText: "يصف"),
+    LearningCard(primaryText: "tratschen", secondaryText: "يتحدث عن الناس / يثرثر"),
+    LearningCard(primaryText: "reden", secondaryText: "يتكلم"),
+    LearningCard(primaryText: "sprechen", secondaryText: "يتحدث"),
+    LearningCard(primaryText: "anschauen", secondaryText: "ينظر إلى / يشاهد"),
+    LearningCard(primaryText: "sitzen", secondaryText: "يجلس"),
+    LearningCard(primaryText: "wohnen", secondaryText: "يسكن"),
+
+    // 7. كلمات وتعبيرات مهمة
+    LearningCard(primaryText: "jemand", secondaryText: "شخص ما"),
+    LearningCard(primaryText: "niemand", secondaryText: "لا أحد"),
+    LearningCard(primaryText: "einander", secondaryText: "بعضهم بعضًا"),
+    LearningCard(primaryText: "früher", secondaryText: "في الماضي / سابقًا"),
+    LearningCard(primaryText: "heute", secondaryText: "اليوم / حاليًا"),
+    LearningCard(primaryText: "damals", secondaryText: "في ذلك الوقت"),
+    LearningCard(primaryText: "schon lange", secondaryText: "منذ وقت طويل"),
+    LearningCard(primaryText: "vor acht Jahren", secondaryText: "منذ ثماني سنوات"),
+    LearningCard(primaryText: "seit sechs Monaten", secondaryText: "منذ ستة أشهر"),
+    LearningCard(primaryText: "sofort", secondaryText: "فورًا"),
+    LearningCard(primaryText: "leider", secondaryText: "للأسف"),
+    LearningCard(primaryText: "doch", secondaryText: "للتأكيد أو الاعتراض حسب السياق"),
+    LearningCard(primaryText: "wirklich", secondaryText: "حقًا / بالفعل"),
+    LearningCard(primaryText: "vielleicht", secondaryText: "ربما"),
+    LearningCard(primaryText: "getrennt", secondaryText: "منفصلان / بشكل منفصل"),
+    LearningCard(primaryText: "wieder", secondaryText: "مرة أخرى"),
+    LearningCard(primaryText: "zusammen", secondaryText: "معًا"),
+    LearningCard(primaryText: "drüben", secondaryText: "هناك في الجهة المقابلة"),
+    LearningCard(primaryText: "noch nicht", secondaryText: "ليس بعد"),
+    LearningCard(primaryText: "nicht mehr", secondaryText: "لم يعد"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "مفردات الدرس 19 - وصف الأشخاص والمظهر والشخصية",
+      cards: cards,
+    );
+  }
+}
+
+
+// ==========================================
+// 2. شاشة الجمل - Lektion 19
+// الجمل كاملة وليست مقسمة إلى كلمات منفردة.
+// ==========================================
+
+class Lektion19SentencesScreen extends StatelessWidget {
+  Lektion19SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // 1. الحديث عن الأشخاص في الحفلة
+    ItemCard(
+      english: "Die beiden sprechen auf einer Party über einen Freund.",
+      arabic: "الشخصان يتحدثان في حفلة عن صديق لهما.",
+    ),
+    ItemCard(
+      english: "Die Frau sagt dem Mann etwas über eine andere Person.",
+      arabic: "المرأة تقول للرجل شيئًا عن شخص آخر.",
+    ),
+    ItemCard(
+      english: "Sie sprechen über die Leute auf der Party.",
+      arabic: "هما يتحدثان عن الأشخاص الموجودين في الحفلة.",
+    ),
+    ItemCard(
+      english: "Die Frau spricht über einen Mann, den sie früher kannte.",
+      arabic: "المرأة تتحدث عن رجل كانت تعرفه في الماضي.",
+    ),
+    ItemCard(
+      english: "Sie haben sich schon lange nicht mehr gesehen.",
+      arabic: "لم يلتقيا منذ فترة طويلة.",
+    ),
+    ItemCard(
+      english: "Ich glaube, sie sprechen über einen alten Freund.",
+      arabic: "أعتقد أنهما يتحدثان عن صديق قديم.",
+    ),
+
+    // 2. وصف المظهر الخارجي
+    ItemCard(
+      english: "Der Mann hatte früher einen Bart und eine Brille.",
+      arabic: "كان الرجل في الماضي لديه لحية ويرتدي نظارة.",
+    ),
+    ItemCard(
+      english: "Walter hatte doch keinen Bauch.",
+      arabic: "لكن والتر لم يكن لديه كرش.",
+    ),
+    ItemCard(
+      english: "Er hatte früher lange, braune Haare.",
+      arabic: "كان لديه في الماضي شعر بني طويل.",
+    ),
+    ItemCard(
+      english: "Sie hat lange blonde Haare und eine Brille.",
+      arabic: "لديها شعر أشقر طويل وترتدي نظارة.",
+    ),
+    ItemCard(
+      english: "Er ist ein bisschen dick, aber sehr nett.",
+      arabic: "هو بدين قليلًا، لكنه لطيف جدًا.",
+    ),
+    ItemCard(
+      english: "Sie sieht wirklich hübsch und sympathisch aus.",
+      arabic: "هي تبدو جميلة ومحبوبة حقًا.",
+    ),
+    ItemCard(
+      english: "Meine Schwester hat kurze, schwarze Haare.",
+      arabic: "أختي لديها شعر أسود قصير.",
+    ),
+    ItemCard(
+      english: "Mein Bruder ist groß, schlank und hat einen Bart.",
+      arabic: "أخي طويل القامة ونحيف ولديه لحية.",
+    ),
+
+    // 3. وصف الشخصية والانطباع
+    ItemCard(
+      english: "Ich finde Angela Mai wirklich sympathisch.",
+      arabic: "أرى أن أنجيلا ماي شخصية محبوبة فعلًا.",
+    ),
+    ItemCard(
+      english: "Hannes Zeman sieht nett und freundlich aus.",
+      arabic: "هانس زيمان يبدو لطيفًا وودودًا.",
+    ),
+    ItemCard(
+      english: "Mark wirkt ein bisschen unfreundlich und langweilig.",
+      arabic: "مارك يبدو غير ودود ومملًا بعض الشيء.",
+    ),
+    ItemCard(
+      english: "Kristin ist immer fröhlich und glücklich.",
+      arabic: "كريستين دائمًا مرحة وسعيدة.",
+    ),
+    ItemCard(
+      english: "Ich finde diese Person interessant und sympathisch.",
+      arabic: "أجد هذا الشخص مثيرًا للاهتمام ومحبوبًا.",
+    ),
+
+    // 4. السؤال عن شخص والتعرف عليه
+    ItemCard(
+      english: "Hast du schon gesehen, wer heute auf der Party ist?",
+      arabic: "هل رأيت بالفعل من الموجود اليوم في الحفلة؟",
+    ),
+    ItemCard(
+      english: "Sag mal, wer ist denn der Typ da drüben?",
+      arabic: "قل لي، من هذا الرجل الموجود هناك؟",
+    ),
+    ItemCard(
+      english: "Kennst du ihn nicht? Das ist doch Walter!",
+      arabic: "ألا تعرفه؟ إنه والتر!",
+    ),
+    ItemCard(
+      english: "Ich habe ihn zuerst gar nicht erkannt.",
+      arabic: "لم أتعرف عليه في البداية إطلاقًا.",
+    ),
+    ItemCard(
+      english: "Jetzt hat er uns gesehen und kommt zu uns.",
+      arabic: "لقد رآنا الآن وهو قادم إلينا.",
+    ),
+    ItemCard(
+      english: "Das ist wirklich Walter! Ich habe ihn lange nicht gesehen.",
+      arabic: "إنه والتر فعلًا! لم أره منذ وقت طويل.",
+    ),
+
+    // 5. الحديث عن الماضي باستخدام Präteritum
+    ItemCard(
+      english: "Walter war früher ein bisschen dick.",
+      arabic: "كان والتر بدينًا قليلًا في الماضي.",
+    ),
+    ItemCard(
+      english: "Er hatte damals einen Bart, aber keine Brille.",
+      arabic: "كان لديه في ذلك الوقت لحية، لكنه لم يكن يرتدي نظارة.",
+    ),
+    ItemCard(
+      english: "Vor acht Jahren war ich mit ihm im Schwimmbad.",
+      arabic: "منذ ثماني سنوات كنت معه في حمام السباحة.",
+    ),
+    ItemCard(
+      english: "Wir waren damals sehr gute Freunde.",
+      arabic: "كنا في ذلك الوقت صديقين مقربين جدًا.",
+    ),
+    ItemCard(
+      english: "Sie hatte früher lange Haare und war sehr schlank.",
+      arabic: "كان لديها في الماضي شعر طويل وكانت نحيفة جدًا.",
+    ),
+
+    // 6. الحديث عن أحداث حدثت في الماضي - Perfekt
+    ItemCard(
+      english: "Tom hat Natascha sofort erkannt.",
+      arabic: "تعرّف توم على ناتاشا فورًا.",
+    ),
+    ItemCard(
+      english: "Natascha hat Peter früher sehr gut gefallen.",
+      arabic: "كانت ناتاشا قد أعجبت بيتر كثيرًا في الماضي.",
+    ),
+    ItemCard(
+      english: "Mark und Sylvie haben vor sechs Monaten ein Baby bekommen.",
+      arabic: "أنجب مارك وسيلفي طفلًا منذ ستة أشهر.",
+    ),
+    ItemCard(
+      english: "Mark hat das Baby in einem Café vergessen.",
+      arabic: "نسي مارك الطفل في مقهى.",
+    ),
+    ItemCard(
+      english: "Mark hat sich sofort bei Sylvie entschuldigt.",
+      arabic: "اعتذر مارك لسيلفي فورًا.",
+    ),
+    ItemCard(
+      english: "Die Nachbarn haben sich über den Lärm beschwert.",
+      arabic: "اشتكى الجيران من الضوضاء.",
+    ),
+    ItemCard(
+      english: "Das Baby hat die ganze Zeit geschlafen.",
+      arabic: "ظل الطفل نائمًا طوال الوقت.",
+    ),
+
+    // 7. العلاقات والحياة اليومية
+    ItemCard(
+      english: "Ali und Nada leben seit zwei Monaten getrennt.",
+      arabic: "علي وندى يعيشان منفصلين منذ شهرين.",
+    ),
+    ItemCard(
+      english: "Er wohnt jetzt wieder bei seinen Eltern.",
+      arabic: "هو يسكن الآن مرة أخرى مع والديه.",
+    ),
+    ItemCard(
+      english: "Die beiden sind kein Paar mehr.",
+      arabic: "لم يعد الاثنان مرتبطين عاطفيًا.",
+    ),
+    ItemCard(
+      english: "Sie haben sich vor einem Jahr kennengelernt.",
+      arabic: "تعرّف الاثنان على بعضهما منذ عام.",
+    ),
+    ItemCard(
+      english: "Niemand hat das Baby gesehen.",
+      arabic: "لم يرَ أحد الطفل.",
+    ),
+
+    // 8. jemand / niemand في جمل كاملة
+    ItemCard(
+      english: "Jemand hat heute nach dir gefragt.",
+      arabic: "شخص ما سأل عنك اليوم.",
+    ),
+    ItemCard(
+      english: "Ich habe jemanden auf der Party erkannt.",
+      arabic: "تعرّفت على شخص ما في الحفلة.",
+    ),
+    ItemCard(
+      english: "Ich habe jemandem meine Telefonnummer gegeben.",
+      arabic: "أعطيت شخصًا ما رقم هاتفي.",
+    ),
+    ItemCard(
+      english: "Niemand kennt diesen Mann.",
+      arabic: "لا أحد يعرف هذا الرجل.",
+    ),
+    ItemCard(
+      english: "Ich habe niemanden auf der Party gesehen.",
+      arabic: "لم أرَ أي شخص في الحفلة.",
+    ),
+    ItemCard(
+      english: "Er hat niemandem von dem Problem erzählt.",
+      arabic: "لم يخبر أي شخص بالمشكلة.",
+    ),
+
+    // 9. محادثة قصيرة في الحفلة
+    ItemCard(
+      english: "A: Sag mal, kennst du den Mann dort?",
+      arabic: "أ: قل لي، هل تعرف الرجل الموجود هناك؟",
+    ),
+    ItemCard(
+      english: "B: Ja, das ist Walter. Wir waren früher zusammen in der Schule.",
+      arabic: "ب: نعم، هذا والتر. كنا ندرس معًا في المدرسة في الماضي.",
+    ),
+    ItemCard(
+      english: "A: Wirklich? Er sieht heute ganz anders aus!",
+      arabic: "أ: حقًا؟ إنه يبدو مختلفًا تمامًا اليوم!",
+    ),
+    ItemCard(
+      english: "B: Ja, früher hatte er lange Haare und einen Bart.",
+      arabic: "ب: نعم، كان لديه في الماضي شعر طويل ولحية.",
+    ),
+    ItemCard(
+      english: "A: Ich hätte ihn fast nicht erkannt!",
+      arabic: "أ: كدت ألا أتعرف عليه!",
+    ),
+
+    // 10. تعبيرات وردود فعل
+    ItemCard(
+      english: "Ach komm! Das ist doch unglaublich!",
+      arabic: "لا، بجد! هذا لا يُصدق!",
+    ),
+    ItemCard(
+      english: "Ach du liebe Zeit! Was ist denn passiert?",
+      arabic: "يا إلهي! ماذا حدث؟",
+    ),
+    ItemCard(
+      english: "Echt? Das habe ich gar nicht gewusst!",
+      arabic: "حقًا؟ لم أكن أعرف ذلك إطلاقًا!",
+    ),
+    ItemCard(
+      english: "Wahnsinn! Ich kann es kaum glauben!",
+      arabic: "يا للروعة! بالكاد أستطيع تصديق ذلك!",
+    ),
+    ItemCard(
+      english: "Alles ist wieder in Ordnung.",
+      arabic: "كل شيء عاد إلى طبيعته مرة أخرى.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Der hatte doch keinen Bauch!",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ==========================================
+// 3. شاشة القواعد - Lektion 19
+// ==========================================
+
+class GrammatikLektion19Screen extends StatelessWidget {
+  GrammatikLektion19Screen({super.key});
+
+  final List<LearningItem> words = [
+    // 1. Präteritum: sein
+    LearningItem(
+      primaryText: "➤ 1. الماضي البسيط Präteritum مع sein",
+      secondaryText: "نستخدم war وwas للتحدث عن حالة أو وصف أو مكان في الماضي. وهو شائع جدًا مع الفعل sein.",
+    ),
+    LearningItem(
+      primaryText: "تصريف sein في الحاضر والماضي",
+      secondaryText: "ich bin → ich war\n"
+          "du bist → du warst\n"
+          "er / sie / es ist → er / sie / es war\n"
+          "wir sind → wir waren\n"
+          "ihr seid → ihr wart\n"
+          "sie / Sie sind → sie / Sie waren",
+    ),
+    LearningItem(
+      primaryText: "Ich war gestern auf einer Party.",
+      secondaryText: "كنت أمس في حفلة.",
+    ),
+    LearningItem(
+      primaryText: "Wir waren früher gute Freunde.",
+      secondaryText: "كنا أصدقاء جيدين في الماضي.",
+    ),
+    LearningItem(
+      primaryText: "Sie war vor acht Jahren sehr schlank.",
+      secondaryText: "كانت نحيفة جدًا منذ ثماني سنوات.",
+    ),
+    LearningItem(
+      primaryText: "Wo warst du gestern?",
+      secondaryText: "أين كنت أمس؟",
+    ),
+
+    // 2. Präteritum: haben
+    LearningItem(
+      primaryText: "➤ 2. الماضي البسيط Präteritum مع haben",
+      secondaryText: "نستخدم hatte للتعبير عن امتلاك شيء أو وجود شيء لدى شخص في الماضي.",
+    ),
+    LearningItem(
+      primaryText: "تصريف haben في الحاضر والماضي",
+      secondaryText: "ich habe → ich hatte\n"
+          "du hast → du hattest\n"
+          "er / sie / es hat → er / sie / es hatte\n"
+          "wir haben → wir hatten\n"
+          "ihr habt → ihr hattet\n"
+          "sie / Sie haben → sie / Sie hatten",
+    ),
+    LearningItem(
+      primaryText: "Er hatte früher einen Bart.",
+      secondaryText: "كان لديه لحية في الماضي.",
+    ),
+    LearningItem(
+      primaryText: "Walter hatte keinen Bauch.",
+      secondaryText: "لم يكن لدى والتر كرش.",
+    ),
+    LearningItem(
+      primaryText: "Ich hatte als Kind lange Haare.",
+      secondaryText: "كان لدي شعر طويل عندما كنت طفلًا.",
+    ),
+    LearningItem(
+      primaryText: "Hattest du früher eine Brille?",
+      secondaryText: "هل كنت ترتدي نظارة في الماضي؟",
+    ),
+
+    // 3. النفي مع kein في الماضي
+    LearningItem(
+      primaryText: "➤ 3. النفي بـ kein مع haben",
+      secondaryText: "عندما ننفي وجود اسم نستخدم kein، ويتغير حسب جنس الاسم وحالته الإعرابية.",
+    ),
+    LearningItem(
+      primaryText: "Er hatte keinen Bart.",
+      secondaryText: "لم تكن لديه لحية.",
+    ),
+    LearningItem(
+      primaryText: "Sie hatte keine Brille.",
+      secondaryText: "لم تكن لديها نظارة.",
+    ),
+    LearningItem(
+      primaryText: "Er hatte kein Auto.",
+      secondaryText: "لم تكن لديه سيارة.",
+    ),
+    LearningItem(
+      primaryText: "ملاحظة مهمة",
+      secondaryText: "مع المذكر في Akkusativ نقول keinen: keinen Bart. ومع المؤنث نقول keine: keine Brille. ومع المحايد نقول kein: kein Auto.",
+    ),
+
+    // 4. الفرق بين war و hatte
+    LearningItem(
+      primaryText: "➤ 4. متى أستخدم war ومتى أستخدم hatte؟",
+      secondaryText: "war هو الماضي من sein ويصف الحالة أو الصفة أو المكان. أما hatte فهو الماضي من haben ويعبّر عن الامتلاك.",
+    ),
+    LearningItem(
+      primaryText: "Er war dick.",
+      secondaryText: "كان بدينًا. (وصف حالة أو صفة)",
+    ),
+    LearningItem(
+      primaryText: "Er hatte einen Bauch.",
+      secondaryText: "كان لديه كرش. (امتلاك / وجود شيء)",
+    ),
+    LearningItem(
+      primaryText: "Sie war auf der Party.",
+      secondaryText: "كانت في الحفلة. (مكان)",
+    ),
+    LearningItem(
+      primaryText: "Sie hatte lange Haare.",
+      secondaryText: "كان لديها شعر طويل. (امتلاك / وصف)",
+    ),
+
+    // 5. Perfekt مع الأفعال غير القابلة للانفصال
+    LearningItem(
+      primaryText: "➤ 5. زمن Perfekt مع الأفعال غير المنفصلة",
+      secondaryText: "يتكون Perfekt غالبًا من haben أو sein في الحاضر + Partizip II في نهاية الجملة. في أفعال كثيرة تبدأ ببادئة غير منفصلة لا نضيف ge- إلى التصريف الثالث.",
+    ),
+    LearningItem(
+      primaryText: "أشهر البادئات غير المنفصلة",
+      secondaryText: "be- / emp- / ent- / er- / ge- / miss- / ver- / zer-",
+    ),
+    LearningItem(
+      primaryText: "تركيب الجملة",
+      secondaryText: "الفاعل + haben المصرف + باقي الجملة + Partizip II في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Tom hat Natascha sofort erkannt.",
+      secondaryText: "تعرّف توم على ناتاشا فورًا.\n"
+          "erkennen → erkannt، ولا نضيف ge-.",
+    ),
+    LearningItem(
+      primaryText: "Mark hat das Baby im Café vergessen.",
+      secondaryText: "نسي مارك الطفل في المقهى.\n"
+          "vergessen → vergessen.",
+    ),
+    LearningItem(
+      primaryText: "Mark hat sich bei Sylvie entschuldigt.",
+      secondaryText: "اعتذر مارك لسيلفي.\n"
+          "sich entschuldigen → sich entschuldigt.",
+    ),
+    LearningItem(
+      primaryText: "Die Nachbarn haben sich beschwert.",
+      secondaryText: "اشتكى الجيران.\n"
+          "sich beschweren → sich beschwert.",
+    ),
+
+    // 6. تصريف أفعال الدرس في Perfekt
+    LearningItem(
+      primaryText: "➤ 6. أفعال مهمة في Perfekt",
+      secondaryText: "erkennen → hat erkannt\n"
+          "gefallen → hat gefallen\n"
+          "bekommen → hat bekommen\n"
+          "vergessen → hat vergessen\n"
+          "sich entschuldigen → hat sich entschuldigt\n"
+          "gehören → hat gehört\n"
+          "sich beschweren → hat sich beschwert",
+    ),
+    LearningItem(
+      primaryText: "Das Kleid hat mir sehr gut gefallen.",
+      secondaryText: "الفستان أعجبني كثيرًا.",
+    ),
+    LearningItem(
+      primaryText: "Sie hat ein Baby bekommen.",
+      secondaryText: "لقد أنجبت طفلًا.",
+    ),
+    LearningItem(
+      primaryText: "Das Buch hat meinem Bruder gehört.",
+      secondaryText: "كان الكتاب يخص أخي.",
+    ),
+
+    // 7. jemand / niemand
+    LearningItem(
+      primaryText: "➤ 7. jemand و niemand",
+      secondaryText: "jemand تعني شخص ما، وniemand تعني لا أحد. ويتغير شكل الكلمتين حسب الحالة الإعرابية.",
+    ),
+    LearningItem(
+      primaryText: "Nominativ",
+      secondaryText: "jemand = شخص ما\nniemand = لا أحد\nمثال: Jemand wartet draußen. = شخص ما ينتظر بالخارج.",
+    ),
+    LearningItem(
+      primaryText: "Akkusativ",
+      secondaryText: "jemanden = شخصًا ما\nniemanden = لا أحد\nمثال: Ich sehe jemanden. = أرى شخصًا ما.",
+    ),
+    LearningItem(
+      primaryText: "Dativ",
+      secondaryText: "jemandem = لشخص ما\nniemandem = لا أحد\nمثال: Ich helfe jemandem. = أساعد شخصًا ما.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة كاملة",
+      secondaryText: "Jemand hat angerufen. = شخص ما اتصل.\n"
+          "Ich kenne niemanden hier. = لا أعرف أحدًا هنا.\n"
+          "Er hat niemandem davon erzählt. = لم يخبر أحدًا بذلك.",
+    ),
+
+    // 8. وصف الأشخاص: aussehen
+    LearningItem(
+      primaryText: "➤ 8. الفعل aussehen - يبدو / يظهر بمظهر",
+      secondaryText: "الفعل aussehen فعل قابل للانفصال. في الجملة العادية يأتي aus في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Sie sieht sehr hübsch aus.",
+      secondaryText: "هي تبدو جميلة جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Er sieht freundlich aus.",
+      secondaryText: "هو يبدو ودودًا.",
+    ),
+    LearningItem(
+      primaryText: "Wie sieht dein Bruder aus?",
+      secondaryText: "كيف يبدو أخوك؟",
+    ),
+    LearningItem(
+      primaryText: "وصف الشخص",
+      secondaryText: "Er ist groß und schlank. = هو طويل ونحيف.\n"
+          "Sie hat lange blonde Haare. = لديها شعر أشقر طويل.\n"
+          "Er trägt eine Brille. = هو يرتدي نظارة.",
+    ),
+
+    // 9. تكوين الصفات باستخدام un-
+    LearningItem(
+      primaryText: "➤ 9. تكوين عكس الصفة باستخدام un-",
+      secondaryText: "نضيف un- في بداية بعض الصفات لتكوين المعنى العكسي.",
+    ),
+    LearningItem(
+      primaryText: "sympathisch → unsympathisch",
+      secondaryText: "محبوب / يبعث على الارتياح → غير محبوب.",
+    ),
+    LearningItem(
+      primaryText: "freundlich → unfreundlich",
+      secondaryText: "ودود → غير ودود.",
+    ),
+    LearningItem(
+      primaryText: "interessant → uninteressant",
+      secondaryText: "مثير للاهتمام → غير مثير للاهتمام.",
+    ),
+    LearningItem(
+      primaryText: "glücklich → unglücklich",
+      secondaryText: "سعيد → غير سعيد / تعيس.",
+    ),
+
+    // 10. gefallen
+    LearningItem(
+      primaryText: "➤ 10. الفعل gefallen",
+      secondaryText: "معناه يعجب، والشخص الذي يعجبه الشيء يأتي في Dativ. الشيء الذي يعجب هو الفاعل.",
+    ),
+    LearningItem(
+      primaryText: "Das Kleid gefällt mir.",
+      secondaryText: "الفستان يعجبني.",
+    ),
+    LearningItem(
+      primaryText: "Die Frau gefällt ihm.",
+      secondaryText: "المرأة تعجبه.",
+    ),
+    LearningItem(
+      primaryText: "Die Leute gefallen uns.",
+      secondaryText: "الأشخاص يعجبوننا.",
+    ),
+    LearningItem(
+      primaryText: "Das hat mir früher sehr gut gefallen.",
+      secondaryText: "هذا أعجبني كثيرًا في الماضي.",
+    ),
+
+    // 11. حروف الجر والتعبيرات الزمنية
+    LearningItem(
+      primaryText: "➤ 11. التعبير عن الزمن في الماضي",
+      secondaryText: "vor + مدة زمنية = منذ / قبل، ويستخدم لتحديد وقت حدث وانتهى في الماضي.",
+    ),
+    LearningItem(
+      primaryText: "vor acht Jahren",
+      secondaryText: "منذ ثماني سنوات.",
+    ),
+    LearningItem(
+      primaryText: "vor sechs Monaten",
+      secondaryText: "منذ ستة أشهر.",
+    ),
+    LearningItem(
+      primaryText: "Vor zwei Monaten haben sie sich getrennt.",
+      secondaryText: "انفصلا منذ شهرين.",
+    ),
+    LearningItem(
+      primaryText: "früher und heute",
+      secondaryText: "früher = في الماضي / سابقًا.\nheute = اليوم / حاليًا.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(
+      primaryText: "Er war früher sehr dick, aber heute ist er schlank.",
+      secondaryText: "كان بدينًا جدًا في الماضي، لكنه نحيف اليوم.",
+    ),
+    LearningItem(
+      primaryText: "Sie hatte früher lange Haare, aber jetzt hat sie kurze Haare.",
+      secondaryText: "كان لديها شعر طويل في الماضي، لكنها لديها الآن شعر قصير.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe ihn zuerst nicht erkannt, weil er ganz anders aussieht.",
+      secondaryText: "لم أتعرف عليه في البداية لأنه يبدو مختلفًا تمامًا.",
+    ),
+    LearningItem(
+      primaryText: "Jemand hat mich auf der Party nach meinem Bruder gefragt.",
+      secondaryText: "شخص ما سألني عن أخي في الحفلة.",
+    ),
+    LearningItem(
+      primaryText: "Niemand hat den Mann auf dem Foto erkannt.",
+      secondaryText: "لم يتعرف أحد على الرجل الموجود في الصورة.",
+    ),
+    LearningItem(
+      primaryText: "Das Mädchen hat mir früher sehr gut gefallen.",
+      secondaryText: "كانت الفتاة تعجبني كثيرًا في الماضي.",
+    ),
+    LearningItem(
+      primaryText: "Mein Freund hat vor einem Jahr ein neues Auto bekommen.",
+      secondaryText: "حصل صديقي على سيارة جديدة منذ عام.",
+    ),
+    LearningItem(
+      primaryText: "Wir haben uns lange nicht gesehen und viel zu erzählen.",
+      secondaryText: "لم نلتقِ منذ وقت طويل ولدينا الكثير لنحكيه.",
+    ),
+    LearningItem(
+      primaryText: "Die Nachbarn haben sich über die laute Musik beschwert.",
+      secondaryText: "اشتكى الجيران من الموسيقى العالية.",
+    ),
+    LearningItem(
+      primaryText: "Sie hat sich bei ihrer Freundin für den Fehler entschuldigt.",
+      secondaryText: "اعتذرت لصديقتها عن الخطأ.",
+    ),
+    LearningItem(
+      primaryText: "Der Mann sieht freundlich aus und trägt eine schwarze Brille.",
+      secondaryText: "الرجل يبدو ودودًا ويرتدي نظارة سوداء.",
+    ),
+    LearningItem(
+      primaryText: "Ich finde die neue Kollegin sehr nett und sympathisch.",
+      secondaryText: "أرى أن زميلتي الجديدة لطيفة ومحبوبة جدًا.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "قواعد الدرس 19 - الماضي ووصف الأشخاص",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+// ==========================================
+// Lektion 20 - Komm sofort runter!
+
+
+
+// ==========================================
+// 1. شاشة المفردات - Lektion 20
+// ==========================================
+
+class Lektion20CardsScreen extends StatelessWidget {
+  Lektion20CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // المنزل والأعمال المنزلية
+    LearningCard(primaryText: "der Haushalt", secondaryText: "الأعمال المنزلية / شؤون البيت"),
+    LearningCard(primaryText: "die Hausaufgabe", secondaryText: "الواجب المنزلي"),
+    LearningCard(primaryText: "die Hausaufgaben", secondaryText: "الواجبات المنزلية"),
+    LearningCard(primaryText: "das Tagebuch", secondaryText: "المذكرات / دفتر اليوميات"),
+    LearningCard(primaryText: "der Brief", secondaryText: "الجواب / الرسالة"),
+    LearningCard(primaryText: "das Mädchen", secondaryText: "الفتاة"),
+    LearningCard(primaryText: "der Baum", secondaryText: "الشجرة"),
+    LearningCard(primaryText: "auf dem Baum", secondaryText: "على الشجرة"),
+    LearningCard(primaryText: "das Zimmer", secondaryText: "الغرفة"),
+    LearningCard(primaryText: "das Wohnzimmer", secondaryText: "غرفة المعيشة"),
+    LearningCard(primaryText: "das Schlafzimmer", secondaryText: "غرفة النوم"),
+    LearningCard(primaryText: "das Badezimmer", secondaryText: "الحمّام"),
+    LearningCard(primaryText: "die Küche", secondaryText: "المطبخ"),
+    LearningCard(primaryText: "die Wohnung", secondaryText: "الشقة"),
+    LearningCard(primaryText: "die Wohngemeinschaft (WG)", secondaryText: "سكن مشترك"),
+
+    // أدوات وأشياء المنزل
+    LearningCard(primaryText: "der Müll", secondaryText: "القمامة"),
+    LearningCard(primaryText: "der Abfall", secondaryText: "النفايات"),
+    LearningCard(primaryText: "der Tisch", secondaryText: "الطاولة"),
+    LearningCard(primaryText: "das Geschirr", secondaryText: "الأطباق / أدوات المائدة"),
+    LearningCard(primaryText: "die Spülmaschine", secondaryText: "غسالة الأطباق"),
+    LearningCard(primaryText: "das Fenster", secondaryText: "النافذة"),
+    LearningCard(primaryText: "der Boden", secondaryText: "الأرضية"),
+    LearningCard(primaryText: "das Bett", secondaryText: "السرير"),
+    LearningCard(primaryText: "die Wäsche", secondaryText: "الغسيل / الملابس المراد غسلها"),
+    LearningCard(primaryText: "das Bad", secondaryText: "الحمّام"),
+    LearningCard(primaryText: "der Staubsauger", secondaryText: "المكنسة الكهربائية"),
+    LearningCard(primaryText: "das Gepäck", secondaryText: "الأمتعة"),
+    LearningCard(primaryText: "der Bahnhof", secondaryText: "محطة القطار"),
+    LearningCard(primaryText: "der Geburtstag", secondaryText: "عيد الميلاد"),
+    LearningCard(primaryText: "der Mitbewohner", secondaryText: "زميل السكن"),
+    LearningCard(primaryText: "die Mitbewohnerin", secondaryText: "زميلة السكن"),
+
+    // أفعال الأعمال المنزلية
+    LearningCard(primaryText: "aufräumen", secondaryText: "يرتب"),
+    LearningCard(primaryText: "ausräumen", secondaryText: "يفرّغ / يخرج الأشياء من الداخل"),
+    LearningCard(primaryText: "rausbringen", secondaryText: "يُخرج إلى الخارج"),
+    LearningCard(primaryText: "bringen", secondaryText: "يحضر / يأخذ / ينقل"),
+    LearningCard(primaryText: "decken", secondaryText: "يجهّز / يفرش (الطاولة)"),
+    LearningCard(primaryText: "den Tisch decken", secondaryText: "يجهّز الطاولة"),
+    LearningCard(primaryText: "spülen", secondaryText: "يغسل الأطباق"),
+    LearningCard(primaryText: "abwaschen", secondaryText: "يغسل (الأطباق)"),
+    LearningCard(primaryText: "abtrocknen", secondaryText: "يجفف"),
+    LearningCard(primaryText: "waschen", secondaryText: "يغسل"),
+    LearningCard(primaryText: "aufhängen", secondaryText: "ينشر / يعلّق"),
+    LearningCard(primaryText: "bügeln", secondaryText: "يكوي"),
+    LearningCard(primaryText: "putzen", secondaryText: "ينظف"),
+    LearningCard(primaryText: "wischen", secondaryText: "يمسح"),
+    LearningCard(primaryText: "Staub saugen", secondaryText: "يكنس بالمكنسة الكهربائية"),
+    LearningCard(primaryText: "staubsaugen", secondaryText: "يكنس بالمكنسة الكهربائية"),
+    LearningCard(primaryText: "das Bett machen", secondaryText: "يرتب السرير"),
+    LearningCard(primaryText: "das Bad putzen", secondaryText: "ينظف الحمّام"),
+    LearningCard(primaryText: "warten", secondaryText: "ينتظر"),
+    LearningCard(primaryText: "anrufen", secondaryText: "يتصل هاتفيًا"),
+    LearningCard(primaryText: "abholen", secondaryText: "يذهب لإحضار شخص"),
+    LearningCard(primaryText: "einladen", secondaryText: "يدعو"),
+    LearningCard(primaryText: "kochen", secondaryText: "يطبخ"),
+    LearningCard(primaryText: "schreiben", secondaryText: "يكتب"),
+    LearningCard(primaryText: "lesen", secondaryText: "يقرأ"),
+    LearningCard(primaryText: "sitzen", secondaryText: "يجلس"),
+    LearningCard(primaryText: "runterkommen", secondaryText: "ينزل إلى أسفل"),
+
+    // صفات وحالات
+    LearningCard(primaryText: "sauber", secondaryText: "نظيف"),
+    LearningCard(primaryText: "schmutzig", secondaryText: "متسخ"),
+    LearningCard(primaryText: "ordentlich", secondaryText: "مرتب / منظم"),
+    LearningCard(primaryText: "unordentlich", secondaryText: "غير مرتب"),
+    LearningCard(primaryText: "fertig", secondaryText: "جاهز / انتهى"),
+    LearningCard(primaryText: "billig", secondaryText: "رخيص"),
+    LearningCard(primaryText: "teuer", secondaryText: "غالي"),
+    LearningCard(primaryText: "freiwillig", secondaryText: "طواعية / من تلقاء نفسه"),
+    LearningCard(primaryText: "sofort", secondaryText: "فورًا"),
+    LearningCard(primaryText: "wahnsinnig gern", secondaryText: "بكل حب / أحب جدًا"),
+    LearningCard(primaryText: "nächste Woche", secondaryText: "الأسبوع القادم"),
+    LearningCard(primaryText: "nächsten Mittwoch", secondaryText: "الأربعاء القادم"),
+    LearningCard(primaryText: "um 10 Uhr", secondaryText: "في الساعة العاشرة"),
+    LearningCard(primaryText: "den ganzen Tag", secondaryText: "طوال اليوم"),
+    LearningCard(primaryText: "noch nicht", secondaryText: "ليس بعد"),
+    LearningCard(primaryText: "nicht mehr", secondaryText: "لم يعد"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "مفردات الدرس 20 - المنزل والأعمال المنزلية",
+      cards: cards,
+    );
+  }
+}
+
+
+// ==========================================
+// 2. شاشة الجمل - Lektion 20
+// جمل كاملة مع ترجمة عربية واضحة.
+// ==========================================
+
+class Lektion20SentencesScreen extends StatelessWidget {
+  Lektion20SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // 1. وصف الصورة واليوميات
+    ItemCard(
+      english: "Das Mädchen sitzt auf dem Baum und schreibt in ihr Tagebuch.",
+      arabic: "الفتاة تجلس على الشجرة وتكتب في مذكراتها.",
+    ),
+    ItemCard(
+      english: "Vielleicht macht sie gerade ihre Hausaufgaben.",
+      arabic: "ربما تقوم الآن بعمل واجباتها المنزلية.",
+    ),
+    ItemCard(
+      english: "Sie schreibt einen Brief an ihre Freundin.",
+      arabic: "هي تكتب رسالة إلى صديقتها.",
+    ),
+    ItemCard(
+      english: "Komm sofort runter! Du sollst nicht auf dem Baum sitzen.",
+      arabic: "انزل فورًا! لا ينبغي أن تجلس على الشجرة.",
+    ),
+    ItemCard(
+      english: "Schreib bitte deine Hausaufgaben in dein Heft.",
+      arabic: "اكتب واجباتك المنزلية في كراستك من فضلك.",
+    ),
+
+    // 2. أعمال المنزل اليومية
+    ItemCard(
+      english: "Ich bringe jeden Abend den Müll raus.",
+      arabic: "أُخرج القمامة كل مساء.",
+    ),
+    ItemCard(
+      english: "Ich decke den Tisch, bevor die Familie zu Abend isst.",
+      arabic: "أجهّز الطاولة قبل أن تتناول الأسرة العشاء.",
+    ),
+    ItemCard(
+      english: "Nach dem Essen spüle ich das Geschirr.",
+      arabic: "بعد الطعام أغسل الأطباق.",
+    ),
+    ItemCard(
+      english: "Meine Schwester trocknet das Geschirr ab.",
+      arabic: "أختي تجفف الأطباق.",
+    ),
+    ItemCard(
+      english: "Am Samstag wasche ich die Wäsche und bügele meine Kleidung.",
+      arabic: "يوم السبت أغسل الملابس وأكوي ملابسي.",
+    ),
+    ItemCard(
+      english: "Ich hänge die Wäsche nach dem Waschen auf.",
+      arabic: "أنشر الغسيل بعد غسله.",
+    ),
+    ItemCard(
+      english: "Mein Bruder räumt sein Zimmer jeden Morgen auf.",
+      arabic: "أخي يرتب غرفته كل صباح.",
+    ),
+    ItemCard(
+      english: "Wir räumen die Spülmaschine nach dem Frühstück aus.",
+      arabic: "نفرغ غسالة الأطباق بعد الإفطار.",
+    ),
+    ItemCard(
+      english: "Ich putze das Fenster und wische danach den Boden.",
+      arabic: "أنظف النافذة ثم أمسح الأرضية.",
+    ),
+    ItemCard(
+      english: "Meine Mutter macht jeden Morgen die Betten.",
+      arabic: "أمي ترتب الأسرة كل صباح.",
+    ),
+    ItemCard(
+      english: "Am Wochenende putzen wir zusammen das Badezimmer.",
+      arabic: "في عطلة نهاية الأسبوع ننظف الحمّام معًا.",
+    ),
+    ItemCard(
+      english: "Ich sauge heute das ganze Haus.",
+      arabic: "سأكنس المنزل كله بالمكنسة الكهربائية اليوم.",
+    ),
+
+    // 3. الطلبات والأوامر اليومية
+    ItemCard(
+      english: "Bring bitte den Müll raus!",
+      arabic: "أخرج القمامة من فضلك!",
+    ),
+    ItemCard(
+      english: "Deck bitte den Tisch für das Abendessen!",
+      arabic: "جهّز الطاولة للعشاء من فضلك!",
+    ),
+    ItemCard(
+      english: "Spül bitte das Geschirr ab!",
+      arabic: "اغسل الأطباق من فضلك!",
+    ),
+    ItemCard(
+      english: "Räum bitte dein Zimmer auf!",
+      arabic: "رتّب غرفتك من فضلك!",
+    ),
+    ItemCard(
+      english: "Vergiss deine Hausaufgaben nicht!",
+      arabic: "لا تنسَ واجباتك المنزلية!",
+    ),
+    ItemCard(
+      english: "Mach bitte dein Bett!",
+      arabic: "رتّب سريرك من فضلك!",
+    ),
+    ItemCard(
+      english: "Ruf bitte deine Schwester an!",
+      arabic: "اتصل بأختك من فضلك!",
+    ),
+    ItemCard(
+      english: "Schlaft heute Nacht nicht so lange!",
+      arabic: "لا تناموا لوقت طويل الليلة!",
+    ),
+    ItemCard(
+      english: "Räumt bitte euer Zimmer auf!",
+      arabic: "رتّبوا غرفتكم من فضلكم!",
+    ),
+    ItemCard(
+      english: "Vergesst eure Hausaufgaben nicht!",
+      arabic: "لا تنسوا واجباتكم المنزلية!",
+    ),
+    ItemCard(
+      english: "Seien Sie bitte vorsichtig!",
+      arabic: "كن حذرًا من فضلك! (صيغة الاحترام)",
+    ),
+
+    // 4. وصف حالة المنزل
+    ItemCard(
+      english: "Das Geschirr ist schmutzig. Spül bitte das Geschirr ab!",
+      arabic: "الأطباق متسخة. اغسل الأطباق من فضلك!",
+    ),
+    ItemCard(
+      english: "Das Schlafzimmer ist nicht ordentlich. Räum bitte das Zimmer auf!",
+      arabic: "غرفة النوم غير مرتبة. رتّب الغرفة من فضلك!",
+    ),
+    ItemCard(
+      english: "Die Haustür ist auf. Mach bitte die Haustür zu!",
+      arabic: "باب المنزل مفتوح. أغلق باب المنزل من فضلك!",
+    ),
+    ItemCard(
+      english: "Der Balkon ist nicht sauber. Putz bitte den Balkon!",
+      arabic: "الشرفة ليست نظيفة. نظّف الشرفة من فضلك!",
+    ),
+    ItemCard(
+      english: "Der Boden ist schmutzig. Wisch bitte den Boden!",
+      arabic: "الأرضية متسخة. امسح الأرضية من فضلك!",
+    ),
+    ItemCard(
+      english: "Das Sofa ist unsauber. Putz bitte das Sofa!",
+      arabic: "الأريكة غير نظيفة. نظّف الأريكة من فضلك!",
+    ),
+    ItemCard(
+      english: "Das Bett im Schlafzimmer ist schmutzig. Mach bitte das Bett!",
+      arabic: "السرير في غرفة النوم متسخ. رتّب السرير من فضلك!",
+    ),
+    ItemCard(
+      english: "Die Wäsche ist sehr schmutzig. Wasch bitte die Wäsche!",
+      arabic: "الملابس متسخة جدًا. اغسل الملابس من فضلك!",
+    ),
+    ItemCard(
+      english: "Der Boden ist schmutzig. Saug bitte das ganze Haus!",
+      arabic: "الأرضية متسخة. نظّف المنزل كله بالمكنسة الكهربائية من فضلك!",
+    ),
+    ItemCard(
+      english: "Heute kommen viele Gäste. Deck bitte den Tisch!",
+      arabic: "سيأتي الكثير من الضيوف اليوم. جهّز الطاولة من فضلك!",
+    ),
+    ItemCard(
+      english: "Das Bad ist nicht sauber. Putz bitte das Bad!",
+      arabic: "الحمّام ليس نظيفًا. نظّف الحمّام من فضلك!",
+    ),
+
+    // 5. السكن المشترك والرسائل
+    ItemCard(
+      english: "Die Wäsche ist fertig und liegt im Badezimmer.",
+      arabic: "الغسيل انتهى وهو موجود في الحمّام.",
+    ),
+    ItemCard(
+      english: "Das Bad war sehr schmutzig, aber jetzt ist es sauber.",
+      arabic: "كان الحمّام متسخًا جدًا، لكنه الآن نظيف.",
+    ),
+    ItemCard(
+      english: "Meine Fenster sind noch offen. Kannst du sie bitte schließen?",
+      arabic: "نوافذي ما زالت مفتوحة. هل يمكنك إغلاقها من فضلك؟",
+    ),
+    ItemCard(
+      english: "Ich komme nächsten Mittwoch um zehn Uhr am Bahnhof an.",
+      arabic: "سأصل إلى محطة القطار الأربعاء القادم في الساعة العاشرة.",
+    ),
+    ItemCard(
+      english: "Meine Freundin möchte euch zu ihrem Geburtstag einladen.",
+      arabic: "صديقتي تريد دعوتكم إلى عيد ميلادها.",
+    ),
+    ItemCard(
+      english: "Ich habe viel Gepäck. Kannst du mich bitte abholen?",
+      arabic: "لدي أمتعة كثيرة. هل يمكنك أن تأتي لإحضاري من فضلك؟",
+    ),
+    ItemCard(
+      english: "Die Wohnung sieht wirklich toll aus.",
+      arabic: "الشقة تبدو رائعة فعلًا.",
+    ),
+    ItemCard(
+      english: "Ich bin sehr ordentlich und helfe gern im Haushalt.",
+      arabic: "أنا منظم جدًا وأحب المساعدة في الأعمال المنزلية.",
+    ),
+    ItemCard(
+      english: "Ich koche wahnsinnig gern und kann sehr gut putzen.",
+      arabic: "أحب الطبخ جدًا وأجيد التنظيف.",
+    ),
+    ItemCard(
+      english: "Das Zimmer ist sehr billig und hat einen Balkon.",
+      arabic: "الغرفة رخيصة جدًا وبها شرفة.",
+    ),
+    ItemCard(
+      english: "Mein Mitbewohner arbeitet gern im Haushalt.",
+      arabic: "زميلي في السكن يحب العمل في المنزل.",
+    ),
+
+    // 6. حوار قصير
+    ItemCard(
+      english: "A: Kannst du bitte den Tisch decken?",
+      arabic: "أ: هل يمكنك تجهيز الطاولة من فضلك؟",
+    ),
+    ItemCard(
+      english: "B: Ja, natürlich. Soll ich auch das Geschirr holen?",
+      arabic: "ب: نعم، بالتأكيد. هل أحضر الأطباق أيضًا؟",
+    ),
+    ItemCard(
+      english: "A: Ja, bitte. Und vergiss die Gläser nicht!",
+      arabic: "أ: نعم، من فضلك. ولا تنسَ الأكواب!",
+    ),
+    ItemCard(
+      english: "B: Keine Sorge, ich mache alles sofort.",
+      arabic: "ب: لا تقلق، سأفعل كل شيء فورًا.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Komm sofort runter!",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ==========================================
+// 3. شاشة القواعد - Lektion 20
+// Imperativ + Akkusativ + طلبات المنزل
+// ==========================================
+
+class GrammatikLektion20Screen extends StatelessWidget {
+  GrammatikLektion20Screen({super.key});
+
+  final List<LearningItem> words = [
+    // 1. Imperativ overview
+    LearningItem(
+      primaryText: "➤ 1. صيغة الأمر Imperativ",
+      secondaryText: "نستخدم صيغة الأمر لإعطاء تعليمات أو طلبات أو نصائح لشخص. في هذا الدرس نركز على ثلاث صيغ: du للمفرد، ihr للجمع غير الرسمي، وSie للاحترام.",
+    ),
+    LearningItem(
+      primaryText: "أولًا: الأمر مع du",
+      secondaryText: "نأخذ غالبًا جذر الفعل من صيغة du في Präsens ونحذف الضمير du والنهاية -st. في كثير من الأفعال لا نضيف e.",
+    ),
+    LearningItem(
+      primaryText: "du machst → Mach!",
+      secondaryText: "افعل! / اعمل!",
+    ),
+    LearningItem(
+      primaryText: "du deckst → Deck den Tisch!",
+      secondaryText: "جهّز الطاولة!",
+    ),
+    LearningItem(
+      primaryText: "du lernst → Lern Deutsch!",
+      secondaryText: "تعلّم الألمانية!",
+    ),
+    LearningItem(
+      primaryText: "du kommst → Komm sofort!",
+      secondaryText: "تعال فورًا!",
+    ),
+    LearningItem(
+      primaryText: "ثانيًا: الأمر مع ihr",
+      secondaryText: "نستخدم صيغة الفعل مع ihr كما هي، لكن نحذف الضمير ihr. لا نضيف -t مرة أخرى.",
+    ),
+    LearningItem(
+      primaryText: "ihr macht → Macht!",
+      secondaryText: "افعلوا!",
+    ),
+    LearningItem(
+      primaryText: "ihr deckt → Deckt den Tisch!",
+      secondaryText: "جهّزوا الطاولة!",
+    ),
+    LearningItem(
+      primaryText: "ihr räumt auf → Räumt euer Zimmer auf!",
+      secondaryText: "رتّبوا غرفتكم!",
+    ),
+    LearningItem(
+      primaryText: "ثالثًا: الأمر مع Sie",
+      secondaryText: "نستخدم المصدر Infinitiv ثم Sie، ويأتي الفعل في بداية الجملة. هذه الصيغة رسمية ومحترمة.",
+    ),
+    LearningItem(
+      primaryText: "Machen Sie bitte die Tür zu!",
+      secondaryText: "أغلق الباب من فضلك / من فضلكم!",
+    ),
+    LearningItem(
+      primaryText: "Warten Sie bitte hier!",
+      secondaryText: "انتظر هنا من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "Räumen Sie bitte das Zimmer auf!",
+      secondaryText: "رتّب الغرفة من فضلك!",
+    ),
+
+    // 2. regular verbs
+    LearningItem(
+      primaryText: "➤ 2. الأفعال المنتظمة في الأمر",
+      secondaryText: "مع أغلب الأفعال المنتظمة نحذف du و-st من صيغة du، أو نحذف ihr من صيغة ihr. ثم نضع الفعل في بداية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "machen",
+      secondaryText: "du: Mach die Hausaufgaben!\n"
+          "ihr: Macht die Hausaufgaben!\n"
+          "Sie: Machen Sie die Hausaufgaben!\n"
+          "المعنى: اعملوا الواجبات المنزلية!",
+    ),
+    LearningItem(
+      primaryText: "decken",
+      secondaryText: "du: Deck den Tisch!\n"
+          "ihr: Deckt den Tisch!\n"
+          "Sie: Decken Sie den Tisch!\n"
+          "المعنى: جهّز الطاولة!",
+    ),
+    LearningItem(
+      primaryText: "putzen",
+      secondaryText: "du: Putz das Bad!\n"
+          "ihr: Putzt das Bad!\n"
+          "Sie: Putzen Sie das Bad!\n"
+          "المعنى: نظّف الحمّام!",
+    ),
+    LearningItem(
+      primaryText: "warten",
+      secondaryText: "du: Warte bitte!\n"
+          "ihr: Wartet bitte!\n"
+          "Sie: Warten Sie bitte!\n"
+          "المعنى: انتظر من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "arbeiten",
+      secondaryText: "du: Arbeite schneller!\n"
+          "ihr: Arbeitet schneller!\n"
+          "Sie: Arbeiten Sie schneller!\n"
+          "المعنى: اعمل بسرعة أكبر!",
+    ),
+    LearningItem(
+      primaryText: "atmen",
+      secondaryText: "du: Atme ruhig!\n"
+          "ihr: Atmet ruhig!\n"
+          "Sie: Atmen Sie ruhig!\n"
+          "المعنى: تنفّس بهدوء!",
+    ),
+    LearningItem(
+      primaryText: "قاعدة إضافة e",
+      secondaryText: "بعض الأفعال التي ينتهي جذرها بـ d أو t، أو بعض التركيبات الصعبة في النطق، نضيف لها غالبًا e في صيغة du: warten → Warte! / arbeiten → Arbeite! / atmen → Atme!",
+    ),
+
+    // 3. irregular verbs
+    LearningItem(
+      primaryText: "➤ 3. الأفعال غير المنتظمة في الأمر",
+      secondaryText: "بعض الأفعال يتغير فيها حرف العلة في صيغة du في المضارع، ويظل التغيير في الأمر. أما صيغة ihr وSie فتتبعان تصريفهما المعتاد.",
+    ),
+    LearningItem(
+      primaryText: "أفعال e → i أو ie",
+      secondaryText: "lesen: du liest → Lies!\n"
+          "geben: du gibst → Gib!\n"
+          "nehmen: du nimmst → Nimm!\n"
+          "sehen: du siehst → Sieh!\n"
+          "essen: du isst → Iss!",
+    ),
+    LearningItem(
+      primaryText: "lesen - يقرأ",
+      secondaryText: "du: Lies den Text!\n"
+          "ihr: Lest den Text!\n"
+          "Sie: Lesen Sie den Text!\n"
+          "المعنى: اقرأ النص!",
+    ),
+    LearningItem(
+      primaryText: "nehmen - يأخذ",
+      secondaryText: "du: Nimm das Buch!\n"
+          "ihr: Nehmt das Buch!\n"
+          "Sie: Nehmen Sie das Buch!\n"
+          "المعنى: خذ الكتاب!",
+    ),
+    LearningItem(
+      primaryText: "sehen - يرى",
+      secondaryText: "du: Sieh mal!\n"
+          "ihr: Seht mal!\n"
+          "Sie: Sehen Sie mal!\n"
+          "المعنى: انظر!",
+    ),
+    LearningItem(
+      primaryText: "essen - يأكل",
+      secondaryText: "du: Iss dein Brot!\n"
+          "ihr: Esst euer Brot!\n"
+          "Sie: Essen Sie Ihr Brot!\n"
+          "المعنى: كُل خبزك!",
+    ),
+    LearningItem(
+      primaryText: "أفعال a → ä",
+      secondaryText: "في الأمر مع du لا نستخدم غالبًا Umlaut ä، بل نرجع إلى a: schlafen → Schlaf! / fahren → Fahr! / laufen → Lauf!",
+    ),
+    LearningItem(
+      primaryText: "schlafen - ينام",
+      secondaryText: "du: Schlaf nicht so lange!\n"
+          "ihr: Schlaft nicht so lange!\n"
+          "Sie: Schlafen Sie nicht so lange!\n"
+          "المعنى: لا تنم لوقت طويل!",
+    ),
+
+    // 4. separable verbs
+    LearningItem(
+      primaryText: "➤ 4. الأفعال القابلة للانفصال في الأمر",
+      secondaryText: "إذا كان الفعل قابلًا للانفصال، نضع الجزء المصرف في بداية الأمر، وتذهب البادئة المنفصلة إلى نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "aufräumen - يرتب",
+      secondaryText: "du: Räum dein Zimmer auf!\n"
+          "ihr: Räumt euer Zimmer auf!\n"
+          "Sie: Räumen Sie Ihr Zimmer auf!\n"
+          "المعنى: رتّب غرفتك!",
+    ),
+    LearningItem(
+      primaryText: "rausbringen - يخرج إلى الخارج",
+      secondaryText: "du: Bring den Müll raus!\n"
+          "ihr: Bringt den Müll raus!\n"
+          "Sie: Bringen Sie den Müll raus!\n"
+          "المعنى: أخرج القمامة!",
+    ),
+    LearningItem(
+      primaryText: "anrufen - يتصل هاتفيًا",
+      secondaryText: "du: Ruf deine Schwester an!\n"
+          "ihr: Ruft eure Schwester an!\n"
+          "Sie: Rufen Sie Ihre Schwester an!\n"
+          "المعنى: اتصل بأختك!",
+    ),
+    LearningItem(
+      primaryText: "zumachen - يغلق",
+      secondaryText: "du: Mach die Tür zu!\n"
+          "ihr: Macht die Tür zu!\n"
+          "Sie: Machen Sie die Tür zu!\n"
+          "المعنى: أغلق الباب!",
+    ),
+    LearningItem(
+      primaryText: "abwaschen - يغسل",
+      secondaryText: "du: Wasch das Geschirr ab!\n"
+          "ihr: Wascht das Geschirr ab!\n"
+          "Sie: Waschen Sie das Geschirr ab!\n"
+          "المعنى: اغسل الأطباق!",
+    ),
+
+    // 5. sein and haben
+    LearningItem(
+      primaryText: "➤ 5. الأمر مع sein و haben",
+      secondaryText: "لهذين الفعلين صيغ خاصة يجب حفظها.",
+    ),
+    LearningItem(
+      primaryText: "sein - يكون",
+      secondaryText: "du: Sei vorsichtig!\n"
+          "ihr: Seid vorsichtig!\n"
+          "Sie: Seien Sie vorsichtig!\n"
+          "المعنى: كن حذرًا!",
+    ),
+    LearningItem(
+      primaryText: "haben - يملك / لديه",
+      secondaryText: "du: Hab Geduld!\n"
+          "ihr: Habt Geduld!\n"
+          "Sie: Haben Sie Geduld!\n"
+          "المعنى: تحلَّ بالصبر!",
+    ),
+
+    // 6. bitte and doch bitte
+    LearningItem(
+      primaryText: "➤ 6. الطلب بأدب باستخدام bitte",
+      secondaryText: "يمكن إضافة bitte لجعل الأمر ألطف وأكثر تهذيبًا. ويمكن وضعها بعد الفعل أو في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Mach bitte die Tür zu!",
+      secondaryText: "أغلق الباب من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "Bitte deck den Tisch!",
+      secondaryText: "من فضلك جهّز الطاولة!",
+    ),
+    LearningItem(
+      primaryText: "Ruf mich bitte zurück!",
+      secondaryText: "اتصل بي مرة أخرى من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "Putz doch bitte das Bad!",
+      secondaryText: "نظّف الحمّام من فضلك، هيا!",
+    ),
+    LearningItem(
+      primaryText: "استخدام doch",
+      secondaryText: "كلمة doch هنا تضيف نبرة تشجيع أو إلحاح لطيف، ولا تُترجم دائمًا بكلمة مستقلة. مثال: Komm doch bitte rein! = تفضل بالدخول من فضلك!",
+    ),
+
+    // 7. Personal pronouns in accusative
+    LearningItem(
+      primaryText: "➤ 7. ضمائر المفعول به Akkusativ",
+      secondaryText: "نستخدم ضمائر Akkusativ عندما يكون الضمير مفعولًا به مباشرًا، أي يقع عليه الفعل.",
+    ),
+    LearningItem(
+      primaryText: "جدول ضمائر Akkusativ",
+      secondaryText: "ich → mich = أنا / إياي\n"
+          "du → dich = أنت / إياك\n"
+          "er → ihn = هو / إياه\n"
+          "sie → sie = هي / إياها\n"
+          "es → es = هو أو هي لغير العاقل\n"
+          "wir → uns = نحن / إيانا\n"
+          "ihr → euch = أنتم / إياكم\n"
+          "sie → sie = هم / إياهم\n"
+          "Sie → Sie = حضرتك / حضراتكم",
+    ),
+    LearningItem(
+      primaryText: "Ich sehe dich.",
+      secondaryText: "أنا أراك.",
+    ),
+    LearningItem(
+      primaryText: "Er ruft mich an.",
+      secondaryText: "هو يتصل بي.",
+    ),
+    LearningItem(
+      primaryText: "Kannst du uns bitte abholen?",
+      secondaryText: "هل يمكنك أن تأتي لإحضارنا من فضلك؟",
+    ),
+    LearningItem(
+      primaryText: "Ich lade euch zum Geburtstag ein.",
+      secondaryText: "أنا أدعوكم إلى عيد الميلاد.",
+    ),
+    LearningItem(
+      primaryText: "Holst du mich bitte am Bahnhof ab?",
+      secondaryText: "هل تأتي لإحضاري من محطة القطار من فضلك؟",
+    ),
+
+    // 8. word order and useful phrases
+    LearningItem(
+      primaryText: "➤ 8. ترتيب الجملة مع الأمر والفعل المنفصل",
+      secondaryText: "في صيغة الأمر يأتي الفعل المصرف أولًا، ثم المفعول به أو بقية الجملة، وتأتي البادئة المنفصلة في النهاية.",
+    ),
+    LearningItem(
+      primaryText: "Räum bitte dein Zimmer auf!",
+      secondaryText: "Räum = الفعل في البداية، dein Zimmer = المفعول به، auf = البادئة في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Bring den Müll bitte raus!",
+      secondaryText: "أخرج القمامة من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "➤ 9. التعبير عن الحالة باستخدام sein",
+      secondaryText: "نستخدم sein لوصف حالة الشيء أو المكان: Das Bad ist sauber. = الحمّام نظيف. Das Geschirr ist schmutzig. = الأطباق متسخة.",
+    ),
+    LearningItem(
+      primaryText: "Die Wohnung ist ordentlich und sauber.",
+      secondaryText: "الشقة مرتبة ونظيفة.",
+    ),
+    LearningItem(
+      primaryText: "Das Zimmer ist noch nicht fertig.",
+      secondaryText: "الغرفة لم تنتهِ بعد.",
+    ),
+    LearningItem(
+      primaryText: "Die Fenster sind noch offen.",
+      secondaryText: "النوافذ ما زالت مفتوحة.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(
+      primaryText: "Bring bitte den Müll raus, bevor du schlafen gehst!",
+      secondaryText: "أخرج القمامة من فضلك قبل أن تذهب للنوم!",
+    ),
+    LearningItem(
+      primaryText: "Deck den Tisch und stell die Gläser darauf!",
+      secondaryText: "جهّز الطاولة وضع الأكواب عليها!",
+    ),
+    LearningItem(
+      primaryText: "Wasch bitte das Geschirr ab und trockne es danach ab!",
+      secondaryText: "اغسل الأطباق من فضلك وجففها بعد ذلك!",
+    ),
+    LearningItem(
+      primaryText: "Räum dein Zimmer auf und mach danach dein Bett!",
+      secondaryText: "رتّب غرفتك ثم رتّب سريرك بعد ذلك!",
+    ),
+    LearningItem(
+      primaryText: "Vergiss bitte nicht, deine Hausaufgaben zu machen!",
+      secondaryText: "لا تنسَ من فضلك أن تقوم بواجباتك المنزلية!",
+    ),
+    LearningItem(
+      primaryText: "Ruft eure Mutter an und holt sie vom Bahnhof ab!",
+      secondaryText: "اتصلوا بأمكم واذهبوا لإحضارها من محطة القطار!",
+    ),
+    LearningItem(
+      primaryText: "Seid bitte leise, das Baby schläft gerade!",
+      secondaryText: "كونوا هادئين من فضلكم، فالطفل نائم الآن!",
+    ),
+    LearningItem(
+      primaryText: "Seien Sie bitte vorsichtig und schließen Sie die Tür!",
+      secondaryText: "كن حذرًا من فضلك وأغلق الباب!",
+    ),
+    LearningItem(
+      primaryText: "Kannst du mich bitte morgen vom Bahnhof abholen?",
+      secondaryText: "هل يمكنك إحضاري من محطة القطار غدًا من فضلك؟",
+    ),
+    LearningItem(
+      primaryText: "Ich helfe dir gern, aber räum bitte zuerst dein Zimmer auf!",
+      secondaryText: "يسعدني مساعدتك، لكن رتّب غرفتك أولًا من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "Die Küche ist schmutzig. Putz bitte den Tisch und den Boden!",
+      secondaryText: "المطبخ متسخ. نظّف الطاولة والأرضية من فضلك!",
+    ),
+    LearningItem(
+      primaryText: "Nimm bitte das Geschirr aus der Spülmaschine!",
+      secondaryText: "أخرج الأطباق من غسالة الأطباق من فضلك!",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "قواعد الدرس 20 - صيغة الأمر وضمائر المفعول به",
       words: words,
       sentences: sentences,
     );
