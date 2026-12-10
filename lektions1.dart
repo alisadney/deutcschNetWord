@@ -1716,7 +1716,7 @@ class GrammatikLektion5ScreenDwa extends StatelessWidget {
   final List<LearningItem> words = [
     // 1 - أسئلة وصف الصورة
     LearningItem(
-      primaryText: "أسئلة وصف الصورة - Ein Bild beschreiben➤",
+      primaryText: "➤أسئلة وصف الصورة - ➤Ein Bild beschreiben",
       secondaryText: "نستخدم هذه الأسئلة عندما نريد وصف صورة أو معرفة ما يحدث فيها.",
     ),
     LearningItem(
