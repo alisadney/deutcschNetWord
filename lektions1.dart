@@ -12482,6 +12482,10 @@ class Lektion21SentencesScreen extends StatelessWidget {
   Lektion21SentencesScreen({super.key});
 
   final List<ItemCard> sentences = [
+    ItemCard(
+  english: "Bei Rot musst du stehen, bei Grün darfst du gehen.",
+  arabic: "عند الإشارة الحمراء يجب أن تقف، وعند الإشارة الخضراء يُسمح لك بالعبور.",
+),
     // 1. وصف الصورة الأولى - الرجل والولد
     ItemCard(
       english: "Da sind ein Mann und ein Kind.",
