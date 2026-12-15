@@ -13587,85 +13587,438 @@ class Lektion22SentencesScreen extends StatelessWidget {
 // 3. شاشة القواعد - Grammatik Lektion 22
 // ==========================================
 
-
 class GrammatikLektion22Screen extends StatelessWidget {
+  GrammatikLektion22Screen({super.key});
 
   final List<LearningItem> words = [
+    // ===== 1. Komparation =====
     LearningItem(
-      primaryText: "➤ Komparation - المقارنة",
+      primaryText: "➤ 1. Komparation - المقارنة",
       secondaryText: "في اللغة الألمانية توجد ثلاث درجات للصفة: Positiv = الصفة العادية، Komparativ = المقارنة (أكثر أو أفضل من)، Superlativ = التفضيل (الأكثر أو الأفضل).",
     ),
     LearningItem(
-      primaryText: "➤ 2. Komparativ - صيغة المقارنة",
-      secondaryText: "غالبًا نضيف -er إلى الصفة لتكوين المقارنة. schön → schöner = أجمل، lustig → lustiger = أكثر إضحاكًا، alt → älter = أكبر سنًا أو أقدم، groß → größer = أكبر، klug → klüger = أذكى.",
+      primaryText: "schön → schöner → am schönsten",
+      secondaryText: "جميل → أجمل → الأجمل",
     ),
+    LearningItem(
+      primaryText: "alt → älter → am ältesten",
+      secondaryText: "قديم → أقدم → الأقدم",
+    ),
+    LearningItem(
+      primaryText: "groß → größer → am größten",
+      secondaryText: "كبير → أكبر → الأكبر",
+    ),
+
+    // ===== 2. Komparativ =====
+    LearningItem(
+      primaryText: "➤ 2. Komparativ - صيغة المقارنة",
+      secondaryText: "غالبًا نضيف -er إلى الصفة لتكوين المقارنة.",
+    ),
+    LearningItem(
+      primaryText: "schön → schöner",
+      secondaryText: "أجمل",
+    ),
+    LearningItem(
+      primaryText: "lustig → lustiger",
+      secondaryText: "أكثر إضحاكًا",
+    ),
+    LearningItem(
+      primaryText: "alt → älter",
+      secondaryText: "أكبر سنًا أو أقدم",
+    ),
+    LearningItem(
+      primaryText: "groß → größer",
+      secondaryText: "أكبر",
+    ),
+    LearningItem(
+      primaryText: "klug → klüger",
+      secondaryText: "أذكى",
+    ),
+
+    // ===== 3. Superlativ =====
     LearningItem(
       primaryText: "➤ 3. Superlativ - صيغة التفضيل",
-      secondaryText: "غالبًا نستخدم am + الصفة + sten لتكوين التفضيل. schön → am schönsten = الأجمل، lustig → am lustigsten = الأكثر إضحاكًا، alt → am ältesten = الأقدم، groß → am größten = الأكبر، klug → am klügsten = الأذكى.",
+      secondaryText: "غالبًا نستخدم am + الصفة + sten لتكوين التفضيل.",
     ),
+    LearningItem(
+      primaryText: "schön → am schönsten",
+      secondaryText: "الأجمل",
+    ),
+    LearningItem(
+      primaryText: "lustig → am lustigsten",
+      secondaryText: "الأكثر إضحاكًا",
+    ),
+    LearningItem(
+      primaryText: "alt → am ältesten",
+      secondaryText: "الأقدم",
+    ),
+    LearningItem(
+      primaryText: "groß → am größten",
+      secondaryText: "الأكبر",
+    ),
+    LearningItem(
+      primaryText: "klug → am klügsten",
+      secondaryText: "الأذكى",
+    ),
+
+    // ===== 4. جدول الصفات =====
     LearningItem(
       primaryText: "➤ 4. جدول الصفات",
-      secondaryText: "Positiv (+) → Komparativ (++) → Superlativ (+++): schön → schöner → am schönsten، lustig → lustiger → am lustigsten، alt → älter → am ältesten، groß → größer → am größten، klug → klüger → am klügsten، kurz → kürzer → am kürzesten.",
+      secondaryText: "Positiv (+) → Komparativ (++) → Superlativ (+++):",
     ),
+    LearningItem(
+      primaryText: "schön → schöner → am schönsten",
+      secondaryText: "جميل → أجمل → الأجمل",
+    ),
+    LearningItem(
+      primaryText: "lustig → lustiger → am lustigsten",
+      secondaryText: "مضحك → أكثر إضحاكًا → الأكثر إضحاكًا",
+    ),
+    LearningItem(
+      primaryText: "alt → älter → am ältesten",
+      secondaryText: "قديم → أقدم → الأقدم",
+    ),
+    LearningItem(
+      primaryText: "groß → größer → am größten",
+      secondaryText: "كبير → أكبر → الأكبر",
+    ),
+    LearningItem(
+      primaryText: "klug → klüger → am klügsten",
+      secondaryText: "ذكي → أذكى → الأذكى",
+    ),
+    LearningItem(
+      primaryText: "kurz → kürzer → am kürzesten",
+      secondaryText: "قصير → أقصر → الأقصر",
+    ),
+
+    // ===== 5. Umlaut =====
     LearningItem(
       primaryText: "➤ 5. Umlaut - تغير حروف العلة",
-      secondaryText: "بعض الصفات يتغير فيها حرف العلة عند المقارنة: a → ä مثل alt → älter → am ältesten، وo → ö مثل groß → größer → am größten، وu → ü مثل kurz → kürzer → am kürzesten.",
+      secondaryText: "بعض الصفات يتغير فيها حرف العلة عند المقارنة: a → ä، o → ö، u → ü.",
     ),
+    LearningItem(
+      primaryText: "alt → älter → am ältesten",
+      secondaryText: "a → ä",
+    ),
+    LearningItem(
+      primaryText: "groß → größer → am größten",
+      secondaryText: "o → ö",
+    ),
+    LearningItem(
+      primaryText: "kurz → kürzer → am kürzesten",
+      secondaryText: "u → ü",
+    ),
+
+    // ===== 6. gut - besser - am besten =====
     LearningItem(
       primaryText: "➤ 6. gut - besser - am besten",
-      secondaryText: "هذه مقارنة غير منتظمة ويجب حفظها: gut = جيد، besser = أفضل، am besten = الأفضل. Das Hemd ist gut = القميص جيد. Das Hemd ist besser = القميص أفضل. Das Hemd ist am besten = القميص هو الأفضل.",
+      secondaryText: "هذه مقارنة غير منتظمة ويجب حفظها: gut = جيد، besser = أفضل، am besten = الأفضل.",
     ),
+    LearningItem(
+      primaryText: "Das Hemd ist gut.",
+      secondaryText: "القميص جيد.",
+    ),
+    LearningItem(
+      primaryText: "Das Hemd ist besser.",
+      secondaryText: "القميص أفضل.",
+    ),
+    LearningItem(
+      primaryText: "Das Hemd ist am besten.",
+      secondaryText: "القميص هو الأفضل.",
+    ),
+
+    // ===== 7. gern - lieber - am liebsten =====
     LearningItem(
       primaryText: "➤ 7. gern - lieber - am liebsten",
-      secondaryText: "gern = يحب أو بسرور، lieber = يفضل أكثر، am liebsten = يفضل أكثر شيء. Ich esse gern Nudeln = أحب أكل المكرونة. Ich esse lieber Fisch = أفضل السمك. Am liebsten esse ich Pizza = أكثر شيء أحب أكله هو البيتزا.",
+      secondaryText: "gern = يحب أو بسرور، lieber = يفضل أكثر، am liebsten = يفضل أكثر شيء.",
     ),
+    LearningItem(
+      primaryText: "Ich esse gern Nudeln.",
+      secondaryText: "أحب أكل المكرونة.",
+    ),
+    LearningItem(
+      primaryText: "Ich esse lieber Fisch.",
+      secondaryText: "أفضل السمك.",
+    ),
+    LearningItem(
+      primaryText: "Am liebsten esse ich Pizza.",
+      secondaryText: "أكثر شيء أحب أكله هو البيتزا.",
+    ),
+
+    // ===== 8. viel - mehr - am meisten =====
     LearningItem(
       primaryText: "➤ 8. viel - mehr - am meisten",
-      secondaryText: "viel = كثير، mehr = أكثر، am meisten = الأكثر. Ich habe viel Kleidung = لدي ملابس كثيرة. Ich habe mehr Schuhe = لدي أحذية أكثر. Ich habe am meisten T-Shirts = لدي أكبر عدد من التيشيرتات.",
+      secondaryText: "viel = كثير، mehr = أكثر، am meisten = الأكثر.",
     ),
+    LearningItem(
+      primaryText: "Ich habe viel Kleidung.",
+      secondaryText: "لدي ملابس كثيرة.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe mehr Schuhe.",
+      secondaryText: "لدي أحذية أكثر.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe am meisten T-Shirts.",
+      secondaryText: "لدي أكبر عدد من التيشيرتات.",
+    ),
+
+    // ===== 9. جدول المقارنة غير المنتظمة =====
     LearningItem(
       primaryText: "➤ 9. جدول المقارنة غير المنتظمة",
-      secondaryText: "gut → besser → am besten = جيد → أفضل → الأفضل. gern → lieber → am liebsten = يحب → يفضل → الأكثر تفضيلًا. viel → mehr → am meisten = كثير → أكثر → الأكثر.",
+      secondaryText: "يجب حفظ هذه المقارنات:",
     ),
+    LearningItem(
+      primaryText: "gut → besser → am besten",
+      secondaryText: "جيد → أفضل → الأفضل",
+    ),
+    LearningItem(
+      primaryText: "gern → lieber → am liebsten",
+      secondaryText: "يحب → يفضل → الأكثر تفضيلًا",
+    ),
+    LearningItem(
+      primaryText: "viel → mehr → am meisten",
+      secondaryText: "كثير → أكثر → الأكثر",
+    ),
+
+    // ===== 10. als =====
     LearningItem(
       primaryText: "➤ 10. als - من في المقارنة",
-      secondaryText: "نستخدم als عندما نقارن بين شيئين مع وجود فرق بينهما. Das T-Shirt ist schöner als das Hemd = التيشيرت أجمل من القميص. Das Hemd gefällt ihr besser als die Hose = القميص يعجبها أكثر من البنطلون. Mein T-Shirt ist älter als dein T-Shirt = التيشيرت الخاص بي أقدم من تيشيرتك.",
+      secondaryText: "نستخدم als عندما نقارن بين شيئين مع وجود فرق بينهما.",
     ),
+    LearningItem(
+      primaryText: "Das T-Shirt ist schöner als das Hemd.",
+      secondaryText: "التيشيرت أجمل من القميص.",
+    ),
+    LearningItem(
+      primaryText: "Das Hemd gefällt ihr besser als die Hose.",
+      secondaryText: "القميص يعجبها أكثر من البنطلون.",
+    ),
+    LearningItem(
+      primaryText: "Mein T-Shirt ist älter als dein T-Shirt.",
+      secondaryText: "التيشيرت الخاص بي أقدم من تيشيرتك.",
+    ),
+
+    // ===== 11. genauso ... wie =====
     LearningItem(
       primaryText: "➤ 11. genauso ... wie - التساوي في المقارنة",
-      secondaryText: "نستخدم genauso ... wie عندما يكون الشيئان متساويين في الصفة. Das T-Shirt ist genauso schön wie das Hemd = التيشيرت جميل بنفس درجة القميص. Lila mag sie genauso gern wie Rosa = هي تحب البنفسجي بنفس درجة الوردي.",
+      secondaryText: "نستخدم genauso ... wie عندما يكون الشيئان متساويين في الصفة.",
     ),
+    LearningItem(
+      primaryText: "Das T-Shirt ist genauso schön wie das Hemd.",
+      secondaryText: "التيشيرت جميل بنفس درجة القميص.",
+    ),
+    LearningItem(
+      primaryText: "Lila mag sie genauso gern wie Rosa.",
+      secondaryText: "هي تحب البنفسجي بنفس درجة الوردي.",
+    ),
+
+    // ===== 12. الفرق بين als و wie =====
     LearningItem(
       primaryText: "➤ 12. الفرق بين als و wie",
-      secondaryText: "als = من، عند وجود اختلاف بين شيئين. wie = مثل أو بنفس الدرجة، عند التساوي. besser als = أفضل من، schöner als = أجمل من، genauso schön wie = جميل بنفس الدرجة.",
+      secondaryText: "als = من، عند وجود اختلاف. wie = مثل أو بنفس الدرجة، عند التساوي.",
     ),
+    LearningItem(
+      primaryText: "besser als",
+      secondaryText: "أفضل من",
+    ),
+    LearningItem(
+      primaryText: "schöner als",
+      secondaryText: "أجمل من",
+    ),
+    LearningItem(
+      primaryText: "genauso schön wie",
+      secondaryText: "جميل بنفس الدرجة",
+    ),
+
+    // ===== 13. أمثلة على المقارنة =====
     LearningItem(
       primaryText: "➤ 13. أمثلة على المقارنة",
-      secondaryText: "Der Mantel ist schöner als die Jacke = المعطف أجمل من الجاكيت. Die Hose ist genauso schön wie der Rock = البنطلون جميل بنفس درجة التنورة. Meine Schuhe sind besser als deine Schuhe = أحذيتي أفضل من أحذيتك.",
+      secondaryText: "أمثلة تطبيقية على als و wie:",
     ),
+    LearningItem(
+      primaryText: "Der Mantel ist schöner als die Jacke.",
+      secondaryText: "المعطف أجمل من الجاكيت.",
+    ),
+    LearningItem(
+      primaryText: "Die Hose ist genauso schön wie der Rock.",
+      secondaryText: "البنطلون جميل بنفس درجة التنورة.",
+    ),
+    LearningItem(
+      primaryText: "Meine Schuhe sind besser als deine Schuhe.",
+      secondaryText: "أحذيتي أفضل من أحذيتك.",
+    ),
+
+    // ===== 14. Aussagen verstärken =====
     LearningItem(
       primaryText: "➤ 14. Aussagen verstärken - تقوية التعبير",
-      secondaryText: "نستخدم هذه الكلمات لتقوية المعنى: total = للغاية، richtig = حقًا أو جدًا، wahnsinnig = بشكل كبير جدًا. Das ist total schön = هذا جميل للغاية. Das ist richtig toll = هذا رائع جدًا. Das ist wahnsinnig hässlich = هذا قبيح للغاية.",
+      secondaryText: "نستخدم هذه الكلمات لتقوية المعنى: total = للغاية، richtig = حقًا أو جدًا، wahnsinnig = بشكل كبير جدًا.",
     ),
+    LearningItem(
+      primaryText: "Das ist total schön.",
+      secondaryText: "هذا جميل للغاية.",
+    ),
+    LearningItem(
+      primaryText: "Das ist richtig toll.",
+      secondaryText: "هذا رائع جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Das ist wahnsinnig hässlich.",
+      secondaryText: "هذا قبيح للغاية.",
+    ),
+
+    // ===== 15. Kleidung beschreiben =====
     LearningItem(
       primaryText: "➤ 15. Kleidung beschreiben - وصف الملابس",
-      secondaryText: "modern = عصري، altmodisch = قديم الطراز، weit = واسع، eng = ضيق، lang = طويل، kurz = قصير، sportlich = رياضي، elegant = أنيق، schick = أنيق أو شيك، komisch = غريب، praktisch = عملي، hässlich = قبيح، schön = جميل.",
+      secondaryText: "صفات لوصف الملابس:",
     ),
+    LearningItem(
+      primaryText: "modern",
+      secondaryText: "عصري",
+    ),
+    LearningItem(
+      primaryText: "altmodisch",
+      secondaryText: "قديم الطراز",
+    ),
+    LearningItem(
+      primaryText: "weit",
+      secondaryText: "واسع",
+    ),
+    LearningItem(
+      primaryText: "eng",
+      secondaryText: "ضيق",
+    ),
+    LearningItem(
+      primaryText: "lang",
+      secondaryText: "طويل",
+    ),
+    LearningItem(
+      primaryText: "kurz",
+      secondaryText: "قصير",
+    ),
+    LearningItem(
+      primaryText: "sportlich",
+      secondaryText: "رياضي",
+    ),
+    LearningItem(
+      primaryText: "elegant",
+      secondaryText: "أنيق",
+    ),
+    LearningItem(
+      primaryText: "schick",
+      secondaryText: "أنيق أو شيك",
+    ),
+    LearningItem(
+      primaryText: "komisch",
+      secondaryText: "غريب",
+    ),
+    LearningItem(
+      primaryText: "praktisch",
+      secondaryText: "عملي",
+    ),
+    LearningItem(
+      primaryText: "hässlich",
+      secondaryText: "قبيح",
+    ),
+    LearningItem(
+      primaryText: "schön",
+      secondaryText: "جميل",
+    ),
+
+    // ===== 16. gefallen =====
     LearningItem(
       primaryText: "➤ 16. gefallen - يعجب",
-      secondaryText: "Das T-Shirt gefällt mir = التيشيرت يعجبني. Die Schuhe gefallen mir = الأحذية تعجبني. Der Mantel gefällt ihr = المعطف يعجبها. Das Hemd gefällt ihr besser = القميص يعجبها أكثر.",
+      secondaryText: "نستخدم gefallen للتعبير عن الإعجاب:",
     ),
+    LearningItem(
+      primaryText: "Das T-Shirt gefällt mir.",
+      secondaryText: "التيشيرت يعجبني.",
+    ),
+    LearningItem(
+      primaryText: "Die Schuhe gefallen mir.",
+      secondaryText: "الأحذية تعجبني.",
+    ),
+    LearningItem(
+      primaryText: "Der Mantel gefällt ihr.",
+      secondaryText: "المعطف يعجبها.",
+    ),
+    LearningItem(
+      primaryText: "Das Hemd gefällt ihr besser.",
+      secondaryText: "القميص يعجبها أكثر.",
+    ),
+
+    // ===== 17. finden =====
     LearningItem(
       primaryText: "➤ 17. finden - يرى أو يجد",
-      secondaryText: "Ich finde die Kleidung schön = أرى أن الملابس جميلة. Ich finde sein Outfit sportlich = أرى أن إطلالته رياضية. Wie findest du dieses Kleid? = ما رأيك في هذا الفستان؟",
+      secondaryText: "نستخدم finden للتعبير عن الرأي:",
     ),
+    LearningItem(
+      primaryText: "Ich finde die Kleidung schön.",
+      secondaryText: "أرى أن الملابس جميلة.",
+    ),
+    LearningItem(
+      primaryText: "Ich finde sein Outfit sportlich.",
+      secondaryText: "أرى أن إطلالته رياضية.",
+    ),
+    LearningItem(
+      primaryText: "Wie findest du dieses Kleid?",
+      secondaryText: "ما رأيك في هذا الفستان؟",
+    ),
+
+    // ===== 18. Über Kleidung sprechen =====
     LearningItem(
       primaryText: "➤ 18. Über Kleidung sprechen - التعبير عن الرأي",
-      secondaryText: "Wie findest du mein Outfit? = ما رأيك في إطلالتي؟ Das finde ich schön = أرى أن هذا جميل. Das gefällt mir besser = هذا يعجبني أكثر. Welches T-Shirt findest du am schönsten? = أي تيشيرت تجده الأجمل؟",
+      secondaryText: "عبارات للتعبير عن الرأي في الملابس:",
     ),
     LearningItem(
+      primaryText: "Wie findest du mein Outfit?",
+      secondaryText: "ما رأيك في إطلالتي؟",
+    ),
+    LearningItem(
+      primaryText: "Das finde ich schön.",
+      secondaryText: "أرى أن هذا جميل.",
+    ),
+    LearningItem(
+      primaryText: "Das gefällt mir besser.",
+      secondaryText: "هذا يعجبني أكثر.",
+    ),
+    LearningItem(
+      primaryText: "Welches T-Shirt findest du am schönsten?",
+      secondaryText: "أي تيشيرت تجده الأجمل؟",
+    ),
+
+    // ===== 19. ملخص =====
+    LearningItem(
       primaryText: "➤ 19. ملخص Lektion 22",
-      secondaryText: "Komparativ = المقارنة، Superlativ = التفضيل، als = من عند الاختلاف، wie = مثل عند التساوي. gut → besser → am besten، gern → lieber → am liebsten، viel → mehr → am meisten، schön → schöner → am schönsten، alt → älter → am ältesten، groß → größer → am größten. Am besten sind seine Schuhe! = أفضل ما في ملابسه هو حذاؤه!",
+      secondaryText: "Komparativ = المقارنة، Superlativ = التفضيل، als = من عند الاختلاف، wie = مثل عند التساوي.",
+    ),
+    LearningItem(
+      primaryText: "gut → besser → am besten",
+      secondaryText: "جيد → أفضل → الأفضل",
+    ),
+    LearningItem(
+      primaryText: "gern → lieber → am liebsten",
+      secondaryText: "يحب → يفضل → الأكثر تفضيلًا",
+    ),
+    LearningItem(
+      primaryText: "viel → mehr → am meisten",
+      secondaryText: "كثير → أكثر → الأكثر",
+    ),
+    LearningItem(
+      primaryText: "schön → schöner → am schönsten",
+      secondaryText: "جميل → أجمل → الأجمل",
+    ),
+    LearningItem(
+      primaryText: "alt → älter → am ältesten",
+      secondaryText: "قديم → أقدم → الأقدم",
+    ),
+    LearningItem(
+      primaryText: "groß → größer → am größten",
+      secondaryText: "كبير → أكبر → الأكبر",
+    ),
+    LearningItem(
+      primaryText: "Am besten sind seine Schuhe!",
+      secondaryText: "أفضل ما في ملابسه هو حذاؤه!",
     ),
   ];
 
