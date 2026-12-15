@@ -13124,3 +13124,777 @@ class GrammatikLektion21Screen extends StatelessWidget {
     );
   }
 }
+
+
+
+
+// ==========================================
+// 1. شاشة المفردات - Lektion 22
+// ==========================================
+
+class Lektion22CardsScreen extends StatelessWidget {
+  Lektion22CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+
+    // الملابس
+    LearningCard(primaryText: "die Kleidung", secondaryText: "الملابس"),
+    LearningCard(primaryText: "das Kleid", secondaryText: "الفستان"),
+    LearningCard(primaryText: "der Rock", secondaryText: "التنورة"),
+    LearningCard(primaryText: "die Hose", secondaryText: "البنطلون"),
+    LearningCard(primaryText: "das Hemd", secondaryText: "القميص"),
+    LearningCard(primaryText: "die Bluse", secondaryText: "البلوزة"),
+    LearningCard(primaryText: "das T-Shirt", secondaryText: "التيشيرت"),
+    LearningCard(primaryText: "der Pullover", secondaryText: "البلوفر"),
+    LearningCard(primaryText: "die Jacke", secondaryText: "الجاكيت"),
+    LearningCard(primaryText: "der Mantel", secondaryText: "المعطف"),
+    LearningCard(primaryText: "der Anzug", secondaryText: "البدلة"),
+    LearningCard(primaryText: "der Hut", secondaryText: "القبعة"),
+    LearningCard(primaryText: "die Mütze", secondaryText: "طاقية الرأس"),
+    LearningCard(primaryText: "der Schuh", secondaryText: "الحذاء"),
+    LearningCard(primaryText: "die Schuhe", secondaryText: "الأحذية"),
+    LearningCard(primaryText: "die Socke", secondaryText: "الشراب"),
+    LearningCard(primaryText: "die Strumpfhose", secondaryText: "الجورب الطويل / الكولون"),
+    LearningCard(primaryText: "der Strumpf", secondaryText: "الجورب الطويل"),
+    LearningCard(primaryText: "der Stiefel", secondaryText: "البوت"),
+    LearningCard(primaryText: "der Gürtel", secondaryText: "الحزام"),
+    LearningCard(primaryText: "das Outfit", secondaryText: "الإطلالة / تنسيق الملابس"),
+
+    // وصف الملابس
+    LearningCard(primaryText: "modern", secondaryText: "عصري / حديث"),
+    LearningCard(primaryText: "altmodisch", secondaryText: "قديم الطراز"),
+    LearningCard(primaryText: "weit", secondaryText: "واسع"),
+    LearningCard(primaryText: "eng", secondaryText: "ضيق"),
+    LearningCard(primaryText: "lang", secondaryText: "طويل"),
+    LearningCard(primaryText: "kurz", secondaryText: "قصير"),
+    LearningCard(primaryText: "sportlich", secondaryText: "رياضي"),
+    LearningCard(primaryText: "elegant", secondaryText: "أنيق"),
+    LearningCard(primaryText: "schick", secondaryText: "شيك / أنيق"),
+    LearningCard(primaryText: "komisch", secondaryText: "غريب"),
+    LearningCard(primaryText: "schön", secondaryText: "جميل"),
+    LearningCard(primaryText: "hässlich", secondaryText: "قبيح"),
+    LearningCard(primaryText: "praktisch", secondaryText: "عملي"),
+    LearningCard(primaryText: "lustig", secondaryText: "مضحك"),
+    LearningCard(primaryText: "langweilig", secondaryText: "ممل"),
+    LearningCard(primaryText: "teuer", secondaryText: "غالي"),
+    LearningCard(primaryText: "billig", secondaryText: "رخيص"),
+    LearningCard(primaryText: "golden", secondaryText: "ذهبي"),
+    LearningCard(primaryText: "beige", secondaryText: "بيج"),
+    LearningCard(primaryText: "lila", secondaryText: "بنفسجي"),
+    LearningCard(primaryText: "rosa", secondaryText: "وردي"),
+    LearningCard(primaryText: "alt", secondaryText: "قديم"),
+    LearningCard(primaryText: "groß", secondaryText: "كبير"),
+    LearningCard(primaryText: "klein", secondaryText: "صغير"),
+    LearningCard(primaryText: "klug", secondaryText: "ذكي"),
+
+    // الألوان
+    LearningCard(primaryText: "blau", secondaryText: "أزرق"),
+    LearningCard(primaryText: "rot", secondaryText: "أحمر"),
+    LearningCard(primaryText: "grün", secondaryText: "أخضر"),
+    LearningCard(primaryText: "schwarz", secondaryText: "أسود"),
+    LearningCard(primaryText: "weiß", secondaryText: "أبيض"),
+    LearningCard(primaryText: "braun", secondaryText: "بني"),
+    LearningCard(primaryText: "gelb", secondaryText: "أصفر"),
+    LearningCard(primaryText: "golden", secondaryText: "ذهبي"),
+
+    // الأشخاص
+    LearningCard(primaryText: "die Mutter", secondaryText: "الأم"),
+    LearningCard(primaryText: "der Sohn", secondaryText: "الابن"),
+    LearningCard(primaryText: "der Junge", secondaryText: "الولد"),
+    LearningCard(primaryText: "das Mädchen", secondaryText: "البنت"),
+    LearningCard(primaryText: "die Freundin", secondaryText: "الصديقة"),
+    LearningCard(primaryText: "der Freund", secondaryText: "الصديق"),
+
+    // أفعال مهمة
+    LearningCard(primaryText: "anziehen", secondaryText: "يرتدي"),
+    LearningCard(primaryText: "tragen", secondaryText: "يلبس / يرتدي"),
+    LearningCard(primaryText: "gefallen", secondaryText: "يعجب"),
+    LearningCard(primaryText: "finden", secondaryText: "يرى / يجد"),
+    LearningCard(primaryText: "kaufen", secondaryText: "يشتري"),
+    LearningCard(primaryText: "waschen", secondaryText: "يغسل"),
+    LearningCard(primaryText: "kennenlernen", secondaryText: "يتعرف على"),
+    LearningCard(primaryText: "mögen", secondaryText: "يحب"),
+    LearningCard(primaryText: "lieben", secondaryText: "يعشق"),
+    LearningCard(primaryText: "aussehen", secondaryText: "يبدو / يظهر"),
+    LearningCard(primaryText: "sprechen", secondaryText: "يتحدث"),
+    LearningCard(primaryText: "gehen", secondaryText: "يذهب"),
+    LearningCard(primaryText: "essen", secondaryText: "يأكل"),
+    LearningCard(primaryText: "stimmen", secondaryText: "يوافق / يكون صحيحًا"),
+    LearningCard(primaryText: "verstärken", secondaryText: "يقوّي / يؤكد"),
+    LearningCard(primaryText: "beschreiben", secondaryText: "يصف"),
+    LearningCard(primaryText: "entwerfen", secondaryText: "يصمم"),
+
+    // تعبيرات ومفردات إضافية
+    LearningCard(primaryText: "am besten", secondaryText: "الأفضل على الإطلاق"),
+    LearningCard(primaryText: "am liebsten", secondaryText: "الأكثر تفضيلًا"),
+    LearningCard(primaryText: "am meisten", secondaryText: "الأكثر / أكثر شيء"),
+    LearningCard(primaryText: "besser", secondaryText: "أفضل"),
+    LearningCard(primaryText: "lieber", secondaryText: "يفضل أكثر"),
+    LearningCard(primaryText: "mehr", secondaryText: "أكثر"),
+    LearningCard(primaryText: "genauso", secondaryText: "بنفس الدرجة"),
+    LearningCard(primaryText: "wie", secondaryText: "مثل / مثلما"),
+    LearningCard(primaryText: "als", secondaryText: "من (في المقارنة)"),
+    LearningCard(primaryText: "total", secondaryText: "تمامًا / للغاية"),
+    LearningCard(primaryText: "richtig", secondaryText: "حقًا / صحيح"),
+    LearningCard(primaryText: "wahnsinnig", secondaryText: "للغاية / بشكل جنوني"),
+    LearningCard(primaryText: "zurzeit", secondaryText: "حاليًا"),
+    LearningCard(primaryText: "oft", secondaryText: "غالبًا"),
+    LearningCard(primaryText: "manchmal", secondaryText: "أحيانًا"),
+    LearningCard(primaryText: "selten", secondaryText: "نادرًا"),
+    LearningCard(primaryText: "nie", secondaryText: "أبدًا"),
+    LearningCard(primaryText: "später", secondaryText: "لاحقًا"),
+    LearningCard(primaryText: "das Lieblings-T-Shirt", secondaryText: "التيشيرت المفضل"),
+    LearningCard(primaryText: "das Konzert", secondaryText: "الحفل الموسيقي"),
+    LearningCard(primaryText: "die Party", secondaryText: "الحفلة"),
+    LearningCard(primaryText: "der Karneval", secondaryText: "الكرنفال"),
+    LearningCard(primaryText: "das Foto", secondaryText: "الصورة"),
+    LearningCard(primaryText: "die Farbe", secondaryText: "اللون"),
+    LearningCard(primaryText: "die Zeitschrift", secondaryText: "المجلة"),
+    LearningCard(primaryText: "der Katalog", secondaryText: "الكتالوج"),
+    LearningCard(primaryText: "das Forum", secondaryText: "المنتدى"),
+    LearningCard(primaryText: "die Ausstellung", secondaryText: "المعرض"),
+    LearningCard(primaryText: "die Betonung", secondaryText: "التشديد / النبرة"),
+    LearningCard(primaryText: "das Kleidungsstück", secondaryText: "قطعة الملابس"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Lektion 22 - الملابس والوصف والمقارنة",
+      cards: cards,
+    );
+  }
+}
+
+
+// ==========================================
+// 2. شاشة الجمل - Lektion 22
+// ==========================================
+
+class Lektion22SentencesScreen extends StatelessWidget {
+  Lektion22SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+
+    // عنوان الدرس - أول سطر
+    ItemCard(
+      english: "Am besten sind seine Schuhe!",
+      arabic: "أفضل ما في ملابسه هو حذاؤه!",
+    ),
+
+    // وصف الصورة الأولى
+    ItemCard(
+      english: "Da sind ein Junge und eine Frau.",
+      arabic: "يوجد ولد وامرأة.",
+    ),
+    ItemCard(
+      english: "Ich glaube, sie sind Mutter und Sohn.",
+      arabic: "أعتقد أنهما أم وابنها.",
+    ),
+    ItemCard(
+      english: "Ich glaube, sie sind in der Küche.",
+      arabic: "أعتقد أنهما في المطبخ.",
+    ),
+    ItemCard(
+      english: "Sie sprechen zusammen.",
+      arabic: "إنهما يتحدثان معًا.",
+    ),
+    ItemCard(
+      english: "Der Junge sieht komisch aus.",
+      arabic: "الولد يبدو غريبًا.",
+    ),
+    ItemCard(
+      english: "Vielleicht sprechen sie über seine Kleidung.",
+      arabic: "ربما يتحدثان عن ملابسه.",
+    ),
+    ItemCard(
+      english: "Vielleicht geht er zum Karneval.",
+      arabic: "ربما هو ذاهب إلى الكرنفال.",
+    ),
+    ItemCard(
+      english: "Wie findet die Mutter Fabians Kleidung?",
+      arabic: "ما رأي الأم في ملابس فابيان؟",
+    ),
+    ItemCard(
+      english: "Sie gefällt ihr nicht.",
+      arabic: "ملابسه لا تعجبها.",
+    ),
+
+    // الحوار عن ملابس فابيان
+    ItemCard(
+      english: "Sieh doch mal!",
+      arabic: "انظر فقط!",
+    ),
+    ItemCard(
+      english: "Mein Gott! Die Schuhe, die Strümpfe, die Hose und das Hemd!",
+      arabic: "يا إلهي! الحذاء والجوارب والبنطلون والقميص!",
+    ),
+    ItemCard(
+      english: "Das ist alles so hässlich.",
+      arabic: "كل هذا قبيح جدًا.",
+    ),
+    ItemCard(
+      english: "Genau! Das ist wahnsinnig hässlich.",
+      arabic: "بالضبط! هذا قبيح للغاية.",
+    ),
+    ItemCard(
+      english: "Warte! Du gehst doch nicht etwa so auf die Straße?",
+      arabic: "انتظر! أنت لن تخرج إلى الشارع بهذا الشكل، أليس كذلك؟",
+    ),
+    ItemCard(
+      english: "Ich finde die Kleidung weit.",
+      arabic: "أرى أن الملابس واسعة.",
+    ),
+    ItemCard(
+      english: "Ich finde sein Outfit sportlich.",
+      arabic: "أرى أن إطلالته رياضية.",
+    ),
+
+    // وصف الملابس والمقارنة
+    ItemCard(
+      english: "Was kaufen Sie wie oft?",
+      arabic: "ماذا تشترون؟ وكم مرة؟",
+    ),
+    ItemCard(
+      english: "Das T-Shirt ist schön.",
+      arabic: "التيشيرت جميل.",
+    ),
+    ItemCard(
+      english: "Das Hemd ist auch schön.",
+      arabic: "القميص جميل أيضًا.",
+    ),
+    ItemCard(
+      english: "Das T-Shirt ist genauso schön wie das Hemd.",
+      arabic: "التيشيرت جميل بنفس درجة جمال القميص.",
+    ),
+    ItemCard(
+      english: "Das T-Shirt ist schöner als das Hemd.",
+      arabic: "التيشيرت أجمل من القميص.",
+    ),
+    ItemCard(
+      english: "Ich esse gerne Nudeln, aber ich esse lieber Fisch.",
+      arabic: "أحب أكل المكرونة، لكنني أفضل السمك.",
+    ),
+
+    // Super Kostüm
+    ItemCard(
+      english: "Fabian ist auf einem Konzert.",
+      arabic: "فابيان في حفل موسيقي.",
+    ),
+    ItemCard(
+      english: "Fabian ist auf einer Party.",
+      arabic: "فابيان في حفلة.",
+    ),
+    ItemCard(
+      english: "Die Kleidung soll hässlich sein.",
+      arabic: "يُفترض أن تكون الملابس قبيحة.",
+    ),
+    ItemCard(
+      english: "Die Kleidung soll schön sein.",
+      arabic: "يُفترض أن تكون الملابس جميلة.",
+    ),
+    ItemCard(
+      english: "Ihr seht aber auch echt hässlich aus.",
+      arabic: "أنتم تبدون قبيحين جدًا أيضًا.",
+    ),
+    ItemCard(
+      english: "Die gefällt mir genauso gut wie ihr Mantel und ihre Bluse.",
+      arabic: "هذه تعجبني بنفس درجة معطفها وبلوزتها.",
+    ),
+    ItemCard(
+      english: "Nadas Strumpfhose ist auch nicht schlecht.",
+      arabic: "الجورب الطويل الخاص بنادا ليس سيئًا أيضًا.",
+    ),
+    ItemCard(
+      english: "Lila mag ich nicht so gern.",
+      arabic: "أنا لا أحب اللون البنفسجي كثيرًا.",
+    ),
+    ItemCard(
+      english: "Findest du diesen Hut wirklich gut?",
+      arabic: "هل تجد هذه القبعة جميلة حقًا؟",
+    ),
+    ItemCard(
+      english: "Hast du ihr Kleid schon gesehen?",
+      arabic: "هل رأيت فستانها بالفعل؟",
+    ),
+    ItemCard(
+      english: "Dieses Kleid ist so langweilig.",
+      arabic: "هذا الفستان ممل جدًا.",
+    ),
+    ItemCard(
+      english: "Und ihr Pullover ist auch nicht besser.",
+      arabic: "وبلوفرها ليس أفضل أيضًا.",
+    ),
+    ItemCard(
+      english: "Wie findet ihr mein Outfit?",
+      arabic: "ما رأيكم في إطلالتي؟",
+    ),
+    ItemCard(
+      english: "So viele Farben!",
+      arabic: "كل هذه الألوان!",
+    ),
+    ItemCard(
+      english: "Ihr beide seht aber auch richtig hässlich aus.",
+      arabic: "أنتما الاثنان تبدوان قبيحين جدًا أيضًا.",
+    ),
+    ItemCard(
+      english: "Das Hemd gefällt ihr besser als die Hose.",
+      arabic: "القميص يعجبها أكثر من البنطلون.",
+    ),
+    ItemCard(
+      english: "Am besten findet sie seine Schuhe.",
+      arabic: "أكثر شيء يعجبها هو حذاؤه.",
+    ),
+    ItemCard(
+      english: "Nora mag Beige lieber als Lila.",
+      arabic: "نورا تفضل اللون البيج على البنفسجي.",
+    ),
+
+    // Mein Lieblings-T-Shirt
+    ItemCard(
+      english: "Mein Lieblings-T-Shirt.",
+      arabic: "التيشيرت المفضل لدي.",
+    ),
+    ItemCard(
+      english: "Ich habe nicht nur ein Lieblings-T-Shirt.",
+      arabic: "ليس لدي تيشيرت مفضل واحد فقط.",
+    ),
+    ItemCard(
+      english: "Dieses hier finde ich zurzeit am lustigsten.",
+      arabic: "أجد هذا التيشيرت هو الأكثر إضحاكًا في الوقت الحالي.",
+    ),
+    ItemCard(
+      english: "Ich habe es viel getragen und natürlich auch oft gewaschen.",
+      arabic: "لقد ارتديته كثيرًا وغسلته بالطبع مرات عديدة أيضًا.",
+    ),
+    ItemCard(
+      english: "Aber es gefällt mir immer noch total gut.",
+      arabic: "لكنه ما زال يعجبني جدًا.",
+    ),
+    ItemCard(
+      english: "In ihm habe ich meine Freundin kennengelernt.",
+      arabic: "بهذا التيشيرت تعرفت على صديقتي.",
+    ),
+    ItemCard(
+      english: "Der Text auf dem T-Shirt ist toll.",
+      arabic: "النص الموجود على التيشيرت رائع.",
+    ),
+    ItemCard(
+      english: "Dein T-Shirt ist ja noch älter als das von Ali.",
+      arabic: "التيشيرت الخاص بك أقدم حتى من تيشيرت علي.",
+    ),
+    ItemCard(
+      english: "Und das Foto ist cool.",
+      arabic: "والصورة رائعة.",
+    ),
+
+    // التعبير عن الملابس
+    ItemCard(
+      english: "Das ist lustig!",
+      arabic: "هذا مضحك!",
+    ),
+    ItemCard(
+      english: "Das ist total lustig!",
+      arabic: "هذا مضحك للغاية!",
+    ),
+    ItemCard(
+      english: "Das ist richtig lustig!",
+      arabic: "هذا مضحك جدًا!",
+    ),
+    ItemCard(
+      english: "Das ist wahnsinnig lustig!",
+      arabic: "هذا مضحك بشكل لا يصدق!",
+    ),
+    ItemCard(
+      english: "Wow, hast du das Kleid schon gesehen?",
+      arabic: "واو، هل رأيت هذا الفستان بالفعل؟",
+    ),
+    ItemCard(
+      english: "Total schön!",
+      arabic: "جميل للغاية!",
+    ),
+    ItemCard(
+      english: "Das gefällt dir? Das ist doch wahnsinnig langweilig.",
+      arabic: "هذا يعجبك؟ لكنه ممل للغاية!",
+    ),
+    ItemCard(
+      english: "Aber seht mal, das hier ist richtig toll.",
+      arabic: "لكن انظروا، هذا رائع جدًا.",
+    ),
+
+    // المقارنة
+    ItemCard(
+      english: "Das Hemd gefällt ihr besser als die Hose.",
+      arabic: "القميص يعجبها أكثر من البنطلون.",
+    ),
+    ItemCard(
+      english: "Am besten sind seine Schuhe.",
+      arabic: "الأفضل هي أحذيته.",
+    ),
+    ItemCard(
+      english: "Ich mag dieses T-Shirt am liebsten.",
+      arabic: "هذا التيشيرت هو المفضل لدي.",
+    ),
+    ItemCard(
+      english: "Lila mag sie genauso gern wie Rosa.",
+      arabic: "هي تحب البنفسجي بنفس درجة الوردي.",
+    ),
+    ItemCard(
+      english: "Beige mag sie lieber als Rosa.",
+      arabic: "هي تفضل البيج على الوردي.",
+    ),
+
+    // أسئلة المحادثة
+    ItemCard(
+      english: "Wie findest du Fabians Kleidung?",
+      arabic: "ما رأيك في ملابس فابيان؟",
+    ),
+    ItemCard(
+      english: "Gefällt dir sein Outfit?",
+      arabic: "هل تعجبك إطلالته؟",
+    ),
+    ItemCard(
+      english: "Welches T-Shirt findest du am schönsten?",
+      arabic: "أي تيشيرت تجده الأجمل؟",
+    ),
+    ItemCard(
+      english: "Das hier. Und du?",
+      arabic: "هذا هنا. وأنت؟",
+    ),
+    ItemCard(
+      english: "Mir gefällt das besser.",
+      arabic: "هذا يعجبني أكثر.",
+    ),
+    ItemCard(
+      english: "Die Farben sind schöner.",
+      arabic: "الألوان أجمل.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Am besten sind seine Schuhe!",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ==========================================
+// 3. شاشة القواعد - Grammatik Lektion 22
+// ==========================================
+
+class GrammatikLektion22Screen extends StatelessWidget {
+  GrammatikLektion22Screen({super.key});
+
+  final List<LearningItem> words = [
+
+    // 1. Komparation
+    LearningItem(
+      primaryText: "➤ 1. Komparation - المقارنة",
+      secondaryText: "في اللغة الألمانية توجد ثلاث درجات للصفة:\n\n"
+          "+ Positiv = الصفة العادية.\n"
+          "++ Komparativ = المقارنة (أكثر / أفضل من).\n"
+          "+++ Superlativ = التفضيل (الأكثر / الأفضل).",
+    ),
+
+    // 2. Komparativ
+    LearningItem(
+      primaryText: "➤ 2. Komparativ - المقارنة",
+      secondaryText: "غالبًا نضيف -er إلى الصفة لتكوين المقارنة.\n\n"
+          "schön → schöner = أجمل.\n"
+          "lustig → lustiger = أكثر إضحاكًا.\n"
+          "alt → älter = أكبر سنًا / أقدم.\n"
+          "groß → größer = أكبر.\n"
+          "klug → klüger = أذكى.",
+    ),
+
+    // 3. Superlativ
+    LearningItem(
+      primaryText: "➤ 3. Superlativ - صيغة التفضيل",
+      secondaryText: "غالبًا نستخدم am + الصفة + sten.\n\n"
+          "schön → am schönsten = الأجمل.\n"
+          "lustig → am lustigsten = الأكثر إضحاكًا.\n"
+          "alt → am ältesten = الأقدم.\n"
+          "groß → am größten = الأكبر.\n"
+          "klug → am klügsten = الأذكى.",
+    ),
+
+    // 4. جدول المقارنة
+    LearningItem(
+      primaryText: "➤ 4. جدول الصفات",
+      secondaryText: "Positiv (+) → Komparativ (++) → Superlativ (+++)\n\n"
+          "schön → schöner → am schönsten\n"
+          "lustig → lustiger → am lustigsten\n"
+          "alt → älter → am ältesten\n"
+          "groß → größer → am größten\n"
+          "klug → klüger → am klügsten\n"
+          "kurz → kürzer → am kürzesten.",
+    ),
+
+    // 5. تغير حروف العلة
+    LearningItem(
+      primaryText: "➤ 5. Umlaut - تغير حروف العلة",
+      secondaryText: "بعض الصفات يتغير فيها حرف العلة عند المقارنة:\n\n"
+          "a → ä\n"
+          "alt → älter → am ältesten.\n\n"
+          "o → ö\n"
+          "groß → größer → am größten.\n\n"
+          "u → ü\n"
+          "kurz → kürzer → am kürzesten.",
+    ),
+
+    // 6. gut
+    LearningItem(
+      primaryText: "➤ 6. gut - besser - am besten",
+      secondaryText: "هذه مقارنة غير منتظمة ويجب حفظها.\n\n"
+          "gut = جيد.\n"
+          "besser = أفضل.\n"
+          "am besten = الأفضل.\n\n"
+          "Das Hemd ist gut.\n"
+          "القميص جيد.\n\n"
+          "Das Hemd ist besser.\n"
+          "القميص أفضل.\n\n"
+          "Das Hemd ist am besten.\n"
+          "القميص هو الأفضل.",
+    ),
+
+    // 7. gern
+    LearningItem(
+      primaryText: "➤ 7. gern - lieber - am liebsten",
+      secondaryText: "gern = يحب / بسرور.\n"
+          "lieber = يفضل أكثر.\n"
+          "am liebsten = يفضل أكثر شيء.\n\n"
+          "Ich esse gern Nudeln.\n"
+          "أحب أكل المكرونة.\n\n"
+          "Ich esse lieber Fisch.\n"
+          "أفضل السمك.\n\n"
+          "Am liebsten esse ich Pizza.\n"
+          "أكثر شيء أحب أكله هو البيتزا.",
+    ),
+
+    // 8. viel
+    LearningItem(
+      primaryText: "➤ 8. viel - mehr - am meisten",
+      secondaryText: "viel = كثير.\n"
+          "mehr = أكثر.\n"
+          "am meisten = الأكثر.\n\n"
+          "Ich habe viel Kleidung.\n"
+          "لدي ملابس كثيرة.\n\n"
+          "Ich habe mehr Schuhe.\n"
+          "لدي أحذية أكثر.\n\n"
+          "Ich habe am meisten T-Shirts.\n"
+          "لدي أكبر عدد من التيشيرتات.",
+    ),
+
+    // 9. جدول المقارنة غير المنتظمة
+    LearningItem(
+      primaryText: "➤ 9. جدول gut / gern / viel",
+      secondaryText: "gut → besser → am besten.\n"
+          "جيد → أفضل → الأفضل.\n\n"
+          "gern → lieber → am liebsten.\n"
+          "يحب → يفضل → الأكثر تفضيلًا.\n\n"
+          "viel → mehr → am meisten.\n"
+          "كثير → أكثر → الأكثر.",
+    ),
+
+    // 10. als
+    LearningItem(
+      primaryText: "➤ 10. als - من في المقارنة",
+      secondaryText: "نستخدم als عندما نقارن بين شيئين مع وجود فرق بينهما.\n\n"
+          "Das T-Shirt ist schöner als das Hemd.\n"
+          "التيشيرت أجمل من القميص.\n\n"
+          "Das Hemd gefällt ihr besser als die Hose.\n"
+          "القميص يعجبها أكثر من البنطلون.\n\n"
+          "Mein T-Shirt ist älter als dein T-Shirt.\n"
+          "التيشيرت الخاص بي أقدم من تيشيرتك.",
+    ),
+
+    // 11. wie
+    LearningItem(
+      primaryText: "➤ 11. genauso ... wie",
+      secondaryText: "نستخدم genauso ... wie عندما يكون الشيئان متساويين في الصفة.\n\n"
+          "Das T-Shirt ist genauso schön wie das Hemd.\n"
+          "التيشيرت جميل بنفس درجة القميص.\n\n"
+          "Lila mag sie genauso gern wie Rosa.\n"
+          "هي تحب البنفسجي بنفس درجة الوردي.",
+    ),
+
+    // 12. الفرق بين als و wie
+    LearningItem(
+      primaryText: "➤ 12. الفرق بين als و wie",
+      secondaryText: "als = من، عند وجود اختلاف.\n"
+          "wie = مثل / بنفس الدرجة، عند التساوي.\n\n"
+          "besser als = أفضل من.\n"
+          "schöner als = أجمل من.\n"
+          "genauso schön wie = جميل بنفس الدرجة.",
+    ),
+
+    // 13. أمثلة على المقارنة
+    LearningItem(
+      primaryText: "➤ 13. أمثلة على المقارنة",
+      secondaryText: "Der Mantel ist schöner als die Jacke.\n"
+          "المعطف أجمل من الجاكيت.\n\n"
+          "Die Hose ist genauso schön wie der Rock.\n"
+          "البنطلون جميل بنفس درجة التنورة.\n\n"
+          "Meine Schuhe sind besser als deine Schuhe.\n"
+          "أحذيتي أفضل من أحذيتك.",
+    ),
+
+    // 14. تقوية التعبير
+    LearningItem(
+      primaryText: "➤ 14. Aussagen verstärken - تقوية التعبير",
+      secondaryText: "نستخدم هذه الكلمات لتقوية المعنى:\n\n"
+          "total = للغاية.\n"
+          "richtig = حقًا / جدًا.\n"
+          "wahnsinnig = بشكل كبير جدًا.\n\n"
+          "Das ist total schön.\n"
+          "هذا جميل للغاية.\n\n"
+          "Das ist richtig toll.\n"
+          "هذا رائع جدًا.\n\n"
+          "Das ist wahnsinnig hässlich.\n"
+          "هذا قبيح للغاية.",
+    ),
+
+    // 15. وصف الملابس
+    LearningItem(
+      primaryText: "➤ 15. Kleidung beschreiben",
+      secondaryText: "modern = عصري.\n"
+          "altmodisch = قديم الطراز.\n"
+          "weit = واسع.\n"
+          "eng = ضيق.\n"
+          "lang = طويل.\n"
+          "kurz = قصير.\n"
+          "sportlich = رياضي.\n"
+          "elegant = أنيق.\n"
+          "schick = شيك.\n"
+          "komisch = غريب.\n"
+          "praktisch = عملي.\n"
+          "hässlich = قبيح.\n"
+          "schön = جميل.",
+    ),
+
+    // 16. gefallen
+    LearningItem(
+      primaryText: "➤ 16. gefallen - يعجب",
+      secondaryText: "Das T-Shirt gefällt mir.\n"
+          "التيشيرت يعجبني.\n\n"
+          "Die Schuhe gefallen mir.\n"
+          "الأحذية تعجبني.\n\n"
+          "Der Mantel gefällt ihr.\n"
+          "المعطف يعجبها.\n\n"
+          "Das Hemd gefällt ihr besser.\n"
+          "القميص يعجبها أكثر.",
+    ),
+
+    // 17. finden
+    LearningItem(
+      primaryText: "➤ 17. finden - يرى / يجد",
+      secondaryText: "Ich finde die Kleidung schön.\n"
+          "أرى أن الملابس جميلة.\n\n"
+          "Ich finde sein Outfit sportlich.\n"
+          "أرى أن إطلالته رياضية.\n\n"
+          "Wie findest du dieses Kleid?\n"
+          "ما رأيك في هذا الفستان؟",
+    ),
+
+    // 18. التعبير عن الرأي
+    LearningItem(
+      primaryText: "➤ 18. über Kleidung sprechen",
+      secondaryText: "Wie findest du mein Outfit?\n"
+          "ما رأيك في إطلالتي؟\n\n"
+          "Das finde ich schön.\n"
+          "أرى أن هذا جميل.\n\n"
+          "Das gefällt mir besser.\n"
+          "هذا يعجبني أكثر.\n\n"
+          "Welches T-Shirt findest du am schönsten?\n"
+          "أي تيشيرت تجده الأجمل؟",
+    ),
+
+    // 19. ملخص الدرس
+    LearningItem(
+      primaryText: "➤ 19. ملخص Lektion 22",
+      secondaryText: "Komparativ = المقارنة.\n"
+          "Superlativ = التفضيل.\n"
+          "als = من عند الاختلاف.\n"
+          "wie = مثل عند التساوي.\n\n"
+          "gut → besser → am besten.\n"
+          "gern → lieber → am liebsten.\n"
+          "viel → mehr → am meisten.\n\n"
+          "schön → schöner → am schönsten.\n"
+          "alt → älter → am ältesten.\n"
+          "groß → größer → am größten.\n\n"
+          "Am besten sind seine Schuhe!\n"
+          "أفضل ما في ملابسه هو حذاؤه!",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+
+    LearningItem(
+      primaryText: "Am besten sind seine Schuhe!",
+      secondaryText: "أفضل ما في ملابسه هو حذاؤه!",
+    ),
+    LearningItem(
+      primaryText: "Das T-Shirt ist schöner als das Hemd.",
+      secondaryText: "التيشيرت أجمل من القميص.",
+    ),
+    LearningItem(
+      primaryText: "Das T-Shirt ist genauso schön wie das Hemd.",
+      secondaryText: "التيشيرت جميل بنفس درجة القميص.",
+    ),
+    LearningItem(
+      primaryText: "Das Hemd gefällt ihr besser als die Hose.",
+      secondaryText: "القميص يعجبها أكثر من البنطلون.",
+    ),
+    LearningItem(
+      primaryText: "Lila mag sie genauso gern wie Rosa.",
+      secondaryText: "هي تحب البنفسجي بنفس درجة الوردي.",
+    ),
+    LearningItem(
+      primaryText: "Beige mag sie lieber als Rosa.",
+      secondaryText: "هي تفضل البيج على الوردي.",
+    ),
+    LearningItem(
+      primaryText: "Ich esse gerne Nudeln, aber ich esse lieber Fisch.",
+      secondaryText: "أحب أكل المكرونة، لكنني أفضل السمك.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe nicht nur ein Lieblings-T-Shirt.",
+      secondaryText: "ليس لدي تيشيرت مفضل واحد فقط.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe es viel getragen und oft gewaschen.",
+      secondaryText: "لقد ارتديته كثيرًا وغسلته مرات عديدة.",
+    ),
+    LearningItem(
+      primaryText: "Aber es gefällt mir immer noch total gut.",
+      secondaryText: "لكنه ما زال يعجبني جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Das ist wahnsinnig hässlich.",
+      secondaryText: "هذا قبيح للغاية.",
+    ),
+    LearningItem(
+      primaryText: "Das ist richtig toll.",
+      secondaryText: "هذا رائع جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Das Kleid ist am schönsten.",
+      secondaryText: "الفستان هو الأجمل.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "قواعد الدرس 22 - Komparation",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
