@@ -12804,7 +12804,7 @@ class GrammatikLektion21Screen extends StatelessWidget {
   final List<LearningItem> words = [
     // 1. Modalverben
     LearningItem(
-      primaryText: "➤ 1. Modalverben - الأفعال المساعدة",
+      primaryText: "➤ Modalverben - الأفعال المساعدة",
       secondaryText: "الأفعال المساعدة تأتي مع فعل أساسي في نهاية الجملة بصيغة المصدر Infinitiv. وهي توضح القدرة أو الرغبة أو الإذن أو الضرورة أو النصيحة.",
     ),
     LearningItem(
