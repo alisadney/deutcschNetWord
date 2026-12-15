@@ -13588,13 +13588,12 @@ class Lektion22SentencesScreen extends StatelessWidget {
 // ==========================================
 
 class GrammatikLektion22Screen extends StatelessWidget {
-  GrammatikLektion22Screen({super.key});
 
   final List<LearningItem> words = [
 
     // 1. Komparation
     LearningItem(
-      primaryText: "➤ 1. Komparation - المقارنة",
+      primaryText: "➤ Komparation - المقارنة",
       secondaryText: "في اللغة الألمانية توجد ثلاث درجات للصفة:\n\n"
           "+ Positiv = الصفة العادية.\n"
           "++ Komparativ = المقارنة (أكثر / أفضل من).\n"
