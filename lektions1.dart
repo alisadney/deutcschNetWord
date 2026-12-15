@@ -12350,3 +12350,773 @@ class GrammatikLektion20Screen extends StatelessWidget {
     );
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ==========================================
+// 1. شاشة المفردات - Lektion 21
+// ==========================================
+
+class Lektion21CardsScreen extends StatelessWidget {
+  Lektion21CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // 1. الأشخاص ووسائل المواصلات
+    LearningCard(primaryText: "der Fußgänger", secondaryText: "المُشاة / الشخص الذي يسير على الأقدام"),
+    LearningCard(primaryText: "die Fußgänger", secondaryText: "المشاة"),
+    LearningCard(primaryText: "der Fahrradfahrer", secondaryText: "راكب الدراجة"),
+    LearningCard(primaryText: "die Fahrradfahrer", secondaryText: "راكبو الدراجات"),
+    LearningCard(primaryText: "der Autofahrer", secondaryText: "سائق السيارة"),
+    LearningCard(primaryText: "die Autofahrer", secondaryText: "سائقو السيارات"),
+    LearningCard(primaryText: "der Motorradfahrer", secondaryText: "سائق الدراجة النارية"),
+    LearningCard(primaryText: "der Mofafahrer", secondaryText: "سائق الدراجة البخارية الصغيرة"),
+    LearningCard(primaryText: "der Mann", secondaryText: "الرجل"),
+    LearningCard(primaryText: "die Frau", secondaryText: "المرأة"),
+    LearningCard(primaryText: "das Kind", secondaryText: "الطفل"),
+    LearningCard(primaryText: "der Junge", secondaryText: "الولد"),
+    LearningCard(primaryText: "der Vater", secondaryText: "الأب"),
+    LearningCard(primaryText: "das Auto", secondaryText: "السيارة"),
+    LearningCard(primaryText: "das Fahrrad", secondaryText: "الدراجة"),
+    LearningCard(primaryText: "der Hund", secondaryText: "الكلب"),
+
+    // 2. الشارع وإشارات المرور
+    LearningCard(primaryText: "die Straße", secondaryText: "الشارع / الطريق"),
+    LearningCard(primaryText: "die Ampel", secondaryText: "إشارة المرور"),
+    LearningCard(primaryText: "die rote Ampel", secondaryText: "إشارة المرور الحمراء"),
+    LearningCard(primaryText: "die grüne Ampel", secondaryText: "إشارة المرور الخضراء"),
+    LearningCard(primaryText: "die Kreuzung", secondaryText: "تقاطع الطرق"),
+    LearningCard(primaryText: "der Verkehr", secondaryText: "حركة المرور"),
+    LearningCard(primaryText: "der Park", secondaryText: "الحديقة"),
+    LearningCard(primaryText: "die Wiese", secondaryText: "المرج / المساحة العشبية"),
+    LearningCard(primaryText: "der Brunnen", secondaryText: "النافورة"),
+    LearningCard(primaryText: "das Krankenhaus", secondaryText: "المستشفى"),
+    LearningCard(primaryText: "die Bibliothek", secondaryText: "المكتبة"),
+    LearningCard(primaryText: "das Geschäft", secondaryText: "المحل / المتجر"),
+    LearningCard(primaryText: "der Bus", secondaryText: "الحافلة"),
+    LearningCard(primaryText: "der Helm", secondaryText: "خوذة الرأس"),
+    LearningCard(primaryText: "der Gurt", secondaryText: "حزام الأمان"),
+    LearningCard(primaryText: "die Leine", secondaryText: "مقود الكلب"),
+
+    // 3. الأفعال المهمة
+    LearningCard(primaryText: "überqueren", secondaryText: "يعبر / يجتاز"),
+    LearningCard(primaryText: "stehen", secondaryText: "يقف"),
+    LearningCard(primaryText: "gehen", secondaryText: "يذهب / يمشي"),
+    LearningCard(primaryText: "fahren", secondaryText: "يقود / يذهب بوسيلة مواصلات"),
+    LearningCard(primaryText: "Rad fahren", secondaryText: "يركب الدراجة"),
+    LearningCard(primaryText: "Auto fahren", secondaryText: "يقود السيارة"),
+    LearningCard(primaryText: "tragen", secondaryText: "يرتدي / يحمل"),
+    LearningCard(primaryText: "achten auf", secondaryText: "ينتبه إلى"),
+    LearningCard(primaryText: "telefonieren", secondaryText: "يتحدث في الهاتف"),
+    LearningCard(primaryText: "trinken", secondaryText: "يشرب"),
+    LearningCard(primaryText: "essen", secondaryText: "يأكل"),
+    LearningCard(primaryText: "grillen", secondaryText: "يشوي"),
+    LearningCard(primaryText: "parken", secondaryText: "يركن السيارة"),
+    LearningCard(primaryText: "rauchen", secondaryText: "يدخن"),
+    LearningCard(primaryText: "reiten", secondaryText: "يركب الخيل"),
+    LearningCard(primaryText: "zelten", secondaryText: "يخيّم"),
+    LearningCard(primaryText: "angeln", secondaryText: "يصطاد السمك"),
+    LearningCard(primaryText: "schieben", secondaryText: "يدفع"),
+    LearningCard(primaryText: "hupen", secondaryText: "يطلق بوق السيارة"),
+    LearningCard(primaryText: "sitzen", secondaryText: "يجلس"),
+
+    // 4. الأفعال المساعدة Modalverben
+    LearningCard(primaryText: "dürfen", secondaryText: "يُسمح له / يجوز له"),
+    LearningCard(primaryText: "müssen", secondaryText: "يجب عليه / مضطر"),
+    LearningCard(primaryText: "können", secondaryText: "يستطيع / يمكنه"),
+    LearningCard(primaryText: "wollen", secondaryText: "يريد"),
+    LearningCard(primaryText: "sollen", secondaryText: "ينبغي / من المفترض"),
+    LearningCard(primaryText: "möchten", secondaryText: "يود / يرغب بأدب"),
+    LearningCard(primaryText: "mögen", secondaryText: "يحب / يفضّل"),
+
+    // 5. الصفات والتعبيرات
+    LearningCard(primaryText: "erlaubt", secondaryText: "مسموح"),
+    LearningCard(primaryText: "verboten", secondaryText: "ممنوع"),
+    LearningCard(primaryText: "gefährlich", secondaryText: "خطير"),
+    LearningCard(primaryText: "langsam", secondaryText: "ببطء"),
+    LearningCard(primaryText: "schnell", secondaryText: "بسرعة"),
+    LearningCard(primaryText: "richtig", secondaryText: "صحيح"),
+    LearningCard(primaryText: "falsch", secondaryText: "خطأ"),
+    LearningCard(primaryText: "natürlich", secondaryText: "بالطبع / طبيعي"),
+    LearningCard(primaryText: "manchmal", secondaryText: "أحيانًا"),
+    LearningCard(primaryText: "immer", secondaryText: "دائمًا"),
+    LearningCard(primaryText: "nie", secondaryText: "أبدًا"),
+    LearningCard(primaryText: "oft", secondaryText: "غالبًا"),
+    LearningCard(primaryText: "bei Rot", secondaryText: "عند الإشارة الحمراء"),
+    LearningCard(primaryText: "bei Grün", secondaryText: "عند الإشارة الخضراء"),
+    LearningCard(primaryText: "auf Kinder achten", secondaryText: "الانتباه إلى الأطفال"),
+    LearningCard(primaryText: "die Regeln", secondaryText: "القواعد"),
+    LearningCard(primaryText: "die Meinung", secondaryText: "الرأي"),
+    LearningCard(primaryText: "die Notwendigkeit", secondaryText: "الضرورة"),
+    LearningCard(primaryText: "die Erlaubnis", secondaryText: "الإذن / السماح"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "مفردات الدرس 21 - المرور والقوانين والأفعال المساعدة",
+      cards: cards,
+    );
+  }
+}
+
+
+// ==========================================
+// 2. شاشة الجمل - Lektion 21
+// ==========================================
+
+class Lektion21SentencesScreen extends StatelessWidget {
+  Lektion21SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // 1. وصف الصورة الأولى - الرجل والولد
+    ItemCard(
+      english: "Da sind ein Mann und ein Kind.",
+      arabic: "يوجد رجل وطفل.",
+    ),
+    ItemCard(
+      english: "Der Junge ist vielleicht mit seinem Vater.",
+      arabic: "ربما يكون الولد مع والده.",
+    ),
+    ItemCard(
+      english: "Der Junge zeigt auf eine Frau.",
+      arabic: "الولد يشير إلى امرأة.",
+    ),
+    ItemCard(
+      english: "Sie möchten die Straße überqueren.",
+      arabic: "يريدان عبور الشارع.",
+    ),
+    ItemCard(
+      english: "Es gibt viele Leute auf der Straße.",
+      arabic: "يوجد الكثير من الناس في الشارع.",
+    ),
+    ItemCard(
+      english: "Die Ampel ist rot.",
+      arabic: "إشارة المرور حمراء.",
+    ),
+    ItemCard(
+      english: "Sie dürfen nicht gehen.",
+      arabic: "لا يُسمح لهما بالعبور.",
+    ),
+    ItemCard(
+      english: "Sie müssen stehen.",
+      arabic: "يجب عليهما الوقوف.",
+    ),
+    ItemCard(
+      english: "Bei Rot musst du stehen, bei Grün darfst du gehen.",
+      arabic: "عند الإشارة الحمراء يجب أن تقف، وعند الخضراء يُسمح لك بالعبور.",
+    ),
+
+    // 2. ماذا نفعل عند الإشارة الحمراء؟
+    ItemCard(
+      english: "Was machen Sie bei einer roten Ampel?",
+      arabic: "ماذا تفعل عند إشارة المرور الحمراء؟",
+    ),
+    ItemCard(
+      english: "Als Fußgänger bleibe ich bei Rot immer stehen.",
+      arabic: "بصفتي أحد المشاة، أقف دائمًا عند الإشارة الحمراء.",
+    ),
+    ItemCard(
+      english: "Als Fahrradfahrer warte ich immer auf Grün.",
+      arabic: "بصفتي راكب دراجة، أنتظر دائمًا الإشارة الخضراء.",
+    ),
+    ItemCard(
+      english: "Zu Fuß gehe ich manchmal bei Rot über die Ampel.",
+      arabic: "أحيانًا أعبر إشارة المرور سيرًا على الأقدام رغم أنها حمراء.",
+    ),
+    ItemCard(
+      english: "Bei Rot muss man stehen.",
+      arabic: "عند الإشارة الحمراء يجب الوقوف.",
+    ),
+    ItemCard(
+      english: "Bei Grün darf man gehen.",
+      arabic: "عند الإشارة الخضراء يُسمح بالعبور.",
+    ),
+
+    // 3. قوانين المدينة
+    ItemCard(
+      english: "Die Regeln in meiner Stadt.",
+      arabic: "القواعد في مدينتي.",
+    ),
+    ItemCard(
+      english: "Man darf nicht viel arbeiten.",
+      arabic: "لا يُسمح للمرء بالعمل كثيرًا.",
+    ),
+    ItemCard(
+      english: "Alle dürfen eine Woche Urlaub haben.",
+      arabic: "يُسمح للجميع بالحصول على إجازة لمدة أسبوع.",
+    ),
+    ItemCard(
+      english: "Man muss nicht so früh aufstehen.",
+      arabic: "ليس من الضروري الاستيقاظ مبكرًا جدًا.",
+    ),
+    ItemCard(
+      english: "Immer darf man Partys feiern.",
+      arabic: "يُسمح دائمًا بإقامة الحفلات.",
+    ),
+    ItemCard(
+      english: "In meiner Stadt darf man nicht rauchen.",
+      arabic: "في مدينتي لا يُسمح بالتدخين.",
+    ),
+
+    // 4. قواعد الطريق
+    ItemCard(
+      english: "Motorradfahrer müssen immer einen Helm tragen.",
+      arabic: "يجب على سائقي الدراجات النارية ارتداء خوذة دائمًا.",
+    ),
+    ItemCard(
+      english: "Autofahrer müssen immer den Gurt anlegen.",
+      arabic: "يجب على سائقي السيارات ربط حزام الأمان دائمًا.",
+    ),
+    ItemCard(
+      english: "Manchmal darf man nicht hupen.",
+      arabic: "أحيانًا لا يُسمح باستخدام بوق السيارة.",
+    ),
+    ItemCard(
+      english: "Zum Beispiel in der Nähe von Krankenhäusern.",
+      arabic: "على سبيل المثال بالقرب من المستشفيات.",
+    ),
+    ItemCard(
+      english: "Autofahrer dürfen nicht so schnell fahren.",
+      arabic: "لا يُسمح لسائقي السيارات بالقيادة بهذه السرعة.",
+    ),
+    ItemCard(
+      english: "Man muss langsam fahren.",
+      arabic: "يجب القيادة ببطء.",
+    ),
+    ItemCard(
+      english: "Man muss auf Kinder achten.",
+      arabic: "يجب الانتباه إلى الأطفال.",
+    ),
+
+    // 5. القوانين في الأماكن العامة
+    ItemCard(
+      english: "Im Restaurant darf man nicht rauchen.",
+      arabic: "لا يُسمح بالتدخين في المطعم.",
+    ),
+    ItemCard(
+      english: "Im Flugzeug darf man nicht telefonieren.",
+      arabic: "لا يُسمح بالتحدث في الهاتف داخل الطائرة.",
+    ),
+    ItemCard(
+      english: "Warum darf man im Bus nicht essen?",
+      arabic: "لماذا لا يُسمح بالأكل في الحافلة؟",
+    ),
+    ItemCard(
+      english: "Warum muss man in der Bibliothek leise sein?",
+      arabic: "لماذا يجب أن يكون المرء هادئًا في المكتبة؟",
+    ),
+    ItemCard(
+      english: "Warum darf mein Hund nicht mit in das Geschäft?",
+      arabic: "لماذا لا يُسمح لكلبي بالدخول معي إلى المتجر؟",
+    ),
+
+    // 6. المسموح والممنوع في الحديقة
+    ItemCard(
+      english: "Der Hund geht auf die Wiese.",
+      arabic: "الكلب يمشي على المساحة العشبية.",
+    ),
+    ItemCard(
+      english: "Hunde dürfen nicht auf die Wiese gehen.",
+      arabic: "لا يُسمح للكلاب بالسير على المساحة العشبية.",
+    ),
+    ItemCard(
+      english: "Das ist verboten.",
+      arabic: "هذا ممنوع.",
+    ),
+    ItemCard(
+      english: "Man muss Hunde an die Leine nehmen.",
+      arabic: "يجب وضع الكلاب في المقود.",
+    ),
+    ItemCard(
+      english: "Der Mann sitzt auf der Wiese.",
+      arabic: "الرجل يجلس على العشب.",
+    ),
+    ItemCard(
+      english: "Man darf nicht auf der Wiese sitzen.",
+      arabic: "لا يُسمح بالجلوس على العشب.",
+    ),
+    ItemCard(
+      english: "Der Mann fährt im Park Fahrrad.",
+      arabic: "الرجل يركب الدراجة في الحديقة.",
+    ),
+    ItemCard(
+      english: "Man darf im Park nicht Fahrrad fahren.",
+      arabic: "لا يُسمح بركوب الدراجة في الحديقة.",
+    ),
+    ItemCard(
+      english: "Man muss das Fahrrad schieben.",
+      arabic: "يجب دفع الدراجة والسير بها.",
+    ),
+    ItemCard(
+      english: "Im Park dürfen wir telefonieren.",
+      arabic: "يُسمح لنا بالتحدث في الهاتف في الحديقة.",
+    ),
+    ItemCard(
+      english: "Der Mann grillt im Park.",
+      arabic: "الرجل يشوي في الحديقة.",
+    ),
+    ItemCard(
+      english: "Man darf nicht im Park grillen.",
+      arabic: "لا يُسمح بالشواء في الحديقة.",
+    ),
+
+    // 7. قوانين أخرى
+    ItemCard(
+      english: "Die Frau geht über die Straße.",
+      arabic: "المرأة تعبر الشارع.",
+    ),
+    ItemCard(
+      english: "Bei Rot darf man nicht über die Straße gehen.",
+      arabic: "لا يُسمح بعبور الشارع عند الإشارة الحمراء.",
+    ),
+    ItemCard(
+      english: "Bei einer roten Ampel muss man stehen.",
+      arabic: "يجب الوقوف عند إشارة المرور الحمراء.",
+    ),
+    ItemCard(
+      english: "Der Mann trinkt Wasser von dem Brunnen.",
+      arabic: "الرجل يشرب الماء من النافورة.",
+    ),
+    ItemCard(
+      english: "Man darf Wasser nicht trinken.",
+      arabic: "لا يُسمح بشرب الماء.",
+    ),
+
+    // 8. إشارات وتعليمات الطريق
+    ItemCard(
+      english: "Sie wollen nach links fahren.",
+      arabic: "أنتم تريدون الاتجاه إلى اليسار.",
+    ),
+    ItemCard(
+      english: "Das dürfen Sie hier nicht.",
+      arabic: "لا يُسمح لكم بذلك هنا.",
+    ),
+    ItemCard(
+      english: "Sie müssen geradeaus fahren.",
+      arabic: "يجب عليكم السير إلى الأمام مباشرة.",
+    ),
+    ItemCard(
+      english: "Und hier dürfen Autos, Motorräder und Fahrräder gar nicht fahren.",
+      arabic: "وهنا لا يُسمح للسيارات والدراجات النارية والدراجات بالمرور إطلاقًا.",
+    ),
+
+    // 9. التعبير عن الرأي
+    ItemCard(
+      english: "Das finde ich richtig.",
+      arabic: "أرى أن هذا صحيح.",
+    ),
+    ItemCard(
+      english: "Das ist falsch.",
+      arabic: "هذا خطأ.",
+    ),
+    ItemCard(
+      english: "Das ist nicht in Ordnung.",
+      arabic: "هذا غير مقبول.",
+    ),
+    ItemCard(
+      english: "Das ist gar nicht gut.",
+      arabic: "هذا ليس جيدًا إطلاقًا.",
+    ),
+    ItemCard(
+      english: "Das kann doch nicht so gefährlich sein.",
+      arabic: "لا يمكن أن يكون هذا خطيرًا إلى هذه الدرجة.",
+    ),
+    ItemCard(
+      english: "Das ist verboten.",
+      arabic: "هذا ممنوع.",
+    ),
+    ItemCard(
+      english: "Das darf man nicht.",
+      arabic: "لا يُسمح بفعل ذلك.",
+    ),
+    ItemCard(
+      english: "Das ist erlaubt.",
+      arabic: "هذا مسموح.",
+    ),
+    ItemCard(
+      english: "Das darf man.",
+      arabic: "يُسمح بفعل ذلك.",
+    ),
+
+    // 10. محادثة قصيرة عن إشارات المرور
+    ItemCard(
+      english: "A: Was machst du bei einer roten Ampel?",
+      arabic: "أ: ماذا تفعل عند إشارة المرور الحمراء؟",
+    ),
+    ItemCard(
+      english: "B: Ich bleibe stehen und warte auf Grün.",
+      arabic: "ب: أقف وأنتظر الإشارة الخضراء.",
+    ),
+    ItemCard(
+      english: "A: Darf man bei Rot über die Straße gehen?",
+      arabic: "أ: هل يُسمح بعبور الشارع عند الإشارة الحمراء؟",
+    ),
+    ItemCard(
+      english: "B: Nein, das darf man nicht. Das ist verboten.",
+      arabic: "ب: لا، هذا غير مسموح. هذا ممنوع.",
+    ),
+    ItemCard(
+      english: "A: Was muss ein Motorradfahrer tragen?",
+      arabic: "أ: ماذا يجب على سائق الدراجة النارية أن يرتدي؟",
+    ),
+    ItemCard(
+      english: "B: Er muss einen Helm tragen.",
+      arabic: "ب: يجب عليه ارتداء خوذة.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Bei Rot musst du stehen, bei Grün darfst du gehen.",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ==========================================
+// 3. شاشة القواعد - Lektion 21
+// ==========================================
+
+class GrammatikLektion21Screen extends StatelessWidget {
+
+  final List<LearningItem> words = [
+    // 1. Modalverben
+    LearningItem(
+      primaryText: "➤ 1. Modalverben - الأفعال المساعدة",
+      secondaryText: "الأفعال المساعدة تأتي مع فعل أساسي في نهاية الجملة بصيغة المصدر Infinitiv. وهي توضح القدرة أو الرغبة أو الإذن أو الضرورة أو النصيحة.",
+    ),
+    LearningItem(
+      primaryText: "können",
+      secondaryText: "القدرة أو الإمكانية: يستطيع / يمكنه.\nمثال:\nIch kann Deutsch sprechen.\nأستطيع التحدث بالألمانية.",
+    ),
+    LearningItem(
+      primaryText: "wollen",
+      secondaryText: "الرغبة أو الخطة: يريد.\nمثال:\nIch will nach Hause gehen.\nأريد الذهاب إلى المنزل.",
+    ),
+    LearningItem(
+      primaryText: "dürfen",
+      secondaryText: "الإذن أو المنع: يُسمح له / لا يُسمح له.\nمثال:\nDu darfst hier parken.\nيُسمح لك بالركن هنا.",
+    ),
+    LearningItem(
+      primaryText: "müssen",
+      secondaryText: "الضرورة أو الواجب: يجب عليه.\nمثال:\nDu musst einen Helm tragen.\nيجب عليك ارتداء خوذة.",
+    ),
+    LearningItem(
+      primaryText: "sollen",
+      secondaryText: "النصيحة أو التعليمات: ينبغي / من المفترض.\nمثال:\nDu sollst langsam fahren.\nينبغي أن تقود ببطء.",
+    ),
+    LearningItem(
+      primaryText: "möchten",
+      secondaryText: "الرغبة بطريقة مهذبة: يود / يرغب.\nمثال:\nIch möchte Wasser trinken.\nأود شرب الماء.",
+    ),
+    LearningItem(
+      primaryText: "mögen",
+      secondaryText: "التفضيل أو المحبة: يحب.\nمثال:\nIch mag Kaffee.\nأحب القهوة.",
+    ),
+
+    // 2. تصريف dürfen
+    LearningItem(
+      primaryText: "➤ 2. تصريف dürfen في الحاضر",
+      secondaryText: "ich darf\n"
+          "du darfst\n"
+          "er / sie / es darf\n"
+          "wir dürfen\n"
+          "ihr dürft\n"
+          "sie / Sie dürfen",
+    ),
+    LearningItem(
+      primaryText: "مثال على dürfen",
+      secondaryText: "Ich darf hier parken.\nيُسمح لي بالركن هنا.\n\n"
+          "Du darfst hier nicht rauchen.\nلا يُسمح لك بالتدخين هنا.",
+    ),
+
+    // 3. تصريف müssen
+    LearningItem(
+      primaryText: "➤ 3. تصريف müssen في الحاضر",
+      secondaryText: "ich muss\n"
+          "du musst\n"
+          "er / sie / es muss\n"
+          "wir müssen\n"
+          "ihr müsst\n"
+          "sie / Sie müssen",
+    ),
+    LearningItem(
+      primaryText: "مثال على müssen",
+      secondaryText: "Ich muss lernen.\nيجب عليّ المذاكرة.\n\n"
+          "Wir müssen langsam fahren.\nيجب علينا القيادة ببطء.",
+    ),
+
+    // 4. جدول dürfen و müssen
+    LearningItem(
+      primaryText: "➤ 4. مقارنة تصريف dürfen و müssen",
+      secondaryText: "ich: darf / muss\n"
+          "du: darfst / musst\n"
+          "er / sie / es: darf / muss\n"
+          "wir: dürfen / müssen\n"
+          "ihr: dürft / müsst\n"
+          "sie / Sie: dürfen / müssen",
+    ),
+
+    // 5. الفرق بين dürfen و müssen
+    LearningItem(
+      primaryText: "➤ 5. الفرق بين dürfen و müssen",
+      secondaryText: "dürfen = الإذن أو السماح.\n"
+          "müssen = الواجب أو الضرورة.\n\n"
+          "Du darfst gehen.\nيُسمح لك بالذهاب.\n\n"
+          "Du musst gehen.\nيجب عليك الذهاب.",
+    ),
+    LearningItem(
+      primaryText: "النفي مع dürfen",
+      secondaryText: "dürfen + nicht = ممنوع / غير مسموح.\n\n"
+          "Man darf hier nicht rauchen.\nلا يُسمح بالتدخين هنا.",
+    ),
+    LearningItem(
+      primaryText: "النفي مع müssen",
+      secondaryText: "müssen + nicht = ليس من الضروري / لا يجب.\n\n"
+          "Man muss nicht so früh aufstehen.\nليس من الضروري الاستيقاظ مبكرًا.",
+    ),
+    LearningItem(
+      primaryText: "ملاحظة مهمة جدًا",
+      secondaryText: "لا تخلط بين:\n"
+          "Du darfst nicht gehen = ممنوع أن تذهب.\n"
+          "Du musst nicht gehen = ليس من الضروري أن تذهب.",
+    ),
+
+    // 6. ترتيب الجملة مع Modalverben
+    LearningItem(
+      primaryText: "➤ 6. ترتيب الجملة مع Modalverben",
+      secondaryText: "الفاعل + الفعل المساعد المصرف + باقي الجملة + الفعل الأساسي في المصدر Infinitiv في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Ich muss langsam fahren.",
+      secondaryText: "يجب عليّ القيادة ببطء.\n"
+          "muss هو الفعل المساعد المصرف، وfahren يأتي في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Man darf hier nicht telefonieren.",
+      secondaryText: "لا يُسمح بالتحدث في الهاتف هنا.",
+    ),
+    LearningItem(
+      primaryText: "Wir können im Park telefonieren.",
+      secondaryText: "نستطيع التحدث في الهاتف في الحديقة.",
+    ),
+
+    // 7. الأفعال في قوانين المرور
+    LearningItem(
+      primaryText: "➤ 7. قواعد المرور باستخدام müssen",
+      secondaryText: "Motorradfahrer müssen immer einen Helm tragen.\n"
+          "يجب على سائقي الدراجات النارية ارتداء خوذة دائمًا.\n\n"
+          "Autofahrer müssen immer den Gurt anlegen.\n"
+          "يجب على سائقي السيارات ربط حزام الأمان دائمًا.",
+    ),
+    LearningItem(
+      primaryText: "قواعد المرور باستخدام dürfen",
+      secondaryText: "Bei Rot darf man nicht über die Straße gehen.\n"
+          "لا يُسمح بعبور الشارع عند الإشارة الحمراء.\n\n"
+          "Bei Grün darf man gehen.\n"
+          "يُسمح بالعبور عند الإشارة الخضراء.",
+    ),
+
+    // 8. التعبير عن المسموح والممنوع
+    LearningItem(
+      primaryText: "➤ 8. Das ist erlaubt / Das ist verboten",
+      secondaryText: "Das ist erlaubt = هذا مسموح.\n"
+          "Das darf man = يُسمح بذلك.\n"
+          "Das ist verboten = هذا ممنوع.\n"
+          "Das darf man nicht = لا يُسمح بذلك.",
+    ),
+    LearningItem(
+      primaryText: "في الحديقة - Im Park",
+      secondaryText: "Im Park dürfen wir telefonieren.\n"
+          "يُسمح لنا بالتحدث في الهاتف في الحديقة.\n\n"
+          "Man darf nicht im Park grillen.\n"
+          "لا يُسمح بالشواء في الحديقة.\n\n"
+          "Man muss Hunde an die Leine nehmen.\n"
+          "يجب وضع الكلاب في المقود.",
+    ),
+
+    // 9. التعبير عن الرأي
+    LearningItem(
+      primaryText: "➤ 9. التعبير عن الرأي - seine Meinung sagen",
+      secondaryText: "Das finde ich richtig.\nأرى أن هذا صحيح.\n\n"
+          "Das finde ich falsch.\nأرى أن هذا خطأ.\n\n"
+          "Das finde ich nicht in Ordnung.\nأرى أن هذا غير مقبول.\n\n"
+          "Das ist gar nicht gut.\nهذا ليس جيدًا إطلاقًا.",
+    ),
+    LearningItem(
+      primaryText: "عبارات مهمة",
+      secondaryText: "Das kann doch nicht so gefährlich sein.\n"
+          "لا يمكن أن يكون هذا خطيرًا إلى هذه الدرجة.\n\n"
+          "Das ist verboten.\nهذا ممنوع.\n\n"
+          "Das ist erlaubt.\nهذا مسموح.",
+    ),
+
+    // 10. قواعد المدينة
+    LearningItem(
+      primaryText: "➤ 10. Die Regeln in meiner Stadt",
+      secondaryText: "Man darf nicht viel arbeiten.\nلا يُسمح بالعمل كثيرًا.\n\n"
+          "Alle dürfen eine Woche Urlaub haben.\n"
+          "يُسمح للجميع بإجازة أسبوع.\n\n"
+          "Man muss nicht so früh aufstehen.\n"
+          "ليس من الضروري الاستيقاظ مبكرًا.\n\n"
+          "Immer darf man Partys feiern.\n"
+          "يُسمح دائمًا بإقامة الحفلات.\n\n"
+          "In meiner Stadt darf man nicht rauchen.\n"
+          "في مدينتي لا يُسمح بالتدخين.",
+    ),
+
+    // 11. قواعد إشارات المرور
+    LearningItem(
+      primaryText: "➤ 11. Bei Rot und bei Grün",
+      secondaryText: "Bei Rot musst du stehen.\n"
+          "عند الأحمر يجب أن تقف.\n\n"
+          "Bei Grün darfst du gehen.\n"
+          "عند الأخضر يُسمح لك بالعبور.",
+    ),
+    LearningItem(
+      primaryText: "الفرق بين stehen و gehen",
+      secondaryText: "stehen = يقف.\n"
+          "gehen = يمشي / يذهب.\n\n"
+          "Bei Rot muss man stehen.\n"
+          "يجب الوقوف عند الإشارة الحمراء.",
+    ),
+
+    // 12. أسئلة مهمة من الدرس
+    LearningItem(
+      primaryText: "➤ 12. أسئلة مهمة",
+      secondaryText: "Was machen Sie bei einer roten Ampel?\n"
+          "ماذا تفعل عند إشارة المرور الحمراء؟\n\n"
+          "Was ist hier erlaubt?\n"
+          "ما المسموح هنا؟\n\n"
+          "Was ist hier verboten?\n"
+          "ما الممنوع هنا?\n\n"
+          "Warum muss man einen Helm tragen?\n"
+          "لماذا يجب ارتداء خوذة؟",
+    ),
+
+    // 13. أمثلة إضافية
+    LearningItem(
+      primaryText: "➤ 13. أمثلة على Modalverben",
+      secondaryText: "Ich kann Fahrrad fahren.\nأستطيع ركوب الدراجة.\n\n"
+          "Ich will nach Hause gehen.\nأريد الذهاب إلى المنزل.\n\n"
+          "Du sollst auf Kinder achten.\nينبغي أن تنتبه إلى الأطفال.\n\n"
+          "Ich möchte Wasser trinken.\nأود شرب الماء.\n\n"
+          "Ich mag Musik.\nأحب الموسيقى.",
+    ),
+
+    // 14. ملخص الدرس
+    LearningItem(
+      primaryText: "➤ 14. ملخص Lektion 21",
+      secondaryText: "können = القدرة / الاستطاعة.\n"
+          "wollen = الرغبة / الخطة.\n"
+          "dürfen = الإذن / السماح.\n"
+          "müssen = الواجب / الضرورة.\n"
+          "sollen = النصيحة / التوصية.\n"
+          "möchten = الرغبة بأدب.\n"
+          "mögen = التفضيل / المحبة.\n\n"
+          "تذكر: الفعل الأساسي يأتي في نهاية الجملة بصيغة المصدر.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(
+      primaryText: "Da sind ein Mann und ein Kind.",
+      secondaryText: "يوجد رجل وطفل.",
+    ),
+    LearningItem(
+      primaryText: "Der Junge zeigt auf eine Frau.",
+      secondaryText: "الولد يشير إلى امرأة.",
+    ),
+    LearningItem(
+      primaryText: "Bei Rot musst du stehen, bei Grün darfst du gehen.",
+      secondaryText: "عند الأحمر يجب أن تقف، وعند الأخضر يُسمح لك بالعبور.",
+    ),
+    LearningItem(
+      primaryText: "Motorradfahrer müssen immer einen Helm tragen.",
+      secondaryText: "يجب على سائقي الدراجات النارية ارتداء خوذة دائمًا.",
+    ),
+    LearningItem(
+      primaryText: "Autofahrer müssen immer den Gurt anlegen.",
+      secondaryText: "يجب على سائقي السيارات ربط حزام الأمان دائمًا.",
+    ),
+    LearningItem(
+      primaryText: "Manchmal darf man nicht hupen.",
+      secondaryText: "أحيانًا لا يُسمح باستخدام بوق السيارة.",
+    ),
+    LearningItem(
+      primaryText: "Im Restaurant darf man nicht rauchen.",
+      secondaryText: "لا يُسمح بالتدخين في المطعم.",
+    ),
+    LearningItem(
+      primaryText: "Im Flugzeug darf man nicht telefonieren.",
+      secondaryText: "لا يُسمح بالتحدث في الهاتف داخل الطائرة.",
+    ),
+    LearningItem(
+      primaryText: "Man muss in der Bibliothek leise sein.",
+      secondaryText: "يجب الهدوء في المكتبة.",
+    ),
+    LearningItem(
+      primaryText: "Hunde dürfen nicht auf die Wiese gehen.",
+      secondaryText: "لا يُسمح للكلاب بالسير على العشب.",
+    ),
+    LearningItem(
+      primaryText: "Man muss Hunde an die Leine nehmen.",
+      secondaryText: "يجب وضع الكلاب في المقود.",
+    ),
+    LearningItem(
+      primaryText: "Im Park dürfen wir telefonieren.",
+      secondaryText: "يُسمح لنا بالتحدث في الهاتف في الحديقة.",
+    ),
+    LearningItem(
+      primaryText: "Man darf nicht im Park grillen.",
+      secondaryText: "لا يُسمح بالشواء في الحديقة.",
+    ),
+    LearningItem(
+      primaryText: "Sie müssen geradeaus fahren.",
+      secondaryText: "يجب عليكم السير إلى الأمام مباشرة.",
+    ),
+    LearningItem(
+      primaryText: "Das ist verboten.",
+      secondaryText: "هذا ممنوع.",
+    ),
+    LearningItem(
+      primaryText: "Das ist erlaubt.",
+      secondaryText: "هذا مسموح.",
+    ),
+    LearningItem(
+      primaryText: "Ich bleibe bei Rot immer stehen.",
+      secondaryText: "أقف دائمًا عند الإشارة الحمراء.",
+    ),
+    LearningItem(
+      primaryText: "Bei Grün darf man gehen.",
+      secondaryText: "عند الإشارة الخضراء يُسمح بالعبور.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "قواعد الدرس 21 - Modalverben والقوانين",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
