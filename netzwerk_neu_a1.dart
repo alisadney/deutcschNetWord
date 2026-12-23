@@ -11372,3 +11372,11690 @@ class NetzwerkNeuA1WiederholungGrammatikScreenDwa extends StatelessWidget {
 
 
 
+
+
+
+
+// ============================================================
+// Netzwerk neu A1.1 - Kapitel 7 - Modul 1
+// المفردات + الجمل + القواعد والشرح
+//
+// ملاحظة:
+// هذا الملف يحتوي على تعريفات الشاشات الثلاث فقط.
+// أضِفه إلى ملف Flutter الذي يحتوي بالفعل على تعريفات:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa,
+// CombinedLearningWidget.
+// لم تتم إضافة أي محتوى من Kapitel 7 Modul 2.
+// ============================================================
+
+// ============================================================
+// 1) المفردات - Wortschatz
+// ============================================================
+
+
+
+class NetzwerkNeuA1Kapitel_7_Modul1CardsScreenDwa extends StatelessWidget {
+  final List<LearningCard> Cards = [
+    // ------------------------------------------------------------
+    // المجموعة 1: وصف الصور والمواقف اليومية
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "das Bild", secondaryText: "الصورة"),
+    LearningCard(primaryText: "das Café", secondaryText: "المقهى"),
+    LearningCard(primaryText: "der Mann", secondaryText: "الرجل"),
+    LearningCard(primaryText: "die Frau", secondaryText: "المرأة"),
+    LearningCard(primaryText: "der Kunde", secondaryText: "الزبون"),
+    LearningCard(primaryText: "die Kundin", secondaryText: "الزبونة"),
+    LearningCard(primaryText: "der Verkäufer", secondaryText: "البائع"),
+    LearningCard(primaryText: "die Verkäuferin", secondaryText: "البائعة"),
+    LearningCard(primaryText: "die Theke", secondaryText: "منضدة البيع"),
+    LearningCard(primaryText: "die Tafel", secondaryText: "اللوحة"),
+    LearningCard(primaryText: "das Getränk", secondaryText: "المشروب"),
+    LearningCard(primaryText: "der Preis", secondaryText: "السعر"),
+    LearningCard(primaryText: "der Fahrkartenautomat", secondaryText: "آلة بيع التذاكر"),
+    LearningCard(primaryText: "die Fahrkarte", secondaryText: "تذكرة المواصلات"),
+    LearningCard(primaryText: "das Ticket", secondaryText: "التذكرة"),
+    LearningCard(primaryText: "der Bahnhof", secondaryText: "محطة القطار"),
+    LearningCard(primaryText: "der Zug", secondaryText: "القطار"),
+    LearningCard(primaryText: "das Portemonnaie", secondaryText: "المحفظة"),
+    LearningCard(primaryText: "die Tür", secondaryText: "الباب"),
+    LearningCard(primaryText: "die Kita", secondaryText: "الحضانة"),
+    LearningCard(primaryText: "der Kindergarten", secondaryText: "روضة الأطفال"),
+    LearningCard(primaryText: "das Kind", secondaryText: "الطفل"),
+    LearningCard(primaryText: "der Vater", secondaryText: "الأب"),
+    LearningCard(primaryText: "die Erzieherin", secondaryText: "مربية الأطفال"),
+    LearningCard(primaryText: "das Spielzeug", secondaryText: "اللعبة"),
+    LearningCard(primaryText: "die Haustür", secondaryText: "باب المنزل"),
+    LearningCard(primaryText: "das Paket", secondaryText: "الطرد"),
+    LearningCard(primaryText: "der Postbote", secondaryText: "ساعي البريد"),
+    LearningCard(primaryText: "die Unterschrift", secondaryText: "التوقيع"),
+
+    // ------------------------------------------------------------
+    // المجموعة 2: أفعال ومواقف الصور
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "bestellen", secondaryText: "يطلب (طعامًا أو مشروبًا)"),
+    LearningCard(primaryText: "geben", secondaryText: "يعطي"),
+    LearningCard(primaryText: "kaufen", secondaryText: "يشتري"),
+    LearningCard(primaryText: "helfen", secondaryText: "يساعد"),
+    LearningCard(primaryText: "öffnen", secondaryText: "يفتح"),
+    LearningCard(primaryText: "bringen", secondaryText: "يحضر / يوصل"),
+    LearningCard(primaryText: "bekommen", secondaryText: "يحصل على / يستلم"),
+    LearningCard(primaryText: "annehmen", secondaryText: "يستلم / يقبل"),
+    LearningCard(primaryText: "abholen", secondaryText: "يذهب لإحضار شخص"),
+    LearningCard(primaryText: "unterschreiben", secondaryText: "يوقّع"),
+    LearningCard(primaryText: "mitnehmen", secondaryText: "يأخذ معه"),
+    LearningCard(primaryText: "grüßen", secondaryText: "يحيّي"),
+    LearningCard(primaryText: "lächeln", secondaryText: "يبتسم"),
+    LearningCard(primaryText: "sich bedanken", secondaryText: "يشكر"),
+    LearningCard(primaryText: "unterschreiben lassen", secondaryText: "يجعل شخصًا يوقّع"),
+
+    // ------------------------------------------------------------
+    // المجموعة 4: الصباح والروتين اليومي
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "der Morgen", secondaryText: "الصباح"),
+    LearningCard(primaryText: "morgens", secondaryText: "في الصباح / صباحًا"),
+    LearningCard(primaryText: "die Morgenroutine", secondaryText: "روتين الصباح"),
+    LearningCard(primaryText: "aufstehen", secondaryText: "يستيقظ / ينهض من السرير"),
+    LearningCard(primaryText: "das Badezimmer", secondaryText: "الحمّام"),
+    LearningCard(primaryText: "die Zähne", secondaryText: "الأسنان"),
+    LearningCard(primaryText: "Zähne putzen", secondaryText: "ينظف الأسنان"),
+    LearningCard(primaryText: "duschen", secondaryText: "يستحم"),
+    LearningCard(primaryText: "sich waschen", secondaryText: "يغتسل"),
+    LearningCard(primaryText: "sich anziehen", secondaryText: "يرتدي ملابسه"),
+    LearningCard(primaryText: "das Frühstück", secondaryText: "وجبة الإفطار"),
+    LearningCard(primaryText: "frühstücken", secondaryText: "يتناول الإفطار"),
+    LearningCard(primaryText: "die Küche", secondaryText: "المطبخ"),
+    LearningCard(primaryText: "das Brot", secondaryText: "الخبز"),
+    LearningCard(primaryText: "das Obst", secondaryText: "الفاكهة"),
+    LearningCard(primaryText: "die Milch", secondaryText: "الحليب"),
+    LearningCard(primaryText: "der Kaffee", secondaryText: "القهوة"),
+    LearningCard(primaryText: "das Handy", secondaryText: "الهاتف المحمول"),
+    LearningCard(primaryText: "die Nachricht", secondaryText: "الرسالة / الخبر"),
+    LearningCard(primaryText: "das Fenster", secondaryText: "النافذة"),
+    LearningCard(primaryText: "die frische Luft", secondaryText: "الهواء النقي"),
+    LearningCard(primaryText: "die Sonne", secondaryText: "الشمس"),
+    LearningCard(primaryText: "die Arbeit", secondaryText: "العمل"),
+    LearningCard(primaryText: "der Arbeitsplatz", secondaryText: "مكان العمل"),
+    LearningCard(primaryText: "der Bus", secondaryText: "الحافلة"),
+    LearningCard(primaryText: "zu Fuß", secondaryText: "سيرًا على الأقدام"),
+    LearningCard(primaryText: "Sport machen", secondaryText: "يمارس الرياضة"),
+    LearningCard(primaryText: "müde", secondaryText: "متعب"),
+    LearningCard(primaryText: "wach", secondaryText: "مستيقظ / منتبه"),
+    LearningCard(primaryText: "Energie haben", secondaryText: "يمتلك طاقة"),
+
+    // ------------------------------------------------------------
+    // المجموعة 5: التدريب العملي والعمل - Praktikum und Arbeit
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "das Praktikum", secondaryText: "التدريب العملي"),
+    LearningCard(primaryText: "der Praktikant", secondaryText: "المتدرب"),
+    LearningCard(primaryText: "die Praktikantin", secondaryText: "المتدربة"),
+    LearningCard(primaryText: "die Berufserfahrung", secondaryText: "الخبرة المهنية"),
+    LearningCard(primaryText: "die Theorie", secondaryText: "النظرية"),
+    LearningCard(primaryText: "die Praxis", secondaryText: "التطبيق العملي"),
+    LearningCard(primaryText: "der Einblick", secondaryText: "نظرة / اطلاع"),
+    LearningCard(primaryText: "der Arbeitsalltag", secondaryText: "الحياة اليومية في العمل"),
+    LearningCard(primaryText: "das Berufsfeld", secondaryText: "المجال المهني"),
+    LearningCard(primaryText: "die Firma", secondaryText: "الشركة"),
+    LearningCard(primaryText: "das Unternehmen", secondaryText: "المؤسسة / الشركة"),
+    LearningCard(primaryText: "das Büro", secondaryText: "المكتب"),
+    LearningCard(primaryText: "die Chefin", secondaryText: "المديرة"),
+    LearningCard(primaryText: "der Chef", secondaryText: "المدير"),
+    LearningCard(primaryText: "der Kollege", secondaryText: "الزميل"),
+    LearningCard(primaryText: "die Kollegin", secondaryText: "الزميلة"),
+    LearningCard(primaryText: "der Kunde", secondaryText: "العميل"),
+    LearningCard(primaryText: "die Kundin", secondaryText: "العميلة"),
+    LearningCard(primaryText: "die Besprechung", secondaryText: "الاجتماع / المناقشة"),
+    LearningCard(primaryText: "das Meeting", secondaryText: "الاجتماع"),
+    LearningCard(primaryText: "die Pause", secondaryText: "الاستراحة"),
+    LearningCard(primaryText: "die Frage", secondaryText: "السؤال"),
+    LearningCard(primaryText: "der Fehler", secondaryText: "الخطأ"),
+    LearningCard(primaryText: "die Computerarbeit", secondaryText: "العمل على الكمبيوتر"),
+    LearningCard(primaryText: "der Computer", secondaryText: "الكمبيوتر"),
+    LearningCard(primaryText: "telefonieren", secondaryText: "يتحدث في الهاتف"),
+    LearningCard(primaryText: "erklären", secondaryText: "يشرح"),
+    LearningCard(primaryText: "mitgehen", secondaryText: "يرافق / يذهب مع"),
+    LearningCard(primaryText: "allein", secondaryText: "وحده"),
+    LearningCard(primaryText: "viel los sein", secondaryText: "يوجد الكثير من العمل / المكان مزدحم"),
+    LearningCard(primaryText: "nett", secondaryText: "لطيف"),
+    LearningCard(primaryText: "interessant", secondaryText: "مثير للاهتمام"),
+    LearningCard(primaryText: "lustig", secondaryText: "مضحك"),
+    LearningCard(primaryText: "meistens", secondaryText: "غالبًا"),
+    LearningCard(primaryText: "manchmal", secondaryText: "أحيانًا"),
+    LearningCard(primaryText: "leider", secondaryText: "للأسف"),
+    LearningCard(primaryText: "schon", secondaryText: "بالفعل / بالفعل الآن"),
+    LearningCard(primaryText: "noch nicht", secondaryText: "ليس بعد"),
+    LearningCard(primaryText: "Fehler machen", secondaryText: "يرتكب أخطاء"),
+
+    // ------------------------------------------------------------
+    // المجموعة 6: أنواع التدريب العملي
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "das Schulpraktikum", secondaryText: "تدريب مدرسي"),
+    LearningCard(primaryText: "das Studienpraktikum", secondaryText: "تدريب أثناء الدراسة الجامعية"),
+    LearningCard(primaryText: "das freiwillige Praktikum", secondaryText: "تدريب تطوعي"),
+    LearningCard(primaryText: "das Berufspraktikum", secondaryText: "تدريب مهني"),
+    LearningCard(primaryText: "der Berufseinsteiger", secondaryText: "حديث الدخول إلى سوق العمل"),
+    LearningCard(primaryText: "die Umschulung", secondaryText: "إعادة التأهيل / التدريب لمهنة جديدة"),
+    LearningCard(primaryText: "verpflichtend", secondaryText: "إلزامي"),
+    LearningCard(primaryText: "freiwillig", secondaryText: "تطوعي / اختياري"),
+    LearningCard(primaryText: "zeitlich befristet", secondaryText: "محدد بمدة زمنية"),
+    LearningCard(primaryText: "einige Wochen", secondaryText: "بضعة أسابيع"),
+    LearningCard(primaryText: "mehrere Monate", secondaryText: "عدة أشهر"),
+    LearningCard(primaryText: "die Dauer", secondaryText: "المدة"),
+    LearningCard(primaryText: "das Ziel", secondaryText: "الهدف"),
+    LearningCard(primaryText: "sammeln", secondaryText: "يجمع / يكتسب"),
+    LearningCard(primaryText: "verbinden", secondaryText: "يربط"),
+    LearningCard(primaryText: "prüfen", secondaryText: "يفحص / يتحقق"),
+
+    // ------------------------------------------------------------
+    // المجموعة 7: الوقت والترتيب
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "um halb acht", secondaryText: "الساعة السابعة والنصف"),
+    LearningCard(primaryText: "um zehn Uhr", secondaryText: "الساعة العاشرة"),
+    LearningCard(primaryText: "um 7:30 Uhr", secondaryText: "الساعة 7:30"),
+    LearningCard(primaryText: "am Morgen", secondaryText: "في الصباح"),
+    LearningCard(primaryText: "am Vormittag", secondaryText: "في فترة ما قبل الظهر"),
+    LearningCard(primaryText: "am Nachmittag", secondaryText: "بعد الظهر"),
+    LearningCard(primaryText: "am Abend", secondaryText: "في المساء"),
+    LearningCard(primaryText: "am Wochenende", secondaryText: "في عطلة نهاية الأسبوع"),
+    LearningCard(primaryText: "zuerst", secondaryText: "أولًا"),
+    LearningCard(primaryText: "dann", secondaryText: "ثم"),
+    LearningCard(primaryText: "danach", secondaryText: "بعد ذلك"),
+    LearningCard(primaryText: "zum Schluss", secondaryText: "في النهاية"),
+    LearningCard(primaryText: "pünktlich", secondaryText: "في الموعد / ملتزم بالوقت"),
+    LearningCard(primaryText: "später", secondaryText: "لاحقًا"),
+    LearningCard(primaryText: "gleich", secondaryText: "حالًا / بعد قليل"),
+
+    // ------------------------------------------------------------
+    // المجموعة 8: الأفعال المهمة في الدرس
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "arbeiten", secondaryText: "يعمل"),
+    LearningCard(primaryText: "beginnen", secondaryText: "يبدأ"),
+    LearningCard(primaryText: "trinken", secondaryText: "يشرب"),
+    LearningCard(primaryText: "essen", secondaryText: "يأكل"),
+    LearningCard(primaryText: "machen", secondaryText: "يفعل / يصنع"),
+    LearningCard(primaryText: "lernen", secondaryText: "يتعلم"),
+    LearningCard(primaryText: "fragen", secondaryText: "يسأل"),
+    LearningCard(primaryText: "antworten", secondaryText: "يجيب"),
+    LearningCard(primaryText: "helfen", secondaryText: "يساعد"),
+    LearningCard(primaryText: "danken", secondaryText: "يشكر"),
+    LearningCard(primaryText: "gehören", secondaryText: "يخص / يكون ملكًا لـ"),
+    LearningCard(primaryText: "gefallen", secondaryText: "يعجب"),
+    LearningCard(primaryText: "gratulieren", secondaryText: "يهنئ"),
+    LearningCard(primaryText: "geben", secondaryText: "يعطي"),
+    LearningCard(primaryText: "bringen", secondaryText: "يحضر"),
+    LearningCard(primaryText: "kaufen", secondaryText: "يشتري"),
+    LearningCard(primaryText: "lesen", secondaryText: "يقرأ"),
+    LearningCard(primaryText: "telefonieren", secondaryText: "يتحدث هاتفيًا"),
+    LearningCard(primaryText: "besuchen", secondaryText: "يزور"),
+    LearningCard(primaryText: "bleiben", secondaryText: "يبقى"),
+    LearningCard(primaryText: "sprechen", secondaryText: "يتحدث"),
+    LearningCard(primaryText: "fahren", secondaryText: "يذهب بوسيلة مواصلات / يقود"),
+    LearningCard(primaryText: "feiern", secondaryText: "يحتفل"),
+    LearningCard(primaryText: "mitbringen", secondaryText: "يحضر معه"),
+    LearningCard(primaryText: "übernachten", secondaryText: "يبيت / يقضي الليل"),
+    LearningCard(primaryText: "möchten", secondaryText: "يود / يرغب"),
+    LearningCard(primaryText: "müssen", secondaryText: "يجب / يضطر"),
+    LearningCard(primaryText: "können", secondaryText: "يستطيع"),
+
+    // ------------------------------------------------------------
+    // المجموعة 9: كلمات القواعد والحالات الإعرابية
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "der Nominativ", secondaryText: "حالة الفاعل"),
+    LearningCard(primaryText: "der Akkusativ", secondaryText: "حالة المفعول به المباشر"),
+    LearningCard(primaryText: "der Dativ", secondaryText: "حالة المفعول غير المباشر / الداتيف"),
+    LearningCard(primaryText: "der Artikel", secondaryText: "أداة التعريف أو التنكير"),
+    LearningCard(primaryText: "das Personalpronomen", secondaryText: "الضمير الشخصي"),
+    LearningCard(primaryText: "das Verb", secondaryText: "الفعل"),
+    LearningCard(primaryText: "die Präposition", secondaryText: "حرف الجر"),
+    LearningCard(primaryText: "die Frage", secondaryText: "السؤال"),
+    LearningCard(primaryText: "Wem?", secondaryText: "لمن؟ / سؤال الداتيف"),
+    LearningCard(primaryText: "Wen?", secondaryText: "مَن؟ / سؤال الأكوزاتيف"),
+    LearningCard(primaryText: "mit", secondaryText: "مع (يأتي بعدها Dativ)"),
+    LearningCard(primaryText: "für", secondaryText: "من أجل / لـ (يأتي بعدها Akkusativ)"),
+    LearningCard(primaryText: "der Plural", secondaryText: "الجمع"),
+    LearningCard(primaryText: "maskulin", secondaryText: "مذكر"),
+    LearningCard(primaryText: "feminin", secondaryText: "مؤنث"),
+    LearningCard(primaryText: "neutral", secondaryText: "محايد"),
+    LearningCard(primaryText: "unbestimmter Artikel", secondaryText: "أداة تنكير: ein / eine"),
+
+    // ------------------------------------------------------------
+    // المجموعة 10: كلمات ومصطلحات إضافية من الحوار
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "der Termin", secondaryText: "الموعد"),
+    LearningCard(primaryText: "die Arbeitszeit", secondaryText: "وقت العمل"),
+    LearningCard(primaryText: "der Urlaub", secondaryText: "الإجازة"),
+    LearningCard(primaryText: "frei haben", secondaryText: "يكون لديه يوم إجازة"),
+    LearningCard(primaryText: "das Konzert", secondaryText: "الحفل الموسيقي"),
+    LearningCard(primaryText: "das Auto", secondaryText: "السيارة"),
+    LearningCard(primaryText: "die U-Bahn", secondaryText: "مترو الأنفاق"),
+    LearningCard(primaryText: "das Taxi", secondaryText: "سيارة الأجرة"),
+    LearningCard(primaryText: "der Bus", secondaryText: "الحافلة"),
+    LearningCard(primaryText: "das Zentrum", secondaryText: "وسط المدينة"),
+    LearningCard(primaryText: "die Assistentin", secondaryText: "المساعدة الإدارية"),
+    LearningCard(primaryText: "der Mitarbeiter", secondaryText: "الموظف"),
+    LearningCard(primaryText: "die Mitarbeiterin", secondaryText: "الموظفة"),
+    LearningCard(primaryText: "der Geburtstag", secondaryText: "عيد الميلاد"),
+    LearningCard(primaryText: "der Schokoladenkuchen", secondaryText: "كعكة الشوكولاتة"),
+    LearningCard(primaryText: "neugierig", secondaryText: "فضولي / متشوق"),
+    LearningCard(primaryText: "hoffentlich", secondaryText: "آمل ذلك"),
+    LearningCard(primaryText: "zusammen", secondaryText: "معًا"),
+    LearningCard(primaryText: "eigentlich", secondaryText: "في الأصل / في الحقيقة"),
+    LearningCard(primaryText: "vielleicht", secondaryText: "ربما"),
+    LearningCard(primaryText: "etwas", secondaryText: "شيء ما"),
+    LearningCard(primaryText: "alle", secondaryText: "الجميع / كل"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Netzwerk neu A1.1 - Kapitel 7 Modul 1 - المفردات الكاملة",
+      cards: Cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) الجمل والمحادثات - Sätze und Dialoge
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_7_Modul1SintinceScreenDwa extends StatelessWidget {
+  final List<ItemCard> sentences = [
+    // عنوان الدرس - يظهر أول سطر في شاشة الجمل
+    ItemCard(
+      english: "Kapitel 7 – Modul 1: Alltagssituationen und Dativ",
+      arabic: "الفصل السابع – المودول الأول: مواقف الحياة اليومية وحالة الداتيف",
+    ),
+
+    // ------------------------------------------------------------
+    // عبارات المحادثات التي كانت موضوعة بالخطأ ضمن المفردات
+    // ------------------------------------------------------------
+    ItemCard(english: "Einen Kaffee zum Mitnehmen.", arabic: "قهوة سفري."),
+    ItemCard(english: "Wir haben einen Termin.", arabic: "لدينا موعد."),
+    ItemCard(english: "Können Sie mir bitte helfen?", arabic: "هل يمكنك مساعدتي من فضلك؟"),
+    ItemCard(english: "Komm rein!", arabic: "ادخل!"),
+    ItemCard(english: "Kein Problem.", arabic: "لا مشكلة."),
+    ItemCard(english: "Bis später!", arabic: "أراك لاحقًا!"),
+    ItemCard(english: "Bis dann!", arabic: "إلى ذلك الحين!"),
+    // ------------------------------------------------------------
+    // المجموعة 1: وصف الصور الخمس
+    // ------------------------------------------------------------
+    ItemCard(english: "Ein Mann steht in einem Café.", arabic: "رجل يقف في مقهى."),
+    ItemCard(english: "Er gibt einem Kunden einen Kaffee.", arabic: "هو يعطي زبونًا قهوة."),
+    ItemCard(english: "Der Kunde lächelt.", arabic: "الزبون يبتسم."),
+    ItemCard(english: "Im Hintergrund sieht man eine Tafel mit Getränken und Preisen.", arabic: "في الخلفية نرى لوحة عليها المشروبات والأسعار."),
+    ItemCard(english: "Ein Mann und eine Frau stehen an einem Fahrkartenautomaten.", arabic: "رجل وامرأة يقفان عند ماكينة التذاكر."),
+    ItemCard(english: "Der Mann kauft eine Fahrkarte.", arabic: "الرجل يشتري تذكرة."),
+    ItemCard(english: "Die Frau schaut zu und hat ein Portemonnaie in der Hand.", arabic: "المرأة تشاهد وتحمل محفظة في يدها."),
+    ItemCard(english: "Ein Mann und eine Frau stehen vor einer Tür.", arabic: "رجل وامرأة يقفان أمام باب."),
+    ItemCard(english: "Die Frau öffnet die Tür.", arabic: "المرأة تفتح الباب."),
+    ItemCard(english: "Sie sehen sich an und lächeln.", arabic: "ينظران إلى بعضهما ويبتسمان."),
+    ItemCard(english: "Ein Mann bringt sein Kind in die Kita.", arabic: "رجل يوصل طفله إلى الحضانة."),
+    ItemCard(english: "Die Erzieherin spricht mit dem Kind und lächelt.", arabic: "مربية الأطفال تتحدث مع الطفل وتبتسم."),
+    ItemCard(english: "Ein Mann bekommt ein Paket von einem Postboten.", arabic: "رجل يستلم طردًا من ساعي البريد."),
+    ItemCard(english: "Der Mann bedankt sich.", arabic: "الرجل يشكر."),
+    ItemCard(english: "Der Mann nimmt ein Paket an.", arabic: "الرجل يستلم طردًا."),
+
+    // ------------------------------------------------------------
+    // المجموعة 2: عبارات مرتبطة بالصور
+    // ------------------------------------------------------------
+    ItemCard(english: "Er hilft beim Ticketkauf.", arabic: "هو يساعد في شراء التذكرة."),
+    ItemCard(english: "Er nimmt einen Kaffee mit.", arabic: "هو يأخذ قهوة معه."),
+    ItemCard(english: "Er grüßt eine Kollegin.", arabic: "هو يحيّي زميلة."),
+    ItemCard(english: "Er nimmt ein Paket an.", arabic: "هو يستلم طردًا."),
+    ItemCard(english: "Er bringt das Kind in den Kindergarten.", arabic: "هو يوصل الطفل إلى روضة الأطفال."),
+    ItemCard(english: "Kaffee bestellen.", arabic: "طلب القهوة."),
+    ItemCard(english: "Ein Ticket kaufen.", arabic: "شراء تذكرة."),
+    ItemCard(english: "Eine Kollegin begrüßen.", arabic: "إلقاء التحية على زميلة."),
+    ItemCard(english: "Ein Paket annehmen.", arabic: "استلام طرد."),
+    ItemCard(english: "Ein Kind in die Kita bringen.", arabic: "توصيل طفل إلى الحضانة."),
+
+    // ------------------------------------------------------------
+    // المجموعة 3: محادثة طلب القهوة
+    // ------------------------------------------------------------
+    ItemCard(english: "Guten Morgen.", arabic: "صباح الخير."),
+    ItemCard(english: "Einen Kaffee zum Mitnehmen, bitte.", arabic: "قهوة سفري من فضلك."),
+    ItemCard(english: "Groß oder klein?", arabic: "كبير أم صغير؟"),
+    ItemCard(english: "Groß, bitte.", arabic: "كبير من فضلك."),
+    ItemCard(english: "Alles klar.", arabic: "حسنًا / تمام."),
+    ItemCard(english: "Das macht dann 3,60 Euro.", arabic: "الحساب 3.60 يورو."),
+    ItemCard(english: "Hier, bitte.", arabic: "تفضل."),
+    ItemCard(english: "Haben Sie keinen Zucker?", arabic: "أليس لديكم سكر؟"),
+    ItemCard(english: "Doch, hier steht er.", arabic: "بلى، ها هو هنا."),
+    ItemCard(english: "Ah, danke.", arabic: "آه، شكرًا."),
+    ItemCard(english: "Einen Kaffee zum Hiertrinken, bitte.", arabic: "قهوة للشرب هنا من فضلك."),
+
+    // ------------------------------------------------------------
+    // المجموعة 4: موعد واصطحاب شخص
+    // ------------------------------------------------------------
+    ItemCard(english: "Morgen, Adnan.", arabic: "صباح الخير يا عدنان."),
+    ItemCard(english: "Hallo, Laura.", arabic: "مرحبًا يا لورا."),
+    ItemCard(english: "Wie geht's?", arabic: "كيف الحال؟"),
+    ItemCard(english: "Danke, gut. Und dir?", arabic: "شكرًا، بخير. وأنت؟"),
+    ItemCard(english: "Auch alles gut.", arabic: "كل شيء بخير أيضًا."),
+    ItemCard(english: "Sehen wir uns später?", arabic: "هل نلتقي لاحقًا؟"),
+    ItemCard(english: "Klar, wir haben einen Termin bei der Firma Pol.", arabic: "بالتأكيد، لدينا موعد في شركة بول."),
+    ItemCard(english: "Ja, stimmt. Um drei Uhr.", arabic: "نعم، صحيح. الساعة الثالثة."),
+    ItemCard(english: "Dann bis später.", arabic: "إذًا أراك لاحقًا."),
+    ItemCard(english: "Bis dann.", arabic: "إلى ذلك الحين."),
+    ItemCard(english: "Ich hole dich ab.", arabic: "سآتي لأصطحبك."),
+    ItemCard(english: "Super!", arabic: "رائع!"),
+
+    // ------------------------------------------------------------
+    // المجموعة 5: استلام الطرد والتوقيع
+    // ------------------------------------------------------------
+    ItemCard(english: "Guten Morgen. Sind Sie Herr Demir?", arabic: "صباح الخير. هل حضرتك السيد دمير؟"),
+    ItemCard(english: "Ja, genau. Adnan Demir.", arabic: "نعم، صحيح. عدنان دمير."),
+    ItemCard(english: "Ich habe ein Paket für Sie.", arabic: "لدي طرد لحضرتك."),
+    ItemCard(english: "Können Sie bitte hier unterschreiben?", arabic: "هل يمكنك التوقيع هنا من فضلك؟"),
+    ItemCard(english: "Natürlich, gern.", arabic: "بالتأكيد، بكل سرور."),
+    ItemCard(english: "Und hier Ihr Paket.", arabic: "وهذا طردك."),
+    ItemCard(english: "Danke schön und einen schönen Tag noch.", arabic: "شكرًا جزيلًا ويومًا سعيدًا."),
+    ItemCard(english: "Tschüss.", arabic: "وداعًا."),
+
+    // ------------------------------------------------------------
+    // المجموعة 6: طلب المساعدة في شراء تذكرة
+    // ------------------------------------------------------------
+    ItemCard(english: "Entschuldigung.", arabic: "عذرًا."),
+    ItemCard(english: "Ja, bitte.", arabic: "نعم، تفضل."),
+    ItemCard(english: "Können Sie mir vielleicht helfen?", arabic: "هل يمكنك مساعدتي من فضلك؟"),
+    ItemCard(english: "Ich brauche ein Ticket zum Hauptbahnhof.", arabic: "أحتاج تذكرة إلى المحطة الرئيسية."),
+    ItemCard(english: "Zum Hauptbahnhof?", arabic: "إلى المحطة الرئيسية؟"),
+    ItemCard(english: "Sie brauchen ein Ticket für eine Zone.", arabic: "تحتاج إلى تذكرة لمنطقة واحدة."),
+    ItemCard(english: "Das kostet 1,80 Euro.", arabic: "هذا يكلف 1.80 يورو."),
+    ItemCard(english: "Alles klar. Danke sehr.", arabic: "حسنًا. شكرًا جزيلًا."),
+    ItemCard(english: "Bitte sehr.", arabic: "على الرحب والسعة."),
+
+    // ------------------------------------------------------------
+    // المجموعة 7: الحضانة واستلام الطفل
+    // ------------------------------------------------------------
+    ItemCard(english: "Komm rein!", arabic: "ادخل!"),
+    ItemCard(english: "Ich hole Elias heute etwas später ab.", arabic: "سآتي لأصطحب إلياس اليوم متأخرًا قليلًا."),
+    ItemCard(english: "Kein Problem, wir haben ja bis sechs geöffnet.", arabic: "لا مشكلة، فنحن مفتوحون حتى السادسة."),
+    ItemCard(english: "Ich denke, ich bin so um fünf Uhr da.", arabic: "أعتقد أنني سأكون هناك حوالي الساعة الخامسة."),
+    ItemCard(english: "Alles klar, dann bis später.", arabic: "حسنًا، إذًا أراك لاحقًا."),
+    ItemCard(english: "Viel Spaß, Elias!", arabic: "استمتع بوقتك يا إلياس!"),
+
+    // ------------------------------------------------------------
+    // المجموعة 8: الحديث عن روتين الصباح
+    // ------------------------------------------------------------
+    ItemCard(english: "Was machst du morgens als Erstes?", arabic: "ماذا تفعل أول شيء في الصباح؟"),
+    ItemCard(english: "Ich stehe um sieben Uhr auf.", arabic: "أستيقظ الساعة السابعة."),
+    ItemCard(english: "Zuerst putze ich meine Zähne.", arabic: "أولًا أنظف أسناني."),
+    ItemCard(english: "Danach dusche ich.", arabic: "بعد ذلك أستحم."),
+    ItemCard(english: "Dann frühstücke ich.", arabic: "ثم أتناول الإفطار."),
+    ItemCard(english: "Ich trinke Kaffee mit Milch.", arabic: "أشرب القهوة بالحليب."),
+    ItemCard(english: "Ich esse Brot oder Obst.", arabic: "آكل الخبز أو الفاكهة."),
+    ItemCard(english: "Während des Frühstücks schaue ich manchmal auf mein Handy.", arabic: "أثناء الإفطار أنظر أحيانًا إلى هاتفي."),
+    ItemCard(english: "Um acht Uhr verlasse ich das Haus.", arabic: "في الساعة الثامنة أغادر المنزل."),
+    ItemCard(english: "Manchmal fahre ich mit dem Bus.", arabic: "أحيانًا أذهب بالحافلة."),
+    ItemCard(english: "Manchmal gehe ich zu Fuß.", arabic: "أحيانًا أذهب سيرًا على الأقدام."),
+    ItemCard(english: "Auf dem Weg höre ich Musik.", arabic: "في الطريق أستمع إلى الموسيقى."),
+    ItemCard(english: "Am Morgen bin ich oft müde.", arabic: "أكون غالبًا متعبًا في الصباح."),
+    ItemCard(english: "Nach dem Kaffee fühle ich mich besser.", arabic: "بعد القهوة أشعر أنني أفضل."),
+    ItemCard(english: "Was machen die Deutschen am Morgen?", arabic: "ماذا يفعل الألمان في الصباح؟"),
+    ItemCard(english: "Ohne Kaffee geht erst einmal gar nichts.", arabic: "لا يمكنني فعل أي شيء في البداية من دون قهوة."),
+    ItemCard(english: "Ich öffne das Fenster und lasse frische Luft hinein.", arabic: "أفتح النافذة وأُدخل الهواء النقي."),
+    ItemCard(english: "Ich mache Sport, wenn ich Zeit habe.", arabic: "أمارس الرياضة عندما يكون لدي وقت."),
+    ItemCard(english: "Ich schaue morgens zuerst auf mein Handy.", arabic: "أنظر أولًا إلى هاتفي في الصباح."),
+    ItemCard(english: "Ich gehe direkt unter die Dusche.", arabic: "أذهب مباشرة للاستحمام."),
+    ItemCard(english: "Ich trinke ein Glas Wasser.", arabic: "أشرب كوبًا من الماء."),
+
+    // ------------------------------------------------------------
+    // المجموعة 9: تقديم التدريب العملي
+    // ------------------------------------------------------------
+    ItemCard(english: "Ein Praktikum ist eine zeitlich befristete Tätigkeit.", arabic: "التدريب العملي نشاط محدد بمدة زمنية."),
+    ItemCard(english: "Man arbeitet in einem Unternehmen oder in einer Organisation.", arabic: "يعمل الشخص في شركة أو مؤسسة."),
+    ItemCard(english: "Man sammelt praktische Erfahrungen.", arabic: "يكتسب الشخص خبرات عملية."),
+    ItemCard(english: "Man verbindet Theorie mit Praxis.", arabic: "يربط الشخص بين النظرية والتطبيق العملي."),
+    ItemCard(english: "Man bekommt einen Einblick in den Arbeitsalltag.", arabic: "يحصل الشخص على نظرة إلى الحياة اليومية في العمل."),
+    ItemCard(english: "Man prüft, ob ein Beruf zu den eigenen Interessen passt.", arabic: "يتحقق الشخص مما إذا كانت المهنة تناسب اهتماماته."),
+    ItemCard(english: "Ein Schulpraktikum findet während der Schulzeit statt.", arabic: "التدريب المدرسي يحدث أثناء فترة الدراسة."),
+    ItemCard(english: "Ein Studienpraktikum findet während des Studiums statt.", arabic: "التدريب الجامعي يحدث أثناء الدراسة الجامعية."),
+    ItemCard(english: "Ein freiwilliges Praktikum macht man aus eigenem Interesse.", arabic: "يقوم الشخص بالتدريب التطوعي بدافع اهتمامه الشخصي."),
+    ItemCard(english: "Ein Praktikum kann einige Wochen bis mehrere Monate dauern.", arabic: "يمكن أن يستمر التدريب من بضعة أسابيع إلى عدة أشهر."),
+
+    // ------------------------------------------------------------
+    // المجموعة 10: نص Mein Praktikum in Köln
+    // ------------------------------------------------------------
+    ItemCard(english: "Endlich bin ich in Köln und mache hier ein Praktikum.", arabic: "أخيرًا أنا في كولن وأقوم هنا بتدريب عملي."),
+    ItemCard(english: "Das Leben ist ganz anders als zu Hause.", arabic: "الحياة مختلفة تمامًا عن الحياة في المنزل."),
+    ItemCard(english: "Das Wetter ist auch anders.", arabic: "الطقس مختلف أيضًا."),
+    ItemCard(english: "Die Firma ist klein, aber es ist immer viel los.", arabic: "الشركة صغيرة، لكن يوجد دائمًا الكثير من العمل."),
+    ItemCard(english: "Ich muss schon um halb acht da sein.", arabic: "يجب أن أكون هناك في السابعة والنصف بالفعل."),
+    ItemCard(english: "Um zehn trinken meine Kollegin und ich zusammen Kaffee.", arabic: "في العاشرة أشرب أنا وزميلتي القهوة معًا."),
+    ItemCard(english: "Oder ich mache allein Pause.", arabic: "أو آخذ الاستراحة وحدي."),
+    ItemCard(english: "Am Vormittag haben wir oft Besprechungen.", arabic: "لدينا اجتماعات كثيرة قبل الظهر."),
+    ItemCard(english: "Die Besprechungen sind interessant und meistens auch lustig.", arabic: "الاجتماعات ممتعة وغالبًا مضحكة أيضًا."),
+    ItemCard(english: "Meine Chefin und meine Kollegen sind sehr nett.", arabic: "مديرتي وزملائي لطفاء جدًا."),
+    ItemCard(english: "Sie erklären viel, aber manchmal haben sie keine Zeit für meine Fragen.", arabic: "يشرحون الكثير، لكن أحيانًا لا يملكون وقتًا لأسئلتي."),
+    ItemCard(english: "Ich muss oft fragen: Was bedeutet das?", arabic: "يجب أن أسأل كثيرًا: ماذا يعني هذا؟"),
+    ItemCard(english: "Oder: Wie mache ich das?", arabic: "أو: كيف أفعل ذلك؟"),
+    ItemCard(english: "Ich kann schon viel allein machen, aber leider noch nicht alles.", arabic: "أستطيع بالفعل فعل أشياء كثيرة وحدي، لكن للأسف ليس كل شيء بعد."),
+    ItemCard(english: "Ich mache auch Fehler.", arabic: "أنا أرتكب أخطاء أيضًا."),
+    ItemCard(english: "Ich telefoniere mit Kunden oder arbeite am Computer.", arabic: "أتحدث هاتفيًا مع العملاء أو أعمل على الكمبيوتر."),
+    ItemCard(english: "Die Computerarbeit finde ich nicht so toll.", arabic: "لا أجد العمل على الكمبيوتر ممتعًا جدًا."),
+    ItemCard(english: "Aber ich telefoniere gern.", arabic: "لكنني أحب التحدث في الهاتف."),
+    ItemCard(english: "Meine Chefin nimmt mich auch zu Kunden mit.", arabic: "مديرتي تصطحبني معها أيضًا إلى العملاء."),
+    ItemCard(english: "Das finde ich super und dabei lerne ich viel.", arabic: "أرى أن هذا رائع، وأتعلم الكثير من خلاله."),
+    ItemCard(english: "Am Wochenende gehe ich in einen Club.", arabic: "في عطلة نهاية الأسبوع أذهب إلى نادٍ."),
+    ItemCard(english: "Dort spreche ich Deutsch und Spanisch.", arabic: "هناك أتحدث الألمانية والإسبانية."),
+    ItemCard(english: "Ich möchte noch lange in Köln bleiben.", arabic: "أريد أن أبقى في كولن مدة طويلة."),
+
+    // ------------------------------------------------------------
+    // المجموعة 11: جمل على أفعال الداتيف
+    // ------------------------------------------------------------
+    ItemCard(english: "Ich helfe dem Kind.", arabic: "أنا أساعد الطفل."),
+    ItemCard(english: "Ich danke der Lehrerin.", arabic: "أنا أشكر المعلمة."),
+    ItemCard(english: "Das Buch gehört dem Schüler.", arabic: "الكتاب يخص الطالب."),
+    ItemCard(english: "Die Musik gefällt mir.", arabic: "الموسيقى تعجبني."),
+    ItemCard(english: "Ich helfe dem Mann.", arabic: "أنا أساعد الرجل."),
+    ItemCard(english: "Wir gratulieren der Frau.", arabic: "نحن نهنئ المرأة."),
+    ItemCard(english: "Das Auto gehört dem Mädchen.", arabic: "السيارة تخص الفتاة."),
+    ItemCard(english: "Die Wohnung gehört der Frau.", arabic: "الشقة تخص المرأة."),
+    ItemCard(english: "Der Tisch gehört dem Lehrer.", arabic: "الطاولة تخص المعلم."),
+    ItemCard(english: "Das Buch gefällt dem Kind.", arabic: "الكتاب يعجب الطفل."),
+    ItemCard(english: "Die Tasche gefällt der Frau.", arabic: "الحقيبة تعجب المرأة."),
+    ItemCard(english: "Ich gebe dir das Buch.", arabic: "أنا أعطيك الكتاب."),
+    ItemCard(english: "Ich bringe dem Lehrer das Buch.", arabic: "أنا أحضر الكتاب للمعلم."),
+    ItemCard(english: "Ich bringe der Frau die Tasche.", arabic: "أنا أحضر الحقيبة للمرأة."),
+
+    // ------------------------------------------------------------
+    // المجموعة 12: Akkusativ أم Dativ؟
+    // ------------------------------------------------------------
+    ItemCard(english: "Der Lehrer kommt gleich.", arabic: "المعلم سيأتي حالًا."),
+    ItemCard(english: "Ich frage den Lehrer.", arabic: "أنا أسأل المعلم. (Akkusativ)"),
+    ItemCard(english: "Ich kaufe das Auto.", arabic: "أنا أشتري السيارة. (Akkusativ)"),
+    ItemCard(english: "Wir lesen die Zeitung.", arabic: "نحن نقرأ الجريدة. (Akkusativ)"),
+    ItemCard(english: "Ich rufe den Lehrer an.", arabic: "أنا أتصل بالمعلم. (Akkusativ)"),
+    ItemCard(english: "Ich besuche den Lehrer.", arabic: "أنا أزور المعلم. (Akkusativ)"),
+    ItemCard(english: "Ich helfe dem Lehrer.", arabic: "أنا أساعد المعلم. (Dativ)"),
+    ItemCard(english: "Ich fahre mit dem Auto.", arabic: "أنا أذهب بالسيارة. (mit + Dativ)"),
+    ItemCard(english: "Wir sprechen mit der Chefin.", arabic: "نحن نتحدث مع المديرة. (mit + Dativ)"),
+    ItemCard(english: "Ich spreche mit dem Chef.", arabic: "أنا أتحدث مع المدير."),
+    ItemCard(english: "Mit wem sprichst du?", arabic: "مع من تتحدث؟"),
+    ItemCard(english: "Mit wem fährst du?", arabic: "مع من تذهب؟"),
+    ItemCard(english: "Ich fahre mit einem Freund.", arabic: "أنا أذهب مع صديق."),
+    ItemCard(english: "Ich gehe mit der Tochter.", arabic: "أنا أذهب مع الابنة."),
+    ItemCard(english: "Ich kaufe ein Fahrrad für den Sohn.", arabic: "أشتري دراجة للابن. (für + Akkusativ)"),
+    ItemCard(english: "Ich kaufe einen Tisch für die Mutter.", arabic: "أشتري طاولة للأم."),
+    ItemCard(english: "Ich fahre mit dem Sohn.", arabic: "أنا أذهب مع الابن."),
+    ItemCard(english: "Ich kaufe ein Fahrrad für die Tochter.", arabic: "أشتري دراجة للابنة."),
+    ItemCard(english: "Ich fahre mit der Tochter.", arabic: "أنا أذهب مع الابنة."),
+
+    // ------------------------------------------------------------
+    // المجموعة 13: أدوات الربط وترتيب الجملة
+    // ------------------------------------------------------------
+    ItemCard(english: "Ich lerne Deutsch und ich lerne Spanisch.", arabic: "أنا أتعلم الألمانية وأتعلم الإسبانية."),
+    ItemCard(english: "Heute gehe ich ins Kino und dann treffe ich meine Freunde.", arabic: "اليوم أذهب إلى السينما ثم أقابل أصدقائي."),
+    ItemCard(english: "Ich kann Kaffee oder Tee trinken.", arabic: "يمكنني شرب القهوة أو الشاي."),
+    ItemCard(english: "Möchtest du Kaffee oder Tee trinken?", arabic: "هل تريد شرب القهوة أم الشاي؟"),
+    ItemCard(english: "Ich bin müde, aber ich gehe zur Arbeit.", arabic: "أنا متعب، لكنني أذهب إلى العمل."),
+    ItemCard(english: "Ich bin krank, aber ich gehe ins Kino.", arabic: "أنا مريض، لكنني أذهب إلى السينما."),
+    ItemCard(english: "Ich gehe heute Abend ins Kino.", arabic: "سأذهب مساء اليوم إلى السينما."),
+    ItemCard(english: "Heute Abend gehe ich ins Kino.", arabic: "مساء اليوم سأذهب إلى السينما."),
+
+    // ------------------------------------------------------------
+    // المجموعة 14: حوار أسئلة لورا في العمل
+    // ------------------------------------------------------------
+    ItemCard(english: "Laura, möchtest du auch einen Kaffee trinken?", arabic: "يا لورا، هل تريدين شرب القهوة أيضًا؟"),
+    ItemCard(english: "Gern, dann kann ich auch gleich etwas fragen.", arabic: "بكل سرور، عندها يمكنني أن أسأل عن شيء أيضًا."),
+    ItemCard(english: "Was hast du denn für Fragen?", arabic: "ما الأسئلة التي لديك؟"),
+    ItemCard(english: "Ich möchte nächste Woche am Mittwoch frei haben.", arabic: "أريد أن أحصل على إجازة يوم الأربعاء القادم."),
+    ItemCard(english: "Was muss ich da machen?", arabic: "ماذا يجب أن أفعل؟"),
+    ItemCard(english: "Du musst mit der Chefin sprechen.", arabic: "يجب أن تتحدثي مع المديرة."),
+    ItemCard(english: "Warum möchtest du denn Urlaub nehmen?", arabic: "لماذا تريدين أخذ إجازة؟"),
+    ItemCard(english: "Ich fahre mit einer Freundin und einem Freund zu einem Konzert nach Stuttgart.", arabic: "سأذهب مع صديقة وصديق إلى حفل موسيقي في شتوتغارت."),
+    ItemCard(english: "Wir fahren mit dem Auto und wollen dort übernachten.", arabic: "سنذهب بالسيارة ونريد المبيت هناك."),
+    ItemCard(english: "Kann ich am Dienstag auch schon um 15 Uhr gehen?", arabic: "هل يمكنني المغادرة يوم الثلاثاء في الساعة الثالثة أيضًا؟"),
+    ItemCard(english: "Die Arbeitszeit ist eigentlich bis 16 Uhr.", arabic: "وقت العمل في الحقيقة حتى الساعة الرابعة."),
+    ItemCard(english: "Sprich mit deinen Kolleginnen und mit der Chefin.", arabic: "تحدثي مع زميلاتك ومع المديرة."),
+    ItemCard(english: "Vielleicht ist es okay für sie.", arabic: "ربما يكون ذلك مناسبًا لها."),
+    ItemCard(english: "Fahren wir mit der U-Bahn oder mit dem Bus?", arabic: "هل نذهب بالمترو أم بالحافلة؟"),
+    ItemCard(english: "Die Firma von dem Kunden ist nicht im Zentrum.", arabic: "شركة العميل ليست في وسط المدينة."),
+    ItemCard(english: "Vielleicht fahren wir mit der U-Bahn und dann mit dem Taxi.", arabic: "ربما نذهب بالمترو ثم بسيارة الأجرة."),
+    ItemCard(english: "Und mit wem sprechen wir da?", arabic: "ومع من سنتحدث هناك؟"),
+    ItemCard(english: "Mit dem Chef und mit einer Assistentin.", arabic: "مع المدير ومع مساعدة إدارية."),
+    ItemCard(english: "Herr Palco ist sehr nett.", arabic: "السيد بالكو لطيف جدًا."),
+    ItemCard(english: "Ich bin schon neugierig.", arabic: "أنا متشوق بالفعل."),
+    ItemCard(english: "Morgen habe ich Geburtstag.", arabic: "عيد ميلادي غدًا."),
+    ItemCard(english: "Ich möchte gern mit allen Mitarbeitern feiern.", arabic: "أود الاحتفال مع جميع الموظفين."),
+    ItemCard(english: "Ich bringe einen Schokoladenkuchen mit.", arabic: "سأحضر معي كعكة شوكولاتة."),
+    ItemCard(english: "Dann können wir am Vormittag zusammen feiern.", arabic: "عندها يمكننا الاحتفال معًا قبل الظهر."),
+
+    // ------------------------------------------------------------
+    // المجموعة 15: أسئلة تدريبية من محتوى الدرس
+    // ------------------------------------------------------------
+    ItemCard(english: "Was macht Laura in Köln?", arabic: "ماذا تفعل لورا في كولن؟"),
+    ItemCard(english: "Wo macht Laura ihr Praktikum?", arabic: "أين تقوم لورا بتدريبها العملي؟"),
+    ItemCard(english: "Wann beginnt die Arbeit?", arabic: "متى يبدأ العمل؟"),
+    ItemCard(english: "Wann machen Laura und ihre Kollegin eine Pause?", arabic: "متى تأخذ لورا وزميلتها استراحة؟"),
+    ItemCard(english: "Was machen sie am Vormittag?", arabic: "ماذا يفعلون قبل الظهر؟"),
+    ItemCard(english: "Wie sind die Chefin und die Kollegen?", arabic: "كيف تكون المديرة والزملاء؟"),
+    ItemCard(english: "Haben sie immer Zeit für Fragen?", arabic: "هل لديهم وقت دائمًا للأسئلة؟"),
+    ItemCard(english: "Womit arbeitet Laura?", arabic: "بماذا تعمل لورا؟"),
+    ItemCard(english: "Telefoniert Laura gern?", arabic: "هل تحب لورا التحدث في الهاتف؟"),
+    ItemCard(english: "Was macht die Chefin mit Laura?", arabic: "ماذا تفعل المديرة مع لورا؟"),
+    ItemCard(english: "Was macht Laura am Wochenende?", arabic: "ماذا تفعل لورا في عطلة نهاية الأسبوع؟"),
+    ItemCard(english: "Welche Sprachen spricht Laura?", arabic: "ما اللغات التي تتحدثها لورا؟"),
+    ItemCard(english: "Warum möchte Laura lange in Köln bleiben?", arabic: "لماذا تريد لورا البقاء طويلًا في كولن؟"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Netzwerk neu A1.1 - Kapitel 7 Modul 1 - الجمل والمحادثات",
+      items: sentences,
+      primaryColor: const Color(0xFF1A6B8A),
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) القواعد والشرح - Grammatik
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_7_Modul1GrammatikScreenDwa extends StatelessWidget {
+  final List<LearningItem> words = [
+    // ------------------------------------------------------------
+    // 1. ما هو Dativ؟
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ ما هو Dativ؟",
+        secondaryText: "الداتيف حالة إعرابية في الألمانية. نستخدمها غالبًا للشخص الذي يستقبل شيئًا أو يستفيد من الفعل. السؤال الذي يساعدنا على معرفتها هو: Wem? = لمن؟"
+    ),
+    LearningItem(
+        primaryText: "Ich gebe dem Mann das Buch.",
+        secondaryText: "أنا أعطي الرجل الكتاب. نسأل: Wem gebe ich das Buch? لمن أعطي الكتاب؟ dem Mann. إذن dem Mann في حالة Dativ."
+    ),
+    LearningItem(
+        primaryText: "➤ الفرق بين Nominativ و Akkusativ و Dativ",
+        secondaryText: "Nominativ = الفاعل الذي يقوم بالفعل. Akkusativ = المفعول به المباشر، وغالبًا نسأل عنه Wen? أو Was? Dativ = الشخص الذي يصل إليه الشيء أو يقع عليه أثر الفعل، ونسأل عنه Wem?"
+    ),
+    LearningItem(
+        primaryText: "Der Lehrer kommt gleich.",
+        secondaryText: "المعلم سيأتي حالًا. Der Lehrer هو الفاعل، لذلك Nominativ."
+    ),
+    LearningItem(
+        primaryText: "Ich frage den Lehrer.",
+        secondaryText: "أنا أسأل المعلم. den Lehrer هو المفعول المباشر، لذلك Akkusativ."
+    ),
+    LearningItem(
+        primaryText: "Ich helfe dem Lehrer.",
+        secondaryText: "أنا أساعد المعلم. helfen يأخذ Dativ، لذلك نقول dem Lehrer وليس den Lehrer."
+    ),
+
+    // ------------------------------------------------------------
+    // 2. أدوات التعريف في الحالات الثلاث
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ أدوات التعريف: der / die / das",
+        secondaryText: "مذكر: der في Nominativ، و den في Akkusativ، و dem في Dativ. محايد: das ثم das ثم dem. مؤنث: die ثم die ثم der. الجمع: die ثم die ثم den، وغالبًا نضيف n إلى الاسم إذا كان ممكنًا."
+    ),
+    LearningItem(
+        primaryText: "Maskulin: der → den → dem",
+        secondaryText: "der Mann (Nominativ) / den Mann (Akkusativ) / dem Mann (Dativ)."
+    ),
+    LearningItem(
+        primaryText: "Neutral: das → das → dem",
+        secondaryText: "das Kind (Nominativ) / das Kind (Akkusativ) / dem Kind (Dativ)."
+    ),
+    LearningItem(
+        primaryText: "Feminin: die → die → der",
+        secondaryText: "die Frau (Nominativ) / die Frau (Akkusativ) / der Frau (Dativ)."
+    ),
+    LearningItem(
+        primaryText: "Plural: die → die → den + n",
+        secondaryText: "die Kinder / die Kinder / den Kindern. في الجمع مع Dativ نضيف n إلى الاسم غالبًا: den Kindern، den Schülern."
+    ),
+
+    // ------------------------------------------------------------
+    // 3. أدوات التنكير في الحالات الثلاث
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ أدوات التنكير: ein / eine",
+        secondaryText: "المذكر: ein في Nominativ، einen في Akkusativ، einem في Dativ. المحايد: ein ثم ein ثم einem. المؤنث: eine ثم eine ثم einer. لا توجد أداة تنكير للجمع."
+    ),
+    LearningItem(
+        primaryText: "Maskulin: ein → einen → einem",
+        secondaryText: "ein Mann / einen Mann / einem Mann."
+    ),
+    LearningItem(
+        primaryText: "Neutral: ein → ein → einem",
+        secondaryText: "ein Kind / ein Kind / einem Kind."
+    ),
+    LearningItem(
+        primaryText: "Feminin: eine → eine → einer",
+        secondaryText: "eine Frau / eine Frau / einer Frau."
+    ),
+    LearningItem(
+        primaryText: "Plural im Dativ",
+        secondaryText: "الجمع ليس له ein/eine. مع Dativ نستخدم den ونضيف n إلى الاسم غالبًا: mit den Kindern."
+    ),
+
+    // ------------------------------------------------------------
+    // 4. ضمائر Dativ الشخصية
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ Personalpronomen im Dativ",
+        secondaryText: "ضمائر الداتيف: ich = mir، du = dir، er = ihm، sie = ihr، es = ihm، wir = uns، ihr = euch، sie = ihnen، Sie الرسمية = Ihnen."
+    ),
+    LearningItem(
+        primaryText: "ich → mir",
+        secondaryText: "أنا → لي / إياي. Beispiel: Er hilft mir. هو يساعدني."
+    ),
+    LearningItem(
+        primaryText: "du → dir",
+        secondaryText: "أنت → لك. Beispiel: Ich gebe dir das Buch. أنا أعطيك الكتاب."
+    ),
+    LearningItem(
+        primaryText: "er / es → ihm",
+        secondaryText: "هو / المحايد → له. Beispiel: Das Buch gefällt ihm. الكتاب يعجبه."
+    ),
+    LearningItem(
+        primaryText: "sie → ihr",
+        secondaryText: "هي → لها. Beispiel: Ich helfe ihr. أنا أساعدها."
+    ),
+    LearningItem(
+        primaryText: "wir → uns",
+        secondaryText: "نحن → لنا / إيانا."
+    ),
+    LearningItem(
+        primaryText: "ihr → euch",
+        secondaryText: "أنتم → لكم."
+    ),
+    LearningItem(
+        primaryText: "sie / Sie → ihnen / Ihnen",
+        secondaryText: "هم → لهم. Sie الرسمية → لحضرتك / لحضراتكم."
+    ),
+
+    // ------------------------------------------------------------
+    // 5. الأفعال التي تأخذ Dativ
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ Verben mit Dativ",
+        secondaryText: "هناك أفعال ألمانية يأتي بعدها الشخص في Dativ. احفظ الفعل مع الحالة، ولا تترجم ترتيب الجملة حرفيًا."
+    ),
+    LearningItem(
+        primaryText: "helfen + Dativ",
+        secondaryText: "يساعد. Ich helfe dem Kind. أساعد الطفل. نقول dem Kind وليس das Kind بعد helfen."
+    ),
+    LearningItem(
+        primaryText: "danken + Dativ",
+        secondaryText: "يشكر. Ich danke der Lehrerin. أشكر المعلمة."
+    ),
+    LearningItem(
+        primaryText: "gehören + Dativ",
+        secondaryText: "يخص / يكون ملكًا لـ. Das Buch gehört dem Schüler. الكتاب يخص الطالب."
+    ),
+    LearningItem(
+        primaryText: "gefallen + Dativ",
+        secondaryText: "يعجب. Die Musik gefällt mir. الموسيقى تعجبني. الشيء الذي يعجب هو الفاعل، والشخص الذي يعجبه يكون Dativ."
+    ),
+    LearningItem(
+        primaryText: "gratulieren + Dativ",
+        secondaryText: "يهنئ. Wir gratulieren der Frau. نحن نهنئ المرأة."
+    ),
+
+    // ------------------------------------------------------------
+    // 6. أفعال تأخذ Akkusativ للمقارنة
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ Verben mit Akkusativ",
+        secondaryText: "بعض الأفعال تأخذ مفعولًا مباشرًا في Akkusativ. من أمثلة الدرس: fragen، kaufen، lesen، anrufen، besuchen."
+    ),
+    LearningItem(
+        primaryText: "fragen + Akkusativ",
+        secondaryText: "Ich frage den Lehrer. أنا أسأل المعلم."
+    ),
+    LearningItem(
+        primaryText: "kaufen + Akkusativ",
+        secondaryText: "Ich kaufe das Auto. أنا أشتري السيارة."
+    ),
+    LearningItem(
+        primaryText: "lesen + Akkusativ",
+        secondaryText: "Wir lesen die Zeitung. نحن نقرأ الجريدة."
+    ),
+    LearningItem(
+        primaryText: "anrufen + Akkusativ",
+        secondaryText: "Ich rufe den Lehrer an. أنا أتصل بالمعلم."
+    ),
+    LearningItem(
+        primaryText: "besuchen + Akkusativ",
+        secondaryText: "Ich besuche den Lehrer. أنا أزور المعلم."
+    ),
+    LearningItem(
+        primaryText: "مقارنة مهمة",
+        secondaryText: "Ich besuche den Lehrer = أزور المعلم (Akkusativ). Ich helfe dem Lehrer = أساعد المعلم (Dativ). لاحظ den مقابل dem."
+    ),
+
+    // ------------------------------------------------------------
+    // 7. حرف الجر mit + Dativ
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ mit + Dativ",
+        secondaryText: "حرف الجر mit معناه «مع» أو «بواسطة»، ويأتي بعده الاسم دائمًا في Dativ. غيّر أداة الاسم بعد mit حسب جنسه وعدده."
+    ),
+    LearningItem(
+        primaryText: "der Freund → mit dem Freund",
+        secondaryText: "الصديق → مع الصديق. المذكر der يتحول إلى dem."
+    ),
+    LearningItem(
+        primaryText: "ein Freund → mit einem Freund",
+        secondaryText: "صديق → مع صديق. ein المذكر يتحول إلى einem."
+    ),
+    LearningItem(
+        primaryText: "das Auto → mit dem Auto",
+        secondaryText: "السيارة → بالسيارة. المحايد das يتحول إلى dem."
+    ),
+    LearningItem(
+        primaryText: "ein Taxi → mit einem Taxi",
+        secondaryText: "سيارة أجرة → بسيارة أجرة."
+    ),
+    LearningItem(
+        primaryText: "die Freundin → mit der Freundin",
+        secondaryText: "الصديقة → مع الصديقة. المؤنث die يتحول إلى der."
+    ),
+    LearningItem(
+        primaryText: "eine Freundin → mit einer Freundin",
+        secondaryText: "صديقة → مع صديقة. eine تتحول إلى einer."
+    ),
+    LearningItem(
+        primaryText: "die Freunde → mit den Freunden",
+        secondaryText: "الأصدقاء → مع الأصدقاء. الجمع في Dativ يأخذ den وغالبًا نضيف n إلى الاسم."
+    ),
+    LearningItem(
+        primaryText: "Mit wem?",
+        secondaryText: "مع من؟ نستخدم هذا السؤال للسؤال عن الشخص الذي نذهب أو نتحدث معه. Beispiel: Mit wem sprichst du? Mit dem Chef."
+    ),
+
+    // ------------------------------------------------------------
+    // 8. حرف الجر für + Akkusativ
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ für + Akkusativ",
+        secondaryText: "حرف الجر für معناه «من أجل / لـ»، ويأتي بعده الاسم في Akkusativ، وليس Dativ."
+    ),
+    LearningItem(
+        primaryText: "der Sohn → für den Sohn",
+        secondaryText: "الابن → من أجل الابن. المذكر der يتحول إلى den."
+    ),
+    LearningItem(
+        primaryText: "ein Sohn → für einen Sohn",
+        secondaryText: "ابن → من أجل ابن. ein تتحول إلى einen."
+    ),
+    LearningItem(
+        primaryText: "die Mutter → für die Mutter",
+        secondaryText: "الأم → من أجل الأم. المؤنث لا يتغير في Akkusativ."
+    ),
+    LearningItem(
+        primaryText: "das Kind → für das Kind",
+        secondaryText: "الطفل → من أجل الطفل. المحايد لا يتغير في Akkusativ."
+    ),
+    LearningItem(
+        primaryText: "مقارنة mit و für",
+        secondaryText: "Ich fahre mit dem Sohn = أذهب مع الابن (mit + Dativ). Ich kaufe ein Rad für den Sohn = أشتري دراجة للابن (für + Akkusativ)."
+    ),
+
+    // ------------------------------------------------------------
+    // 9. الجملة التي تحتوي على Dativ و Akkusativ
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "Ich gebe dem Mann das Buch.",
+        secondaryText: "أعطي الرجل الكتاب. dem Mann = Dativ، الشخص الذي يستقبل. das Buch = Akkusativ، الشيء الذي يتم إعطاؤه."
+    ),
+    LearningItem(
+        primaryText: "Ich bringe dem Lehrer das Buch.",
+        secondaryText: "أحضر الكتاب للمعلم. dem Lehrer هو المستفيد Dativ، وdas Buch هو الشيء Akkusativ."
+    ),
+    LearningItem(
+        primaryText: "Ich bringe der Frau die Tasche.",
+        secondaryText: "أحضر الحقيبة للمرأة. der Frau = Dativ، die Tasche = Akkusativ."
+    ),
+
+    // ------------------------------------------------------------
+    // 10. أدوات الربط und / oder / aber
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ und = و",
+        secondaryText: "نستخدم und لربط كلمتين أو جملتين وإضافة معلومة. لا يتغير ترتيب الفعل في الجملة العادية بعد und."
+    ),
+    LearningItem(
+        primaryText: "Ich lerne Deutsch und ich lerne Spanisch.",
+        secondaryText: "أنا أتعلم الألمانية وأتعلم الإسبانية."
+    ),
+    LearningItem(
+        primaryText: "➤ oder = أو",
+        secondaryText: "نستخدم oder عندما نعرض اختيارًا بين شيئين أو أكثر."
+    ),
+    LearningItem(
+        primaryText: "Möchtest du Kaffee oder Tee?",
+        secondaryText: "هل تريد قهوة أم شايًا؟"
+    ),
+    LearningItem(
+        primaryText: "➤ aber = لكن",
+        secondaryText: "نستخدم aber للتعبير عن التضاد أو المفاجأة بين فكرتين."
+    ),
+    LearningItem(
+        primaryText: "Ich bin müde, aber ich gehe zur Arbeit.",
+        secondaryText: "أنا متعب، لكنني أذهب إلى العمل."
+    ),
+
+    // ------------------------------------------------------------
+    // 11. ترتيب الجملة ومكان الفعل
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ ترتيب الجملة الألمانية",
+        secondaryText: "في الجملة الرئيسية يأتي الفعل المصرف في المركز الثاني. يمكن أن نبدأ بالفاعل أو بظرف زمان، لكن إذا بدأنا بظرف الزمان يبقى الفعل في المركز الثاني ويأتي الفاعل بعده."
+    ),
+    LearningItem(
+        primaryText: "Ich gehe heute Abend ins Kino.",
+        secondaryText: "أنا أذهب إلى السينما مساء اليوم. Ich في البداية، ثم الفعل gehe."
+    ),
+    LearningItem(
+        primaryText: "Heute Abend gehe ich ins Kino.",
+        secondaryText: "مساء اليوم أذهب إلى السينما. بدأنا بظرف الزمان Heute Abend، لذلك يأتي الفعل gehe ثانيًا ثم الفاعل ich."
+    ),
+    LearningItem(
+        primaryText: "Subjekt + Verb + Ergänzung",
+        secondaryText: "فاعل + فعل + تكملة. مثال: Ich trinke Kaffee."
+    ),
+    LearningItem(
+        primaryText: "Zeitangabe + Verb + Subjekt + Ergänzung",
+        secondaryText: "ظرف زمان + الفعل + الفاعل + التكملة. مثال: Heute trinke ich Kaffee."
+    ),
+
+    // ------------------------------------------------------------
+    // 12. ترتيب أحداث اليوم
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ Zuerst – dann – danach – zum Schluss",
+        secondaryText: "كلمات لترتيب الأحداث: أولًا، ثم، بعد ذلك، وفي النهاية. نستخدمها لشرح الروتين اليومي بالترتيب."
+    ),
+    LearningItem(
+        primaryText: "Zuerst stehe ich um sieben Uhr auf.",
+        secondaryText: "أولًا أستيقظ الساعة السابعة."
+    ),
+    LearningItem(
+        primaryText: "Dann trinke ich meinen Kaffee.",
+        secondaryText: "ثم أشرب قهوتي."
+    ),
+    LearningItem(
+        primaryText: "Danach gehe ich zur Arbeit.",
+        secondaryText: "بعد ذلك أذهب إلى العمل."
+    ),
+    LearningItem(
+        primaryText: "Zum Schluss mache ich meine Aufgabe.",
+        secondaryText: "في النهاية أنجز مهمتي."
+    ),
+
+    // ------------------------------------------------------------
+    // 13. gern و nicht gern
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ gern",
+        secondaryText: "تعني أن الشخص يحب القيام بشيء. تأتي غالبًا بعد الفعل أو في نهاية الجزء الذي يصف النشاط."
+    ),
+    LearningItem(
+        primaryText: "Ich telefoniere gern.",
+        secondaryText: "أحب التحدث في الهاتف."
+    ),
+    LearningItem(
+        primaryText: "Ich trinke gern Kaffee.",
+        secondaryText: "أحب شرب القهوة."
+    ),
+    LearningItem(
+        primaryText: "➤ nicht gern",
+        secondaryText: "تعني أن الشخص لا يحب القيام بشيء."
+    ),
+    LearningItem(
+        primaryText: "Ich arbeite nicht gern am Computer.",
+        secondaryText: "لا أحب العمل على الكمبيوتر."
+    ),
+
+    // ------------------------------------------------------------
+    // 14. وصف الروتين باستخدام أفعال منفصلة
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ الأفعال القابلة للانفصال: aufstehen",
+        secondaryText: "الفعل aufstehen يتكون من auf + stehen. في الجملة الرئيسية المصرفة ينفصل الجزء auf ويأتي في نهاية الجملة."
+    ),
+    LearningItem(
+        primaryText: "Ich stehe um sieben Uhr auf.",
+        secondaryText: "أستيقظ الساعة السابعة. الفعل المصرف stehe في المركز الثاني، والجزء auf في نهاية الجملة."
+    ),
+
+    // ------------------------------------------------------------
+    // 15. التعبير عن الوقت والضرورة والقدرة
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "um + Uhrzeit",
+        secondaryText: "نستخدم um مع الساعة المحددة: um sieben Uhr = الساعة السابعة، um halb acht = السابعة والنصف."
+    ),
+    LearningItem(
+        primaryText: "müssen + Infinitiv",
+        secondaryText: "müssen يعبر عن الوجوب أو الضرورة. الفعل الثاني يأتي في المصدر في نهاية الجملة: Ich muss mit der Chefin sprechen."
+    ),
+    LearningItem(
+        primaryText: "können + Infinitiv",
+        secondaryText: "können يعبر عن القدرة أو الإمكانية: Ich kann allein arbeiten. أستطيع العمل وحدي."
+    ),
+    LearningItem(
+        primaryText: "möchten + Infinitiv",
+        secondaryText: "möchten للتعبير بأدب عن الرغبة: Ich möchte frei haben. أود الحصول على إجازة."
+    ),
+
+    // ------------------------------------------------------------
+    // 16. ملاحظة عن الماضي الوارد في الرسالة
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ تعبيرات الماضي الموجودة في نص الرسالة",
+        secondaryText: "وردت في رسالة نهاية الأسبوع أمثلة مثل war، haben gespielt، haben gegrillt، habe besucht، hat gebacken. هذه أمثلة لفهم الرسالة، وليست شرحًا كاملًا لقاعدة الماضي في هذا المودول."
+    ),
+    LearningItem(
+        primaryText: "Am Samstag war ich mit meinen Freunden im Park.",
+        secondaryText: "يوم السبت كنت في الحديقة مع أصدقائي."
+    ),
+    LearningItem(
+        primaryText: "Wir haben Fußball gespielt und gegrillt.",
+        secondaryText: "لعبنا كرة القدم وقمنا بالشواء."
+    ),
+
+    // ------------------------------------------------------------
+    // 17. النطق: st في بداية الكلمة أو المقطع
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "➤ نطق st في الألمانية",
+        secondaryText: "بحسب شرح الاستماع في الدرس: عندما يأتي st في بداية الكلمة أو بداية مقطع يُنطق غالبًا مثل شت (شت). أمثلة: Stadt، stehen، aufstehen، frühstücken."
+    ),
+    LearningItem(
+        primaryText: "Stadt",
+        secondaryText: "مدينة. يبدأ st في أول الكلمة، فيُنطق شتادت تقريبًا."
+    ),
+    LearningItem(
+        primaryText: "aufstehen",
+        secondaryText: "يستيقظ. المقطع stehen يبدأ بـ st، فيُنطق شتيهن تقريبًا."
+    ),
+    LearningItem(
+        primaryText: "➤ نطق st في نهاية الكلمة أو داخلها",
+        secondaryText: "عندما يأتي st في نهاية الكلمة أو في موضع غير بداية الكلمة/المقطع يُنطق غالبًا s+t منفصلين، مثل fest و lustig و Samstag، وفق أمثلة الدرس."
+    ),
+    LearningItem(
+        primaryText: "fest",
+        secondaryText: "ثابت / احتفال حسب السياق. نطق st هنا ليس شت."
+    ),
+    LearningItem(
+        primaryText: "Samstag",
+        secondaryText: "يوم السبت. مثال على نطق st داخل الكلمة كما ورد في شرح الدرس."
+    ),
+
+    // ------------------------------------------------------------
+    // 18. فهم نص التدريب العملي - نقاط للمراجعة
+    // ------------------------------------------------------------
+    LearningItem(
+        primaryText: "Laura macht ein Praktikum in Köln.",
+        secondaryText: "لورا تقوم بتدريب عملي في كولن."
+    ),
+    LearningItem(
+        primaryText: "Die Firma ist klein, aber es ist viel los.",
+        secondaryText: "الشركة صغيرة، لكن العمل فيها كثير."
+    ),
+    LearningItem(
+        primaryText: "Um halb acht beginnt die Arbeit.",
+        secondaryText: "يبدأ العمل الساعة السابعة والنصف."
+    ),
+    LearningItem(
+        primaryText: "Um zehn gibt es eine Pause mit Kaffee.",
+        secondaryText: "في العاشرة توجد استراحة مع القهوة."
+    ),
+    LearningItem(
+        primaryText: "Am Vormittag gibt es oft Besprechungen.",
+        secondaryText: "توجد اجتماعات غالبًا قبل الظهر."
+    ),
+    LearningItem(
+        primaryText: "Die Chefin und die Kollegen sind nett und helfen.",
+        secondaryText: "المديرة والزملاء لطفاء ويساعدون."
+    ),
+    LearningItem(
+        primaryText: "Manchmal haben sie keine Zeit für Fragen.",
+        secondaryText: "أحيانًا لا يملكون وقتًا للأسئلة."
+    ),
+    LearningItem(
+        primaryText: "Laura arbeitet am Computer oder telefoniert mit Kunden.",
+        secondaryText: "لورا تعمل على الكمبيوتر أو تتحدث هاتفيًا مع العملاء."
+    ),
+    LearningItem(
+        primaryText: "Manchmal darf sie zu Kunden mitgehen.",
+        secondaryText: "أحيانًا يُسمح لها بمرافقة زملائها إلى العملاء."
+    ),
+    LearningItem(
+        primaryText: "Das gefällt ihr.",
+        secondaryText: "هذا يعجبها."
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(
+        primaryText: "مراجعة: اسأل نفسك Wem? لتحديد Dativ",
+        secondaryText: "مثال: Ich gebe dem Kind einen Ball. أسأل: لمن أعطي الكرة؟ dem Kind. إذن dem Kind في Dativ."
+    ),
+    LearningItem(
+        primaryText: "مراجعة: اسأل نفسك Wen? أو Was? لتحديد Akkusativ",
+        secondaryText: "مثال: Ich kaufe den Tisch. ماذا أشتري؟ den Tisch. إذن den Tisch في Akkusativ."
+    ),
+    LearningItem(
+        primaryText: "تدريب: حوّل der Mann إلى Dativ",
+        secondaryText: "الإجابة: dem Mann."
+    ),
+    LearningItem(
+        primaryText: "تدريب: حوّل die Frau إلى Dativ",
+        secondaryText: "الإجابة: der Frau."
+    ),
+    LearningItem(
+        primaryText: "تدريب: حوّل das Kind إلى Dativ",
+        secondaryText: "الإجابة: dem Kind."
+    ),
+    LearningItem(
+        primaryText: "تدريب: حوّل die Kinder إلى Dativ",
+        secondaryText: "الإجابة: den Kindern."
+    ),
+    LearningItem(
+        primaryText: "تدريب: ein Freund بعد mit",
+        secondaryText: "الإجابة: mit einem Freund."
+    ),
+    LearningItem(
+        primaryText: "تدريب: eine Freundin بعد mit",
+        secondaryText: "الإجابة: mit einer Freundin."
+    ),
+    LearningItem(
+        primaryText: "تدريب: der Sohn بعد für",
+        secondaryText: "الإجابة: für den Sohn."
+    ),
+    LearningItem(
+        primaryText: "تدريب: der Lehrer مع helfen",
+        secondaryText: "الإجابة: Ich helfe dem Lehrer."
+    ),
+    LearningItem(
+        primaryText: "تدريب: der Lehrer مع besuchen",
+        secondaryText: "الإجابة: Ich besuche den Lehrer."
+    ),
+    LearningItem(
+        primaryText: "تدريب: رتّب الجملة: heute Abend / ich / ins Kino / gehe",
+        secondaryText: "الإجابة: Heute Abend gehe ich ins Kino. الفعل gehe في المركز الثاني."
+    ),
+    LearningItem(
+        primaryText: "تدريب: اربط الجملتين باستخدام und",
+        secondaryText: "Ich lerne Deutsch und ich lerne Spanisch."
+    ),
+    LearningItem(
+        primaryText: "تدريب: اختر بين Kaffee و Tee",
+        secondaryText: "Möchtest du Kaffee oder Tee?"
+    ),
+    LearningItem(
+        primaryText: "تدريب: أكمل بالتضاد باستخدام aber",
+        secondaryText: "Ich bin müde, aber ich gehe zur Arbeit."
+    ),
+    LearningItem(
+        primaryText: "تدريب: رتّب روتين الصباح",
+        secondaryText: "Zuerst stehe ich auf. Dann putze ich meine Zähne. Danach frühstücke ich. Zum Schluss gehe ich zur Arbeit."
+    ),
+    LearningItem(
+        primaryText: "تدريب: تحدث عن عملك",
+        secondaryText: "Ich arbeite am Computer. Ich telefoniere mit Kunden. Ich spreche mit meinem Chef."
+    ),
+    LearningItem(
+        primaryText: "تدريب: تحدث عن الصباح",
+        secondaryText: "Ich stehe um sieben Uhr auf. Dann dusche ich und frühstücke. Danach gehe ich zur Arbeit."
+    ),
+    LearningItem(
+        primaryText: "تدريب: تحدث عن التدريب العملي",
+        secondaryText: "Ich mache ein Praktikum. Meine Firma ist klein. Meine Kollegen sind nett. Ich lerne viel."
+    ),
+    LearningItem(
+        primaryText: "تدريب: اسأل عن المساعدة بأدب",
+        secondaryText: "Können Sie mir bitte helfen?"
+    ),
+    LearningItem(
+        primaryText: "تدريب: اطلب من شخص التوقيع",
+        secondaryText: "Können Sie bitte hier unterschreiben?"
+    ),
+    LearningItem(
+        primaryText: "تدريب: اطلب قهوة سفري",
+        secondaryText: "Einen Kaffee zum Mitnehmen, bitte."
+    ),
+    LearningItem(
+        primaryText: "تدريب: أخبر زميلك أن لديك موعدًا",
+        secondaryText: "Wir haben einen Termin."
+    ),
+    LearningItem(
+        primaryText: "تدريب: أخبر شخصًا أنك ستصطحبه",
+        secondaryText: "Ich hole dich ab."
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "Netzwerk neu A1.1 - Kapitel 7 Modul 1 - القواعد والشرح والتدريبات",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+//7 modul 2
+
+// ============================================================
+
+// ============================================================
+// 1) المفردات - Wortschatz
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_7_Modul2CardsScreenDwa extends StatelessWidget {
+  final List<LearningCard> Cards = [
+    // ------------------------------------------------------------
+    // المجموعة 1: الأماكن والاتجاهات
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "die Bank", secondaryText: "البنك"),
+    LearningCard(primaryText: "das Kino", secondaryText: "السينما"),
+    LearningCard(primaryText: "die Schule", secondaryText: "المدرسة"),
+    LearningCard(primaryText: "das Büro", secondaryText: "المكتب"),
+    LearningCard(primaryText: "die Firma", secondaryText: "الشركة"),
+    LearningCard(primaryText: "das Restaurant", secondaryText: "المطعم"),
+    LearningCard(primaryText: "das Krankenhaus", secondaryText: "المستشفى"),
+    LearningCard(primaryText: "der Supermarkt", secondaryText: "السوبر ماركت"),
+    LearningCard(primaryText: "der Markt", secondaryText: "السوق"),
+    LearningCard(primaryText: "die Post", secondaryText: "مكتب البريد"),
+    LearningCard(primaryText: "der Hauptbahnhof", secondaryText: "محطة القطار الرئيسية"),
+    LearningCard(primaryText: "die Straße", secondaryText: "الشارع"),
+    LearningCard(primaryText: "der Stadtpark", secondaryText: "حديقة المدينة"),
+    LearningCard(primaryText: "der See", secondaryText: "البحيرة"),
+    LearningCard(primaryText: "das Schwimmbad", secondaryText: "حمام السباحة"),
+    LearningCard(primaryText: "der Aufzug", secondaryText: "المصعد"),
+    LearningCard(primaryText: "der Stock", secondaryText: "الطابق"),
+    LearningCard(primaryText: "der Raum", secondaryText: "الغرفة"),
+    LearningCard(primaryText: "das Zimmer", secondaryText: "الغرفة"),
+    LearningCard(primaryText: "der Arzt", secondaryText: "الطبيب"),
+    LearningCard(primaryText: "die Ärztin", secondaryText: "الطبيبة"),
+    LearningCard(primaryText: "der Chef", secondaryText: "المدير"),
+    LearningCard(primaryText: "die Chefin", secondaryText: "المديرة"),
+    LearningCard(primaryText: "der Freund", secondaryText: "الصديق"),
+    LearningCard(primaryText: "die Freundin", secondaryText: "الصديقة"),
+    LearningCard(primaryText: "der Kunde", secondaryText: "العميل"),
+    LearningCard(primaryText: "die Kundin", secondaryText: "العميلة"),
+    LearningCard(primaryText: "die Besprechung", secondaryText: "الاجتماع"),
+
+    // ------------------------------------------------------------
+    // المجموعة 2: العمل والكمبيوتر
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "der Computer", secondaryText: "الكمبيوتر"),
+    LearningCard(primaryText: "die Datei", secondaryText: "الملف"),
+    LearningCard(primaryText: "das Passwort", secondaryText: "كلمة المرور"),
+    LearningCard(primaryText: "der Drucker", secondaryText: "الطابعة"),
+    LearningCard(primaryText: "der Text", secondaryText: "النص"),
+    LearningCard(primaryText: "das Dokument", secondaryText: "المستند"),
+    LearningCard(primaryText: "die E-Mail", secondaryText: "البريد الإلكتروني"),
+    LearningCard(primaryText: "die Nachricht", secondaryText: "الرسالة / الخبر"),
+    LearningCard(primaryText: "der Bericht", secondaryText: "التقرير"),
+    LearningCard(primaryText: "die Präsentation", secondaryText: "العرض التقديمي"),
+    LearningCard(primaryText: "das Meeting", secondaryText: "الاجتماع"),
+    LearningCard(primaryText: "das Projekt", secondaryText: "المشروع"),
+    LearningCard(primaryText: "der Termin", secondaryText: "الموعد"),
+    LearningCard(primaryText: "der Kundentermin", secondaryText: "موعد مع عميل"),
+    LearningCard(primaryText: "der Kollege", secondaryText: "زميل العمل"),
+    LearningCard(primaryText: "die Kollegin", secondaryText: "زميلة العمل"),
+    LearningCard(primaryText: "der Arbeitstag", secondaryText: "يوم العمل"),
+    LearningCard(primaryText: "der Stress", secondaryText: "التوتر / ضغط العمل"),
+    LearningCard(primaryText: "die Ruhe", secondaryText: "الهدوء"),
+    LearningCard(primaryText: "der Computerbildschirm", secondaryText: "شاشة الكمبيوتر"),
+
+    // ------------------------------------------------------------
+    // المجموعة 3: البريد الإلكتروني واللقاءات
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "der Absender", secondaryText: "المرسل"),
+    LearningCard(primaryText: "der Empfänger", secondaryText: "المستلم"),
+    LearningCard(primaryText: "die Adresse", secondaryText: "العنوان"),
+    LearningCard(primaryText: "das Datum", secondaryText: "التاريخ"),
+    LearningCard(primaryText: "der Betreff", secondaryText: "موضوع الرسالة"),
+    LearningCard(primaryText: "die Anrede", secondaryText: "صيغة المخاطبة / التحية"),
+    LearningCard(primaryText: "die Grußformel", secondaryText: "عبارة الختام والتحية"),
+    LearningCard(primaryText: "die Unterschrift", secondaryText: "التوقيع"),
+    LearningCard(primaryText: "die Einladung", secondaryText: "الدعوة"),
+    LearningCard(primaryText: "das Jahrestreffen", secondaryText: "اللقاء السنوي"),
+    LearningCard(primaryText: "das Sommerfest", secondaryText: "حفلة الصيف"),
+    LearningCard(primaryText: "der Betriebsausflug", secondaryText: "رحلة الشركة"),
+    LearningCard(primaryText: "der Treffpunkt", secondaryText: "مكان الالتقاء"),
+    LearningCard(primaryText: "das Gleis", secondaryText: "رصيف / خط القطار"),
+    LearningCard(primaryText: "die Stadtführung", secondaryText: "جولة سياحية في المدينة"),
+    LearningCard(primaryText: "die Spezialität", secondaryText: "أكلة / منتج مميز"),
+    LearningCard(primaryText: "das Mitglied", secondaryText: "العضو"),
+    LearningCard(primaryText: "das Treffen", secondaryText: "اللقاء"),
+    LearningCard(primaryText: "die Präsentation", secondaryText: "العرض التقديمي"),
+
+    // ------------------------------------------------------------
+    // المجموعة 4: Small Talk والموضوعات اليومية
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "der Small Talk", secondaryText: "حديث قصير / دردشة خفيفة"),
+    LearningCard(primaryText: "das Wetter", secondaryText: "الطقس"),
+    LearningCard(primaryText: "der Sommer", secondaryText: "الصيف"),
+    LearningCard(primaryText: "das Wochenende", secondaryText: "عطلة نهاية الأسبوع"),
+    LearningCard(primaryText: "der Urlaub", secondaryText: "الإجازة"),
+    LearningCard(primaryText: "der Sport", secondaryText: "الرياضة"),
+    LearningCard(primaryText: "das Fußballspiel", secondaryText: "مباراة كرة القدم"),
+    LearningCard(primaryText: "der Film", secondaryText: "الفيلم"),
+    LearningCard(primaryText: "die Familie", secondaryText: "العائلة"),
+    LearningCard(primaryText: "der Familienbesuch", secondaryText: "زيارة العائلة"),
+    LearningCard(primaryText: "die Kinder", secondaryText: "الأطفال"),
+    LearningCard(primaryText: "die Politik", secondaryText: "السياسة"),
+    LearningCard(primaryText: "die Religion", secondaryText: "الدين"),
+    LearningCard(primaryText: "das Geld", secondaryText: "المال"),
+    LearningCard(primaryText: "die Krankheit", secondaryText: "المرض"),
+    LearningCard(primaryText: "der Tourist", secondaryText: "السائح"),
+    LearningCard(primaryText: "die Touristin", secondaryText: "السائحة"),
+    LearningCard(primaryText: "das Konzert", secondaryText: "الحفلة الموسيقية"),
+    LearningCard(primaryText: "das Lied", secondaryText: "الأغنية"),
+    LearningCard(primaryText: "der Sprachkurs", secondaryText: "دورة اللغة"),
+    LearningCard(primaryText: "die Übung", secondaryText: "التدريب"),
+
+    // ------------------------------------------------------------
+    // المجموعة 5: الأفعال والتعبيرات
+    // ------------------------------------------------------------
+    LearningCard(primaryText: "hochfahren", secondaryText: "يشغّل الكمبيوتر / يقلع"),
+    LearningCard(primaryText: "öffnen", secondaryText: "يفتح"),
+    LearningCard(primaryText: "schließen", secondaryText: "يغلق"),
+    LearningCard(primaryText: "eingeben", secondaryText: "يُدخل بيانات"),
+    LearningCard(primaryText: "speichern", secondaryText: "يحفظ"),
+    LearningCard(primaryText: "drucken", secondaryText: "يطبع"),
+    LearningCard(primaryText: "ausdrucken", secondaryText: "يطبع على الورق"),
+    LearningCard(primaryText: "anmachen", secondaryText: "يشغّل"),
+    LearningCard(primaryText: "ausmachen", secondaryText: "يطفئ"),
+    LearningCard(primaryText: "herunterladen", secondaryText: "يحمّل"),
+    LearningCard(primaryText: "surfen", secondaryText: "يتصفح الإنترنت"),
+    LearningCard(primaryText: "benutzen", secondaryText: "يستخدم"),
+    LearningCard(primaryText: "diskutieren", secondaryText: "يناقش"),
+    LearningCard(primaryText: "kennenlernen", secondaryText: "يتعرّف على"),
+    LearningCard(primaryText: "treffen", secondaryText: "يقابل"),
+    LearningCard(primaryText: "sich treffen", secondaryText: "يلتقي"),
+    LearningCard(primaryText: "planen", secondaryText: "يخطط"),
+    LearningCard(primaryText: "einladen", secondaryText: "يدعو"),
+    LearningCard(primaryText: "mitbringen", secondaryText: "يحضر معه"),
+    LearningCard(primaryText: "dauern", secondaryText: "يستغرق"),
+    LearningCard(primaryText: "gewinnen", secondaryText: "يفوز"),
+    LearningCard(primaryText: "besuchen", secondaryText: "يزور"),
+    LearningCard(primaryText: "erzählen", secondaryText: "يحكي"),
+    LearningCard(primaryText: "erklären", secondaryText: "يشرح"),
+    LearningCard(primaryText: "helfen", secondaryText: "يساعد"),
+    LearningCard(primaryText: "sauer sein", secondaryText: "يكون غاضبًا"),
+    LearningCard(primaryText: "anstrengend", secondaryText: "مُرهق"),
+    LearningCard(primaryText: "spannend", secondaryText: "مثير / مشوّق"),
+    LearningCard(primaryText: "ruhig", secondaryText: "هادئ"),
+    LearningCard(primaryText: "aktuell", secondaryText: "حالي / جديد"),
+    LearningCard(primaryText: "kostenlos", secondaryText: "مجاني"),
+    LearningCard(primaryText: "ungefähr", secondaryText: "تقريبًا"),
+    LearningCard(primaryText: "wahrscheinlich", secondaryText: "على الأرجح"),
+    LearningCard(primaryText: "zusammen", secondaryText: "معًا"),
+    LearningCard(primaryText: "zuerst", secondaryText: "أولًا"),
+    LearningCard(primaryText: "danach", secondaryText: "بعد ذلك"),
+    LearningCard(primaryText: "leider", secondaryText: "للأسف"),
+    LearningCard(primaryText: "gern", secondaryText: "بكل سرور"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Netzwerk neu A1.1 - Kapitel 7 Modul 2 - المفردات الكاملة",
+      cards: Cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) الجمل والمحادثات - Sätze und Dialoge
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_7_Modul2SintinceScreenDwa extends StatelessWidget {
+  final List<ItemCard> sentences = [
+    ItemCard(
+      english: "Kapitel 7 – Modul 2: Wohin gehst du? / Im Büro / Small Talk",
+      arabic: "الفصل السابع – المودول الثاني: إلى أين تذهب؟ / في المكتب / الحديث القصير",
+    ),
+
+    // ------------------------------------------------------------
+    // أولًا: Dativ مع الأماكن والاتجاهات
+    // ------------------------------------------------------------
+    ItemCard(english: "Ich komme aus der Bank.", arabic: "أنا قادم من البنك."),
+    ItemCard(english: "Ich komme aus dem Kino.", arabic: "أنا قادم من السينما."),
+    ItemCard(english: "Ich komme von Ahmed.", arabic: "أنا قادم من عند أحمد."),
+    ItemCard(english: "Ich bin im Kino.", arabic: "أنا في السينما."),
+    ItemCard(english: "Wir sind in der Schule.", arabic: "نحن في المدرسة."),
+    ItemCard(english: "Ich bin bei Ahmed.", arabic: "أنا عند أحمد."),
+    ItemCard(english: "Wir sind beim Arzt.", arabic: "نحن عند الطبيب."),
+    ItemCard(english: "Ich bin beim Sport.", arabic: "أنا في النشاط الرياضي."),
+    ItemCard(english: "Ich gehe zur Schule.", arabic: "أنا ذاهب إلى المدرسة."),
+    ItemCard(english: "Ich gehe zur Bank.", arabic: "أنا ذاهب إلى البنك."),
+    ItemCard(english: "Wir gehen zum Arzt.", arabic: "نحن ذاهبون إلى الطبيب."),
+    ItemCard(english: "Ich gehe zu meinem Freund.", arabic: "أنا ذاهب إلى صديقي."),
+    ItemCard(english: "Ich bin beim Chef.", arabic: "أنا عند المدير."),
+    ItemCard(english: "Ich komme vom Chef.", arabic: "أنا قادم من عند المدير."),
+    ItemCard(english: "Wir sind im Restaurant.", arabic: "نحن في المطعم."),
+    ItemCard(english: "Wir gehen ins Restaurant.", arabic: "نحن ذاهبون إلى المطعم."),
+    ItemCard(english: "Wir gehen ins Kino.", arabic: "نحن ذاهبون إلى السينما."),
+    ItemCard(english: "Wir gehen ins Krankenhaus.", arabic: "نحن ذاهبون إلى المستشفى."),
+    ItemCard(english: "Dalia kommt aus dem Büro.", arabic: "داليا قادمة من المكتب."),
+    ItemCard(english: "Sie ist jetzt bei der Kundin.", arabic: "هي الآن عند العميلة."),
+    ItemCard(english: "Wir kommen gerade von den Kunden.", arabic: "نحن عائدون للتو من عند العملاء."),
+    ItemCard(english: "Ich fahre zu einer Freundin.", arabic: "أنا ذاهب بالسيارة إلى صديقة."),
+    ItemCard(english: "Ich komme aus einer Besprechung.", arabic: "أنا قادم من اجتماع."),
+    ItemCard(english: "Heute Vormittag bin ich beim Arzt.", arabic: "أنا عند الطبيب صباح اليوم."),
+    ItemCard(english: "Dann fahre ich zum Büro.", arabic: "بعد ذلك أذهب بالسيارة إلى المكتب."),
+    ItemCard(english: "Gleich gehe ich zur Chefin.", arabic: "سأذهب حالًا إلى المديرة."),
+    ItemCard(english: "Um 17 Uhr komme ich aus der Firma.", arabic: "سأخرج من الشركة الساعة الخامسة مساءً."),
+    ItemCard(english: "Am Abend fahre ich zu Freunden.", arabic: "في المساء أذهب بالسيارة إلى أصدقائي."),
+    ItemCard(english: "Wir essen im Restaurant.", arabic: "نحن نأكل في المطعم."),
+
+    // ------------------------------------------------------------
+    // ثانيًا: يوم العمل وحوار Tom و Julia
+    // ------------------------------------------------------------
+    ItemCard(english: "Guten Morgen!", arabic: "صباح الخير!"),
+    ItemCard(english: "Fährst du immer mit diesem Bus?", arabic: "هل تذهب دائمًا بهذه الحافلة؟"),
+    ItemCard(english: "Du fährst doch eigentlich mit dem Fahrrad ins Büro, oder?", arabic: "أنت في العادة تذهب إلى المكتب بالدراجة، أليس كذلك؟"),
+    ItemCard(english: "Ja, das stimmt.", arabic: "نعم، هذا صحيح."),
+    ItemCard(english: "Aber heute ist das Wetter nicht so gut.", arabic: "لكن الطقس ليس جيدًا اليوم."),
+    ItemCard(english: "Dann können wir ja ein bisschen reden.", arabic: "إذًا يمكننا أن نتحدث قليلًا."),
+    ItemCard(english: "Wo ist jetzt eigentlich dein neues Büro?", arabic: "أين مكتبك الجديد الآن؟"),
+    ItemCard(english: "Ich bin jetzt im dritten Stock, im Raum 318.", arabic: "أنا الآن في الطابق الثالث، في الغرفة 318."),
+    ItemCard(english: "Zusammen mit Marie.", arabic: "مع ماري."),
+    ItemCard(english: "Und wie läuft es bei dir?", arabic: "وكيف تسير الأمور معك؟"),
+    ItemCard(english: "Ganz gut.", arabic: "جيدة إلى حد كبير."),
+    ItemCard(english: "Ich hatte viel Stress in den letzten Tagen.", arabic: "كان لدي ضغط كبير في الأيام الماضية."),
+    ItemCard(english: "Heute ist ein ruhiger Tag ohne Stress.", arabic: "اليوم يوم هادئ بلا توتر."),
+    ItemCard(english: "Da hast du ja Glück.", arabic: "إذًا أنت محظوظ."),
+    ItemCard(english: "Ich habe heute Vormittag nur einen Termin bei der Bank.", arabic: "لدي اليوم موعد واحد فقط في البنك قبل الظهر."),
+    ItemCard(english: "Wir müssen über neue Projekte sprechen.", arabic: "يجب أن نتحدث عن مشروعات جديدة."),
+    ItemCard(english: "Dann kann ich in Ruhe am Computer arbeiten.", arabic: "بعد ذلك يمكنني العمل على الكمبيوتر بهدوء."),
+    ItemCard(english: "Ich muss Mails schreiben.", arabic: "يجب أن أكتب رسائل بريد إلكتروني."),
+    ItemCard(english: "Der Termin dauert ungefähr eine Stunde.", arabic: "الموعد يستغرق حوالي ساعة."),
+    ItemCard(english: "Zuerst muss ich zur Post gehen.", arabic: "أولًا يجب أن أذهب إلى مكتب البريد."),
+    ItemCard(english: "Dann habe ich einen Kundentermin.", arabic: "بعد ذلك لدي موعد مع عميل."),
+    ItemCard(english: "Ich muss zusammen mit Kollegen eine Präsentation planen.", arabic: "يجب أن أخطط عرضًا تقديميًا مع زملائي."),
+    ItemCard(english: "Um 15 Uhr habe ich einen wichtigen Termin mit dem Chef.", arabic: "لدي موعد مهم مع المدير الساعة الثالثة."),
+    ItemCard(english: "Dann muss ich noch einen Bericht schreiben.", arabic: "ثم يجب أن أكتب تقريرًا أيضًا."),
+    ItemCard(english: "Das klingt aber nach Stress.", arabic: "هذا يبدو مرهقًا."),
+    ItemCard(english: "Du kannst heute wahrscheinlich nicht um 17 Uhr nach Hause gehen.", arabic: "على الأرجح لن تستطيع العودة إلى المنزل الساعة الخامسة اليوم."),
+    ItemCard(english: "Es wird wohl spät.", arabic: "يبدو أن الوقت سيتأخر."),
+    ItemCard(english: "Gehen wir noch zusammen bis zur Firma?", arabic: "هل نكمل الطريق معًا حتى الشركة؟"),
+    ItemCard(english: "Ja, klar.", arabic: "نعم، بالتأكيد."),
+
+    // ------------------------------------------------------------
+    // ثالثًا: ماذا نفعل على الكمبيوتر؟
+    // ------------------------------------------------------------
+    ItemCard(english: "Den Computer hochfahren.", arabic: "تشغيل الكمبيوتر."),
+    ItemCard(english: "Die Datei öffnen.", arabic: "فتح الملف."),
+    ItemCard(english: "Das Passwort eingeben.", arabic: "إدخال كلمة المرور."),
+    ItemCard(english: "Den Drucker anmachen oder ausmachen.", arabic: "تشغيل الطابعة أو إطفاؤها."),
+    ItemCard(english: "Die Datei speichern.", arabic: "حفظ الملف."),
+    ItemCard(english: "Den Text drucken.", arabic: "طباعة النص."),
+    ItemCard(english: "Ich benutze den Computer.", arabic: "أنا أستخدم الكمبيوتر."),
+    ItemCard(english: "Ich schreibe E-Mails.", arabic: "أنا أكتب رسائل بريد إلكتروني."),
+    ItemCard(english: "Ich lese Nachrichten.", arabic: "أنا أقرأ الأخبار."),
+    ItemCard(english: "Ich öffne Dateien und arbeite mit Dokumenten.", arabic: "أفتح الملفات وأعمل على المستندات."),
+    ItemCard(english: "Manchmal surfe ich im Internet.", arabic: "أحيانًا أتصفح الإنترنت."),
+    ItemCard(english: "Ich speichere meine Dateien und drucke Texte.", arabic: "أحفظ ملفاتي وأطبع النصوص."),
+    ItemCard(english: "Ich spiele Computerspiele.", arabic: "أنا ألعب ألعاب الكمبيوتر."),
+    ItemCard(english: "Ich sehe Filme am Computer.", arabic: "أشاهد الأفلام على الكمبيوتر."),
+    ItemCard(english: "Ich lerne meine Lektionen.", arabic: "أذاكر دروسي."),
+    ItemCard(english: "Ich arbeite mit Dokumenten.", arabic: "أعمل على المستندات."),
+
+    // ------------------------------------------------------------
+    // رابعًا: Club Spanisch والبريد الإلكتروني
+    // ------------------------------------------------------------
+    ItemCard(english: "Herzlich willkommen im Club Spanisch!", arabic: "مرحبًا بكم في نادي الإسبانية!"),
+    ItemCard(english: "Sie möchten Deutsch und Spanisch sprechen.", arabic: "أنتم ترغبون في التحدث بالألمانية والإسبانية."),
+    ItemCard(english: "Sie möchten Leute aus der ganzen Welt kennenlernen.", arabic: "أنتم ترغبون في التعرف على أشخاص من جميع أنحاء العالم."),
+    ItemCard(english: "Unsere Treffen sind immer samstags.", arabic: "لقاءاتنا تكون دائمًا أيام السبت."),
+    ItemCard(english: "Wir treffen uns im Kulturcafé.", arabic: "نلتقي في المقهى الثقافي."),
+    ItemCard(english: "Wir diskutieren auf Deutsch oder Spanisch.", arabic: "نناقش الموضوعات بالألمانية أو الإسبانية."),
+    ItemCard(english: "Wir sprechen über aktuelle Themen.", arabic: "نتحدث عن موضوعات حالية."),
+    ItemCard(english: "Sie können auch eine kurze Präsentation machen.", arabic: "يمكنكم أيضًا تقديم عرض قصير."),
+    ItemCard(english: "Am Abend zeigen wir einen Film aus Spanien oder Südamerika.", arabic: "في المساء نعرض فيلمًا من إسبانيا أو أمريكا الجنوبية."),
+    ItemCard(english: "Oder wir kochen etwas zusammen.", arabic: "أو نطبخ شيئًا معًا."),
+    ItemCard(english: "Es gibt internationale Spezialitäten.", arabic: "توجد أكلات مميزة من دول مختلفة."),
+    ItemCard(english: "Es gibt Spiele für Kinder und Erwachsene.", arabic: "توجد ألعاب للأطفال والكبار."),
+    ItemCard(english: "Ab 21 Uhr spielt eine Musikgruppe.", arabic: "تبدأ فرقة موسيقية العزف من الساعة التاسعة مساءً."),
+    ItemCard(english: "Vielen Dank für Ihren Brief.", arabic: "شكرًا جزيلًا على رسالتكم."),
+    ItemCard(english: "Das klingt sehr interessant.", arabic: "هذا يبدو مثيرًا للاهتمام جدًا."),
+    ItemCard(english: "Ich möchte gern zum Jahrestreffen kommen.", arabic: "أود الحضور إلى اللقاء السنوي."),
+    ItemCard(english: "Wo im Stadtpark ist das Fest?", arabic: "أين يُقام الاحتفال في حديقة المدينة؟"),
+    ItemCard(english: "Kann ich etwas mitbringen?", arabic: "هل يمكنني إحضار شيء معي؟"),
+    ItemCard(english: "Leider habe ich samstags keine Zeit.", arabic: "للأسف ليس لدي وقت أيام السبت."),
+    ItemCard(english: "Mit freundlichen Grüßen", arabic: "مع خالص التحية."),
+    ItemCard(english: "Sehr geehrte Frau Müller,", arabic: "السيدة مولر المحترمة، (صيغة رسمية)."),
+    ItemCard(english: "Sehr geehrter Herr Müller,", arabic: "السيد مولر المحترم، (صيغة رسمية)."),
+    ItemCard(english: "Liebe Sabina,", arabic: "عزيزتي سابينا، (صيغة غير رسمية)."),
+    ItemCard(english: "Vielen Dank für die Einladung.", arabic: "شكرًا جزيلًا على الدعوة."),
+    ItemCard(english: "Ich komme sehr gern.", arabic: "سأحضر بكل سرور."),
+
+    // ------------------------------------------------------------
+    // خامسًا: Small Talk
+    // ------------------------------------------------------------
+    ItemCard(english: "Ist es wieder heiß heute, oder?", arabic: "الجو حار مرة أخرى اليوم، أليس كذلك؟"),
+    ItemCard(english: "Zum Arbeiten ist es etwas zu heiß.", arabic: "الجو حار قليلًا أكثر من اللازم للعمل."),
+    ItemCard(english: "Da möchte man lieber an den See gehen.", arabic: "في هذه الحالة يفضّل المرء الذهاب إلى البحيرة."),
+    ItemCard(english: "Oder ins Schwimmbad gehen.", arabic: "أو الذهاب إلى حمام السباحة."),
+    ItemCard(english: "Ein toller Sommer dieses Jahr.", arabic: "إنه صيف رائع هذا العام."),
+    ItemCard(english: "Hast du gestern auch das Fußballspiel gesehen?", arabic: "هل شاهدت مباراة كرة القدم أمس أيضًا؟"),
+    ItemCard(english: "Das war echt spannend.", arabic: "كانت المباراة مشوقة فعلًا."),
+    ItemCard(english: "Zum Glück haben wir gewonnen.", arabic: "لحسن الحظ فزنا."),
+    ItemCard(english: "Nächste Woche spielen wir gegen Stuttgart.", arabic: "الأسبوع القادم نلعب ضد شتوتغارت."),
+    ItemCard(english: "Na, wie war das Wochenende?", arabic: "كيف كانت عطلة نهاية الأسبوع؟"),
+    ItemCard(english: "Wir hatten Familienbesuch.", arabic: "كان لدينا ضيوف من العائلة."),
+    ItemCard(english: "Das ist immer schön, aber auch ein bisschen anstrengend.", arabic: "هذا جميل دائمًا، لكنه مرهق قليلًا أيضًا."),
+    ItemCard(english: "Wir waren in Berlin und haben Freunde besucht.", arabic: "كنا في برلين وزرنا أصدقاء."),
+    ItemCard(english: "Das klingt auch gut.", arabic: "هذا يبدو جيدًا أيضًا."),
+    ItemCard(english: "Es war wirklich nett.", arabic: "كان الأمر لطيفًا حقًا."),
+    ItemCard(english: "Bis später!", arabic: "أراك لاحقًا!"),
+    ItemCard(english: "Bis dann!", arabic: "إلى اللقاء!"),
+
+    // ------------------------------------------------------------
+    // سادسًا: قصص تعلم اللغة ومحادثة الطابعة
+    // ------------------------------------------------------------
+    ItemCard(english: "Ich komme aus Frankreich und lerne seit einem Jahr Deutsch.", arabic: "أنا من فرنسا وأتعلم الألمانية منذ عام."),
+    ItemCard(english: "Von Paris nach Köln ist es nicht weit.", arabic: "المسافة من باريس إلى كولن ليست بعيدة."),
+    ItemCard(english: "Manchmal fahre ich nach Köln.", arabic: "أذهب أحيانًا إلى كولن."),
+    ItemCard(english: "Dort kann ich viel Deutsch sprechen.", arabic: "هناك أستطيع التحدث بالألمانية كثيرًا."),
+    ItemCard(english: "Ich mag Musik total gerne.", arabic: "أنا أحب الموسيقى جدًا."),
+    ItemCard(english: "Meine deutschen Freunde können mir helfen.", arabic: "أصدقائي الألمان يستطيعون مساعدتي."),
+    ItemCard(english: "Wir schreiben uns oft auf Deutsch und Französisch.", arabic: "نكتب لبعضنا كثيرًا بالألمانية والفرنسية."),
+    ItemCard(english: "Ich lebe in den USA und lerne Deutsch in einem Sprachkurs.", arabic: "أعيش في الولايات المتحدة وأتعلم الألمانية في دورة لغة."),
+    ItemCard(english: "Das macht mir Spaß.", arabic: "هذا ممتع بالنسبة لي."),
+    ItemCard(english: "Ich lerne neue Leute kennen.", arabic: "أتعرف على أشخاص جدد."),
+    ItemCard(english: "Unsere Lehrerin kann gut erklären und ist lustig.", arabic: "معلمتنا تجيد الشرح وهي مرحة."),
+    ItemCard(english: "Am Computer lernen ist nichts für mich.", arabic: "التعلم على الكمبيوتر لا يناسبني."),
+    ItemCard(english: "Ich sehe oft Filme oder Videos auf Deutsch.", arabic: "أشاهد كثيرًا أفلامًا أو فيديوهات بالألمانية."),
+    ItemCard(english: "Ich komme aus Prag.", arabic: "أنا من براغ."),
+    ItemCard(english: "Bei uns gibt es immer viele Touristen.", arabic: "يوجد لدينا دائمًا الكثير من السياح."),
+    ItemCard(english: "Ich gebe ihnen Tipps für Prag.", arabic: "أقدم لهم نصائح عن براغ."),
+    ItemCard(english: "Manchmal trinken wir einen Kaffee zusammen.", arabic: "أحيانًا نشرب القهوة معًا."),
+    ItemCard(english: "Das ist ein super Training für mein Deutsch.", arabic: "هذا تدريب ممتاز للغتي الألمانية."),
+    ItemCard(english: "Ich mache gern Übungen im Internet.", arabic: "أحب أداء التدريبات على الإنترنت."),
+    ItemCard(english: "Das ist meine Oma.", arabic: "هذه جدتي."),
+    ItemCard(english: "Freut mich.", arabic: "تشرفت بمقابلتك."),
+    ItemCard(english: "Hast du einen Drucker?", arabic: "هل لديك طابعة؟"),
+    ItemCard(english: "Ja, klar. Was musst du ausdrucken?", arabic: "نعم، بالتأكيد. ماذا يجب أن تطبع؟"),
+    ItemCard(english: "Oma und ich gehen heute Abend ins Kino.", arabic: "جدتي وأنا سنذهب إلى السينما مساء اليوم."),
+    ItemCard(english: "Max muss die Datei öffnen und drucken.", arabic: "يجب على ماكس فتح الملف وطباعته."),
+    ItemCard(english: "Der Drucker ist an.", arabic: "الطابعة تعمل."),
+    ItemCard(english: "Max kann die Datei nicht ausdrucken.", arabic: "ماكس لا يستطيع طباعة الملف."),
+    ItemCard(english: "Max ist sauer.", arabic: "ماكس غاضب."),
+    ItemCard(english: "Die Oma hat eine Idee.", arabic: "الجدة لديها فكرة."),
+    ItemCard(english: "Sie macht den Drucker aus und wieder an.", arabic: "تطفئ الطابعة ثم تشغّلها مرة أخرى."),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Netzwerk neu A1.1 - Kapitel 7 Modul 2 - الجمل والمحادثات",
+      items: sentences,
+      primaryColor: const Color(0xFF1A6B8A),
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) القواعد والشرح - Grammatik
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_7_Modul2GrammatikScreenDwa extends StatelessWidget {
+  final List<LearningItem> words = [
+    // ------------------------------------------------------------
+    // 1. الحالات الثلاث في الألمانية
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ الحالات الثلاث: Nominativ / Akkusativ / Dativ",
+      secondaryText: "في الألمانية توجد حالات إعرابية مهمة: Nominativ للفاعل، Akkusativ للمفعول به المباشر، وDativ للمفعول غير المباشر أو بعد أفعال وحروف جر معينة. هذا المودول يراجع Dativ ويركز على استخدامه مع الأماكن والاتجاهات.",
+    ),
+    LearningItem(
+      primaryText: "➤ أدوات التعريف في Dativ",
+      secondaryText: "المذكر der يصبح dem، والمحايد das يصبح dem، والمؤنث die تصبح der، والجمع die يصبح den، وغالبًا نضيف n إلى الاسم في الجمع إذا لم يكن منتهيًا بها.",
+    ),
+    LearningItem(
+      primaryText: "der Mann → dem Mann",
+      secondaryText: "المذكر: der في Nominativ يصبح dem في Dativ. مثال: bei dem Chef = beim Chef.",
+    ),
+    LearningItem(
+      primaryText: "das Kino → dem Kino",
+      secondaryText: "المحايد: das في Nominativ يصبح dem في Dativ. مثال: in dem Kino = im Kino.",
+    ),
+    LearningItem(
+      primaryText: "die Bank → der Bank",
+      secondaryText: "المؤنث: die في Nominativ تصبح der في Dativ. مثال: aus der Bank أو zu der Bank = zur Bank.",
+    ),
+    LearningItem(
+      primaryText: "die Kunden → den Kunden",
+      secondaryText: "الجمع: die تصبح den في Dativ. مثال: von den Kunden. يضاف n إلى الاسم إذا احتاج ذلك.",
+    ),
+    LearningItem(
+      primaryText: "➤ أدوات التنكير في Dativ",
+      secondaryText: "المذكر ein يصبح einem، والمحايد ein يصبح einem، والمؤنث eine تصبح einer. لا توجد أداة ein للجمع.",
+    ),
+    LearningItem(
+      primaryText: "ein Mann → einem Mann",
+      secondaryText: "مثال للمذكر: Ich bin bei einem Arzt. أنا عند طبيب.",
+    ),
+    LearningItem(
+      primaryText: "ein Restaurant → einem Restaurant",
+      secondaryText: "مثال للمحايد: Wir essen in einem Restaurant. نحن نأكل في مطعم.",
+    ),
+    LearningItem(
+      primaryText: "eine Besprechung → einer Besprechung",
+      secondaryText: "مثال للمؤنث: Ich komme aus einer Besprechung. أنا قادم من اجتماع.",
+    ),
+
+    // ------------------------------------------------------------
+    // 2. حروف الجر مع Dativ
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ aus + Dativ",
+      secondaryText: "نستخدم aus غالبًا للتعبير عن الخروج أو القدوم من مكان. أمثلة: aus der Bank، aus dem Kino، aus der Schule، aus dem Büro.",
+    ),
+    LearningItem(
+      primaryText: "➤ von + Dativ",
+      secondaryText: "نستخدم von للتعبير عن القدوم من عند شخص أو من مكان/جهة. أمثلة: von Ahmed، vom Chef (von dem Chef)، vom Arzt، von den Kunden.",
+    ),
+    LearningItem(
+      primaryText: "➤ in + Dativ مع سؤال Wo?",
+      secondaryText: "عندما نتحدث عن مكان وجودنا ونجيب عن Wo? نستخدم in مع Dativ: im Kino = in dem Kino، im Restaurant = in dem Restaurant، in der Schule، in der Bank.",
+    ),
+    LearningItem(
+      primaryText: "➤ bei + Dativ",
+      secondaryText: "تُستخدم bei غالبًا مع الأشخاص أو أماكن/أنشطة مرتبطة بهم: bei Ahmed، beim Arzt = bei dem Arzt، beim Chef = bei dem Chef، bei der Kundin، beim Sport.",
+    ),
+    LearningItem(
+      primaryText: "➤ zu + Dativ مع سؤال Wohin?",
+      secondaryText: "نستخدم zu للتوجه إلى شخص أو جهة أو مكان: zum Arzt، zur Bank، zur Schule، zum Chef، zu einer Freundin، zu Freunden.",
+    ),
+    LearningItem(
+      primaryText: "➤ الاختصارات المهمة",
+      secondaryText: "zu dem = zum، zu der = zur، bei dem = beim، von dem = vom، in dem = im. لا يوجد اختصار مماثل مع كل الأسماء؛ نستخدم الصيغة المناسبة للأداة والجنس.",
+    ),
+    LearningItem(
+      primaryText: "➤ الفرق بين Wo? و Wohin? و Woher?",
+      secondaryText: "Wo? = أين؟ مكان ثابت: Ich bin im Büro. Wohin? = إلى أين؟ اتجاه أو حركة: Ich gehe zum Büro / Ich gehe ins Büro. Woher? = من أين؟ مصدر الحركة: Ich komme aus dem Büro.",
+    ),
+    LearningItem(
+      primaryText: "Wo? – Ich bin beim Chef.",
+      secondaryText: "أين أنت؟ أنا عند المدير. السؤال عن مكان ثابت، لذلك نستخدم bei + Dativ.",
+    ),
+    LearningItem(
+      primaryText: "Wohin? – Ich gehe zum Chef.",
+      secondaryText: "إلى أين تذهب؟ أذهب إلى المدير. zu تأخذ Dativ، وzu dem تختصر إلى zum.",
+    ),
+    LearningItem(
+      primaryText: "Woher? – Ich komme vom Chef.",
+      secondaryText: "من أين أتيت؟ أتيت من عند المدير. von dem تختصر إلى vom.",
+    ),
+    LearningItem(
+      primaryText: "➤ متى نستخدم in مع Akkusativ؟",
+      secondaryText: "عند التعبير عن الحركة إلى داخل مكان مغلق نستخدم in + Akkusativ: ins Kino، ins Restaurant، ins Krankenhaus. أما الوجود داخل المكان فيكون in + Dativ: im Kino، im Restaurant.",
+    ),
+    LearningItem(
+      primaryText: "ins Kino / im Kino",
+      secondaryText: "ins = in das، وتُستخدم مع الحركة إلى داخل السينما: Ich gehe ins Kino. im = in dem، وتُستخدم للمكان الثابت: Ich bin im Kino.",
+    ),
+    LearningItem(
+      primaryText: "➤ أمثلة على مسار يوم كامل",
+      secondaryText: "Heute Vormittag bin ich beim Arzt. Dann fahre ich zum Büro. Danach gehe ich zur Chefin. Um 17 Uhr komme ich aus der Firma. Am Abend fahre ich zu Freunden. Wir essen im Restaurant.",
+    ),
+
+    // ------------------------------------------------------------
+    // 3. ترتيب الأحداث والروابط
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ zuerst / dann / danach",
+      secondaryText: "تُستخدم لترتيب الأحداث: zuerst = أولًا، dann = ثم، danach = بعد ذلك. مثال: Zuerst gehe ich zur Post, dann habe ich einen Termin, danach schreibe ich einen Bericht.",
+    ),
+    LearningItem(
+      primaryText: "zuerst",
+      secondaryText: "أولًا. مثال: Zuerst muss ich zur Post gehen. أولًا يجب أن أذهب إلى البريد.",
+    ),
+    LearningItem(
+      primaryText: "dann",
+      secondaryText: "ثم / بعد ذلك. مثال: Dann habe ich einen Kundentermin. ثم لدي موعد مع عميل.",
+    ),
+    LearningItem(
+      primaryText: "danach",
+      secondaryText: "بعد ذلك. مثال: Danach muss ich einen Bericht schreiben. بعد ذلك يجب أن أكتب تقريرًا.",
+    ),
+    LearningItem(
+      primaryText: "➤ und",
+      secondaryText: "تعني (و)، وتربط بين كلمتين أو جملتين أو فكرتين. مثال: Ich schreibe E-Mails und lese Nachrichten. أكتب رسائل وأقرأ الأخبار.",
+    ),
+    LearningItem(
+      primaryText: "➤ oder",
+      secondaryText: "تعني (أو)، وتُستخدم للاختيار بين بديلين. مثال: Wir gehen ins Kino oder ins Restaurant. نذهب إلى السينما أو المطعم.",
+    ),
+    LearningItem(
+      primaryText: "➤ aber",
+      secondaryText: "تعني (لكن)، وتُستخدم للتعبير عن تعارض أو اختلاف بين فكرتين. مثال: Das Wetter ist nicht gut, aber wir gehen spazieren. الطقس ليس جيدًا، لكننا نذهب للتمشية.",
+    ),
+    LearningItem(
+      primaryText: "Ich lerne Deutsch und ich höre Musik.",
+      secondaryText: "أنا أتعلم الألمانية وأستمع إلى الموسيقى. und تربط بين نشاطين.",
+    ),
+    LearningItem(
+      primaryText: "Möchtest du Tee oder Kaffee?",
+      secondaryText: "هل تريد شايًا أم قهوة؟ oder للاختيار.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe Zeit, aber ich bin müde.",
+      secondaryText: "لدي وقت، لكنني متعب. aber تربط فكرتين متعارضتين.",
+    ),
+
+    // ------------------------------------------------------------
+    // 4. كتابة البريد الإلكتروني
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ مكونات البريد الإلكتروني / الرسالة",
+      secondaryText: "الترتيب الذي شرحه الدرس: Absender = المرسل، Empfänger = المستلم، Adresse = العنوان، Ort und Datum = المكان والتاريخ، Betreff = الموضوع، Anrede = التحية، Grußformel = عبارة الختام، Unterschrift = التوقيع.",
+    ),
+    LearningItem(
+      primaryText: "Absender und Empfänger",
+      secondaryText: "Absender هو الشخص الذي يرسل الرسالة، وEmpfänger هو الشخص الذي يستقبلها.",
+    ),
+    LearningItem(
+      primaryText: "Betreff",
+      secondaryText: "موضوع الرسالة أو عنوانها المختصر. يجب أن يوضح للقارئ موضوع البريد.",
+    ),
+    LearningItem(
+      primaryText: "Anrede – صيغة التحية",
+      secondaryText: "رسمي: Sehr geehrte Frau Müller, أو Sehr geehrter Herr Müller, أو Sehr geehrte Damen und Herren,. غير رسمي: Liebe Sabina, أو Lieber Ali,.",
+    ),
+    LearningItem(
+      primaryText: "Grußformel – الختام",
+      secondaryText: "رسمي: Mit freundlichen Grüßen. ثم نكتب الاسم أو التوقيع. ويمكن استخدام Viele Grüße في سياق أقل رسمية.",
+    ),
+    LearningItem(
+      primaryText: "➤ نموذج الرد على دعوة",
+      secondaryText: "Sehr geehrte Frau ..., vielen Dank für Ihren Brief. Das klingt sehr interessant. Ich möchte gern zum Jahrestreffen kommen. Wo im Stadtpark ist das Fest? Kann ich etwas mitbringen? Mit freundlichen Grüßen ...",
+    ),
+    LearningItem(
+      primaryText: "➤ قبول الدعوة أو الاعتذار",
+      secondaryText: "للقبول: Vielen Dank für die Einladung. Ich komme sehr gern. للاعتذار: Vielen Dank für die Einladung, leider kann ich nicht kommen. ويمكن إضافة سبب مختصر عند الحاجة.",
+    ),
+    LearningItem(
+      primaryText: "➤ معلومات الدعوة التي نبحث عنها",
+      secondaryText: "عند قراءة دعوة انتبه إلى: Was? ما المناسبة؟ Wann? متى؟ Wo? أين؟ Treffpunkt? أين نقطة الالتقاء؟ Kosten? هل توجد تكلفة؟ Bis wann antworten? ما آخر موعد للرد؟",
+    ),
+
+    // ------------------------------------------------------------
+    // 5. Small Talk
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ ما معنى Small Talk؟",
+      secondaryText: "هو حديث قصير وخفيف مع الزملاء أو المعارف، مثل الحديث عن الطقس أو الرياضة أو عطلة نهاية الأسبوع. الهدف فتح حوار بسيط ومريح.",
+    ),
+    LearningItem(
+      primaryText: "➤ موضوعات مناسبة للحديث القصير",
+      secondaryText: "الطقس، خطط عطلة نهاية الأسبوع، الإجازة، الرياضة، مباراة كرة القدم، الأفلام، السينما، الموسيقى، الأطفال بصورة عامة، والأنشطة اليومية.",
+    ),
+    LearningItem(
+      primaryText: "➤ موضوعات يُفضّل تجنبها في Small Talk",
+      secondaryText: "وفق شرح الدرس: السياسة، الدين، المال، الأمراض، والأسئلة العائلية شديدة الخصوصية، وكذلك التحدث بسوء عن زملاء العمل الآخرين.",
+    ),
+    LearningItem(
+      primaryText: "➤ اسأل أسئلة عامة وغير شخصية",
+      secondaryText: "يمكن أن تسأل: Wie war das Wochenende? كيف كانت عطلة نهاية الأسبوع؟ أو Was machen Sie am Wochenende? ماذا ستفعل في عطلة نهاية الأسبوع؟ تجنب الأسئلة الخاصة جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Das Wetter ist ein gutes Small-Talk-Thema.",
+      secondaryText: "الطقس موضوع مناسب للحديث القصير؛ لأنه موضوع عام يستطيع الجميع المشاركة فيه.",
+    ),
+    LearningItem(
+      primaryText: "Über Sport sprechen",
+      secondaryText: "يمكن التحدث عن مباراة شاهدتها أو فريق فاز أو مباراة قادمة، مثل: Hast du das Fußballspiel gesehen? هل شاهدت مباراة كرة القدم؟",
+    ),
+    LearningItem(
+      primaryText: "Über das Wochenende sprechen",
+      secondaryText: "مثال: Wie war das Wochenende? أو Wir waren in Berlin und haben Freunde besucht. نتحدث عن الأنشطة والزيارات دون الدخول في خصوصيات الآخرين.",
+    ),
+
+    // ------------------------------------------------------------
+    // 6. فهم نصوص تعلم اللغة
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ طرق تعلم اللغة المذكورة في النصوص",
+      secondaryText: "الالتحاق بدورة لغة، التعرف على أشخاص جدد، مشاهدة أفلام وفيديوهات باللغة الألمانية، الاستماع إلى الموسيقى، الكتابة مع أصدقاء ألمان، التحدث مع السياح، وحل تدريبات على الإنترنت.",
+    ),
+    LearningItem(
+      primaryText: "Ich lerne seit einem Jahr Deutsch.",
+      secondaryText: "أنا أتعلم الألمانية منذ عام. seit تُستخدم للتعبير عن مدة بدأت في الماضي وما زالت مستمرة.",
+    ),
+    LearningItem(
+      primaryText: "Das macht mir Spaß.",
+      secondaryText: "هذا يجعلني أشعر بالمتعة / هذا ممتع بالنسبة لي. لاحظ استخدام mir في Dativ.",
+    ),
+    LearningItem(
+      primaryText: "Meine Freunde können mir helfen.",
+      secondaryText: "أصدقائي يستطيعون مساعدتي. الفعل helfen يأخذ Dativ، لذلك نقول mir وليس mich.",
+    ),
+
+    // ------------------------------------------------------------
+    // 7. مراجعة مشهد الطابعة
+    // ------------------------------------------------------------
+    LearningItem(
+      primaryText: "➤ قصة Max والطابعة",
+      secondaryText: "تطلب الجدة طباعة ملف. يحتاج Max إلى فتح الملف وطباعته، لكن الطابعة تعمل ولا يستطيع طباعة الملف، فيغضب. لدى الجدة فكرة: إطفاء الطابعة ثم تشغيلها مرة أخرى.",
+    ),
+    LearningItem(
+      primaryText: "an / aus",
+      secondaryText: "an تعني أن الجهاز يعمل أو في وضع التشغيل، وaus تعني أنه مطفأ. مثال: Der Drucker ist an. الطابعة تعمل. Den Drucker ausmachen. إطفاء الطابعة.",
+    ),
+    LearningItem(
+      primaryText: "öffnen / speichern / drucken",
+      secondaryText: "öffnen = يفتح، speichern = يحفظ، drucken = يطبع. في خطوات استخدام الكمبيوتر: الملف يُفتح، ثم يمكن حفظه أو طباعته.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Netzwerk neu A1.1 - Kapitel 7 Modul 2 - القواعد والشرح",
+      items: words,
+      primaryColor: const Color(0xFF1A6B8A),
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+
+
+
+// ============================================================
+// Netzwerk neu A1.1 - Kapitel 8 - Modul 1
+// Wortschatz + Sätze + Grammatik
+//
+// يعتمد على التعريفات الموجودة بالفعل في مشروعك:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa,
+// CombinedLearningWidget.
+//
+// لا تضف تعريفات جديدة لهذه الكلاسات.
+// ============================================================
+
+
+// ============================================================
+// 1) المفردات - Wortschatz
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_8_Modul1CardsScreenDwa
+    extends StatelessWidget {
+
+  final List<LearningCard> Cards = [
+
+    // ------------------------------------------------------------
+    // المجموعة 1: الصحة والرياضة
+    // Gesundheit und Sport
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "die Gesundheit", secondaryText: "الصحة"),
+    LearningCard(primaryText: "gesund", secondaryText: "صحي"),
+    LearningCard(primaryText: "ungesund", secondaryText: "غير صحي"),
+    LearningCard(primaryText: "krank", secondaryText: "مريض"),
+    LearningCard(primaryText: "fit", secondaryText: "لائق بدنيًا"),
+    LearningCard(primaryText: "die Fitness", secondaryText: "اللياقة البدنية"),
+    LearningCard(primaryText: "der Sport", secondaryText: "الرياضة"),
+    LearningCard(primaryText: "Sport treiben", secondaryText: "يمارس الرياضة"),
+    LearningCard(primaryText: "Sport machen", secondaryText: "يمارس الرياضة"),
+    LearningCard(primaryText: "die Sportart", secondaryText: "نوع الرياضة"),
+    LearningCard(primaryText: "das Fitnessstudio", secondaryText: "صالة الألعاب الرياضية"),
+    LearningCard(primaryText: "das Fitness-Studio", secondaryText: "الجيم"),
+    LearningCard(primaryText: "der Sportclub", secondaryText: "النادي الرياضي"),
+    LearningCard(primaryText: "das Schwimmbad", secondaryText: "حمام السباحة"),
+    LearningCard(primaryText: "schwimmen", secondaryText: "يسبح"),
+    LearningCard(primaryText: "joggen", secondaryText: "يمارس الجري"),
+    LearningCard(primaryText: "laufen", secondaryText: "يجري / يمشي"),
+    LearningCard(primaryText: "Boxing", secondaryText: "الملاكمة"),
+    LearningCard(primaryText: "boxen", secondaryText: "يمارس الملاكمة"),
+    LearningCard(primaryText: "Fußball spielen", secondaryText: "يلعب كرة القدم"),
+    LearningCard(primaryText: "Rad fahren", secondaryText: "يركب الدراجة"),
+    LearningCard(primaryText: "trainieren", secondaryText: "يتدرب"),
+    LearningCard(primaryText: "das Training", secondaryText: "التدريب"),
+    LearningCard(primaryText: "die Übung", secondaryText: "التمرين"),
+    LearningCard(primaryText: "die Fitness-App", secondaryText: "تطبيق اللياقة البدنية"),
+    LearningCard(primaryText: "das Gerät", secondaryText: "الجهاز"),
+    LearningCard(primaryText: "das Sportprogramm", secondaryText: "البرنامج الرياضي"),
+    LearningCard(primaryText: "die Bewegung", secondaryText: "الحركة"),
+    LearningCard(primaryText: "aktiv", secondaryText: "نشيط"),
+    LearningCard(primaryText: "faul", secondaryText: "كسول"),
+
+    // ------------------------------------------------------------
+    // المجموعة 2: أجزاء الجسم
+    // Körperteile
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "der Körper", secondaryText: "الجسم"),
+    LearningCard(primaryText: "der Kopf", secondaryText: "الرأس"),
+    LearningCard(primaryText: "das Gesicht", secondaryText: "الوجه"),
+    LearningCard(primaryText: "das Auge", secondaryText: "العين"),
+    LearningCard(primaryText: "die Augen", secondaryText: "العينان"),
+    LearningCard(primaryText: "das Ohr", secondaryText: "الأذن"),
+    LearningCard(primaryText: "die Ohren", secondaryText: "الأذنان"),
+    LearningCard(primaryText: "die Nase", secondaryText: "الأنف"),
+    LearningCard(primaryText: "der Mund", secondaryText: "الفم"),
+    LearningCard(primaryText: "der Zahn", secondaryText: "السن"),
+    LearningCard(primaryText: "die Zähne", secondaryText: "الأسنان"),
+    LearningCard(primaryText: "der Hals", secondaryText: "الرقبة / الحلق"),
+    LearningCard(primaryText: "der Arm", secondaryText: "الذراع"),
+    LearningCard(primaryText: "die Arme", secondaryText: "الذراعان"),
+    LearningCard(primaryText: "die Hand", secondaryText: "اليد"),
+    LearningCard(primaryText: "die Hände", secondaryText: "اليدان"),
+    LearningCard(primaryText: "der Finger", secondaryText: "الإصبع"),
+    LearningCard(primaryText: "der Rücken", secondaryText: "الظهر"),
+    LearningCard(primaryText: "der Bauch", secondaryText: "البطن"),
+    LearningCard(primaryText: "das Bein", secondaryText: "الساق"),
+    LearningCard(primaryText: "die Beine", secondaryText: "الساقان"),
+    LearningCard(primaryText: "das Knie", secondaryText: "الركبة"),
+    LearningCard(primaryText: "der Fuß", secondaryText: "القدم"),
+    LearningCard(primaryText: "die Füße", secondaryText: "القدمان"),
+    LearningCard(primaryText: "die Schulter", secondaryText: "الكتف"),
+    LearningCard(primaryText: "die Brust", secondaryText: "الصدر"),
+    LearningCard(primaryText: "das Haar", secondaryText: "الشعر"),
+
+    // ------------------------------------------------------------
+    // المجموعة 3: الأكل الصحي والتغذية
+    // Gesundes Essen
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "das Essen", secondaryText: "الطعام"),
+    LearningCard(primaryText: "die Ernährung", secondaryText: "التغذية"),
+    LearningCard(primaryText: "gesundes Essen", secondaryText: "الطعام الصحي"),
+    LearningCard(primaryText: "das Obst", secondaryText: "الفاكهة"),
+    LearningCard(primaryText: "das Gemüse", secondaryText: "الخضروات"),
+    LearningCard(primaryText: "der Apfel", secondaryText: "التفاحة"),
+    LearningCard(primaryText: "die Banane", secondaryText: "الموزة"),
+    LearningCard(primaryText: "die Orange", secondaryText: "البرتقالة"),
+    LearningCard(primaryText: "die Tomate", secondaryText: "الطماطم"),
+    LearningCard(primaryText: "der Salat", secondaryText: "السلطة"),
+    LearningCard(primaryText: "die Suppe", secondaryText: "الحساء"),
+    LearningCard(primaryText: "das Fleisch", secondaryText: "اللحم"),
+    LearningCard(primaryText: "der Fisch", secondaryText: "السمك"),
+    LearningCard(primaryText: "die Wurst", secondaryText: "النقانق"),
+    LearningCard(primaryText: "das Huhn", secondaryText: "الدجاج"),
+    LearningCard(primaryText: "die Hühnersuppe", secondaryText: "شوربة الدجاج"),
+    LearningCard(primaryText: "das Brot", secondaryText: "الخبز"),
+    LearningCard(primaryText: "die Schokolade", secondaryText: "الشوكولاتة"),
+    LearningCard(primaryText: "der Kuchen", secondaryText: "الكعكة"),
+    LearningCard(primaryText: "die Süßigkeiten", secondaryText: "الحلويات"),
+    LearningCard(primaryText: "das Wasser", secondaryText: "الماء"),
+    LearningCard(primaryText: "der Tee", secondaryText: "الشاي"),
+    LearningCard(primaryText: "die Milch", secondaryText: "الحليب"),
+    LearningCard(primaryText: "der Honig", secondaryText: "العسل"),
+    LearningCard(primaryText: "der Kaffee", secondaryText: "القهوة"),
+    LearningCard(primaryText: "lecker", secondaryText: "لذيذ"),
+    LearningCard(primaryText: "süß", secondaryText: "حلو المذاق"),
+    LearningCard(primaryText: "frisch", secondaryText: "طازج"),
+    LearningCard(primaryText: "genießen", secondaryText: "يستمتع / يتلذذ"),
+    LearningCard(primaryText: "essen", secondaryText: "يأكل"),
+    LearningCard(primaryText: "trinken", secondaryText: "يشرب"),
+    LearningCard(primaryText: "kochen", secondaryText: "يطبخ"),
+    LearningCard(primaryText: "rauchen", secondaryText: "يدخن"),
+    LearningCard(primaryText: "nicht rauchen", secondaryText: "لا يدخن"),
+
+    // ------------------------------------------------------------
+    // المجموعة 4: الوزن والجسم
+    // Gewicht und Körper
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "das Gewicht", secondaryText: "الوزن"),
+    LearningCard(primaryText: "wiegen", secondaryText: "يزن"),
+    LearningCard(primaryText: "die Waage", secondaryText: "الميزان"),
+    LearningCard(primaryText: "abnehmen", secondaryText: "يفقد الوزن"),
+    LearningCard(primaryText: "zunehmen", secondaryText: "يزداد وزنًا"),
+    LearningCard(primaryText: "das Kilo", secondaryText: "الكيلو"),
+    LearningCard(primaryText: "das Kilogramm", secondaryText: "الكيلوجرام"),
+    LearningCard(primaryText: "die Größe", secondaryText: "الطول / المقاس"),
+    LearningCard(primaryText: "groß", secondaryText: "طويل / كبير"),
+    LearningCard(primaryText: "klein", secondaryText: "قصير / صغير"),
+    LearningCard(primaryText: "schwer", secondaryText: "ثقيل"),
+    LearningCard(primaryText: "leicht", secondaryText: "خفيف"),
+    LearningCard(primaryText: "ungefähr", secondaryText: "تقريبًا"),
+    LearningCard(primaryText: "fit bleiben", secondaryText: "يحافظ على لياقته"),
+    LearningCard(primaryText: "gesund bleiben", secondaryText: "يحافظ على صحته"),
+    LearningCard(primaryText: "die Größe messen", secondaryText: "يقيس الطول"),
+    LearningCard(primaryText: "das Alter", secondaryText: "العمر"),
+
+    // ------------------------------------------------------------
+    // المجموعة 5: الأمراض والأعراض
+    // Krankheiten und Beschwerden
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "die Krankheit", secondaryText: "المرض"),
+    LearningCard(primaryText: "die Schmerzen", secondaryText: "الآلام"),
+    LearningCard(primaryText: "die Bauchschmerzen", secondaryText: "آلام البطن"),
+    LearningCard(primaryText: "die Kopfschmerzen", secondaryText: "الصداع"),
+    LearningCard(primaryText: "die Zahnschmerzen", secondaryText: "ألم الأسنان"),
+    LearningCard(primaryText: "die Augenschmerzen", secondaryText: "ألم العين"),
+    LearningCard(primaryText: "die Halsschmerzen", secondaryText: "ألم الحلق"),
+    LearningCard(primaryText: "das Fieber", secondaryText: "الحمى"),
+    LearningCard(primaryText: "der Husten", secondaryText: "السعال"),
+    LearningCard(primaryText: "der Schnupfen", secondaryText: "الرشح"),
+    LearningCard(primaryText: "die Erkältung", secondaryText: "نزلة البرد"),
+    LearningCard(primaryText: "die Entzündung", secondaryText: "الالتهاب"),
+    LearningCard(primaryText: "die Magen-Darm-Entzündung", secondaryText: "التهاب المعدة والأمعاء"),
+    LearningCard(primaryText: "schwach", secondaryText: "ضعيف"),
+    LearningCard(primaryText: "müde", secondaryText: "متعب"),
+    LearningCard(primaryText: "sich schlecht fühlen", secondaryText: "يشعر بالتعب"),
+    LearningCard(primaryText: "weh tun", secondaryText: "يؤلم"),
+    LearningCard(primaryText: "husten", secondaryText: "يسعل"),
+    LearningCard(primaryText: "krank sein", secondaryText: "يكون مريضًا"),
+    LearningCard(primaryText: "gesund werden", secondaryText: "يشفى"),
+
+    // ------------------------------------------------------------
+    // المجموعة 6: الطبيب والمستشفى
+    // Arzt und Krankenhaus
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "der Arzt", secondaryText: "الطبيب"),
+    LearningCard(primaryText: "die Ärztin", secondaryText: "الطبيبة"),
+    LearningCard(primaryText: "der Doktor", secondaryText: "الدكتور"),
+    LearningCard(primaryText: "die Patientin", secondaryText: "المريضة"),
+    LearningCard(primaryText: "der Patient", secondaryText: "المريض"),
+    LearningCard(primaryText: "das Krankenhaus", secondaryText: "المستشفى"),
+    LearningCard(primaryText: "die Arztpraxis", secondaryText: "عيادة الطبيب"),
+    LearningCard(primaryText: "die Rezeption", secondaryText: "الاستقبال"),
+    LearningCard(primaryText: "das Wartezimmer", secondaryText: "غرفة الانتظار"),
+    LearningCard(primaryText: "die Notaufnahme", secondaryText: "قسم الطوارئ"),
+    LearningCard(primaryText: "der Termin", secondaryText: "الموعد"),
+    LearningCard(primaryText: "die Untersuchung", secondaryText: "الفحص"),
+    LearningCard(primaryText: "untersuchen", secondaryText: "يفحص"),
+    LearningCard(primaryText: "das Rezept", secondaryText: "الوصفة الطبية"),
+    LearningCard(primaryText: "das Medikament", secondaryText: "الدواء"),
+    LearningCard(primaryText: "die Medikamente", secondaryText: "الأدوية"),
+    LearningCard(primaryText: "die Tablette", secondaryText: "القرص الدوائي"),
+    LearningCard(primaryText: "der Hustensaft", secondaryText: "شراب السعال"),
+    LearningCard(primaryText: "die Schmerztablette", secondaryText: "قرص مسكن للألم"),
+    LearningCard(primaryText: "das Paracetamol", secondaryText: "الباراسيتامول"),
+    LearningCard(primaryText: "die Spritze", secondaryText: "الحقنة"),
+    LearningCard(primaryText: "der Blutdruck", secondaryText: "ضغط الدم"),
+    LearningCard(primaryText: "das Blut", secondaryText: "الدم"),
+    LearningCard(primaryText: "Blut abnehmen", secondaryText: "يسحب عينة دم"),
+    LearningCard(primaryText: "den Blutdruck messen", secondaryText: "يقيس ضغط الدم"),
+    LearningCard(primaryText: "der Verband", secondaryText: "الضمادة"),
+    LearningCard(primaryText: "die Behandlung", secondaryText: "العلاج"),
+    LearningCard(primaryText: "die Operation", secondaryText: "العملية الجراحية"),
+    LearningCard(primaryText: "die Liege", secondaryText: "سرير الفحص"),
+    LearningCard(primaryText: "verschreiben", secondaryText: "يصف دواء"),
+    LearningCard(primaryText: "das Krankenhausbett", secondaryText: "سرير المستشفى"),
+    LearningCard(primaryText: "der Krankenpfleger", secondaryText: "ممرض"),
+    LearningCard(primaryText: "die Krankenschwester", secondaryText: "ممرضة"),
+    LearningCard(primaryText: "der Notarzt", secondaryText: "طبيب الطوارئ"),
+    LearningCard(primaryText: "die Physiotherapeutin", secondaryText: "أخصائية العلاج الطبيعي"),
+    LearningCard(primaryText: "die Laborantin", secondaryText: "فنية المختبر"),
+
+    // ------------------------------------------------------------
+    // المجموعة 7: أفعال مهمة في Kapitel 8
+    // Verben
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "aufstehen", secondaryText: "ينهض / يستيقظ"),
+    LearningCard(primaryText: "schlafen", secondaryText: "ينام"),
+    LearningCard(primaryText: "helfen", secondaryText: "يساعد"),
+    LearningCard(primaryText: "trinken", secondaryText: "يشرب"),
+    LearningCard(primaryText: "lernen", secondaryText: "يتعلم"),
+    LearningCard(primaryText: "machen", secondaryText: "يفعل"),
+    LearningCard(primaryText: "öffnen", secondaryText: "يفتح"),
+    LearningCard(primaryText: "aufmachen", secondaryText: "يفتح"),
+    LearningCard(primaryText: "schreiben", secondaryText: "يكتب"),
+    LearningCard(primaryText: "lesen", secondaryText: "يقرأ"),
+    LearningCard(primaryText: "bleiben", secondaryText: "يبقى"),
+    LearningCard(primaryText: "nehmen", secondaryText: "يأخذ"),
+    LearningCard(primaryText: "liegen", secondaryText: "يستلقي"),
+    LearningCard(primaryText: "stehen", secondaryText: "يقف"),
+    LearningCard(primaryText: "gehen", secondaryText: "يذهب"),
+    LearningCard(primaryText: "fahren", secondaryText: "يسافر / يقود"),
+    LearningCard(primaryText: "drücken", secondaryText: "يضغط"),
+    LearningCard(primaryText: "anziehen", secondaryText: "يرتدي"),
+    LearningCard(primaryText: "sich ausruhen", secondaryText: "يستريح"),
+    LearningCard(primaryText: "sich fühlen", secondaryText: "يشعر"),
+    LearningCard(primaryText: "brauchen", secondaryText: "يحتاج"),
+    LearningCard(primaryText: "bekommen", secondaryText: "يحصل على"),
+    LearningCard(primaryText: "sagen", secondaryText: "يقول"),
+    LearningCard(primaryText: "fragen", secondaryText: "يسأل"),
+    LearningCard(primaryText: "antworten", secondaryText: "يجيب"),
+    LearningCard(primaryText: "wiederholen", secondaryText: "يكرر"),
+    LearningCard(primaryText: "erklären", secondaryText: "يشرح"),
+    LearningCard(primaryText: "empfehlen", secondaryText: "ينصح / يوصي"),
+    LearningCard(primaryText: "verschreiben", secondaryText: "يصف دواء"),
+    LearningCard(primaryText: "nehmen", secondaryText: "يتناول / يأخذ"),
+    LearningCard(primaryText: "essen", secondaryText: "يأكل"),
+    LearningCard(primaryText: "genießen", secondaryText: "يستمتع"),
+    LearningCard(primaryText: "einladen", secondaryText: "يدعو"),
+    LearningCard(primaryText: "schwimmen", secondaryText: "يسبح"),
+    LearningCard(primaryText: "treiben", secondaryText: "يمارس"),
+
+    // ------------------------------------------------------------
+    // المجموعة 8: كلمات وعبارات إضافية
+    // ------------------------------------------------------------
+
+    LearningCard(primaryText: "früher", secondaryText: "في الماضي / سابقًا"),
+    LearningCard(primaryText: "momentan", secondaryText: "حاليًا"),
+    LearningCard(primaryText: "manchmal", secondaryText: "أحيانًا"),
+    LearningCard(primaryText: "immer", secondaryText: "دائمًا"),
+    LearningCard(primaryText: "nie", secondaryText: "أبدًا"),
+    LearningCard(primaryText: "am Wochenende", secondaryText: "في عطلة نهاية الأسبوع"),
+    LearningCard(primaryText: "pro Tag", secondaryText: "في اليوم"),
+    LearningCard(primaryText: "dreimal pro Tag", secondaryText: "ثلاث مرات يوميًا"),
+    LearningCard(primaryText: "morgens", secondaryText: "صباحًا"),
+    LearningCard(primaryText: "mittags", secondaryText: "ظهرًا"),
+    LearningCard(primaryText: "abends", secondaryText: "مساءً"),
+    LearningCard(primaryText: "seit drei Tagen", secondaryText: "منذ ثلاثة أيام"),
+    LearningCard(primaryText: "gute Besserung", secondaryText: "أتمنى لك الشفاء العاجل"),
+    LearningCard(primaryText: "Viel Erfolg", secondaryText: "أتمنى لك التوفيق"),
+    LearningCard(primaryText: "Ich drücke dir die Daumen", secondaryText: "أتمنى لك الحظ والتوفيق"),
+    LearningCard(primaryText: "keine Zeit haben", secondaryText: "ليس لديه وقت"),
+    LearningCard(primaryText: "zu Hause bleiben", secondaryText: "يبقى في المنزل"),
+    LearningCard(primaryText: "im Bett bleiben", secondaryText: "يبقى في السرير"),
+    LearningCard(primaryText: "das Fenster", secondaryText: "النافذة"),
+    LearningCard(primaryText: "die Tür", secondaryText: "الباب"),
+    LearningCard(primaryText: "die Aufmerksamkeit", secondaryText: "الانتباه"),
+    LearningCard(primaryText: "die Präsentation", secondaryText: "العرض التقديمي"),
+    LearningCard(primaryText: "die Einleitung", secondaryText: "المقدمة"),
+    LearningCard(primaryText: "der Inhalt", secondaryText: "المحتوى"),
+    LearningCard(primaryText: "der Vorteil", secondaryText: "الميزة"),
+    LearningCard(primaryText: "der Nachteil", secondaryText: "العيب"),
+    LearningCard(primaryText: "die Erfahrung", secondaryText: "التجربة / الخبرة"),
+    LearningCard(primaryText: "die Meinung", secondaryText: "الرأي"),
+    LearningCard(primaryText: "das Heimatland", secondaryText: "الوطن / البلد الأصلي"),
+    LearningCard(primaryText: "der Schluss", secondaryText: "الخاتمة"),
+    LearningCard(primaryText: "zuerst", secondaryText: "أولًا"),
+    LearningCard(primaryText: "danach", secondaryText: "بعد ذلك"),
+    LearningCard(primaryText: "anschließend", secondaryText: "بعد ذلك / لاحقًا"),
+    LearningCard(primaryText: "zum Schluss", secondaryText: "في الختام"),
+    LearningCard(primaryText: "aufmerksam", secondaryText: "منتبه"),
+    LearningCard(primaryText: "persönlich", secondaryText: "شخصي"),
+    LearningCard(primaryText: "wichtig", secondaryText: "مهم"),
+    LearningCard(primaryText: "ruhig", secondaryText: "هادئ"),
+    LearningCard(primaryText: "stark", secondaryText: "قوي"),
+    LearningCard(primaryText: "rot", secondaryText: "أحمر"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle:
+      "Netzwerk neu A1.1 - Kapitel 8 Modul 1 - المفردات الكاملة",
+      cards: Cards,
+    );
+  }
+}
+
+
+// ============================================================
+// 2) الجمل والمحادثات - Sätze und Dialoge
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_8_Modul1SintinceScreenDwa
+    extends StatelessWidget {
+
+  final List<ItemCard> sentences = [
+
+    // عنوان الدرس - أول سطر
+    ItemCard(
+      english: "Kapitel 8 – Modul 1: Was machen wir für unsere Gesundheit?",
+      arabic: "الفصل الثامن – المودول الأول: ماذا نفعل من أجل صحتنا؟",
+    ),
+
+    // ------------------------------------------------------------
+    // المجموعة 1: الصحة والرياضة
+    // ------------------------------------------------------------
+
+    ItemCard(english: "Was machen wir für unsere Gesundheit?",
+        arabic: "ماذا نفعل من أجل صحتنا؟"),
+    ItemCard(english: "Gesundes Essen.",
+        arabic: "الطعام الصحي."),
+    ItemCard(english: "Ich treibe Sport.",
+        arabic: "أنا أمارس الرياضة."),
+    ItemCard(english: "Das ist alles.",
+        arabic: "هذا كل شيء."),
+    ItemCard(english: "Sport treiben ist gesund.",
+        arabic: "ممارسة الرياضة أمر صحي."),
+    ItemCard(english: "Nicht rauchen!",
+        arabic: "لا تدخن!"),
+    ItemCard(english: "Ich stehe früh auf.",
+        arabic: "أنا أستيقظ مبكرًا."),
+    ItemCard(english: "Wann bist du zuletzt zum Arzt gegangen?",
+        arabic: "متى ذهبت إلى الطبيب آخر مرة؟"),
+    ItemCard(english: "Welches Problem hattest du?",
+        arabic: "ما المشكلة التي كانت لديك؟"),
+    ItemCard(english: "Mit welchem Problem bist du zum Arzt gegangen?",
+        arabic: "بأي مشكلة ذهبت إلى الطبيب؟"),
+    ItemCard(english: "Treibst du momentan Sport?",
+        arabic: "هل تمارس الرياضة حاليًا؟"),
+    ItemCard(english: "Welche Sportart machst du?",
+        arabic: "ما نوع الرياضة التي تمارسها؟"),
+    ItemCard(english: "Manchmal treibe ich Boxsport.",
+        arabic: "أحيانًا أمارس الملاكمة."),
+    ItemCard(english: "Ich habe keine Zeit.",
+        arabic: "ليس لدي وقت."),
+    ItemCard(english: "Am Wochenende jogge ich.",
+        arabic: "في عطلة نهاية الأسبوع أمارس الجري."),
+    ItemCard(english: "Ich würde gern Boxen lernen.",
+        arabic: "أود تعلم الملاكمة."),
+    ItemCard(english: "Ich drücke dir die Daumen.",
+        arabic: "أتمنى لك التوفيق."),
+    ItemCard(english: "Viel Erfolg!",
+        arabic: "أتمنى لك النجاح!"),
+    ItemCard(english: "Ich gehe ins Fitnessstudio.",
+        arabic: "أذهب إلى صالة الألعاب الرياضية."),
+    ItemCard(english: "Ich spiele Fußball.",
+        arabic: "ألعب كرة القدم."),
+    ItemCard(english: "Früher habe ich Sport getrieben.",
+        arabic: "في الماضي كنت أمارس الرياضة."),
+    ItemCard(english: "Früher bin ich geschwommen.",
+        arabic: "في الماضي كنت أسبح."),
+    ItemCard(english: "Welche Sportart machst du gern?",
+        arabic: "ما نوع الرياضة التي تحب ممارستها؟"),
+    ItemCard(english: "Hast du eine Fitness-App auf deinem Handy?",
+        arabic: "هل لديك تطبيق للياقة البدنية على هاتفك؟"),
+    ItemCard(english: "Ich will abnehmen.",
+        arabic: "أريد أن أفقد الوزن."),
+    ItemCard(english: "Ich möchte zunehmen.",
+        arabic: "أريد أن أزيد وزني."),
+    ItemCard(english: "Die Fitness-App hilft uns, fit zu bleiben.",
+        arabic: "تطبيق اللياقة يساعدنا على الحفاظ على لياقتنا."),
+    ItemCard(english: "Die Fitness-App hilft uns auch, gesund zu bleiben.",
+        arabic: "تطبيق اللياقة يساعدنا أيضًا على الحفاظ على صحتنا."),
+    ItemCard(english: "Er liegt auf dem Sofa.",
+        arabic: "هو مستلقٍ على الأريكة."),
+    ItemCard(english: "Er trinkt einen Kaffee.",
+        arabic: "هو يشرب قهوة."),
+    ItemCard(english: "Er ist faul.",
+        arabic: "هو كسول."),
+    ItemCard(english: "Er steht auf und geht Sport treiben.",
+        arabic: "ينهض ويذهب لممارسة الرياضة."),
+
+    // ------------------------------------------------------------
+    // المجموعة 2: الأكل الصحي
+    // ------------------------------------------------------------
+
+    ItemCard(english: "Ich esse gern Obst und Gemüse.",
+        arabic: "أحب تناول الفاكهة والخضروات."),
+    ItemCard(english: "Ich esse kein Fleisch.",
+        arabic: "أنا لا آكل اللحوم."),
+    ItemCard(english: "Ich esse keine Wurst.",
+        arabic: "أنا لا آكل النقانق."),
+    ItemCard(english: "Ich esse viel Fisch.",
+        arabic: "آكل الكثير من السمك."),
+    ItemCard(english: "Das schmeckt lecker.",
+        arabic: "هذا مذاقه لذيذ."),
+    ItemCard(english: "Ich trinke jeden Tag viel Wasser.",
+        arabic: "أشرب الكثير من الماء كل يوم."),
+    ItemCard(english: "Gesundes Essen ist wichtig.",
+        arabic: "الطعام الصحي مهم."),
+    ItemCard(english: "Am Wochenende lade ich Freunde ein.",
+        arabic: "في عطلة نهاية الأسبوع أدعو أصدقائي."),
+    ItemCard(english: "Wir kochen und essen gemeinsam.",
+        arabic: "نحن نطبخ ونأكل معًا."),
+    ItemCard(english: "Das macht Spaß.",
+        arabic: "هذا ممتع."),
+    ItemCard(english: "Ich genieße Kuchen und Süßigkeiten.",
+        arabic: "أستمتع بتناول الكعك والحلويات."),
+    ItemCard(english: "Ich möchte gesund bleiben.",
+        arabic: "أريد أن أحافظ على صحتي."),
+
+    // ------------------------------------------------------------
+    // المجموعة 3: نص هانا - Hanna
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Ich arbeite viel und mein Beruf ist sehr stressig.",
+      arabic: "أنا أعمل كثيرًا وعملي مرهق جدًا.",
+    ),
+    ItemCard(
+      english: "Ich habe viel Stress bei der Arbeit.",
+      arabic: "أعاني من ضغط كبير في العمل.",
+    ),
+    ItemCard(
+      english: "Ich muss fit bleiben.",
+      arabic: "يجب أن أحافظ على لياقتي.",
+    ),
+    ItemCard(
+      english: "Ich gehe zwei- bis dreimal in der Woche ins Fitnessstudio.",
+      arabic: "أذهب إلى صالة الألعاب الرياضية مرتين إلى ثلاث مرات في الأسبوع.",
+    ),
+    ItemCard(
+      english: "Am Montag gehe ich immer ins Schwimmbad.",
+      arabic: "أذهب دائمًا إلى حمام السباحة يوم الاثنين.",
+    ),
+    ItemCard(
+      english: "Aber ich bin auch gern zu Hause.",
+      arabic: "لكنني أحب أيضًا البقاء في المنزل.",
+    ),
+    ItemCard(
+      english: "Am Wochenende lade ich Freunde ein.",
+      arabic: "في عطلة نهاية الأسبوع أدعو أصدقائي.",
+    ),
+    ItemCard(
+      english: "Wir kochen und essen gemeinsam.",
+      arabic: "نحن نطبخ ونأكل معًا.",
+    ),
+    ItemCard(
+      english: "Das macht Spaß.",
+      arabic: "هذا ممتع.",
+    ),
+    ItemCard(
+      english: "Ich genieße auch Kuchen und andere Süßigkeiten.",
+      arabic: "وأستمتع أيضًا بالكعك والحلويات الأخرى.",
+    ),
+
+    // ------------------------------------------------------------
+    // المجموعة 4: نص توم - Tom
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Fitnessstudio mag ich nicht.",
+      arabic: "أنا لا أحب صالة الألعاب الرياضية.",
+    ),
+    ItemCard(
+      english: "Ich mache nicht viel Sport.",
+      arabic: "لا أمارس الكثير من الرياضة.",
+    ),
+    ItemCard(
+      english: "Aber ich bin gern draußen im Park oder am See.",
+      arabic: "لكنني أحب أن أكون في الخارج في الحديقة أو عند البحيرة.",
+    ),
+    ItemCard(
+      english: "Das ist doch auch gesund.",
+      arabic: "هذا أيضًا صحي.",
+    ),
+    ItemCard(
+        english: "Im Sommer schwimme ich auch gern.",
+        arabic: "في الصيف أحب السباحة أيضًا."),
+    ItemCard(
+        english: "Ich fahre mit dem Fahrrad zur Arbeit.",
+        arabic: "أذهب إلى العمل بالدراجة."),
+    ItemCard(
+        english: "Das ist genug Sport.",
+        arabic: "هذا قدر كافٍ من الرياضة."),
+    ItemCard(
+        english: "Ich esse kein Fleisch und keine Wurst.",
+        arabic: "لا آكل اللحوم ولا النقانق."),
+    ItemCard(
+        english: "Aber ich esse viel Fisch, Obst und Gemüse.",
+        arabic: "لكنني آكل الكثير من السمك والفاكهة والخضروات."),
+    ItemCard(
+        english: "Das schmeckt lecker und mir geht es gut.",
+        arabic: "هذا لذيذ وأنا أشعر أنني بخير."),
+    ItemCard(
+        english: "Ich gehe nicht gern ins Fitnessstudio.",
+        arabic: "لا أحب الذهاب إلى صالة الألعاب الرياضية."),
+    ItemCard(
+        english: "Ich gehe jede Woche schwimmen.",
+        arabic: "أذهب للسباحة كل أسبوع."),
+    ItemCard(
+        english: "Ich esse gern mit Freunden.",
+        arabic: "أحب تناول الطعام مع الأصدقاء."),
+    ItemCard(
+        english: "Ich esse gesund und es geht mir gut.",
+        arabic: "أتناول طعامًا صحيًا وأشعر أنني بخير."),
+
+    // ------------------------------------------------------------
+    // المجموعة 5: قياس العمر والطول والوزن
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Wir machen jetzt einen Fitnesstest.",
+      arabic: "سنقوم الآن باختبار لياقة بدنية.",
+    ),
+    ItemCard(
+      english: "Wie alt bist du?",
+      arabic: "كم عمرك؟",
+    ),
+    ItemCard(
+      english: "Ich bin 27 Jahre alt.",
+      arabic: "عمري 27 سنة.",
+    ),
+    ItemCard(
+      english: "Wie groß bist du?",
+      arabic: "كم يبلغ طولك؟",
+    ),
+    ItemCard(
+      english: "Ich bin 1,75 Meter groß.",
+      arabic: "طولي متر وخمسة وسبعون سنتيمترًا.",
+    ),
+    ItemCard(
+      english: "Wie viel wiegst du?",
+      arabic: "كم يبلغ وزنك؟",
+    ),
+    ItemCard(
+      english: "Ich wiege ungefähr 73 Kilo.",
+      arabic: "وزني حوالي 73 كيلوجرامًا.",
+    ),
+    ItemCard(
+      english: "Das möchte ich eigentlich nicht sagen.",
+      arabic: "في الحقيقة لا أريد أن أقول ذلك.",
+    ),
+    ItemCard(
+      english: "Entschuldige, aber das brauche ich für den Test.",
+      arabic: "عذرًا، لكنني أحتاج إلى ذلك من أجل الاختبار.",
+    ),
+    ItemCard(
+      english: "Ich habe schon wieder zugenommen.",
+      arabic: "لقد زاد وزني مرة أخرى.",
+    ),
+    ItemCard(
+      english: "Du bist doch gar nicht so schwer.",
+      arabic: "أنت لست ثقيل الوزن إلى هذه الدرجة.",
+    ),
+    ItemCard(
+        english: "Mach dir keine Gedanken.",
+        arabic: "لا تشغل بالك."),
+    ItemCard(
+      english: "Wie viel wiegen Sie?",
+      arabic: "كم يبلغ وزن حضرتك؟",
+    ),
+    ItemCard(
+      english: "Stellen Sie sich bitte auf die Waage.",
+      arabic: "من فضلك قف على الميزان.",
+    ),
+    ItemCard(
+      english: "Sie haben 64 Kilo.",
+      arabic: "وزنك 64 كيلوجرامًا.",
+    ),
+    ItemCard(
+        english: "Du bist ja fit! Wahnsinn!",
+        arabic: "أنت تتمتع بلياقة جيدة! هذا مذهل!"),
+
+    // ------------------------------------------------------------
+    // المجموعة 6: Imperativ - الأوامر والطلبات
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Trinken Sie doch viel Wasser!",
+      arabic: "اشرب الكثير من الماء من فضلك! (رسمي)",
+    ),
+    ItemCard(
+      english: "Trinkt doch viel Wasser!",
+      arabic: "اشربوا الكثير من الماء! (للجمع غير الرسمي)",
+    ),
+    ItemCard(
+      english: "Trink viel Wasser!",
+      arabic: "اشرب الكثير من الماء! (غير رسمي)",
+    ),
+    ItemCard(
+      english: "Lernen Sie Deutsch!",
+      arabic: "تعلم الألمانية! (رسمي)",
+    ),
+    ItemCard(
+      english: "Lernt Deutsch!",
+      arabic: "تعلموا الألمانية!",
+    ),
+    ItemCard(
+      english: "Lern Deutsch!",
+      arabic: "تعلم الألمانية!",
+    ),
+    ItemCard(
+      english: "Machen Sie die Tür auf!",
+      arabic: "افتح الباب! (رسمي)",
+    ),
+    ItemCard(
+      english: "Macht die Tür auf!",
+      arabic: "افتحوا الباب!",
+    ),
+    ItemCard(
+      english: "Mach die Tür auf!",
+      arabic: "افتح الباب!",
+    ),
+    ItemCard(
+      english: "Helfen Sie mir bitte!",
+      arabic: "ساعدني من فضلك! (رسمي)",
+    ),
+    ItemCard(
+      english: "Helft mir bitte!",
+      arabic: "ساعدوني من فضلكم!",
+    ),
+    ItemCard(
+      english: "Hilf mir bitte!",
+      arabic: "ساعدني من فضلك!",
+    ),
+    ItemCard(
+      english: "Haben Sie das Buch!",
+      arabic: "خذوا الكتاب / احملوا الكتاب! (رسمي)",
+    ),
+    ItemCard(
+      english: "Habt das Buch!",
+      arabic: "خذوا الكتاب!",
+    ),
+    ItemCard(
+      english: "Hab das Buch!",
+      arabic: "خذ الكتاب!",
+    ),
+    ItemCard(
+      english: "Seien Sie bitte ruhig!",
+      arabic: "كونوا هادئين من فضلكم! (رسمي)",
+    ),
+    ItemCard(
+      english: "Seid ruhig!",
+      arabic: "كونوا هادئين!",
+    ),
+    ItemCard(
+      english: "Sei ruhig!",
+      arabic: "كن هادئًا!",
+    ),
+    ItemCard(
+      english: "Machen Sie das Fenster auf!",
+      arabic: "افتح النافذة! (رسمي)",
+    ),
+    ItemCard(
+      english: "Macht das Fenster auf!",
+      arabic: "افتحوا النافذة!",
+    ),
+    ItemCard(
+      english: "Mach das Fenster auf!",
+      arabic: "افتح النافذة!",
+    ),
+    ItemCard(
+      english: "Machen Sie die Hausaufgaben!",
+      arabic: "قم بأداء الواجبات! (رسمي)",
+    ),
+    ItemCard(
+      english: "Macht Pause!",
+      arabic: "خذوا استراحة!",
+    ),
+    ItemCard(
+      english: "Sei leise!",
+      arabic: "كن هادئًا / اخفض صوتك!",
+    ),
+    ItemCard(
+      english: "Kommt an die Tafel!",
+      arabic: "تعالوا إلى السبورة!",
+    ),
+    ItemCard(
+      english: "Kommen Sie an die Tafel!",
+      arabic: "تعال إلى السبورة! (رسمي)",
+    ),
+    ItemCard(
+      english: "Schreibt Sätze auf!",
+      arabic: "اكتبوا الجمل!",
+    ),
+    ItemCard(
+      english: "Lies den Text vor!",
+      arabic: "اقرأ النص بصوت عالٍ!",
+    ),
+    ItemCard(
+      english: "Wiederholen Sie die Grammatik!",
+      arabic: "كرر القواعد! (رسمي)",
+    ),
+    ItemCard(
+      english: "Lerne neue Wörter!",
+      arabic: "تعلم كلمات جديدة!",
+    ),
+    ItemCard(
+      english: "Schlaf gut!",
+      arabic: "نم جيدًا!",
+    ),
+    ItemCard(
+      english: "Fahr morgen nach Alexandria!",
+      arabic: "سافر إلى الإسكندرية غدًا!",
+    ),
+
+    // ------------------------------------------------------------
+    // المجموعة 7: محادثة الطبيب الأولى
+    // Arztgespräch 1
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Der Arzt: Guten Tag. Wie geht es Ihnen?",
+      arabic: "الطبيب: طاب يومك. كيف حال حضرتك؟",
+    ),
+    ItemCard(
+      english: "Der Patient: Es geht mir nicht so gut.",
+      arabic: "المريض: لست بخير تمامًا.",
+    ),
+    ItemCard(
+      english: "Ich bin krank.",
+      arabic: "أنا مريض.",
+    ),
+    ItemCard(
+      english: "Was ist los?",
+      arabic: "ما المشكلة؟",
+    ),
+    ItemCard(
+      english: "Was haben Sie denn?",
+      arabic: "ماذا تعاني؟",
+    ),
+    ItemCard(
+      english: "Ich habe Kopfschmerzen.",
+      arabic: "أعاني من الصداع.",
+    ),
+    ItemCard(
+      english: "Seit wann haben Sie Kopfschmerzen?",
+      arabic: "منذ متى وأنت تعاني من الصداع؟",
+    ),
+    ItemCard(
+      english: "Seit drei Tagen.",
+      arabic: "منذ ثلاثة أيام.",
+    ),
+    ItemCard(
+      english: "Haben Sie andere Beschwerden?",
+      arabic: "هل لديك أعراض أخرى؟",
+    ),
+    ItemCard(
+      english: "Nein, nur Kopfschmerzen.",
+      arabic: "لا، فقط صداع.",
+    ),
+    ItemCard(
+      english: "Ich schreibe Ihnen ein Rezept.",
+      arabic: "سأكتب لك وصفة طبية.",
+    ),
+    ItemCard(
+      english: "Nehmen Sie diese Medikamente dreimal pro Tag.",
+      arabic: "تناول هذه الأدوية ثلاث مرات يوميًا.",
+    ),
+    ItemCard(
+      english: "Morgens, mittags und abends.",
+      arabic: "صباحًا وظهرًا ومساءً.",
+    ),
+    ItemCard(
+      english: "Soll ich zur Arbeit gehen?",
+      arabic: "هل ينبغي أن أذهب إلى العمل؟",
+    ),
+    ItemCard(
+      english: "Nein, Sie sollen drei Tage im Bett bleiben.",
+      arabic: "لا، يجب أن تبقى في السرير ثلاثة أيام.",
+    ),
+    ItemCard(
+      english: "Trinken Sie viel Wasser.",
+      arabic: "اشرب الكثير من الماء.",
+    ),
+    ItemCard(
+      english: "Vielen Dank!",
+      arabic: "شكرًا جزيلًا!",
+    ),
+    ItemCard(
+      english: "Gute Besserung!",
+      arabic: "أتمنى لك الشفاء العاجل!",
+    ),
+
+    // ------------------------------------------------------------
+    // المجموعة 8: محادثة الطبيبة والمريضة
+    // Arztgespräch 2
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Guten Tag, Herr Doktor.",
+      arabic: "طاب يومك يا دكتور.",
+    ),
+    ItemCard(
+      english: "Was fehlt Ihnen?",
+      arabic: "ما الذي يؤلمك؟",
+    ),
+    ItemCard(
+      english: "Ich habe seit drei Tagen Kopfschmerzen und Fieber.",
+      arabic: "أعاني من الصداع والحمى منذ ثلاثة أيام.",
+    ),
+    ItemCard(
+      english: "Haben Sie auch Husten oder Halsschmerzen?",
+      arabic: "هل تعاني أيضًا من السعال أو ألم الحلق؟",
+    ),
+    ItemCard(
+      english: "Ja, ich huste viel und mein Hals tut weh.",
+      arabic: "نعم، أسعل كثيرًا وحلقي يؤلمني.",
+    ),
+    ItemCard(
+      english: "Haben Sie Medikamente genommen?",
+      arabic: "هل تناولت أدوية؟",
+    ),
+    ItemCard(
+      english: "Nur Paracetamol.",
+      arabic: "باراسيتامول فقط.",
+    ),
+    ItemCard(
+      english: "Ich werde Sie untersuchen.",
+      arabic: "سأقوم بفحصك.",
+    ),
+    ItemCard(
+      english: "Bitte öffnen Sie den Mund.",
+      arabic: "من فضلك افتح فمك.",
+    ),
+    ItemCard(
+      english: "Sagen Sie bitte Aaa!",
+      arabic: "قل آآآ من فضلك!",
+    ),
+    ItemCard(
+      english: "Ihr Hals ist rot.",
+      arabic: "حلقك أحمر.",
+    ),
+    ItemCard(
+      english: "Ich glaube, Sie haben eine Erkältung.",
+      arabic: "أعتقد أنك مصاب بنزلة برد.",
+    ),
+    ItemCard(
+      english: "Ich verschreibe Ihnen Hustensaft und Tabletten.",
+      arabic: "سأصف لك شراب السعال والأقراص.",
+    ),
+    ItemCard(
+      english: "Muss ich zu Hause bleiben?",
+      arabic: "هل يجب أن أبقى في المنزل؟",
+    ),
+    ItemCard(
+      english: "Ruhen Sie sich aus!",
+      arabic: "استرح من فضلك!",
+    ),
+    ItemCard(
+      english: "Trinken Sie viel Tee!",
+      arabic: "اشرب الكثير من الشاي!",
+    ),
+    ItemCard(
+      english: "Danke, Herr Doktor.",
+      arabic: "شكرًا يا دكتور.",
+    ),
+
+    // ------------------------------------------------------------
+    // المجموعة 9: حوار الاستقبال والمستشفى
+    // Krankenhaus
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Guten Tag. Wie kann ich Ihnen helfen?",
+      arabic: "طاب يومك. كيف يمكنني مساعدتك؟",
+    ),
+    ItemCard(
+      english: "Ich habe starke Bauchschmerzen.",
+      arabic: "أعاني من آلام شديدة في البطن.",
+    ),
+    ItemCard(
+      english: "Ich brauche einen Arzt.",
+      arabic: "أحتاج إلى طبيب.",
+    ),
+    ItemCard(
+      english: "Haben Sie einen Termin?",
+      arabic: "هل لديك موعد؟",
+    ),
+    ItemCard(
+      english: "Nein, ich bin heute Morgen aufgewacht.",
+      arabic: "لا، لقد استيقظت هذا الصباح.",
+    ),
+    ItemCard(
+      english: "Ich hatte Schmerzen.",
+      arabic: "كنت أعاني من الألم.",
+    ),
+    ItemCard(
+      english: "Bitte nehmen Sie kurz Platz.",
+      arabic: "من فضلك اجلس قليلًا.",
+    ),
+    ItemCard(
+      english: "Ein Arzt ist gleich für Sie da.",
+      arabic: "سيكون الطبيب معك بعد قليل.",
+    ),
+    ItemCard(
+      english: "Was haben Sie für Beschwerden?",
+      arabic: "ما الأعراض التي تعاني منها؟",
+    ),
+    ItemCard(
+      english: "Ich habe seit heute Morgen starke Bauchschmerzen.",
+      arabic: "أعاني من آلام شديدة في البطن منذ صباح اليوم.",
+    ),
+    ItemCard(
+      english: "Ich habe auch ein bisschen Fieber.",
+      arabic: "لدي أيضًا حمى بسيطة.",
+    ),
+    ItemCard(
+      english: "Haben Sie etwas Schlechtes gegessen?",
+      arabic: "هل تناولت شيئًا فاسدًا؟",
+    ),
+    ItemCard(
+      english: "Ich glaube, ja.",
+      arabic: "أعتقد ذلك، نعم.",
+    ),
+    ItemCard(
+      english: "Ich habe gestern Abend Fisch gegessen.",
+      arabic: "تناولت السمك مساء أمس.",
+    ),
+    ItemCard(
+      english: "Bitte legen Sie sich auf die Liege.",
+      arabic: "من فضلك استلقِ على سرير الفحص.",
+    ),
+    ItemCard(
+      english: "Sie haben eine Magen-Darm-Entzündung.",
+      arabic: "لديك التهاب في المعدة والأمعاء.",
+    ),
+    ItemCard(
+      english: "Ich verschreibe Ihnen Medikamente.",
+      arabic: "سأصف لك أدوية.",
+    ),
+    ItemCard(
+      english: "Muss ich im Krankenhaus bleiben?",
+      arabic: "هل يجب أن أبقى في المستشفى؟",
+    ),
+    ItemCard(
+      english: "Nein, das ist nicht nötig.",
+      arabic: "لا، هذا ليس ضروريًا.",
+    ),
+    ItemCard(
+      english: "Sie sollen viel trinken und sich ausruhen.",
+      arabic: "يجب أن تشرب الكثير من السوائل وتستريح.",
+    ),
+    ItemCard(
+      english: "Vielen Dank, Frau Doktor.",
+      arabic: "شكرًا جزيلًا يا دكتورة.",
+    ),
+
+    // ------------------------------------------------------------
+    // المجموعة 10: المستشفى والمهن الطبية
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Der Notarzt bleibt bei Unfällen ruhig.",
+      arabic: "طبيب الطوارئ يبقى هادئًا أثناء الحوادث.",
+    ),
+    ItemCard(
+      english: "Er bringt Patienten ins Krankenhaus.",
+      arabic: "ينقل المرضى إلى المستشفى.",
+    ),
+    ItemCard(
+      english: "Die Physiotherapeutin zeigt Patienten Übungen.",
+      arabic: "أخصائية العلاج الطبيعي تعرض التمارين على المرضى.",
+    ),
+    ItemCard(
+      english: "Sie behandelt Patienten mit Bewegung.",
+      arabic: "تعالج المرضى عن طريق الحركة.",
+    ),
+    ItemCard(
+      english: "Der Krankenpfleger hilft Patienten beim Waschen.",
+      arabic: "الممرض يساعد المرضى أثناء الاغتسال.",
+    ),
+    ItemCard(
+      english: "Er gibt Medikamente.",
+      arabic: "هو يعطي الأدوية.",
+    ),
+    ItemCard(
+      english: "Er wechselt Verbände.",
+      arabic: "هو يغير الضمادات.",
+    ),
+    ItemCard(
+      english: "Die Laborantin untersucht Blutproben.",
+      arabic: "فنية المختبر تفحص عينات الدم.",
+    ),
+    ItemCard(
+      english: "Sie arbeitet im Labor.",
+      arabic: "هي تعمل في المختبر.",
+    ),
+    ItemCard(
+      english: "Der Arzt untersucht den Patienten.",
+      arabic: "الطبيب يفحص المريض.",
+    ),
+    ItemCard(
+        english: "Die Krankenschwester hilft den Patienten.",
+        arabic: "الممرضة تساعد المرضى."),
+
+    // ------------------------------------------------------------
+    // المجموعة 11: تقديم عرض Präsentation
+    // ------------------------------------------------------------
+
+    ItemCard(
+      english: "Guten Tag!",
+      arabic: "طاب يومكم!",
+    ),
+    ItemCard(
+      english: "In meiner Präsentation geht es um das Thema Gesundheit.",
+      arabic: "يتناول عرضي التقديمي موضوع الصحة.",
+    ),
+    ItemCard(
+      english: "Zuerst erkläre ich das Thema.",
+      arabic: "أولًا أشرح الموضوع.",
+    ),
+    ItemCard(
+      english: "Dann spreche ich über die Vorteile und Nachteile.",
+      arabic: "ثم أتحدث عن المميزات والعيوب.",
+    ),
+    ItemCard(
+      english: "Danach erzähle ich von meiner persönlichen Erfahrung.",
+      arabic: "بعد ذلك أحكي عن تجربتي الشخصية.",
+    ),
+    ItemCard(
+      english: "Anschließend sage ich etwas über die Situation in meinem Heimatland.",
+      arabic: "بعد ذلك أتحدث قليلًا عن الوضع في بلدي.",
+    ),
+    ItemCard(
+      english: "Zum Schluss sage ich meine Meinung.",
+      arabic: "في الختام أقول رأيي.",
+    ),
+    ItemCard(
+      english: "Am Ende können Sie mir Fragen stellen.",
+      arabic: "في النهاية يمكنكم طرح الأسئلة عليّ.",
+    ),
+    ItemCard(
+      english: "Was ist das Thema?",
+      arabic: "ما موضوع العرض؟",
+    ),
+    ItemCard(
+      english: "Ich erkläre zuerst, was das Thema bedeutet.",
+      arabic: "أشرح أولًا ماذا يعني الموضوع.",
+    ),
+    ItemCard(
+      english: "Was sind die Vorteile?",
+      arabic: "ما المميزات؟",
+    ),
+    ItemCard(
+      english: "Was sind die Nachteile?",
+      arabic: "ما العيوب؟",
+    ),
+    ItemCard(
+      english: "Ich erzähle, was ich selbst erlebt habe.",
+      arabic: "أحكي عما مررت به بنفسي.",
+    ),
+    ItemCard(
+      english: "Ich beschreibe die Situation in meinem Land.",
+      arabic: "أصف الوضع في بلدي.",
+    ),
+    ItemCard(
+      english: "Ich denke, dass Sport sehr wichtig ist.",
+      arabic: "أعتقد أن الرياضة مهمة جدًا.",
+    ),
+    ItemCard(
+      english: "Ich bin jetzt mit meiner Präsentation fertig.",
+      arabic: "لقد انتهيت الآن من العرض التقديمي.",
+    ),
+    ItemCard(
+      english: "Haben Sie noch weitere Fragen?",
+      arabic: "هل لديكم أسئلة أخرى؟",
+    ),
+    ItemCard(
+      english: "Ich antworte gern auf Ihre Fragen.",
+      arabic: "يسعدني الإجابة عن أسئلتكم.",
+    ),
+    ItemCard(
+      english: "Ich danke Ihnen für Ihre Aufmerksamkeit.",
+      arabic: "أشكركم على حسن انتباهكم.",
+    ),
+    ItemCard(
+      english: "Danke fürs Zuhören!",
+      arabic: "شكرًا لحسن الاستماع!",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title:
+      "Netzwerk neu A1.1 - Kapitel 8 Modul 1 - الجمل والمحادثات",
+      items: sentences,
+      primaryColor: const Color(0xFF1A6B8A),
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ============================================================
+// 3) القواعد والشرح - Grammatik
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_8_Modul1GrammatikScreenDwa
+    extends StatelessWidget {
+
+  final List<LearningItem> words = [
+
+    // ------------------------------------------------------------
+    // 1. Imperativ - صيغة الأمر
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Imperativ - صيغة الأمر",
+      secondaryText:
+      "نستخدم Imperativ لإعطاء أمر أو تعليمات أو نصيحة أو طلب من شخص آخر. في الألمانية توجد ثلاث صيغ أساسية: du و ihr و Sie.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ Imperativ mit du",
+      secondaryText:
+      "نستخدمها عندما نتحدث مع شخص واحد بطريقة غير رسمية، مثل صديق أو فرد من العائلة. نحذف الضمير du ونستخدم الفعل بصيغة الأمر.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: trinken → Trink!",
+      secondaryText:
+      "du trinkst تصبح Trink! = اشرب! نحذف الضمير ونستخدم جذر الفعل.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: lernen → Lern!",
+      secondaryText:
+      "du lernst تصبح Lern! = تعلّم!",
+    ),
+
+    LearningItem(
+      primaryText: "Du: machen → Mach!",
+      secondaryText:
+      "du machst تصبح Mach! = افعل!",
+    ),
+
+    LearningItem(
+      primaryText: "Du: schlafen → Schlaf!",
+      secondaryText:
+      "du schläfst تصبح Schlaf! = نم! نستخدم صيغة الأمر الخاصة بالفعل الشاذ.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: helfen → Hilf!",
+      secondaryText:
+      "du hilfst تصبح Hilf! = ساعد! لاحظ تغير حرف العلة e إلى i.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: fahren → Fahr!",
+      secondaryText:
+      "du fährst تصبح Fahr! = اذهب / قد السيارة! نحذف الضمير ونستخدم الصيغة المناسبة للأمر.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: lesen → Lies!",
+      secondaryText:
+      "du liest تصبح Lies! = اقرأ! الفعل يتغير من e إلى ie.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: sein → Sei!",
+      secondaryText:
+      "du bist تصبح Sei! = كن! فعل sein شاذ في صيغة الأمر.",
+    ),
+
+    LearningItem(
+      primaryText: "Du: haben → Hab!",
+      secondaryText:
+      "du hast تصبح Hab! = امتلك / خذ! صيغة الأمر المختصرة.",
+    ),
+
+    // ------------------------------------------------------------
+    // 2. Imperativ mit ihr
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Imperativ mit ihr",
+      secondaryText:
+      "نستخدم ihr عندما نتحدث مع أكثر من شخص بطريقة غير رسمية. نستخدم تصريف الفعل مع ihr ولكن نحذف الضمير.",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: trinken → Trinkt!",
+      secondaryText:
+      "ihr trinkt تصبح Trinkt! = اشربوا!",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: lernen → Lernt!",
+      secondaryText:
+      "ihr lernt تصبح Lernt! = تعلموا!",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: machen → Macht!",
+      secondaryText:
+      "ihr macht تصبح Macht! = افعلوا!",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: helfen → Helft!",
+      secondaryText:
+      "ihr helft تصبح Helft! = ساعدوا!",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: schlafen → Schlaft!",
+      secondaryText:
+      "ihr schlaft تصبح Schlaft! = ناموا!",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: sein → Seid!",
+      secondaryText:
+      "ihr seid تصبح Seid! = كونوا!",
+    ),
+
+    LearningItem(
+      primaryText: "Ihr: haben → Habt!",
+      secondaryText:
+      "ihr habt تصبح Habt! = امتلكوا / خذوا!",
+    ),
+
+    // ------------------------------------------------------------
+    // 3. Imperativ mit Sie
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Imperativ mit Sie",
+      secondaryText:
+      "نستخدمها مع شخص واحد أو أكثر بطريقة رسمية ومحترمة. نستخدم الفعل في صيغة المصدر ثم Sie.",
+    ),
+
+    LearningItem(
+      primaryText: "Sie: trinken → Trinken Sie!",
+      secondaryText:
+      "Trinken Sie! = اشرب حضرتك! أو اشربوا! بصيغة رسمية.",
+    ),
+
+    LearningItem(
+      primaryText: "Sie: lernen → Lernen Sie!",
+      secondaryText:
+      "Lernen Sie! = تعلم حضرتك!",
+    ),
+
+    LearningItem(
+      primaryText: "Sie: machen → Machen Sie!",
+      secondaryText:
+      "Machen Sie! = افعل حضرتك!",
+    ),
+
+    LearningItem(
+      primaryText: "Sie: helfen → Helfen Sie!",
+      secondaryText:
+      "Helfen Sie mir! = ساعدني من فضلك!",
+    ),
+
+    LearningItem(
+      primaryText: "Sie: sein → Seien Sie!",
+      secondaryText:
+      "Seien Sie ruhig! = كن هادئًا من فضلك! بصيغة رسمية.",
+    ),
+
+    LearningItem(
+      primaryText: "Sie: haben → Haben Sie!",
+      secondaryText:
+      "Haben Sie das Buch! = خذ الكتاب / احمل الكتاب بصيغة رسمية.",
+    ),
+
+    // ------------------------------------------------------------
+    // 4. جدول مقارنة Imperativ
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ مقارنة trinken",
+      secondaryText:
+      "du: Trink viel Wasser! = اشرب الكثير من الماء. ihr: Trinkt viel Wasser! = اشربوا الكثير من الماء. Sie: Trinken Sie viel Wasser! = اشربوا الكثير من الماء بصيغة رسمية.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ مقارنة lernen",
+      secondaryText:
+      "du: Lern Deutsch! ihr: Lernt Deutsch! Sie: Lernen Sie Deutsch! المعنى: تعلم الألمانية.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ مقارنة machen",
+      secondaryText:
+      "du: Mach die Tür auf! ihr: Macht die Tür auf! Sie: Machen Sie die Tür auf! المعنى: افتح الباب.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ مقارنة helfen",
+      secondaryText:
+      "du: Hilf mir! ihr: Helft mir! Sie: Helfen Sie mir! المعنى: ساعدني.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ مقارنة sein",
+      secondaryText:
+      "du: Sei ruhig! ihr: Seid ruhig! Sie: Seien Sie ruhig! المعنى: كن هادئًا.",
+    ),
+
+    // ------------------------------------------------------------
+    // 5. الأفعال المنفصلة في صيغة الأمر
+    // Trennbare Verben
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Trennbare Verben",
+      secondaryText:
+      "الأفعال المنفصلة تتكون من جزء أساسي وبادئة. في صيغة الأمر تبقى البادئة المنفصلة في نهاية الجملة.",
+    ),
+
+    LearningItem(
+      primaryText: "aufmachen → Mach die Tür auf!",
+      secondaryText:
+      "افتح الباب! الفعل aufmachen ينفصل إلى Mach في بداية الأمر وauf في نهاية الجملة.",
+    ),
+
+    LearningItem(
+      primaryText: "aufmachen → Macht die Tür auf!",
+      secondaryText:
+      "افتحوا الباب! صيغة الأمر مع ihr.",
+    ),
+
+    LearningItem(
+      primaryText: "aufmachen → Machen Sie die Tür auf!",
+      secondaryText:
+      "افتحوا الباب من فضلكم! صيغة الأمر الرسمية.",
+    ),
+
+    LearningItem(
+      primaryText: "aufstehen → Steh früh auf!",
+      secondaryText:
+      "استيقظ مبكرًا! البادئة auf تأتي في نهاية الجملة.",
+    ),
+
+    LearningItem(
+      primaryText: "anziehen → Zieh dich an!",
+      secondaryText:
+      "ارتدِ ملابسك! الفعل المنفصل مع الضمير الانعكاسي.",
+    ),
+
+    // ------------------------------------------------------------
+    // 6. الأفعال الشاذة في Imperativ
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ الأفعال الشاذة",
+      secondaryText:
+      "بعض الأفعال تغير حرف العلة عند تصريفها مع du، ويجب الانتباه إلى شكل الأمر الصحيح.",
+    ),
+
+    LearningItem(
+      primaryText: "helfen: du hilfst → Hilf!",
+      secondaryText:
+      "يساعد: أنت تساعد → ساعد! مثال: Hilf mir bitte! ساعدني من فضلك.",
+    ),
+
+    LearningItem(
+      primaryText: "fahren: du fährst → Fahr!",
+      secondaryText:
+      "يسافر / يقود: أنت تذهب → اذهب! مثال: Fahr nach Berlin! اذهب إلى برلين.",
+    ),
+
+    LearningItem(
+      primaryText: "schlafen: du schläfst → Schlaf!",
+      secondaryText:
+      "ينام: أنت تنام → نم! مثال: Schlaf gut! نم جيدًا.",
+    ),
+
+    LearningItem(
+      primaryText: "lesen: du liest → Lies!",
+      secondaryText:
+      "يقرأ: أنت تقرأ → اقرأ! مثال: Lies den Text! اقرأ النص.",
+    ),
+
+    LearningItem(
+      primaryText: "sein: du bist → Sei!",
+      secondaryText:
+      "يكون: أنت تكون → كن! مثال: Sei leise! كن هادئًا.",
+    ),
+
+    // ------------------------------------------------------------
+    // 7. النفي في صيغة الأمر
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Imperativ mit nicht",
+      secondaryText:
+      "للنهي عن فعل شيء نستخدم nicht في صيغة الأمر.",
+    ),
+
+    LearningItem(
+      primaryText: "Rauch nicht!",
+      secondaryText:
+      "لا تدخن!",
+    ),
+
+    LearningItem(
+      primaryText: "Sei nicht laut!",
+      secondaryText:
+      "لا تكن صاخبًا!",
+    ),
+
+    LearningItem(
+      primaryText: "Trink nicht so viel Kaffee!",
+      secondaryText:
+      "لا تشرب الكثير من القهوة!",
+    ),
+
+    // ------------------------------------------------------------
+    // 8. صيغة الأمر مع bitte و doch
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Bitte",
+      secondaryText:
+      "نستخدم bitte لجعل الطلب أكثر لطفًا واحترامًا.",
+    ),
+
+    LearningItem(
+      primaryText: "Helfen Sie mir bitte!",
+      secondaryText:
+      "ساعدني من فضلك!",
+    ),
+
+    LearningItem(
+      primaryText: "Öffnen Sie bitte das Fenster!",
+      secondaryText:
+      "افتح النافذة من فضلك!",
+    ),
+
+    LearningItem(
+      primaryText: "➤ doch",
+      secondaryText:
+      "يمكن استخدام doch في الطلب أو النصيحة لإضفاء نبرة تشجيعية أو لطيفة.",
+    ),
+
+    LearningItem(
+      primaryText: "Trinken Sie doch viel Wasser!",
+      secondaryText:
+      "اشرب الكثير من الماء من فضلك!",
+    ),
+
+    // ------------------------------------------------------------
+    // 9. Haben و Sein
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Haben",
+      secondaryText:
+      "الفعل haben يعني يمتلك أو لديه. تصريفه: ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich habe Kopfschmerzen.",
+      secondaryText:
+      "أنا أعاني من الصداع.",
+    ),
+
+    LearningItem(
+      primaryText: "Du hast Bauchschmerzen.",
+      secondaryText:
+      "أنت تعاني من ألم في البطن.",
+    ),
+
+    LearningItem(
+      primaryText: "Wir haben einen Termin.",
+      secondaryText:
+      "لدينا موعد.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ Sein",
+      secondaryText:
+      "الفعل sein يعني يكون. تصريفه: ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich bin krank.",
+      secondaryText:
+      "أنا مريض.",
+    ),
+
+    LearningItem(
+      primaryText: "Du bist fit.",
+      secondaryText:
+      "أنت تتمتع بلياقة بدنية.",
+    ),
+
+    LearningItem(
+      primaryText: "Wir sind gesund.",
+      secondaryText:
+      "نحن بصحة جيدة.",
+    ),
+
+    // ------------------------------------------------------------
+    // 10. التعبير عن الألم
+    // Schmerzen haben / weh tun
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Schmerzen haben",
+      secondaryText:
+      "نستخدم haben مع أسماء الآلام مثل Kopfschmerzen وBauchschmerzen وZahnschmerzen.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich habe Kopfschmerzen.",
+      secondaryText:
+      "أنا أعاني من الصداع.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich habe Bauchschmerzen.",
+      secondaryText:
+      "أنا أعاني من ألم في البطن.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich habe Zahnschmerzen.",
+      secondaryText:
+      "أنا أعاني من ألم الأسنان.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ weh tun",
+      secondaryText:
+      "الفعل weh tun يعني يؤلم. الجزء tun يتصرف حسب الفاعل.",
+    ),
+
+    LearningItem(
+      primaryText: "Mein Kopf tut weh.",
+      secondaryText:
+      "رأسي يؤلمني.",
+    ),
+
+    LearningItem(
+      primaryText: "Mein Hals tut weh.",
+      secondaryText:
+      "حلقي يؤلمني.",
+    ),
+
+    LearningItem(
+      primaryText: "Meine Beine tun weh.",
+      secondaryText:
+      "ساقاي تؤلمانني.",
+    ),
+
+    LearningItem(
+      primaryText: "Meine Zähne tun weh.",
+      secondaryText:
+      "أسناني تؤلمني.",
+    ),
+
+    // ------------------------------------------------------------
+    // 11. السؤال عن مدة المرض
+    // Seit
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Seit + Dativ",
+      secondaryText:
+      "نستخدم seit للتعبير عن شيء بدأ في الماضي وما زال مستمرًا حتى الآن. يأتي بعدها Dativ.",
+    ),
+
+    LearningItem(
+      primaryText: "Seit wann?",
+      secondaryText:
+      "منذ متى؟",
+    ),
+
+    LearningItem(
+      primaryText: "Seit drei Tagen.",
+      secondaryText:
+      "منذ ثلاثة أيام.",
+    ),
+
+    LearningItem(
+      primaryText: "Seit einer Woche.",
+      secondaryText:
+      "منذ أسبوع.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich bin seit zwei Tagen krank.",
+      secondaryText:
+      "أنا مريض منذ يومين.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich habe seit drei Tagen Kopfschmerzen.",
+      secondaryText:
+      "أعاني من الصداع منذ ثلاثة أيام.",
+    ),
+
+    // ------------------------------------------------------------
+    // 12. السؤال عن العمر والطول والوزن
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Wie alt bist du?",
+      secondaryText:
+      "كم عمرك؟ نجيب باستخدام: Ich bin ... Jahre alt.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich bin 27 Jahre alt.",
+      secondaryText:
+      "عمري 27 سنة.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ Wie groß bist du?",
+      secondaryText:
+      "كم يبلغ طولك؟ نجيب باستخدام: Ich bin ... Meter groß.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich bin 1,75 Meter groß.",
+      secondaryText:
+      "طولي متر وخمسة وسبعون سنتيمترًا.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ Wie viel wiegst du?",
+      secondaryText:
+      "كم يبلغ وزنك؟ نجيب باستخدام: Ich wiege ... Kilo.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich wiege 73 Kilo.",
+      secondaryText:
+      "وزني 73 كيلوجرامًا.",
+    ),
+
+    LearningItem(
+      primaryText: "Wie viel wiegen Sie?",
+      secondaryText:
+      "كم يبلغ وزن حضرتك؟ السؤال الرسمي.",
+    ),
+
+    // ------------------------------------------------------------
+    // 13. التعبير عن الماضي في نصوص الرياضة
+    // Perfekt
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Perfekt - الماضي",
+      secondaryText:
+      "ورد في الدرس الحديث عن ممارسة الرياضة في الماضي. نستخدم haben أو sein مع Partizip II للتعبير عن الماضي.",
+    ),
+
+    LearningItem(
+      primaryText: "Sport treiben → Sport getrieben",
+      secondaryText:
+      "Früher habe ich Sport getrieben. في الماضي كنت أمارس الرياضة.",
+    ),
+
+    LearningItem(
+      primaryText: "schwimmen → geschwommen",
+      secondaryText:
+      "Früher bin ich geschwommen. في الماضي كنت أسبح.",
+    ),
+
+    LearningItem(
+      primaryText: "essen → gegessen",
+      secondaryText:
+      "Ich habe Fisch gegessen. لقد أكلت السمك.",
+    ),
+
+    LearningItem(
+      primaryText: "zunehmen → zugenommen",
+      secondaryText:
+      "Ich habe zugenommen. لقد ازداد وزني.",
+    ),
+
+    LearningItem(
+      primaryText: "aufwachen → aufgewacht",
+      secondaryText:
+      "Ich bin aufgewacht. لقد استيقظت.",
+    ),
+
+    // ------------------------------------------------------------
+    // 14. الكلمات المركبة Komposita
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Komposita - الكلمات المركبة",
+      secondaryText:
+      "الكلمات المركبة تتكون من كلمتين أو أكثر. يمكن فهم معناها من خلال تقسيمها إلى أجزائها. الجزء الأخير هو الذي يحدد أداة التعريف غالبًا.",
+    ),
+
+    LearningItem(
+      primaryText: "Krankenhaus = krank + Haus",
+      secondaryText:
+      "مستشفى = مريض + بيت. المعنى: مكان لعلاج المرضى. الأداة das لأن الكلمة الأخيرة Haus محايدة.",
+    ),
+
+    LearningItem(
+      primaryText: "Physiotherapeut = Physio + Therapeut",
+      secondaryText:
+      "أخصائي علاج طبيعي. يساعد المرضى من خلال التمارين والحركة.",
+    ),
+
+    LearningItem(
+      primaryText: "Krankenpfleger = Kranken + Pfleger",
+      secondaryText:
+      "ممرض. الشخص الذي يعتني بالمرضى ويساعدهم.",
+    ),
+
+    LearningItem(
+      primaryText: "Notarzt = Not + Arzt",
+      secondaryText:
+      "طبيب الطوارئ. Arzt هي الكلمة الأساسية ولذلك الأداة der.",
+    ),
+
+    LearningItem(
+      primaryText: "Fitnessstudio = Fitness + Studio",
+      secondaryText:
+      "صالة اللياقة البدنية. Studio هي الكلمة الأخيرة ولذلك الأداة das.",
+    ),
+
+    LearningItem(
+      primaryText: "Hühnersuppe = Hühner + Suppe",
+      secondaryText:
+      "شوربة الدجاج. Suppe هي الكلمة الأساسية ولذلك الأداة die.",
+    ),
+
+    // ------------------------------------------------------------
+    // 15. فهم الكلمات من السياق
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Wörter aus dem Kontext erschließen",
+      secondaryText:
+      "يمكن فهم الكلمات الجديدة من خلال سياق الجملة والموضوع والصور والكلمات المعروفة.",
+    ),
+
+    LearningItem(
+      primaryText: "Wort und Bild",
+      secondaryText:
+      "الكلمة والصورة: الصور تساعد على معرفة معنى الكلمات الجديدة.",
+    ),
+
+    LearningItem(
+      primaryText: "Internationale Wörter",
+      secondaryText:
+      "الكلمات الدولية: بعض الكلمات تشبه كلمات في لغات أخرى، مثل Therapeut.",
+    ),
+
+    LearningItem(
+      primaryText: "Wörter zerlegen",
+      secondaryText:
+      "تقسيم الكلمات إلى أجزاء يساعد على فهم معناها، مثل Krankenhaus.",
+    ),
+
+    // ------------------------------------------------------------
+    // 16. Präsentation - العرض التقديمي
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Eine Präsentation machen",
+      secondaryText:
+      "العرض التقديمي يتكون من مقدمة ومحتوى وخاتمة. نستخدم عبارات ثابتة لتنظيم الكلام.",
+    ),
+
+    LearningItem(
+      primaryText: "1. Einleitung - المقدمة",
+      secondaryText:
+      "Guten Tag! In meiner Präsentation geht es um das Thema Gesundheit. طاب يومكم! يتناول عرضي موضوع الصحة.",
+    ),
+
+    LearningItem(
+      primaryText: "2. Zuerst erkläre ich das Thema.",
+      secondaryText:
+      "أولًا أشرح الموضوع.",
+    ),
+
+    LearningItem(
+      primaryText: "3. Vorteile und Nachteile",
+      secondaryText:
+      "Dann spreche ich über die Vorteile und Nachteile. ثم أتحدث عن المميزات والعيوب.",
+    ),
+
+    LearningItem(
+      primaryText: "4. Meine persönliche Erfahrung",
+      secondaryText:
+      "Danach erzähle ich von meiner persönlichen Erfahrung. بعد ذلك أحكي عن تجربتي الشخصية.",
+    ),
+
+    LearningItem(
+      primaryText: "5. Situation in meinem Heimatland",
+      secondaryText:
+      "Anschließend spreche ich über die Situation in meinem Heimatland. بعد ذلك أتحدث عن الوضع في بلدي.",
+    ),
+
+    LearningItem(
+      primaryText: "6. Meine Meinung",
+      secondaryText:
+      "Zum Schluss sage ich meine Meinung. في النهاية أقول رأيي.",
+    ),
+
+    LearningItem(
+      primaryText: "7. Schluss",
+      secondaryText:
+      "Ich bin jetzt mit meiner Präsentation fertig. لقد انتهيت الآن من العرض التقديمي.",
+    ),
+
+    LearningItem(
+      primaryText: "Haben Sie noch weitere Fragen?",
+      secondaryText:
+      "هل لديكم أسئلة أخرى؟",
+    ),
+
+    LearningItem(
+      primaryText: "Ich antworte gern auf Ihre Fragen.",
+      secondaryText:
+      "يسعدني الإجابة عن أسئلتكم.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich danke Ihnen für Ihre Aufmerksamkeit.",
+      secondaryText:
+      "أشكركم على حسن انتباهكم.",
+    ),
+
+    // ------------------------------------------------------------
+    // 17. أمثلة تدريبية على عرض الصحة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ Beispiel: Gesundheit",
+      secondaryText:
+      "موضوع: الصحة. يمكن أن تبدأ العرض بعبارة: In meiner Präsentation geht es um das Thema Gesundheit.",
+    ),
+
+    LearningItem(
+      primaryText: "Vorteile von Sport",
+      secondaryText:
+      "Sport ist gesund. Sport macht fit. Sport hilft gegen Stress. الرياضة صحية، وتحافظ على اللياقة، وتساعد في التخلص من التوتر.",
+    ),
+
+    LearningItem(
+      primaryText: "Nachteile von Sport",
+      secondaryText:
+      "Zu viel Sport kann anstrengend sein. الإفراط في ممارسة الرياضة قد يكون مرهقًا.",
+    ),
+
+    LearningItem(
+      primaryText: "Meine Erfahrung",
+      secondaryText:
+      "Ich gehe dreimal pro Woche ins Fitnessstudio. أذهب إلى صالة الألعاب الرياضية ثلاث مرات أسبوعيًا.",
+    ),
+
+    LearningItem(
+      primaryText: "Meine Meinung",
+      secondaryText:
+      "Ich finde Sport sehr wichtig, weil er gesund ist. أرى أن الرياضة مهمة جدًا لأنها صحية.",
+    ),
+
+    // ------------------------------------------------------------
+    // 18. مراجعة شاملة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      primaryText: "➤ مراجعة: الفرق بين du و ihr و Sie",
+      secondaryText:
+      "du: لشخص واحد بصورة غير رسمية. ihr: لأكثر من شخص بصورة غير رسمية. Sie: للمخاطبة الرسمية.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ قاعدة مهمة في Imperativ",
+      secondaryText:
+      "du: غالبًا نستخدم جذر الفعل دون الضمير. ihr: نستخدم تصريف ihr دون الضمير. Sie: نستخدم المصدر ثم Sie.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ تذكر الأفعال الشاذة",
+      secondaryText:
+      "Hilf! من helfen. Fahr! من fahren. Schlaf! من schlafen. Lies! من lesen. Sei! من sein.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ نصيحة صحية بالأمر",
+      secondaryText:
+      "Trink viel Wasser! اشرب الكثير من الماء. Iss gesund! تناول طعامًا صحيًا. Treib Sport! مارس الرياضة.",
+    ),
+
+    LearningItem(
+      primaryText: "➤ نصيحة للمريض",
+      secondaryText:
+      "Bleib im Bett! ابقَ في السرير. Ruh dich aus! استرح. Trink viel Tee! اشرب الكثير من الشاي.",
+    ),
+
+  ];
+
+  // الجمل داخل شاشة القواعد للمراجعة والتطبيق
+  final List<LearningItem> sentences = [
+
+    LearningItem(
+      primaryText: "Kapitel 8 – Modul 1",
+      secondaryText:
+      "Was machen wir für unsere Gesundheit? ماذا نفعل من أجل صحتنا؟",
+    ),
+
+    LearningItem(
+      primaryText: "Trink viel Wasser!",
+      secondaryText: "اشرب الكثير من الماء!",
+    ),
+
+    LearningItem(
+      primaryText: "Trinkt viel Wasser!",
+      secondaryText: "اشربوا الكثير من الماء!",
+    ),
+
+    LearningItem(
+      primaryText: "Trinken Sie viel Wasser!",
+      secondaryText: "اشربوا الكثير من الماء بصيغة رسمية!",
+    ),
+
+    LearningItem(
+      primaryText: "Hilf mir bitte!",
+      secondaryText: "ساعدني من فضلك!",
+    ),
+
+    LearningItem(
+      primaryText: "Helft mir bitte!",
+      secondaryText: "ساعدوني من فضلكم!",
+    ),
+
+    LearningItem(
+      primaryText: "Helfen Sie mir bitte!",
+      secondaryText: "ساعدني من فضلك!",
+    ),
+
+    LearningItem(
+      primaryText: "Sei ruhig!",
+      secondaryText: "كن هادئًا!",
+    ),
+
+    LearningItem(
+      primaryText: "Seid ruhig!",
+      secondaryText: "كونوا هادئين!",
+    ),
+
+    LearningItem(
+      primaryText: "Seien Sie ruhig!",
+      secondaryText: "كونوا هادئين بصيغة رسمية!",
+    ),
+
+    LearningItem(
+      primaryText: "Mach das Fenster auf!",
+      secondaryText: "افتح النافذة!",
+    ),
+
+    LearningItem(
+      primaryText: "Macht das Fenster auf!",
+      secondaryText: "افتحوا النافذة!",
+    ),
+
+    LearningItem(
+      primaryText: "Machen Sie das Fenster auf!",
+      secondaryText: "افتحوا النافذة بصيغة رسمية!",
+    ),
+
+    LearningItem(
+      primaryText: "Lies den Text vor!",
+      secondaryText: "اقرأ النص بصوت عالٍ!",
+    ),
+
+    LearningItem(
+      primaryText: "Schreibt Sätze auf!",
+      secondaryText: "اكتبوا الجمل!",
+    ),
+
+    LearningItem(
+      primaryText: "Wiederholen Sie die Grammatik!",
+      secondaryText: "كرروا القواعد!",
+    ),
+
+    LearningItem(
+      primaryText: "Ich habe Kopfschmerzen.",
+      secondaryText: "أعاني من الصداع.",
+    ),
+
+    LearningItem(
+      primaryText: "Mein Hals tut weh.",
+      secondaryText: "حلقي يؤلمني.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich bin seit drei Tagen krank.",
+      secondaryText: "أنا مريض منذ ثلاثة أيام.",
+    ),
+
+    LearningItem(
+      primaryText: "Nehmen Sie diese Medikamente!",
+      secondaryText: "تناول هذه الأدوية!",
+    ),
+
+    LearningItem(
+      primaryText: "Bleiben Sie drei Tage im Bett!",
+      secondaryText: "ابقَ في السرير ثلاثة أيام!",
+    ),
+
+    LearningItem(
+      primaryText: "Trinken Sie viel Tee!",
+      secondaryText: "اشرب الكثير من الشاي!",
+    ),
+
+    LearningItem(
+      primaryText: "Gute Besserung!",
+      secondaryText: "أتمنى لك الشفاء العاجل!",
+    ),
+
+    LearningItem(
+      primaryText: "Ich gehe jede Woche schwimmen.",
+      secondaryText: "أذهب للسباحة كل أسبوع.",
+    ),
+
+    LearningItem(
+      primaryText: "Früher habe ich Sport getrieben.",
+      secondaryText: "في الماضي كنت أمارس الرياضة.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich möchte abnehmen.",
+      secondaryText: "أريد أن أفقد الوزن.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich möchte gesund bleiben.",
+      secondaryText: "أريد الحفاظ على صحتي.",
+    ),
+
+    LearningItem(
+      primaryText: "In meiner Präsentation geht es um Gesundheit.",
+      secondaryText: "يتناول عرضي موضوع الصحة.",
+    ),
+
+    LearningItem(
+      primaryText: "Ich danke Ihnen für Ihre Aufmerksamkeit.",
+      secondaryText: "أشكركم على حسن انتباهكم.",
+    ),
+
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle:
+      "Netzwerk neu A1.1 - Kapitel 8 Modul 1 - القواعد والشرح والتدريبات",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
+
+
+
+
+
+// ============================================================
+// Netzwerk neu A1 - Kapitel 8 - Modul 2
+// المفردات + الجمل والمحادثات + القواعد والتدريبات
+// ============================================================
+
+
+// ============================================================
+// 1) المفردات - Wortschatz
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_8Modul2CardsScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_8Modul2CardsScreenDwa({super.key});
+
+  final List<LearningCard> cards = [
+    // ------------------------------------------------------------
+    // الأفعال الناقصة - Modalverben
+    // ------------------------------------------------------------
+
+    LearningCard('möchten', 'يود / يرغب بطريقة مهذبة'),
+    LearningCard('wollen', 'يريد / يرغب'),
+    LearningCard('sollen', 'ينبغي / من المفترض أن'),
+    LearningCard('müssen', 'يجب / مضطر أن'),
+    LearningCard('können', 'يستطيع / يمكنه'),
+    LearningCard('dürfen', 'يُسمح له / مسموح'),
+
+    // ------------------------------------------------------------
+    // أفعال مرتبطة بالأفعال الناقصة
+    // ------------------------------------------------------------
+
+    LearningCard('lernen', 'يتعلم'),
+    LearningCard('sprechen', 'يتحدث'),
+    LearningCard('gehen', 'يذهب'),
+    LearningCard('kommen', 'يأتي'),
+    LearningCard('machen', 'يفعل / يصنع'),
+    LearningCard('spielen', 'يلعب'),
+    LearningCard('kochen', 'يطبخ'),
+    LearningCard('besuchen', 'يزور'),
+    LearningCard('stehen', 'يقف'),
+    LearningCard('rauchen', 'يدخن'),
+    LearningCard('helfen', 'يساعد'),
+    LearningCard('trinken', 'يشرب'),
+    LearningCard('schlafen', 'ينام'),
+    LearningCard('aufstehen', 'يستيقظ / ينهض'),
+    LearningCard('sich ausruhen', 'يستريح'),
+    LearningCard('gesund werden', 'يتعافى / يصبح بصحة جيدة'),
+    LearningCard('krank sein', 'يكون مريضًا'),
+    LearningCard('untersuchen', 'يفحص'),
+    LearningCard('behandeln', 'يعالج'),
+    LearningCard('verschreiben', 'يصف دواءً'),
+    LearningCard('messen', 'يقيس'),
+    LearningCard('pflegen', 'يعتني / يرعى'),
+    LearningCard('wechseln', 'يغيّر / يستبدل'),
+    LearningCard('abnehmen', 'يفقد الوزن'),
+    LearningCard('zunehmen', 'يزداد وزنه'),
+
+    // ------------------------------------------------------------
+    // المستشفى - Im Krankenhaus
+    // ------------------------------------------------------------
+
+    LearningCard('das Krankenhaus', 'المستشفى'),
+    LearningCard('die Notaufnahme', 'قسم الطوارئ'),
+    LearningCard('das Krankenzimmer', 'غرفة المرضى'),
+    LearningCard('das Wartezimmer', 'غرفة الانتظار'),
+    LearningCard('die Rezeption', 'الاستقبال'),
+    LearningCard('das Krankenhausbett', 'سرير المستشفى'),
+    LearningCard('die Liege', 'سرير الفحص'),
+    LearningCard('das Labor', 'المعمل / المختبر'),
+    LearningCard('der Termin', 'الموعد'),
+    LearningCard('die Anmeldung', 'التسجيل'),
+    LearningCard('die Untersuchung', 'الفحص'),
+    LearningCard('die Behandlung', 'العلاج'),
+    LearningCard('die Operation', 'العملية الجراحية'),
+    LearningCard('der Unfall', 'الحادث'),
+    LearningCard('der Notfall', 'حالة الطوارئ'),
+
+    // ------------------------------------------------------------
+    // الأشخاص والمهن الطبية
+    // ------------------------------------------------------------
+
+    LearningCard('der Arzt', 'الطبيب'),
+    LearningCard('die Ärztin', 'الطبيبة'),
+    LearningCard('der Zahnarzt', 'طبيب الأسنان'),
+    LearningCard('die Zahnärztin', 'طبيبة الأسنان'),
+    LearningCard('der Notarzt', 'طبيب الطوارئ'),
+    LearningCard('die Krankenschwester', 'الممرضة'),
+    LearningCard('der Krankenpfleger', 'الممرض'),
+    LearningCard('die Physiotherapeutin', 'أخصائية العلاج الطبيعي'),
+    LearningCard('der Physiotherapeut', 'أخصائي العلاج الطبيعي'),
+    LearningCard('die Laborantin', 'فنية المختبر'),
+    LearningCard('der Psychotherapeut', 'المعالج النفسي'),
+    LearningCard('der Altenpfleger', 'ممرض / مقدم رعاية كبار السن'),
+    LearningCard('der Patient', 'المريض'),
+    LearningCard('die Patientin', 'المريضة'),
+    LearningCard('der Mitarbeiter', 'الموظف'),
+    LearningCard('die Mitarbeiterin', 'الموظفة'),
+
+    // ------------------------------------------------------------
+    // المرض والصحة
+    // ------------------------------------------------------------
+
+    LearningCard('die Gesundheit', 'الصحة'),
+    LearningCard('die Krankheit', 'المرض'),
+    LearningCard('die Erkältung', 'نزلة البرد'),
+    LearningCard('der Schnupfen', 'الرشح'),
+    LearningCard('der Husten', 'السعال'),
+    LearningCard('das Fieber', 'الحمّى'),
+    LearningCard('die Schmerzen', 'الآلام'),
+    LearningCard('die Bauchschmerzen', 'آلام البطن'),
+    LearningCard('die Kopfschmerzen', 'الصداع'),
+    LearningCard('die Zahnschmerzen', 'ألم الأسنان'),
+    LearningCard('die Halsschmerzen', 'ألم الحلق'),
+    LearningCard('die Augenschmerzen', 'ألم العين'),
+    LearningCard('die Entzündung', 'الالتهاب'),
+    LearningCard('die Magen-Darm-Entzündung', 'التهاب المعدة والأمعاء'),
+    LearningCard('die Beschwerden', 'الأعراض / الشكاوى الصحية'),
+    LearningCard('die Schwäche', 'الضعف'),
+    LearningCard('die Müdigkeit', 'التعب'),
+    LearningCard('der Blutdruck', 'ضغط الدم'),
+    LearningCard('das Blut', 'الدم'),
+
+    // ------------------------------------------------------------
+    // الأدوية والأدوات الطبية
+    // ------------------------------------------------------------
+
+    LearningCard('das Medikament', 'الدواء'),
+    LearningCard('die Medikamente', 'الأدوية'),
+    LearningCard('die Tablette', 'القرص / الحبة'),
+    LearningCard('die Schmerztablette', 'قرص مسكن للألم'),
+    LearningCard('der Hustensaft', 'شراب السعال'),
+    LearningCard('das Rezept', 'الروشتة / الوصفة الطبية'),
+    LearningCard('die Spritze', 'الحقنة'),
+    LearningCard('der Verband', 'الضمادة'),
+    LearningCard('die Probe', 'العينة'),
+    LearningCard('die Blutprobe', 'عينة الدم'),
+    LearningCard('das Ergebnis', 'النتيجة'),
+    LearningCard('die Zahnbürste', 'فرشاة الأسنان'),
+
+    // ------------------------------------------------------------
+    // تعبيرات طبية مهمة
+    // ------------------------------------------------------------
+
+    LearningCard('Blut abnehmen', 'يسحب عينة دم'),
+    LearningCard('den Blutdruck messen', 'يقيس ضغط الدم'),
+    LearningCard('Medikamente geben', 'يعطي الأدوية'),
+    LearningCard('einen Verband wechseln', 'يغيّر الضمادة'),
+    LearningCard('einen Verband machen', 'يضع ضمادة'),
+    LearningCard('Medikamente verschreiben', 'يصف الأدوية'),
+    LearningCard('den Patienten untersuchen', 'يفحص المريض'),
+    LearningCard('dem Patienten helfen', 'يساعد المريض'),
+    LearningCard('sich ausruhen', 'يستريح'),
+    LearningCard('viel Wasser trinken', 'يشرب الكثير من الماء'),
+    LearningCard('Gute Besserung!', 'أتمنى لك الشفاء العاجل!'),
+    LearningCard('Was fehlt Ihnen?', 'ما الذي يؤلمك؟ / ما مشكلتك الصحية؟'),
+    LearningCard('Was haben Sie für Beschwerden?', 'ما الأعراض التي تعاني منها؟'),
+    LearningCard('Seit wann?', 'منذ متى؟'),
+    LearningCard('Ich habe Schmerzen.', 'أعاني من آلام.'),
+
+    // ------------------------------------------------------------
+    // كلمات مرتبطة بالحالات الثلاث في الدرس
+    // ------------------------------------------------------------
+
+    LearningCard('müde', 'متعب'),
+    LearningCard('schlafen', 'ينام'),
+    LearningCard('heiße Milch', 'حليب ساخن'),
+    LearningCard('der Honig', 'العسل'),
+    LearningCard('die Hühnersuppe', 'شوربة الدجاج'),
+    LearningCard('die Zwiebel', 'البصل'),
+    LearningCard('das Salz', 'الملح'),
+    LearningCard('der Pfeffer', 'الفلفل'),
+    LearningCard('die Nelke', 'القرنفل'),
+    LearningCard('die Nase', 'الأنف'),
+    LearningCard('der Zahn', 'السِن'),
+    LearningCard('der Schlaf', 'النوم'),
+
+    // ------------------------------------------------------------
+    // الكلمات المركبة - Komposita
+    // ------------------------------------------------------------
+
+    LearningCard('das Krankenhaus', 'krank + Haus: مستشفى'),
+    LearningCard('der Notarzt', 'Not + Arzt: طبيب طوارئ'),
+    LearningCard('der Krankenpfleger', 'Kranken + Pfleger: ممرض'),
+    LearningCard('der Physiotherapeut', 'Physio + Therapeut: أخصائي علاج طبيعي'),
+    LearningCard('das Feuerwehrhaus', 'Feuerwehr + Haus: مبنى رجال الإطفاء'),
+    LearningCard('der Zahnarzt', 'Zahn + Arzt: طبيب أسنان'),
+    LearningCard('der Psychotherapeut', 'Psycho + Therapeut: معالج نفسي'),
+    LearningCard('der Altenpfleger', 'Alten + Pfleger: مقدم رعاية كبار السن'),
+    LearningCard('das Krankenzimmer', 'Kranken + Zimmer: غرفة المرضى'),
+    LearningCard('die Blutprobe', 'Blut + Probe: عينة دم'),
+    LearningCard('der Hustensaft', 'Husten + Saft: شراب السعال'),
+    LearningCard('die Schmerztablette', 'Schmerz + Tablette: قرص مسكن'),
+
+    // إضافات مدمجة من النسخة الأخرى - مع حذف التكرار
+    LearningCard(
+      'der Wunsch',
+      'الرغبة',
+    ),
+    LearningCard(
+      'die Fähigkeit',
+      'القدرة / المهارة',
+    ),
+    LearningCard(
+      'die Pflicht',
+      'الواجب',
+    ),
+    LearningCard(
+      'die Notwendigkeit',
+      'الضرورة',
+    ),
+    LearningCard(
+      'der Ratschlag',
+      'النصيحة',
+    ),
+    LearningCard(
+      'die Erlaubnis',
+      'الإذن / السماح',
+    ),
+    LearningCard(
+      'das Verbot',
+      'المنع / الحظر',
+    ),
+    LearningCard(
+      'erlaubt',
+      'مسموح',
+    ),
+    LearningCard(
+      'verboten',
+      'ممنوع',
+    ),
+    LearningCard(
+      'notwendig',
+      'ضروري',
+    ),
+    LearningCard(
+      'wichtig',
+      'مهم',
+    ),
+    LearningCard(
+      'möglich',
+      'ممكن',
+    ),
+    LearningCard(
+      'unmöglich',
+      'مستحيل',
+    ),
+    LearningCard(
+      'im Bett bleiben',
+      'يبقى في السرير',
+    ),
+    LearningCard(
+      'Schmerzen haben',
+      'يشعر بآلام',
+    ),
+    LearningCard(
+      'der Patiententransport',
+      'نقل المرضى',
+    ),
+    LearningCard(
+      'die Feuerwehr',
+      'المطافئ',
+    ),
+    LearningCard(
+      'die Aufmerksamkeit',
+      'الانتباه',
+    ),
+    LearningCard(
+      'die Frage',
+      'السؤال',
+    ),
+    LearningCard(
+      'die Antwort',
+      'الإجابة',
+    ),
+    LearningCard(
+      'die Bedeutung',
+      'المعنى',
+    ),
+    LearningCard(
+      'das Beispiel',
+      'المثال',
+    ),
+    LearningCard(
+      'die Regel',
+      'القاعدة',
+    ),
+    LearningCard(
+      'die Situation',
+      'الموقف / الحالة',
+    ),
+    LearningCard(
+      'die Möglichkeit',
+      'الإمكانية',
+    ),
+    LearningCard(
+      'die Hilfe',
+      'المساعدة',
+    ),
+    LearningCard(
+      'ruhig',
+      'هادئ',
+    ),
+    LearningCard(
+      'schwach',
+      'ضعيف',
+    ),
+    LearningCard(
+      'gefährlich',
+      'خطير',
+    ),
+    LearningCard(
+      'stark',
+      'قوي / شديد',
+    ),
+    LearningCard(
+      'erkältet',
+      'مصاب بنزلة برد',
+    ),
+
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle:
+      'Netzwerk neu A1 - Kapitel 8 Modul 2 - المفردات',
+      cards: cards,
+    );
+  }
+}
+
+
+// ============================================================
+// 2) الجمل والمحادثات - Sätze und Dialoge
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_8Modul2SintinceScreenDwa
+    extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_8Modul2SintinceScreenDwa({super.key});
+
+  final List<LearningItem> sentences = [
+
+    // ------------------------------------------------------------
+    // الأفعال الناقصة - Modalverben
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich möchte Deutsch lernen.',
+      'أود أن أتعلم الألمانية.',
+    ),
+    LearningItem(
+      'Ich will Deutsch lernen.',
+      'أريد أن أتعلم الألمانية.',
+    ),
+    LearningItem(
+      'Wir wollen heute ins Kino gehen.',
+      'نريد الذهاب إلى السينما اليوم.',
+    ),
+    LearningItem(
+      'Petra will Tennis spielen.',
+      'تريد بيترا لعب التنس.',
+    ),
+    LearningItem(
+      'Du sollst die Hausaufgabe machen.',
+      'ينبغي أن تقوم بالواجب.',
+    ),
+    LearningItem(
+      'Wir sollen den kranken Freund besuchen.',
+      'ينبغي أن نزور الصديق المريض.',
+    ),
+    LearningItem(
+      'Die Ampel ist rot. Wir müssen stehen.',
+      'إشارة المرور حمراء. يجب أن نتوقف.',
+    ),
+    LearningItem(
+      'Ich kann sehr gut Deutsch sprechen.',
+      'أستطيع التحدث بالألمانية جيدًا جدًا.',
+    ),
+    LearningItem(
+      'Wir können gut Fußball spielen.',
+      'نستطيع لعب كرة القدم جيدًا.',
+    ),
+    LearningItem(
+      'Ali kann gut kochen.',
+      'علي يستطيع الطبخ جيدًا.',
+    ),
+    LearningItem(
+      'Ich darf im Zimmer nicht rauchen.',
+      'لا يُسمح لي بالتدخين في الغرفة.',
+    ),
+    LearningItem(
+      'Die Ampel ist grün. Ich darf gehen.',
+      'إشارة المرور خضراء. يُسمح لي بالعبور.',
+    ),
+    LearningItem(
+      'Die Mädchen dürfen nicht auf der Straße spielen.',
+      'لا يُسمح للفتيات باللعب في الشارع.',
+    ),
+
+    // ------------------------------------------------------------
+    // أمثلة إضافية على möchten
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich möchte einen Termin beim Arzt.',
+      'أود الحصول على موعد عند الطبيب.',
+    ),
+    LearningItem(
+      'Möchtest du einen Tee trinken?',
+      'هل تود شرب الشاي؟',
+    ),
+    LearningItem(
+      'Wir möchten heute zu Hause bleiben.',
+      'نود البقاء في المنزل اليوم.',
+    ),
+    LearningItem(
+      'Meine Mutter möchte gesund werden.',
+      'أمي تود أن تتعافى.',
+    ),
+
+    // ------------------------------------------------------------
+    // أمثلة على wollen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich will heute Sport treiben.',
+      'أريد ممارسة الرياضة اليوم.',
+    ),
+    LearningItem(
+      'Mein Bruder will Arzt werden.',
+      'أخي يريد أن يصبح طبيبًا.',
+    ),
+    LearningItem(
+      'Wir wollen unsere Freunde besuchen.',
+      'نريد زيارة أصدقائنا.',
+    ),
+    LearningItem(
+      'Sie will keine Tabletten nehmen.',
+      'هي لا تريد تناول الأقراص.',
+    ),
+
+    // ------------------------------------------------------------
+    // أمثلة على sollen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Du sollst viel Wasser trinken.',
+      'ينبغي أن تشرب الكثير من الماء.',
+    ),
+    LearningItem(
+      'Ich soll heute im Bett bleiben.',
+      'من المفترض أن أبقى في السرير اليوم.',
+    ),
+    LearningItem(
+      'Der Arzt sagt, ich soll mich ausruhen.',
+      'يقول الطبيب إنه ينبغي أن أستريح.',
+    ),
+    LearningItem(
+      'Wir sollen den Patienten helfen.',
+      'ينبغي أن نساعد المرضى.',
+    ),
+
+    // ------------------------------------------------------------
+    // أمثلة على müssen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich muss zum Arzt gehen.',
+      'يجب أن أذهب إلى الطبيب.',
+    ),
+    LearningItem(
+      'Du musst die Medikamente nehmen.',
+      'يجب أن تتناول الأدوية.',
+    ),
+    LearningItem(
+      'Wir müssen im Krankenhaus warten.',
+      'يجب أن ننتظر في المستشفى.',
+    ),
+    LearningItem(
+      'Er muss heute arbeiten.',
+      'يجب عليه العمل اليوم.',
+    ),
+
+    // ------------------------------------------------------------
+    // أمثلة على können
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Kannst du mir helfen?',
+      'هل تستطيع مساعدتي؟',
+    ),
+    LearningItem(
+      'Ich kann nicht schlafen.',
+      'لا أستطيع النوم.',
+    ),
+    LearningItem(
+      'Meine Schwester kann sehr gut kochen.',
+      'أختي تستطيع الطبخ جيدًا جدًا.',
+    ),
+    LearningItem(
+      'Können Sie mich bitte untersuchen?',
+      'هل يمكنك فحصي من فضلك؟',
+    ),
+
+    // ------------------------------------------------------------
+    // أمثلة على dürfen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Darf ich hier sitzen?',
+      'هل يُسمح لي بالجلوس هنا؟',
+    ),
+    LearningItem(
+      'Du darfst hier nicht rauchen.',
+      'لا يُسمح لك بالتدخين هنا.',
+    ),
+    LearningItem(
+      'Kinder dürfen hier spielen.',
+      'يُسمح للأطفال باللعب هنا.',
+    ),
+    LearningItem(
+      'Darf ich nach Hause gehen?',
+      'هل يُسمح لي بالذهاب إلى المنزل؟',
+    ),
+
+    // ------------------------------------------------------------
+    // حالة Flo
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Flo kann nicht schlafen.',
+      'فلو لا يستطيع النوم.',
+    ),
+    LearningItem(
+      'Er ist müde, aber er kann nicht schlafen.',
+      'هو متعب، لكنه لا يستطيع النوم.',
+    ),
+    LearningItem(
+      'Er will keine Tabletten nehmen.',
+      'هو لا يريد تناول الأقراص.',
+    ),
+    LearningItem(
+      'Er soll früh aufstehen.',
+      'ينبغي أن يستيقظ مبكرًا.',
+    ),
+    LearningItem(
+      'Er kann abends heiße Milch mit Honig trinken.',
+      'يمكنه شرب الحليب الساخن بالعسل مساءً.',
+    ),
+
+    // ------------------------------------------------------------
+    // حالة Mimi
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Mimi ist oft erkältet.',
+      'ميمي تصاب بنزلات البرد كثيرًا.',
+    ),
+    LearningItem(
+      'Sie hat oft Schnupfen.',
+      'هي تعاني كثيرًا من الرشح.',
+    ),
+    LearningItem(
+      'Tee trinken hilft ihr nicht.',
+      'شرب الشاي لا يساعدها.',
+    ),
+    LearningItem(
+      'Sie kann Hühnersuppe kochen.',
+      'يمكنها طهي شوربة الدجاج.',
+    ),
+    LearningItem(
+      'Die Suppe wird heiß gegessen.',
+      'تؤكل الشوربة ساخنة.',
+    ),
+
+    // ------------------------------------------------------------
+    // حالة Jack
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Jack hat Zahnschmerzen.',
+      'جاك يعاني من ألم الأسنان.',
+    ),
+    LearningItem(
+      'Er möchte keine Tabletten nehmen.',
+      'هو لا يريد تناول الأقراص.',
+    ),
+    LearningItem(
+      'Im Unterricht wird eine Nelke als Tipp genannt.',
+      'يُذكر القرنفل في الدرس كاقتراح.',
+    ),
+
+    // ------------------------------------------------------------
+    // المهن الطبية
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Der Notarzt bleibt bei Unfällen ruhig.',
+      'طبيب الطوارئ يبقى هادئًا أثناء الحوادث.',
+    ),
+    LearningItem(
+      'Der Notarzt bringt Patienten ins Krankenhaus.',
+      'طبيب الطوارئ ينقل المرضى إلى المستشفى.',
+    ),
+    LearningItem(
+      'Die Physiotherapeutin zeigt Patienten Übungen.',
+      'أخصائية العلاج الطبيعي تعرض على المرضى تمارين.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger hilft Patienten beim Waschen.',
+      'الممرض يساعد المرضى أثناء الاستحمام.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger gibt Medikamente.',
+      'الممرض يعطي الأدوية.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger wechselt Verbände.',
+      'الممرض يغيّر الضمادات.',
+    ),
+    LearningItem(
+      'Die Laborantin untersucht Proben im Labor.',
+      'فنية المختبر تفحص العينات في المختبر.',
+    ),
+    LearningItem(
+      'Die Laborantin untersucht zum Beispiel Blut.',
+      'فنية المختبر تفحص الدم مثلًا.',
+    ),
+    LearningItem(
+      'Der Zahnarzt behandelt die Zähne.',
+      'طبيب الأسنان يعالج الأسنان.',
+    ),
+    LearningItem(
+      'Der Psychotherapeut hilft bei psychischen Problemen.',
+      'المعالج النفسي يساعد في المشكلات النفسية.',
+    ),
+    LearningItem(
+      'Der Altenpfleger pflegt alte Menschen.',
+      'مقدم رعاية كبار السن يعتني بكبار السن.',
+    ),
+
+    // ------------------------------------------------------------
+    // الكلمات المركبة - Komposita
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Krankenhaus = krank + Haus.',
+      'مستشفى = مريض + منزل.',
+    ),
+    LearningItem(
+      'Das Krankenhaus ist ein Haus für kranke Menschen.',
+      'المستشفى مكان لرعاية الأشخاص المرضى.',
+    ),
+    LearningItem(
+      'Feuerwehrhaus = Feuerwehr + Haus.',
+      'مبنى رجال الإطفاء = إطفاء + منزل.',
+    ),
+    LearningItem(
+      'Notarzt = Not + Arzt.',
+      'طبيب طوارئ = طوارئ + طبيب.',
+    ),
+    LearningItem(
+      'Zahnarzt = Zahn + Arzt.',
+      'طبيب أسنان = سن + طبيب.',
+    ),
+    LearningItem(
+      'Psychotherapeut = Psycho + Therapeut.',
+      'معالج نفسي = نفسي + معالج.',
+    ),
+    LearningItem(
+      'Altenpfleger = Alten + Pfleger.',
+      'مقدم رعاية كبار السن = كبار السن + مقدم رعاية.',
+    ),
+    LearningItem(
+      'Das letzte Wort bestimmt oft den Artikel.',
+      'الكلمة الأخيرة غالبًا هي التي تحدد أداة التعريف.',
+    ),
+
+    // ------------------------------------------------------------
+    // محادثة الاستقبال والمريض
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Mitarbeiterin: Guten Tag. Wie kann ich Ihnen helfen?',
+      'الموظفة: صباح الخير. كيف يمكنني مساعدتك؟',
+    ),
+    LearningItem(
+      'Patient: Guten Tag. Ich habe starke Bauchschmerzen.',
+      'المريض: صباح الخير. أعاني من آلام شديدة في البطن.',
+    ),
+    LearningItem(
+      'Patient: Ich brauche einen Arzt.',
+      'المريض: أحتاج إلى طبيب.',
+    ),
+    LearningItem(
+      'Mitarbeiterin: Haben Sie einen Termin?',
+      'الموظفة: هل لديك موعد؟',
+    ),
+    LearningItem(
+      'Patient: Nein, ich habe keinen Termin.',
+      'المريض: لا، ليس لدي موعد.',
+    ),
+    LearningItem(
+      'Ich bin heute Morgen aufgewacht und hatte Schmerzen.',
+      'استيقظت هذا الصباح وكنت أشعر بالألم.',
+    ),
+    LearningItem(
+      'Mitarbeiterin: Bitte nehmen Sie kurz Platz.',
+      'الموظفة: تفضل بالجلوس قليلًا.',
+    ),
+    LearningItem(
+      'Ein Arzt ist gleich für Sie da.',
+      'سيأتي الطبيب إليك بعد قليل.',
+    ),
+
+    // ------------------------------------------------------------
+    // محادثة الطبيب والمريض
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ärztin: Guten Tag, ich bin Frau Dr. Müller.',
+      'الطبيبة: صباح الخير، أنا الدكتورة مولر.',
+    ),
+    LearningItem(
+      'Was haben Sie für Beschwerden?',
+      'ما الأعراض التي تعاني منها؟',
+    ),
+    LearningItem(
+      'Ich habe seit heute Morgen starke Bauchschmerzen.',
+      'أعاني من آلام شديدة في البطن منذ صباح اليوم.',
+    ),
+    LearningItem(
+      'Ich habe auch ein bisschen Fieber.',
+      'أعاني أيضًا من ارتفاع بسيط في درجة الحرارة.',
+    ),
+    LearningItem(
+      'Haben Sie etwas Schlechtes gegessen?',
+      'هل تناولت شيئًا فاسدًا؟',
+    ),
+    LearningItem(
+      'Ich glaube, ja.',
+      'أعتقد ذلك، نعم.',
+    ),
+    LearningItem(
+      'Ich habe gestern Abend Fisch gegessen.',
+      'تناولت السمك مساء أمس.',
+    ),
+    LearningItem(
+      'Ich mache jetzt eine Untersuchung.',
+      'سأجري الآن فحصًا.',
+    ),
+    LearningItem(
+      'Bitte legen Sie sich auf die Liege.',
+      'من فضلك استلقِ على سرير الفحص.',
+    ),
+    LearningItem(
+      'Sie haben eine Magen-Darm-Entzündung.',
+      'لديك التهاب في المعدة والأمعاء.',
+    ),
+    LearningItem(
+      'Ich verschreibe Ihnen Medikamente.',
+      'سأصف لك أدوية.',
+    ),
+    LearningItem(
+      'Muss ich im Krankenhaus bleiben?',
+      'هل يجب أن أبقى في المستشفى؟',
+    ),
+    LearningItem(
+      'Nein, das ist nicht nötig.',
+      'لا، هذا ليس ضروريًا.',
+    ),
+    LearningItem(
+      'Aber Sie sollen viel trinken und sich ausruhen.',
+      'ولكن ينبغي أن تشرب كثيرًا وتستريح.',
+    ),
+    LearningItem(
+      'Vielen Dank, Frau Doktor.',
+      'شكرًا جزيلًا يا دكتورة.',
+    ),
+    LearningItem(
+      'Gute Besserung!',
+      'أتمنى لك الشفاء العاجل!',
+    ),
+
+    // ------------------------------------------------------------
+    // محادثة الصداع والحمّى
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Arzt: Guten Tag, was fehlt Ihnen?',
+      'الطبيب: صباح الخير، ما الذي يؤلمك؟',
+    ),
+    LearningItem(
+      'Patient: Ich habe seit zwei Tagen starke Kopfschmerzen.',
+      'المريض: أعاني من صداع شديد منذ يومين.',
+    ),
+    LearningItem(
+      'Haben Sie auch Fieber oder andere Beschwerden?',
+      'هل تعاني أيضًا من الحمى أو أعراض أخرى؟',
+    ),
+    LearningItem(
+      'Ja, ein bisschen Fieber und ich fühle mich sehr schwach.',
+      'نعم، لدي حمى بسيطة وأشعر بضعف شديد.',
+    ),
+    LearningItem(
+      'Ich verstehe. Ich werde Sie untersuchen.',
+      'أفهم ذلك. سأقوم بفحصك.',
+    ),
+    LearningItem(
+      'Bitte setzen Sie sich.',
+      'من فضلك اجلس.',
+    ),
+    LearningItem(
+      'Ich messe jetzt Ihren Blutdruck.',
+      'سأقيس ضغط دمك الآن.',
+    ),
+    LearningItem(
+      'Der Blutdruck ist ein bisschen zu hoch.',
+      'ضغط الدم مرتفع قليلًا.',
+    ),
+    LearningItem(
+      'Ist das gefährlich?',
+      'هل هذا خطير؟',
+    ),
+    LearningItem(
+      'Nein, aber Sie sollten sich ausruhen und viel trinken.',
+      'لا، ولكن ينبغي أن تستريح وتشرب كثيرًا.',
+    ),
+    LearningItem(
+      'Ich gebe Ihnen ein Rezept für Schmerztabletten.',
+      'سأعطيك وصفة طبية لأقراص مسكنة.',
+    ),
+
+    // ------------------------------------------------------------
+    // محادثة أخرى عن البرد والسعال
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Patientin: Ich habe seit drei Tagen Kopfschmerzen und Fieber.',
+      'المريضة: أعاني من الصداع والحمى منذ ثلاثة أيام.',
+    ),
+    LearningItem(
+      'Arzt: Haben Sie auch Husten oder Halsschmerzen?',
+      'الطبيب: هل تعانين أيضًا من السعال أو ألم الحلق؟',
+    ),
+    LearningItem(
+      'Patientin: Ja, ich huste viel und mein Hals tut weh.',
+      'المريضة: نعم، أسعل كثيرًا وحلقي يؤلمني.',
+    ),
+    LearningItem(
+      'Arzt: Haben Sie Medikamente genommen?',
+      'الطبيب: هل تناولتِ أدوية؟',
+    ),
+    LearningItem(
+      'Patientin: Nur Paracetamol.',
+      'المريضة: باراسيتامول فقط.',
+    ),
+    LearningItem(
+      'Bitte öffnen Sie den Mund und sagen Sie Aaa.',
+      'من فضلك افتحي فمك وقولي آآآ.',
+    ),
+    LearningItem(
+      'Ihr Hals ist rot.',
+      'حلقك أحمر.',
+    ),
+    LearningItem(
+      'Ich glaube, Sie haben eine Erkältung.',
+      'أعتقد أنك مصابة بنزلة برد.',
+    ),
+    LearningItem(
+      'Ich verschreibe Ihnen Hustensaft und Tabletten gegen das Fieber.',
+      'سأصف لك شرابًا للسعال وأقراصًا للحمى.',
+    ),
+    LearningItem(
+      'Muss ich zu Hause bleiben?',
+      'هل يجب أن أبقى في المنزل؟',
+    ),
+    LearningItem(
+      'Ja, ruhen Sie sich aus und trinken Sie viel Tee.',
+      'نعم، استريحي واشربي الكثير من الشاي.',
+    ),
+
+    // ------------------------------------------------------------
+    // أسئلة صحية وتعبيرات مهمة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Wann waren Sie zuletzt beim Arzt?',
+      'متى ذهبت إلى الطبيب آخر مرة؟',
+    ),
+    LearningItem(
+      'Welches Problem hatten Sie?',
+      'ما المشكلة التي كنت تعاني منها؟',
+    ),
+    LearningItem(
+      'Seit wann haben Sie die Schmerzen?',
+      'منذ متى تعاني من الآلام؟',
+    ),
+    LearningItem(
+      'Haben Sie andere Krankheiten?',
+      'هل لديك أمراض أخرى؟',
+    ),
+    LearningItem(
+      'Soll ich zur Arbeit gehen?',
+      'هل ينبغي أن أذهب إلى العمل؟',
+    ),
+    LearningItem(
+      'Nein, Sie sollen drei Tage im Bett bleiben.',
+      'لا، ينبغي أن تبقى في السرير ثلاثة أيام.',
+    ),
+    LearningItem(
+      'Nehmen Sie diese Medikamente dreimal pro Tag.',
+      'تناول هذه الأدوية ثلاث مرات يوميًا.',
+    ),
+    LearningItem(
+      'Morgens, mittags und abends.',
+      'صباحًا وظهرًا ومساءً.',
+    ),
+
+    // إضافات مدمجة من النسخة الأخرى - مع حذف التكرار
+    LearningItem(
+      'Ich möchte ins Kino gehen.',
+      'أود الذهاب إلى السينما.',
+    ),
+    LearningItem(
+      'Ich möchte eine Pizza essen.',
+      'أود تناول بيتزا.',
+    ),
+    LearningItem(
+      'Möchtest du Kaffee trinken?',
+      'هل تود شرب القهوة؟',
+    ),
+    LearningItem(
+      'Wir möchten Deutsch lernen.',
+      'نحن نود تعلم الألمانية.',
+    ),
+    LearningItem(
+      'Sie möchte Ärztin werden.',
+      'هي تود أن تصبح طبيبة.',
+    ),
+    LearningItem(
+      'Ich will morgen zum Arzt gehen.',
+      'أريد الذهاب إلى الطبيب غدًا.',
+    ),
+    LearningItem(
+      'Die Kinder wollen Fußball spielen.',
+      'الأطفال يريدون لعب كرة القدم.',
+    ),
+    LearningItem(
+      'Der Patient soll im Bett bleiben.',
+      'ينبغي أن يبقى المريض في السرير.',
+    ),
+    LearningItem(
+      'Sie sollen die Medikamente nehmen.',
+      'ينبغي أن تتناولوا الأدوية.',
+    ),
+    LearningItem(
+      'Ich muss Deutsch lernen.',
+      'يجب أن أتعلم الألمانية.',
+    ),
+    LearningItem(
+      'Du musst früh schlafen.',
+      'يجب أن تنام مبكرًا.',
+    ),
+    LearningItem(
+      'Wir müssen heute arbeiten.',
+      'يجب أن نعمل اليوم.',
+    ),
+    LearningItem(
+      'Sie kann nicht schlafen.',
+      'هي لا تستطيع النوم.',
+    ),
+    LearningItem(
+      'Hier darf man nicht rauchen.',
+      'ممنوع التدخين هنا.',
+    ),
+    LearningItem(
+      'Kannst du Deutsch sprechen?',
+      'هل تستطيع التحدث بالألمانية؟',
+    ),
+    LearningItem(
+      'Musst du heute arbeiten?',
+      'هل يجب عليك العمل اليوم؟',
+    ),
+    LearningItem(
+      'Darf ich das Fenster öffnen?',
+      'هل يُسمح لي بفتح النافذة؟',
+    ),
+    LearningItem(
+      'Möchtest du etwas trinken?',
+      'هل تود شرب شيء؟',
+    ),
+    LearningItem(
+      'Soll ich dir helfen?',
+      'هل ينبغي أن أساعدك؟',
+    ),
+    LearningItem(
+      'Willst du mit uns kommen?',
+      'هل تريد المجيء معنا؟',
+    ),
+    LearningItem(
+      'Man muss im Krankenhaus ruhig sein.',
+      'يجب أن يكون الإنسان هادئًا في المستشفى.',
+    ),
+    LearningItem(
+      'Man darf hier nicht rauchen.',
+      'ممنوع التدخين هنا.',
+    ),
+    LearningItem(
+      'Man muss die Regeln beachten.',
+      'يجب الالتزام بالقواعد.',
+    ),
+    LearningItem(
+      'Man darf hier fotografieren.',
+      'يُسمح بالتصوير هنا.',
+    ),
+    LearningItem(
+      'Man muss pünktlich sein.',
+      'يجب أن يكون الإنسان ملتزمًا بالمواعيد.',
+    ),
+    LearningItem(
+      'Guten Tag, wie kann ich Ihnen helfen?',
+      'مرحبًا، كيف يمكنني مساعدتك؟',
+    ),
+    LearningItem(
+      'Ich habe starke Bauchschmerzen.',
+      'أعاني من آلام شديدة في البطن.',
+    ),
+    LearningItem(
+      'Ich brauche einen Arzt.',
+      'أحتاج إلى طبيب.',
+    ),
+    LearningItem(
+      'Haben Sie einen Termin?',
+      'هل لديك موعد؟',
+    ),
+    LearningItem(
+      'Bitte nehmen Sie kurz Platz.',
+      'من فضلك اجلس قليلًا.',
+    ),
+    LearningItem(
+      'Sie sollen viel trinken und sich ausruhen.',
+      'ينبغي أن تشرب كثيرًا وتستريح.',
+    ),
+    LearningItem(
+      'Was fehlt Ihnen?',
+      'ما الذي يؤلمك؟ / ما المشكلة التي تعاني منها؟',
+    ),
+    LearningItem(
+      'Ich habe seit zwei Tagen starke Kopfschmerzen.',
+      'أعاني من صداع شديد منذ يومين.',
+    ),
+    LearningItem(
+      'Haben Sie auch Fieber?',
+      'هل تعاني أيضًا من الحمى؟',
+    ),
+    LearningItem(
+      'Ich fühle mich sehr schwach.',
+      'أشعر بضعف شديد.',
+    ),
+    LearningItem(
+      'Ich werde Sie untersuchen.',
+      'سأقوم بفحصك.',
+    ),
+    LearningItem(
+      'Sie sollten sich ausruhen.',
+      'ينبغي أن تستريح.',
+    ),
+    LearningItem(
+      'Ich gebe Ihnen ein Rezept.',
+      'سأعطيك وصفة طبية.',
+    ),
+    LearningItem(
+      'Danke, Herr Doktor.',
+      'شكرًا لك يا دكتور.',
+    ),
+    LearningItem(
+      'Er ist müde, aber es geht nicht.',
+      'هو متعب، لكنه لا يستطيع النوم.',
+    ),
+    LearningItem(
+      'Er soll abends heiße Milch mit Honig trinken.',
+      'ينبغي أن يشرب مساءً حليبًا ساخنًا بالعسل.',
+    ),
+    LearningItem(
+      'Sie hat Schnupfen.',
+      'هي مصابة بالرشح.',
+    ),
+    LearningItem(
+      'Tee trinken hilft nicht.',
+      'شرب الشاي لا يساعد.',
+    ),
+    LearningItem(
+      'Sie soll Hühnersuppe kochen.',
+      'ينبغي أن تطبخ حساء الدجاج.',
+    ),
+    LearningItem(
+      'Die Suppe hilft der Nase.',
+      'الحساء يساعد الأنف.',
+    ),
+    LearningItem(
+      'Er kann eine Nelke in den Mund nehmen.',
+      'يمكنه وضع حبة قرنفل في فمه.',
+    ),
+    LearningItem(
+      'Der Notarzt hilft bei Unfällen.',
+      'طبيب الطوارئ يساعد في الحوادث.',
+    ),
+    LearningItem(
+      'Er bringt Patienten ins Krankenhaus.',
+      'هو ينقل المرضى إلى المستشفى.',
+    ),
+    LearningItem(
+      'Die Physiotherapeutin zeigt Übungen.',
+      'أخصائية العلاج الطبيعي تعرض التمارين.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger hilft den Patienten.',
+      'الممرض يساعد المرضى.',
+    ),
+    LearningItem(
+      'Die Laborantin untersucht Blutproben.',
+      'فنية المختبر تفحص عينات الدم.',
+    ),
+    LearningItem(
+      'Ein Zahnarzt behandelt die Zähne.',
+      'طبيب الأسنان يعالج الأسنان.',
+    ),
+    LearningItem(
+      'Ein Altenpfleger pflegt alte Menschen.',
+      'ممرض المسنين يعتني بكبار السن.',
+    ),
+    LearningItem(
+      'Ein Psychotherapeut hilft bei psychischen Problemen.',
+      'المعالج النفسي يساعد في المشكلات النفسية.',
+    ),
+    LearningItem(
+      'Ich darf heute nicht arbeiten.',
+      'لا يُسمح لي بالعمل اليوم.',
+    ),
+    LearningItem(
+      'Du musst zum Arzt gehen.',
+      'يجب أن تذهب إلى الطبيب.',
+    ),
+    LearningItem(
+      'Wir können zusammen lernen.',
+      'نستطيع التعلم معًا.',
+    ),
+    LearningItem(
+      'Ihr sollt mehr Wasser trinken.',
+      'ينبغي لكم شرب المزيد من الماء.',
+    ),
+    LearningItem(
+      'Sie dürfen hier warten.',
+      'يمكنكم الانتظار هنا.',
+    ),
+    LearningItem(
+      'Ich möchte gesund bleiben.',
+      'أود أن أبقى بصحة جيدة.',
+    ),
+    LearningItem(
+      'Wir müssen die Medikamente nehmen.',
+      'يجب أن نتناول الأدوية.',
+    ),
+    LearningItem(
+      'Kann ich Ihnen helfen?',
+      'هل يمكنني مساعدتك؟',
+    ),
+    LearningItem(
+      'Du sollst dich nicht bewegen.',
+      'ينبغي ألا تتحرك.',
+    ),
+    LearningItem(
+      'Man darf im Krankenhaus nicht laut sprechen.',
+      'ممنوع التحدث بصوت مرتفع في المستشفى.',
+    ),
+
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: 'Netzwerk neu A1 - Kapitel 8 Modul 2 - الجمل والمحادثات',
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ============================================================
+// 3) القواعد والشرح والتدريبات - Grammatik
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_8Modul2GrammatikScreenDwa
+    extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_8Modul2GrammatikScreenDwa({super.key});
+
+  final List<LearningItem> words = [
+
+    // ------------------------------------------------------------
+    // ما هي الأفعال الناقصة؟
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Die Modalverben',
+      'الأفعال الناقصة في اللغة الألمانية.',
+    ),
+    LearningItem(
+      'möchten - wollen - sollen - müssen - können - dürfen',
+      'الأفعال الستة الموجودة في الدرس.',
+    ),
+    LearningItem(
+      'Modalverben stehen normalerweise auf Position 2.',
+      'الفعل الناقص يأتي عادةً في المركز الثاني في الجملة الخبرية.',
+    ),
+    LearningItem(
+      'Das zweite Verb steht am Satzende im Infinitiv.',
+      'الفعل الثاني يأتي في نهاية الجملة بصيغة المصدر.',
+    ),
+    LearningItem(
+      'Ich kann Deutsch sprechen.',
+      'kann في المركز الثاني، وsprechen في نهاية الجملة.',
+    ),
+
+    // ------------------------------------------------------------
+    // تصريف möchten
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'möchten - ich möchte',
+      'أنا أود.',
+    ),
+    LearningItem(
+      'möchten - du möchtest',
+      'أنت تود.',
+    ),
+    LearningItem(
+      'möchten - er / sie / es möchte',
+      'هو / هي تود.',
+    ),
+    LearningItem(
+      'möchten - wir möchten',
+      'نحن نود.',
+    ),
+    LearningItem(
+      'möchten - ihr möchtet',
+      'أنتم تودون.',
+    ),
+    LearningItem(
+      'möchten - sie / Sie möchten',
+      'هم يودون / حضرتك تود.',
+    ),
+
+    // ------------------------------------------------------------
+    // تصريف wollen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'wollen - ich will',
+      'أنا أريد.',
+    ),
+    LearningItem(
+      'wollen - du willst',
+      'أنت تريد.',
+    ),
+    LearningItem(
+      'wollen - er / sie / es will',
+      'هو / هي يريد.',
+    ),
+    LearningItem(
+      'wollen - wir wollen',
+      'نحن نريد.',
+    ),
+    LearningItem(
+      'wollen - ihr wollt',
+      'أنتم تريدون.',
+    ),
+    LearningItem(
+      'wollen - sie / Sie wollen',
+      'هم يريدون / حضرتك تريد.',
+    ),
+
+    // ------------------------------------------------------------
+    // تصريف sollen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'sollen - ich soll',
+      'ينبغي عليّ.',
+    ),
+    LearningItem(
+      'sollen - du sollst',
+      'ينبغي عليك.',
+    ),
+    LearningItem(
+      'sollen - er / sie / es soll',
+      'ينبغي عليه / عليها.',
+    ),
+    LearningItem(
+      'sollen - wir sollen',
+      'ينبغي علينا.',
+    ),
+    LearningItem(
+      'sollen - ihr sollt',
+      'ينبغي عليكم.',
+    ),
+    LearningItem(
+      'sollen - sie / Sie sollen',
+      'ينبغي عليهم / على حضرتك.',
+    ),
+
+    // ------------------------------------------------------------
+    // تصريف müssen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'müssen - ich muss',
+      'يجب عليّ.',
+    ),
+    LearningItem(
+      'müssen - du musst',
+      'يجب عليك.',
+    ),
+    LearningItem(
+      'müssen - er / sie / es muss',
+      'يجب عليه / عليها.',
+    ),
+    LearningItem(
+      'müssen - wir müssen',
+      'يجب علينا.',
+    ),
+    LearningItem(
+      'müssen - ihr müsst',
+      'يجب عليكم.',
+    ),
+    LearningItem(
+      'müssen - sie / Sie müssen',
+      'يجب عليهم / على حضرتك.',
+    ),
+
+    // ------------------------------------------------------------
+    // تصريف können
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'können - ich kann',
+      'أنا أستطيع.',
+    ),
+    LearningItem(
+      'können - du kannst',
+      'أنت تستطيع.',
+    ),
+    LearningItem(
+      'können - er / sie / es kann',
+      'هو / هي يستطيع.',
+    ),
+    LearningItem(
+      'können - wir können',
+      'نحن نستطيع.',
+    ),
+    LearningItem(
+      'können - ihr könnt',
+      'أنتم تستطيعون.',
+    ),
+    LearningItem(
+      'können - sie / Sie können',
+      'هم يستطيعون / حضرتك تستطيع.',
+    ),
+
+    // ------------------------------------------------------------
+    // تصريف dürfen
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'dürfen - ich darf',
+      'يُسمح لي.',
+    ),
+    LearningItem(
+      'dürfen - du darfst',
+      'يُسمح لك.',
+    ),
+    LearningItem(
+      'dürfen - er / sie / es darf',
+      'يُسمح له / لها.',
+    ),
+    LearningItem(
+      'dürfen - wir dürfen',
+      'يُسمح لنا.',
+    ),
+    LearningItem(
+      'dürfen - ihr dürft',
+      'يُسمح لكم.',
+    ),
+    LearningItem(
+      'dürfen - sie / Sie dürfen',
+      'يُسمح لهم / لحضرتك.',
+    ),
+
+    // ------------------------------------------------------------
+    // الفرق بين الأفعال الناقصة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'möchten = ein höflicher Wunsch.',
+      'رغبة مهذبة: أود أن أفعل شيئًا.',
+    ),
+    LearningItem(
+      'wollen = ein starker Wunsch oder Wille.',
+      'إرادة أو رغبة قوية: أريد أن أفعل شيئًا.',
+    ),
+    LearningItem(
+      'sollen = eine Empfehlung oder eine Anweisung.',
+      'نصيحة أو تعليمات من شخص آخر: ينبغي أن.',
+    ),
+    LearningItem(
+      'müssen = eine Notwendigkeit oder Pflicht.',
+      'ضرورة أو واجب: يجب أن.',
+    ),
+    LearningItem(
+      'können = Fähigkeit oder Möglichkeit.',
+      'قدرة أو إمكانية: يستطيع أن.',
+    ),
+    LearningItem(
+      'dürfen = Erlaubnis oder Verbot.',
+      'سماح أو منع: يُسمح له أو لا يُسمح له.',
+    ),
+
+    // ------------------------------------------------------------
+    // ترتيب الجملة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich + kann + Deutsch + sprechen.',
+      'الفاعل + الفعل الناقص + باقي الجملة + الفعل الأصلي في المصدر.',
+    ),
+    LearningItem(
+      'Wir müssen heute arbeiten.',
+      'يجب علينا العمل اليوم.',
+    ),
+    LearningItem(
+      'Er will ins Krankenhaus gehen.',
+      'هو يريد الذهاب إلى المستشفى.',
+    ),
+    LearningItem(
+      'Du sollst viel Wasser trinken.',
+      'ينبغي أن تشرب الكثير من الماء.',
+    ),
+    LearningItem(
+      'Das Verb im Infinitiv steht am Ende.',
+      'الفعل في المصدر يأتي في نهاية الجملة.',
+    ),
+
+    // ------------------------------------------------------------
+    // تكوين السؤال
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Kannst du Deutsch sprechen?',
+      'هل تستطيع التحدث بالألمانية؟',
+    ),
+    LearningItem(
+      'Musst du heute arbeiten?',
+      'هل يجب عليك العمل اليوم؟',
+    ),
+    LearningItem(
+      'Darf ich hier sitzen?',
+      'هل يُسمح لي بالجلوس هنا؟',
+    ),
+    LearningItem(
+      'Möchtest du einen Tee trinken?',
+      'هل تود شرب الشاي؟',
+    ),
+    LearningItem(
+      'Bei Ja/Nein-Fragen steht das Modalverb zuerst.',
+      'في سؤال نعم أو لا يأتي الفعل الناقص في أول الجملة.',
+    ),
+
+    // ------------------------------------------------------------
+    // النفي مع الأفعال الناقصة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich kann nicht schlafen.',
+      'لا أستطيع النوم.',
+    ),
+    LearningItem(
+      'Ich will keine Tabletten nehmen.',
+      'لا أريد تناول الأقراص.',
+    ),
+    LearningItem(
+      'Du darfst hier nicht rauchen.',
+      'لا يُسمح لك بالتدخين هنا.',
+    ),
+    LearningItem(
+      'Er muss heute nicht arbeiten.',
+      'ليس من الضروري أن يعمل اليوم.',
+    ),
+    LearningItem(
+      'nicht verneint oft das Verb oder die Aussage.',
+      'نستخدم nicht لنفي الفعل أو الجملة.',
+    ),
+    LearningItem(
+      'kein / keine verneint ein Nomen mit unbestimmtem Artikel.',
+      'نستخدم kein أو keine لنفي الاسم.',
+    ),
+
+    // ------------------------------------------------------------
+    // قواعد السماح والمنع والوجوب
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Was darf ich?',
+      'ما الذي يُسمح لي بفعله؟',
+    ),
+    LearningItem(
+      'Was muss ich?',
+      'ما الذي يجب عليّ فعله؟',
+    ),
+    LearningItem(
+      'Die Ampel ist rot. Wir müssen stehen.',
+      'الإشارة حمراء: يجب أن نتوقف.',
+    ),
+    LearningItem(
+      'Die Ampel ist grün. Ich darf gehen.',
+      'الإشارة خضراء: يُسمح لي بالعبور.',
+    ),
+    LearningItem(
+      'Du darfst hier nicht spielen.',
+      'لا يُسمح لك باللعب هنا.',
+    ),
+    LearningItem(
+      'Du musst zum Arzt gehen.',
+      'يجب عليك الذهاب إلى الطبيب.',
+    ),
+
+    // ------------------------------------------------------------
+    // حالات النصائح في الدرس
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Flo kann nicht schlafen.',
+      'فلو لا يستطيع النوم.',
+    ),
+    LearningItem(
+      'Er will keine Tabletten nehmen.',
+      'هو لا يريد تناول الأقراص.',
+    ),
+    LearningItem(
+      'Tipp: Er soll früh aufstehen.',
+      'النصيحة: ينبغي أن يستيقظ مبكرًا.',
+    ),
+    LearningItem(
+      'Er kann abends heiße Milch mit Honig trinken.',
+      'يمكنه شرب الحليب الساخن بالعسل مساءً.',
+    ),
+    LearningItem(
+      'Mimi ist oft erkältet und hat Schnupfen.',
+      'ميمي تصاب بالبرد كثيرًا وتعاني من الرشح.',
+    ),
+    LearningItem(
+      'Tipp: Sie kann Hühnersuppe kochen.',
+      'النصيحة: يمكنها إعداد شوربة الدجاج.',
+    ),
+    LearningItem(
+      'Jack hat Zahnschmerzen.',
+      'جاك يعاني من ألم الأسنان.',
+    ),
+    LearningItem(
+      'Er möchte keine Tabletten nehmen.',
+      'هو لا يريد تناول الأقراص.',
+    ),
+    LearningItem(
+      'Im Unterricht wird eine Nelke als Tipp genannt.',
+      'في الدرس ذُكر القرنفل كاقتراح، وليس بديلًا عن استشارة طبيب الأسنان.',
+    ),
+
+    // ------------------------------------------------------------
+    // المهن الطبية ووظائفها
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Der Notarzt hilft bei Unfällen.',
+      'طبيب الطوارئ يساعد في الحوادث.',
+    ),
+    LearningItem(
+      'Der Notarzt bringt Patienten ins Krankenhaus.',
+      'طبيب الطوارئ ينقل المرضى إلى المستشفى.',
+    ),
+    LearningItem(
+      'Die Physiotherapeutin zeigt Übungen.',
+      'أخصائية العلاج الطبيعي تعرض التمارين.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger hilft beim Waschen.',
+      'الممرض يساعد في الاستحمام.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger gibt Medikamente.',
+      'الممرض يعطي الأدوية.',
+    ),
+    LearningItem(
+      'Der Krankenpfleger wechselt Verbände.',
+      'الممرض يغيّر الضمادات.',
+    ),
+    LearningItem(
+      'Die Laborantin untersucht Proben.',
+      'فنية المختبر تفحص العينات.',
+    ),
+    LearningItem(
+      'Der Zahnarzt behandelt die Zähne.',
+      'طبيب الأسنان يعالج الأسنان.',
+    ),
+    LearningItem(
+      'Der Psychotherapeut hilft bei psychischen Problemen.',
+      'المعالج النفسي يساعد في المشكلات النفسية.',
+    ),
+    LearningItem(
+      'Der Altenpfleger pflegt alte Menschen.',
+      'مقدم رعاية كبار السن يعتني بكبار السن.',
+    ),
+
+    // ------------------------------------------------------------
+    // الكلمات المركبة - Komposita
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Komposita sind zusammengesetzte Wörter.',
+      'الكلمات المركبة هي كلمات تتكون من أكثر من جزء.',
+    ),
+    LearningItem(
+      'Krankenhaus = krank + Haus.',
+      'مستشفى = مريض + منزل.',
+    ),
+    LearningItem(
+      'Notarzt = Not + Arzt.',
+      'طبيب طوارئ = طوارئ + طبيب.',
+    ),
+    LearningItem(
+      'Physiotherapeut = Physio + Therapeut.',
+      'أخصائي علاج طبيعي = علاج طبيعي + معالج.',
+    ),
+    LearningItem(
+      'Krankenpfleger = Kranken + Pfleger.',
+      'ممرض = مرضى + مقدم رعاية.',
+    ),
+    LearningItem(
+      'Zahnarzt = Zahn + Arzt.',
+      'طبيب أسنان = سن + طبيب.',
+    ),
+    LearningItem(
+      'Psychotherapeut = Psycho + Therapeut.',
+      'معالج نفسي = نفسي + معالج.',
+    ),
+    LearningItem(
+      'Altenpfleger = Alten + Pfleger.',
+      'مقدم رعاية كبار السن = كبار السن + مقدم رعاية.',
+    ),
+    LearningItem(
+      'Feuerwehrhaus = Feuerwehr + Haus.',
+      'مبنى رجال الإطفاء = رجال الإطفاء + منزل.',
+    ),
+    LearningItem(
+      'Das letzte Wort bestimmt oft den Artikel.',
+      'الجزء الأخير غالبًا هو الذي يحدد أداة التعريف.',
+    ),
+    LearningItem(
+      'Das Krankenhaus: das Haus bestimmt den Artikel.',
+      'كلمة Haus هي الجزء الأخير، لذلك نقول das Krankenhaus.',
+    ),
+    LearningItem(
+      'Der Zahnarzt: der Arzt bestimmt den Artikel.',
+      'كلمة Arzt هي الجزء الأخير، لذلك نقول der Zahnarzt.',
+    ),
+
+    // ------------------------------------------------------------
+    // استراتيجيات فهم الكلمات الجديدة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Wörter erschließen.',
+      'استنتاج معنى الكلمات من أجزائها.',
+    ),
+    LearningItem(
+      'Manche Wörter bestehen aus mehreren Teilen.',
+      'بعض الكلمات تتكون من عدة أجزاء.',
+    ),
+    LearningItem(
+      'Man schaut, welche Wörter man schon kennt.',
+      'نبحث عن الأجزاء التي نعرف معناها بالفعل.',
+    ),
+    LearningItem(
+      'Kontext hilft beim Verstehen.',
+      'السياق يساعدنا على فهم معنى الكلمة.',
+    ),
+    LearningItem(
+      'Man überlegt: Wo ist das Wort? Worum geht es?',
+      'نفكر: أين وردت الكلمة؟ وما الموضوع الذي نتحدث عنه؟',
+    ),
+    LearningItem(
+      'Internationale Wörter können helfen.',
+      'الكلمات المتشابهة في اللغات المختلفة تساعد على الفهم.',
+    ),
+    LearningItem(
+      'Bilder helfen auch beim Verstehen.',
+      'الصور تساعد أيضًا في فهم الكلمات.',
+    ),
+    LearningItem(
+      'Danach kann man eigene Beispiele finden.',
+      'بعد ذلك يمكننا تكوين أمثلة خاصة بنا.',
+    ),
+
+    // ------------------------------------------------------------
+    // تدريبات: اختر الفعل الناقص المناسب
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich ___ Deutsch sprechen. (können)',
+      'الإجابة: kann - Ich kann Deutsch sprechen.',
+    ),
+    LearningItem(
+      'Du ___ viel Wasser trinken. (sollen)',
+      'الإجابة: sollst - Du sollst viel Wasser trinken.',
+    ),
+    LearningItem(
+      'Wir ___ heute arbeiten. (müssen)',
+      'الإجابة: müssen - Wir müssen heute arbeiten.',
+    ),
+    LearningItem(
+      'Er ___ Arzt werden. (wollen)',
+      'الإجابة: will - Er will Arzt werden.',
+    ),
+    LearningItem(
+      '___ ich hier sitzen? (dürfen)',
+      'الإجابة: Darf - Darf ich hier sitzen?',
+    ),
+    LearningItem(
+      'Ich ___ einen Kaffee trinken. (möchten)',
+      'الإجابة: möchte - Ich möchte einen Kaffee trinken.',
+    ),
+
+    // ------------------------------------------------------------
+    // تدريبات: رتب الكلمات
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Deutsch / ich / kann / sprechen.',
+      'Ich kann Deutsch sprechen. - أستطيع التحدث بالألمانية.',
+    ),
+    LearningItem(
+      'müssen / wir / gehen / zum Arzt.',
+      'Wir müssen zum Arzt gehen. - يجب أن نذهب إلى الطبيب.',
+    ),
+    LearningItem(
+      'du / sollst / schlafen / früh.',
+      'Du sollst früh schlafen. - ينبغي أن تنام مبكرًا.',
+    ),
+    LearningItem(
+      'darf / ich / hier / rauchen?',
+      'Darf ich hier rauchen? - هل يُسمح لي بالتدخين هنا؟',
+    ),
+    LearningItem(
+      'möchte / sie / Tee / trinken.',
+      'Sie möchte Tee trinken. - هي تود شرب الشاي.',
+    ),
+
+    // ------------------------------------------------------------
+    // تدريبات: حوّل إلى سؤال
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Du kannst schwimmen.',
+      'Kannst du schwimmen? - هل تستطيع السباحة؟',
+    ),
+    LearningItem(
+      'Er muss zum Arzt gehen.',
+      'Muss er zum Arzt gehen? - هل يجب عليه الذهاب للطبيب؟',
+    ),
+    LearningItem(
+      'Sie darf hier sitzen.',
+      'Darf sie hier sitzen? - هل يُسمح لها بالجلوس هنا؟',
+    ),
+    LearningItem(
+      'Ihr wollt Fußball spielen.',
+      'Wollt ihr Fußball spielen? - هل تريدون لعب كرة القدم؟',
+    ),
+
+    // ------------------------------------------------------------
+    // تدريبات: حوّل إلى النفي
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Ich kann schlafen.',
+      'Ich kann nicht schlafen. - لا أستطيع النوم.',
+    ),
+    LearningItem(
+      'Er will Tabletten nehmen.',
+      'Er will keine Tabletten nehmen. - لا يريد تناول الأقراص.',
+    ),
+    LearningItem(
+      'Du darfst hier rauchen.',
+      'Du darfst hier nicht rauchen. - لا يُسمح لك بالتدخين هنا.',
+    ),
+
+    // ------------------------------------------------------------
+    // تدريبات على فهم المهن
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Wer bringt Patienten ins Krankenhaus?',
+      'Der Notarzt. - طبيب الطوارئ.',
+    ),
+    LearningItem(
+      'Wer zeigt Patienten Übungen?',
+      'Die Physiotherapeutin. - أخصائية العلاج الطبيعي.',
+    ),
+    LearningItem(
+      'Wer hilft Patienten beim Waschen?',
+      'Der Krankenpfleger. - الممرض.',
+    ),
+    LearningItem(
+      'Wer untersucht Blutproben?',
+      'Die Laborantin. - فنية المختبر.',
+    ),
+    LearningItem(
+      'Wer behandelt die Zähne?',
+      'Der Zahnarzt. - طبيب الأسنان.',
+    ),
+
+    // ------------------------------------------------------------
+    // تدريبات على الكلمات المركبة
+    // ------------------------------------------------------------
+
+    LearningItem(
+      'Krankenhaus = krank + ?',
+      'الإجابة: Haus.',
+    ),
+    LearningItem(
+      'Notarzt = Not + ?',
+      'الإجابة: Arzt.',
+    ),
+    LearningItem(
+      'Zahnarzt = Zahn + ?',
+      'الإجابة: Arzt.',
+    ),
+    LearningItem(
+      'Feuerwehrhaus = Feuerwehr + ?',
+      'الإجابة: Haus.',
+    ),
+    LearningItem(
+      'Was bestimmt oft den Artikel eines Kompositums?',
+      'الكلمة الأخيرة في الكلمة المركبة.',
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+
+    LearningItem(
+      'القاعدة الأولى: Modalverb',
+      'الفعل الناقص يتصرف حسب الفاعل.',
+    ),
+    LearningItem(
+      'القاعدة الثانية: Position 2',
+      'في الجملة الخبرية يأتي الفعل الناقص في المركز الثاني.',
+    ),
+    LearningItem(
+      'القاعدة الثالثة: Infinitiv',
+      'الفعل الأساسي يأتي في نهاية الجملة بصيغة المصدر.',
+    ),
+    LearningItem(
+      'القاعدة الرابعة: Ja/Nein-Frage',
+      'في سؤال نعم أو لا يأتي الفعل الناقص في بداية الجملة.',
+    ),
+    LearningItem(
+      'القاعدة الخامسة: nicht',
+      'نستخدم nicht لنفي الفعل أو الجملة.',
+    ),
+    LearningItem(
+      'القاعدة السادسة: kein',
+      'نستخدم kein أو keine لنفي الاسم.',
+    ),
+    LearningItem(
+      'möchten',
+      'رغبة مهذبة: Ich möchte einen Termin.',
+    ),
+    LearningItem(
+      'wollen',
+      'إرادة: Ich will Deutsch lernen.',
+    ),
+    LearningItem(
+      'sollen',
+      'نصيحة أو تعليمات: Du sollst dich ausruhen.',
+    ),
+    LearningItem(
+      'müssen',
+      'ضرورة: Ich muss zum Arzt gehen.',
+    ),
+    LearningItem(
+      'können',
+      'قدرة: Ich kann gut kochen.',
+    ),
+    LearningItem(
+      'dürfen',
+      'سماح: Darf ich hier sitzen?',
+    ),
+    LearningItem(
+      'ملاحظة مهمة',
+      'لا نصرّف الفعل الثاني؛ نتركه في المصدر في نهاية الجملة.',
+    ),
+    LearningItem(
+      'مثال كامل',
+      'Ich muss heute zum Arzt gehen.',
+    ),
+    LearningItem(
+      'مثال كامل',
+      'Wir können morgen ins Krankenhaus fahren.',
+    ),
+    LearningItem(
+      'مثال كامل',
+      'Der Patient soll viel Wasser trinken.',
+    ),
+    LearningItem(
+      'مثال كامل',
+      'Die Kinder dürfen hier nicht spielen.',
+    ),
+
+    // إضافات مدمجة من النسخة الأخرى - مع حذف التكرار
+    LearningItem(
+      'Modalverben sind Verben, die ein anderes Verb ergänzen.',
+      'الأفعال الناقصة هي أفعال تأتي لتكمل معنى فعل آخر.',
+    ),
+    LearningItem(
+      'Das Modalverb steht auf Position 2.',
+      'الفعل الناقص يأتي في المركز الثاني.',
+    ),
+    LearningItem(
+      'Möchten bedeutet: etwas gern haben oder wünschen.',
+      'Möchten تعبر عن الرغبة أو التمني بأدب.',
+    ),
+    LearningItem(
+      'Ich möchte einen Kaffee trinken.',
+      'أود شرب قهوة.',
+    ),
+    LearningItem(
+      'Wir möchten nach Deutschland fahren.',
+      'نود السفر إلى ألمانيا.',
+    ),
+    LearningItem(
+      'Wollen bedeutet: etwas stark wollen.',
+      'Wollen تعبر عن الإرادة أو الرغبة المباشرة.',
+    ),
+    LearningItem(
+      'Wir wollen Fußball spielen.',
+      'نريد لعب كرة القدم.',
+    ),
+    LearningItem(
+      'Sollen benutzt man oft für Ratschläge und Erwartungen.',
+      'نستخدم sollen غالبًا للنصيحة أو لما هو مطلوب منا.',
+    ),
+    LearningItem(
+      'Du sollst zum Arzt gehen.',
+      'ينبغي أن تذهب إلى الطبيب.',
+    ),
+    LearningItem(
+      'Du sollst mehr Wasser trinken.',
+      'ينبغي أن تشرب المزيد من الماء.',
+    ),
+    LearningItem(
+      'Müssen bedeutet: etwas ist notwendig oder Pflicht.',
+      'Müssen تعبر عن الضرورة أو الوجوب.',
+    ),
+    LearningItem(
+      'Ich muss heute arbeiten.',
+      'يجب أن أعمل اليوم.',
+    ),
+    LearningItem(
+      'Wir müssen früh aufstehen.',
+      'يجب أن نستيقظ مبكرًا.',
+    ),
+    LearningItem(
+      'Können benutzt man für Fähigkeiten und Möglichkeiten.',
+      'نستخدم können للتعبير عن القدرة والإمكانية.',
+    ),
+    LearningItem(
+      'Ich kann gut schwimmen.',
+      'أستطيع السباحة جيدًا.',
+    ),
+    LearningItem(
+      'Dürfen benutzt man für Erlaubnis und Verbot.',
+      'نستخدم dürfen للتعبير عن السماح والمنع.',
+    ),
+    LearningItem(
+      'Ich darf hier sitzen.',
+      'يُسمح لي بالجلوس هنا.',
+    ),
+    LearningItem(
+      'Man darf hier nicht rauchen.',
+      'ممنوع التدخين هنا.',
+    ),
+    LearningItem(
+      'Ich muss heute Deutsch lernen.',
+      'يجب أن أتعلم الألمانية اليوم.',
+    ),
+    LearningItem(
+      'Du kannst sehr gut kochen.',
+      'أنت تستطيع الطبخ جيدًا جدًا.',
+    ),
+    LearningItem(
+      'Er will morgen Fußball spielen.',
+      'هو يريد لعب كرة القدم غدًا.',
+    ),
+    LearningItem(
+      'Wir dürfen heute ins Kino gehen.',
+      'يُسمح لنا بالذهاب إلى السينما اليوم.',
+    ),
+    LearningItem(
+      'Sie soll viel Wasser trinken.',
+      'ينبغي عليها شرب الكثير من الماء.',
+    ),
+    LearningItem(
+      'Musst du heute lernen?',
+      'هل يجب عليك المذاكرة اليوم؟',
+    ),
+    LearningItem(
+      'Darf ich hereinkommen?',
+      'هل يُسمح لي بالدخول؟',
+    ),
+    LearningItem(
+      'Möchtest du etwas essen?',
+      'هل تود تناول شيء؟',
+    ),
+    LearningItem(
+      'Ich kann heute nicht kommen.',
+      'لا أستطيع المجيء اليوم.',
+    ),
+    LearningItem(
+      'Du darfst hier nicht parken.',
+      'لا يُسمح لك بالوقوف هنا.',
+    ),
+    LearningItem(
+      'Wir müssen heute nicht arbeiten.',
+      'ليس من الضروري أن نعمل اليوم.',
+    ),
+    LearningItem(
+      'Man muss im Krankenhaus leise sein.',
+      'يجب الهدوء في المستشفى.',
+    ),
+    LearningItem(
+      'Man darf im Krankenhaus nicht rauchen.',
+      'ممنوع التدخين في المستشفى.',
+    ),
+    LearningItem(
+      'Patienten sollen viel Wasser trinken.',
+      'ينبغي للمرضى شرب الكثير من الماء.',
+    ),
+    LearningItem(
+      'Der Patient muss im Bett bleiben.',
+      'يجب أن يبقى المريض في السرير.',
+    ),
+    LearningItem(
+      'Die Krankenschwester kann den Patienten helfen.',
+      'الممرضة تستطيع مساعدة المرضى.',
+    ),
+    LearningItem(
+      'Das zweite Wort bestimmt oft den Artikel.',
+      'الكلمة الثانية غالبًا هي التي تحدد أداة التعريف.',
+    ),
+    LearningItem(
+      'Notarzt hilft bei Unfällen.',
+      'طبيب الطوارئ يساعد في الحوادث.',
+    ),
+    LearningItem(
+      'Physiotherapeut zeigt Übungen.',
+      'أخصائي العلاج الطبيعي يعرض التمارين.',
+    ),
+    LearningItem(
+      'Krankenpfleger pflegt Patienten.',
+      'الممرض يعتني بالمرضى.',
+    ),
+    LearningItem(
+      'Laborantin untersucht Blutproben.',
+      'فنية المختبر تفحص عينات الدم.',
+    ),
+    LearningItem(
+      'Ich möchte gesund bleiben.',
+      'أود أن أبقى بصحة جيدة.',
+    ),
+    LearningItem(
+      'Du musst deine Medikamente nehmen.',
+      'يجب أن تتناول أدويتك.',
+    ),
+    LearningItem(
+      'Er kann nicht schlafen.',
+      'هو لا يستطيع النوم.',
+    ),
+    LearningItem(
+      'Wir sollen unseren Freund besuchen.',
+      'ينبغي أن نزور صديقنا.',
+    ),
+    LearningItem(
+      'Ihr dürft hier spielen.',
+      'يُسمح لكم باللعب هنا.',
+    ),
+    LearningItem(
+      'Sie wollen nach Berlin fahren.',
+      'هم يريدون السفر إلى برلين.',
+    ),
+
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle:
+      'Netzwerk neu A1 - Kapitel 8 Modul 2 - القواعد والتدريبات',
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import 'package:flutter/material.dart';
+import 'package:zamerkn_englisch/ZA/recources/color_managr.dart';
+
+// ============================================================
+// Netzwerk neu A1 - Kapitel 9 - Modul 1
+// Meine Wohnung
+// المفردات + الجمل والمحادثات + شرح القواعد والتدريبات
+// ============================================================
+
+// ============================================================
+// 1) WORTSCHATZ - المفردات
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_9Modul1CardsScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_9Modul1CardsScreenDwa({super.key});
+
+  final List<LearningCard> cards = const [
+    // Die Wohnung - الشقة
+    LearningCard('die Wohnung', 'الشقة'),
+    LearningCard('das Haus', 'المنزل'),
+    LearningCard('das Hochhaus', 'مبنى سكني مرتفع'),
+    LearningCard('das Reihenhaus', 'منزل متلاصق مع منازل أخرى'),
+    LearningCard('das Fachwerkhaus', 'منزل ذو هيكل خشبي تقليدي'),
+    LearningCard('die WG (Wohngemeinschaft)', 'سكن مشترك مع أشخاص آخرين'),
+    LearningCard('das Zimmer', 'الغرفة'),
+    LearningCard('das Wohnzimmer', 'غرفة المعيشة'),
+    LearningCard('das Schlafzimmer', 'غرفة النوم'),
+    LearningCard('das Kinderzimmer', 'غرفة الأطفال'),
+    LearningCard('das Arbeitszimmer', 'غرفة العمل / المكتب'),
+    LearningCard('die Küche', 'المطبخ'),
+    LearningCard('das Bad', 'الحمّام'),
+    LearningCard('die Toilette', 'المرحاض'),
+    LearningCard('der Flur', 'الممر'),
+    LearningCard('der Balkon', 'الشرفة'),
+    LearningCard('die Terrasse', 'الشرفة الأرضية / التراس'),
+    LearningCard('der Garten', 'الحديقة'),
+    LearningCard('das Erdgeschoss', 'الطابق الأرضي'),
+    LearningCard('der Stock', 'الطابق'),
+    LearningCard('der Aufzug', 'المصعد'),
+    LearningCard('die Treppe', 'السلم'),
+    LearningCard('die Wand', 'الحائط'),
+    LearningCard('der Boden', 'الأرضية'),
+    LearningCard('das Fenster', 'النافذة'),
+    LearningCard('die Tür', 'الباب'),
+    LearningCard('die Fläche', 'المساحة'),
+    LearningCard('der Quadratmeter (m²)', 'المتر المربع'),
+    LearningCard('die Miete', 'الإيجار'),
+    LearningCard('die Nebenkosten', 'المصاريف الإضافية'),
+    LearningCard('der Mietvertrag', 'عقد الإيجار'),
+    LearningCard('der Mieter', 'المستأجر'),
+    LearningCard('die Mieterin', 'المستأجرة'),
+    LearningCard('der Vermieter', 'مؤجّر العقار / المالك'),
+    LearningCard('die Vermieterin', 'مؤجّرة العقار'),
+    LearningCard('der Makler', 'الوسيط العقاري'),
+    LearningCard('die Wohnungssuche', 'البحث عن شقة'),
+    LearningCard('die Anzeige', 'الإعلان'),
+    LearningCard('das Zentrum', 'وسط المدينة'),
+    LearningCard('die Universität', 'الجامعة'),
+    LearningCard('die Hauptstraße', 'الشارع الرئيسي'),
+    LearningCard('der Bahnhof', 'محطة القطار'),
+    LearningCard('die S-Bahn', 'قطار الضواحي'),
+    LearningCard('die Lage', 'الموقع'),
+    LearningCard('der Nachbar', 'الجار'),
+    LearningCard('die Nachbarin', 'الجارة'),
+
+    // Möbel und Geräte - الأثاث والأجهزة
+    LearningCard('das Sofa', 'الأريكة'),
+    LearningCard('der Sessel', 'الكرسي ذو الذراعين'),
+    LearningCard('der Tisch', 'الطاولة'),
+    LearningCard('der Stuhl', 'الكرسي'),
+    LearningCard('das Bett', 'السرير'),
+    LearningCard('der Schrank', 'الخزانة'),
+    LearningCard('das Regal', 'رف / مكتبة'),
+    LearningCard('die Kommode', 'خزانة أدراج'),
+    LearningCard('der Teppich', 'السجادة'),
+    LearningCard('die Lampe', 'المصباح'),
+    LearningCard('das Bild', 'الصورة / اللوحة'),
+    LearningCard('der Fernseher', 'التلفاز'),
+    LearningCard('der Computer', 'الكمبيوتر'),
+    LearningCard('der Kühlschrank', 'الثلاجة'),
+    LearningCard('der Herd', 'الموقد'),
+    LearningCard('die Waschmaschine', 'الغسالة'),
+    LearningCard('der Vorhang', 'الستارة'),
+
+    // Adjektive - صفات وصف الشقة
+    LearningCard('groß', 'كبير'),
+    LearningCard('klein', 'صغير'),
+    LearningCard('hell', 'مضيء'),
+    LearningCard('dunkel', 'مظلم'),
+    LearningCard('ruhig', 'هادئ'),
+    LearningCard('laut', 'صاخب'),
+    LearningCard('gemütlich', 'مريح / دافئ'),
+    LearningCard('schön', 'جميل'),
+    LearningCard('modern', 'حديث'),
+    LearningCard('alt', 'قديم'),
+    LearningCard('zentral', 'في موقع مركزي'),
+    LearningCard('günstig', 'سعره مناسب'),
+    LearningCard('billig', 'رخيص'),
+    LearningCard('teuer', 'غالي'),
+    LearningCard('praktisch', 'عملي'),
+    LearningCard('sauber', 'نظيف'),
+    LearningCard('schmutzig', 'متّسخ'),
+    LearningCard('zufrieden', 'راضٍ'),
+    LearningCard('nicht weit', 'ليس بعيدًا'),
+    LearningCard('weit', 'بعيد'),
+    LearningCard('wichtig', 'مهم'),
+    LearningCard('Lieblingszimmer', 'الغرفة المفضلة'),
+    LearningCard('Lieblingsfarbe', 'اللون المفضل'),
+
+    // Farben - الألوان
+    LearningCard('blau', 'أزرق'),
+    LearningCard('schwarz', 'أسود'),
+    LearningCard('weiß', 'أبيض'),
+    LearningCard('rot', 'أحمر'),
+    LearningCard('grün', 'أخضر'),
+    LearningCard('gelb', 'أصفر'),
+    LearningCard('grau', 'رمادي'),
+    LearningCard('braun', 'بني'),
+    LearningCard('lila', 'بنفسجي'),
+
+    // Verben und Redemittel - أفعال وتعبيرات
+    LearningCard('wohnen', 'يسكن'),
+    LearningCard('leben', 'يعيش'),
+    LearningCard('mieten', 'يستأجر'),
+    LearningCard('vermieten', 'يؤجّر'),
+    LearningCard('suchen', 'يبحث عن'),
+    LearningCard('finden', 'يجد'),
+    LearningCard('beschreiben', 'يصف'),
+    LearningCard('bestehen aus', 'يتكوّن من'),
+    LearningCard('haben', 'يمتلك / لديه'),
+    LearningCard('liegen', 'يقع / يكون موضوعًا'),
+    LearningCard('stehen', 'يقف / يكون قائمًا'),
+    LearningCard('sitzen', 'يجلس / يكون جالسًا'),
+    LearningCard('hängen', 'يعلّق / يكون معلّقًا'),
+    LearningCard('stellen', 'يضع شيئًا في وضع قائم'),
+    LearningCard('legen', 'يضع شيئًا أفقيًا'),
+    LearningCard('setzen', 'يُجلِس شخصًا'),
+    LearningCard('ziehen', 'ينتقل للسكن'),
+    LearningCard('umziehen', 'يغيّر السكن / ينتقل'),
+    LearningCard('einziehen', 'ينتقل إلى منزل جديد'),
+    LearningCard('ausziehen', 'يترك المنزل'),
+    LearningCard('bezahlen', 'يدفع'),
+    LearningCard('kosten', 'يكلّف'),
+    LearningCard('brauchen', 'يحتاج'),
+    LearningCard('mögen', 'يحب'),
+    LearningCard('sich wohlfühlen', 'يشعر بالراحة'),
+    LearningCard('anrufen', 'يتصل هاتفيًا'),
+    LearningCard('schreiben', 'يكتب'),
+    LearningCard('feiern', 'يحتفل'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 9 Modul 1',
+      cards: cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) SÄTZE UND DIALOGE - الجمل والمحادثات
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_9Modul1SintinceScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_9Modul1SintinceScreenDwa({super.key});
+
+  final List<LearningItem> sentences = const [
+    // Wohnung beschreiben - وصف الشقة
+    LearningItem('Ich wohne in einer Wohnung.', 'أنا أسكن في شقة.'),
+    LearningItem('Ich wohne in einem Haus.', 'أنا أسكن في منزل.'),
+    LearningItem('Meine Wohnung ist ziemlich groß.', 'شقتي كبيرة إلى حدّ ما.'),
+    LearningItem('Meine Wohnung ist nicht so groß.', 'شقتي ليست كبيرة جدًا.'),
+    LearningItem('Meine Wohnung hat 80 Quadratmeter.', 'مساحة شقتي 80 مترًا مربعًا.'),
+    LearningItem('Sie hat drei Zimmer.', 'إنها تحتوي على ثلاث غرف.'),
+    LearningItem('Meine Wohnung besteht aus drei Zimmern.', 'تتكوّن شقتي من ثلاث غرف.'),
+    LearningItem('Sie hat ein Wohnzimmer und ein Schlafzimmer.', 'تحتوي على غرفة معيشة وغرفة نوم.'),
+    LearningItem('Es gibt eine Küche und ein Bad.', 'يوجد مطبخ وحمّام.'),
+    LearningItem('Die Wohnung hat auch einen Balkon.', 'الشقة تحتوي أيضًا على شرفة.'),
+    LearningItem('Ich habe ein Arbeitszimmer.', 'لديّ غرفة للعمل.'),
+    LearningItem('Mein Lieblingszimmer ist das Wohnzimmer.', 'غرفتي المفضلة هي غرفة المعيشة.'),
+    LearningItem('Mein Lieblingszimmer ist das Arbeitszimmer.', 'غرفتي المفضلة هي غرفة العمل.'),
+    LearningItem('Im Schlafzimmer kann ich gut schlafen.', 'أستطيع النوم جيدًا في غرفة النوم.'),
+    LearningItem('Im Wohnzimmer sehe ich gern fern.', 'أحب مشاهدة التلفاز في غرفة المعيشة.'),
+    LearningItem('In der Küche koche ich gern.', 'أحب الطبخ في المطبخ.'),
+    LearningItem('Auf dem Balkon trinke ich gern Kaffee.', 'أحب شرب القهوة في الشرفة.'),
+    LearningItem('Ich fühle mich zu Hause sehr wohl.', 'أشعر براحة كبيرة في المنزل.'),
+    LearningItem('Meine Wohnung ist hell und ruhig.', 'شقتي مضيئة وهادئة.'),
+    LearningItem('Mein Zimmer ist klein, aber gemütlich.', 'غرفتي صغيرة لكنها مريحة.'),
+    LearningItem('Die Wohnung ist schön und modern.', 'الشقة جميلة وحديثة.'),
+    LearningItem('Das Haus ist groß und hat einen Garten.', 'المنزل كبير ولديه حديقة.'),
+    LearningItem('Für mich ist der Balkon sehr wichtig.', 'الشرفة مهمة جدًا بالنسبة لي.'),
+    LearningItem('Meine Lieblingsfarben sind Blau, Schwarz und Weiß.', 'ألواني المفضلة هي الأزرق والأسود والأبيض.'),
+
+    // Wohnungssuche - البحث عن شقة
+    LearningItem('Wir suchen eine Wohnung.', 'نحن نبحث عن شقة.'),
+    LearningItem('Wir möchten zusammen wohnen.', 'نريد أن نسكن معًا.'),
+    LearningItem('Wir suchen eine Dreizimmerwohnung.', 'نبحث عن شقة من ثلاث غرف.'),
+    LearningItem('Die Wohnung soll ungefähr 80 Quadratmeter groß sein.', 'ينبغي أن تكون مساحة الشقة حوالي 80 مترًا مربعًا.'),
+    LearningItem('Die Miete soll maximal 800 Euro kosten.', 'يجب ألا يتجاوز الإيجار 800 يورو.'),
+    LearningItem('Wir möchten im Zentrum wohnen.', 'نريد السكن في وسط المدينة.'),
+    LearningItem('Die Wohnung soll ruhig und hell sein.', 'ينبغي أن تكون الشقة هادئة ومضيئة.'),
+    LearningItem('Wir möchten einen Balkon oder eine Terrasse.', 'نريد شرفة أو تراسًا.'),
+    LearningItem('Die Wohnung liegt in der Nähe der Universität.', 'تقع الشقة بالقرب من الجامعة.'),
+    LearningItem('Die Wohnung ist nicht weit vom Bahnhof.', 'الشقة ليست بعيدة عن محطة القطار.'),
+    LearningItem('Die Wohnung ist günstig, aber ziemlich klein.', 'الشقة سعرها مناسب لكنها صغيرة إلى حد ما.'),
+    LearningItem('Die Wohnung ist leider zu teuer.', 'للأسف الشقة غالية جدًا.'),
+    LearningItem('Die Wohnung liegt an einer Hauptstraße.', 'تقع الشقة في شارع رئيسي.'),
+    LearningItem('Das Zimmer liegt im Erdgeschoss.', 'تقع الغرفة في الطابق الأرضي.'),
+    LearningItem('Das Haus hat einen Aufzug.', 'المبنى به مصعد.'),
+    LearningItem('Die Nachbarn sind sehr nett.', 'الجيران لطفاء جدًا.'),
+    LearningItem('Ich möchte die Wohnung besichtigen.', 'أريد معاينة الشقة.'),
+    LearningItem('Wann können wir die Wohnung sehen?', 'متى يمكننا رؤية الشقة؟'),
+    LearningItem('Wie hoch ist die Miete?', 'كم قيمة الإيجار؟'),
+    LearningItem('Wie viele Zimmer hat die Wohnung?', 'كم غرفة في الشقة؟'),
+    LearningItem('Wie groß ist die Wohnung?', 'ما مساحة الشقة؟'),
+    LearningItem('Gibt es einen Balkon?', 'هل توجد شرفة؟'),
+    LearningItem('Ist die Wohnung möbliert?', 'هل الشقة مفروشة؟'),
+    LearningItem('Rufen Sie uns bitte an.', 'اتصلوا بنا من فضلكم.'),
+    LearningItem('Schreiben Sie uns bitte.', 'اكتبوا لنا من فضلكم.'),
+
+    // Alltag und Möbel - الأثاث ومكانه
+    LearningItem('Ich stelle den Laptop auf den Tisch.', 'أضع الكمبيوتر المحمول على الطاولة.'),
+    LearningItem('Der Laptop steht auf dem Tisch.', 'الكمبيوتر المحمول موجود على الطاولة.'),
+    LearningItem('Ali legt das Buch neben die Kommode.', 'يضع علي الكتاب بجوار خزانة الأدراج.'),
+    LearningItem('Das Buch liegt neben der Kommode.', 'الكتاب موضوع بجوار خزانة الأدراج.'),
+    LearningItem('Die Mutter setzt das Kind in den Sessel.', 'تُجلِس الأم الطفل على الكرسي ذي الذراعين.'),
+    LearningItem('Das Kind sitzt in dem Sessel.', 'الطفل جالس على الكرسي ذي الذراعين.'),
+    LearningItem('Petra hängt das Bild an die Wand.', 'تعلّق بيترا الصورة على الحائط.'),
+    LearningItem('Das Bild hängt an der Wand.', 'الصورة معلّقة على الحائط.'),
+    LearningItem('Wir stellen den Fernseher ins Wohnzimmer.', 'نضع التلفاز في غرفة المعيشة.'),
+    LearningItem('Die Lampe steht neben dem Sofa.', 'المصباح موجود بجوار الأريكة.'),
+    LearningItem('Der Kühlschrank steht in der Küche.', 'الثلاجة موجودة في المطبخ.'),
+    LearningItem('Das Regal steht im Arbeitszimmer.', 'المكتبة موجودة في غرفة العمل.'),
+    LearningItem('Der Computer kommt ins Arbeitszimmer.', 'الكمبيوتر سيذهب إلى غرفة العمل.'),
+    LearningItem('Ich lese am Abend im Schlafzimmer.', 'أقرأ في المساء في غرفة النوم.'),
+
+    // Dialog: Lieblingszimmer - حوار الغرفة المفضلة
+    LearningItem('Was ist dein Lieblingszimmer?', 'ما غرفتك المفضلة؟'),
+    LearningItem('Mein Lieblingszimmer ist das Wohnzimmer.', 'غرفتي المفضلة هي غرفة المعيشة.'),
+    LearningItem('Warum magst du das Wohnzimmer?', 'لماذا تحب غرفة المعيشة؟'),
+    LearningItem('Weil ich dort mit meiner Familie bin.', 'لأنني أكون هناك مع عائلتي.'),
+    LearningItem('Was machst du auf dem Balkon?', 'ماذا تفعل في الشرفة؟'),
+    LearningItem('Ich trinke dort Kaffee und lese ein Buch.', 'أشرب هناك القهوة وأقرأ كتابًا.'),
+
+    // Dialog: Wohnung suchen - حوار البحث عن شقة
+    LearningItem('Hallo, wir suchen eine Wohnung.', 'مرحبًا، نحن نبحث عن شقة.'),
+    LearningItem('Wie viele Zimmer brauchen Sie?', 'كم غرفة تحتاجون؟'),
+    LearningItem('Wir brauchen drei Zimmer und eine Küche.', 'نحتاج إلى ثلاث غرف ومطبخ.'),
+    LearningItem('Wie viel darf die Wohnung kosten?', 'كم يُسمح أن يكون سعر الشقة؟'),
+    LearningItem('Sie darf maximal 800 Euro kosten.', 'يجب ألا يزيد إيجارها على 800 يورو.'),
+    LearningItem('Soll die Wohnung im Zentrum liegen?', 'هل ينبغي أن تقع الشقة في وسط المدينة؟'),
+    LearningItem('Ja, und sie soll ruhig und hell sein.', 'نعم، وينبغي أن تكون هادئة ومضيئة.'),
+
+    // Einladung und E-Mail - الدعوة والإيميل
+    LearningItem('Wir haben eine neue Wohnung.', 'لدينا شقة جديدة.'),
+    LearningItem('Wir möchten eine Party feiern.', 'نريد إقامة حفلة.'),
+    LearningItem('Vielen Dank für die Einladung.', 'شكرًا جزيلًا على الدعوة.'),
+    LearningItem('Ich komme sehr gern.', 'سأحضر بكل سرور.'),
+    LearningItem('Ich freue mich auf die Party.', 'أنا متحمس للحفلة.'),
+    LearningItem('Kann ich etwas mitbringen?', 'هل يمكنني إحضار شيء معي؟'),
+    LearningItem('Ich bringe einen Kuchen mit.', 'سأحضر كعكة معي.'),
+    LearningItem('Ich bringe einen Salat mit.', 'سأحضر سلطة معي.'),
+    LearningItem('Leider kann ich nicht kommen.', 'للأسف لا أستطيع الحضور.'),
+    LearningItem('Es tut mir leid, aber ich habe keine Zeit.', 'أنا آسف، لكن ليس لدي وقت.'),
+    LearningItem('Ich habe am Samstag einen Termin.', 'لديّ موعد يوم السبت.'),
+    LearningItem('Hoffentlich sehen wir uns bald.', 'أتمنى أن نلتقي قريبًا.'),
+    LearningItem('Die Feier beginnt um 19 Uhr.', 'يبدأ الاحتفال الساعة السابعة مساءً.'),
+    LearningItem('Ihr könnt auch später kommen.', 'يمكنكم الحضور في وقت لاحق أيضًا.'),
+    LearningItem('Getränke gibt es, aber bringt bitte etwas zu essen mit.', 'المشروبات متوفرة، لكن أحضروا معكم شيئًا للأكل من فضلكم.'),
+    LearningItem('Bis Samstag!', 'أراك يوم السبت!'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: 'Netzwerk Neu A1 - Kapitel 9 Modul 1',
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) GRAMMATIK - القواعد والشرح والتدريبات
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_9Modul1GrammatikScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_9Modul1GrammatikScreenDwa({super.key});
+
+  final List<LearningItem> words = const [
+    // ========================================================
+    // A) الفكرة الأساسية: Wechselpräpositionen
+    // ========================================================
+    LearningItem('Wechselpräpositionen', 'اسمها حروف الجر المتغيرة؛ لأنها تأتي مع حالتين: Akkusativ أو Dativ. الحروف التسعة هي: in, an, auf, unter, über, vor, hinter, neben, zwischen.'),
+    LearningItem('القاعدة الذهبية', 'اسأل نفسك: هل أصف مكان شيء موجود بالفعل؟ اسأل Wo? واستخدم Dativ. أم أقول إنني أضع شيئًا/أنقله إلى مكان؟ اسأل Wohin? واستخدم Akkusativ.'),
+    LearningItem('مهم جدًا: الحركة وحدها لا تكفي', 'ليس كل فعل فيه حركة يأخذ Akkusativ. المهم هو المعنى: هل أحدد مكان حدوث الفعل؟ Dativ. أم أحدد الوجهة التي ينتقل إليها الشيء؟ Akkusativ.'),
+    LearningItem('Wo?', 'معناها: أين؟ نستخدمها للسؤال عن مكان أو وضع ثابت، والإجابة مع أحد حروف الجر التسعة تكون Dativ.'),
+    LearningItem('Wohin?', 'معناها: إلى أين؟ نستخدمها للسؤال عن الوجهة أو المكان الذي نضع/ننقل الشيء إليه، والإجابة مع أحد حروف الجر التسعة تكون Akkusativ.'),
+    LearningItem('Wo? مثال', 'Wo ist das Buch? – Das Buch liegt auf dem Tisch. أين الكتاب؟ الكتاب موجود على الطاولة. نسأل عن مكانه الحالي، لذلك dem = Dativ.'),
+    LearningItem('Wohin? مثال', 'Wohin legst du das Buch? – Ich lege das Buch auf den Tisch. إلى أين تضع الكتاب؟ أضعه على الطاولة. هنا نحدد وجهة وضع الكتاب، لذلك den = Akkusativ.'),
+    LearningItem('قارن بين الجملتين', 'Das Buch liegt auf dem Tisch = الكتاب موجود على الطاولة. / Ich lege das Buch auf den Tisch = أضع الكتاب على الطاولة. الفرق ليس في حرف الجر auf، بل في السؤال والمعنى: مكان ثابت أم وجهة؟'),
+
+    // ========================================================
+    // B) حروف الجر التسعة ومعناها
+    // ========================================================
+    LearningItem('in', 'داخل / في. مثال: in der Küche = في المطبخ. ومع الوجهة: in die Küche = إلى داخل المطبخ.'),
+    LearningItem('an', 'عند / على سطح رأسي أو بمحاذاة شيء. مثال: an der Wand = على الحائط. ومع التعليق: an die Wand = إلى الحائط.'),
+    LearningItem('auf', 'على سطح أفقي غالبًا. مثال: auf dem Tisch = على الطاولة. ومع وضع شيء عليه: auf den Tisch = إلى سطح الطاولة.'),
+    LearningItem('unter', 'تحت. مثال: unter dem Tisch = تحت الطاولة. ومع نقل شيء إلى أسفل الطاولة: unter den Tisch.'),
+    LearningItem('über', 'فوق. مثال: über dem Bett = فوق السرير. ومع وضع شيء فوقه: über das Bett.'),
+    LearningItem('vor', 'أمام. مثال: vor der Tür = أمام الباب. ومع نقل شيء إلى الأمام: vor die Tür.'),
+    LearningItem('hinter', 'خلف. مثال: hinter dem Sofa = خلف الأريكة. ومع وضع شيء خلفها: hinter das Sofa.'),
+    LearningItem('neben', 'بجانب. مثال: neben dem Schrank = بجوار الخزانة. ومع وضع شيء بجوارها: neben den Schrank.'),
+    LearningItem('zwischen', 'بين شيئين أو أكثر. مثال: zwischen den Stühlen = بين الكراسي. ومع وضع شيء بينهم: zwischen die Stühle.'),
+
+    // ========================================================
+    // C) Dativ بالتفصيل
+    // ========================================================
+    LearningItem('Dativ مع Wo?', 'عندما يكون الشيء في مكانه ولا نتحدث عن نقله إلى مكان جديد، نستخدم Dativ بعد حروف الجر المتغيرة. مثال: Die Lampe steht neben dem Sofa.'),
+    LearningItem('Ich bin in der Küche.', 'أنا في المطبخ. السؤال: Wo bin ich? أين أنا؟ المكان ثابت، لذلك in + der Küche (Dativ).'),
+    LearningItem('Ich bin im Wohnzimmer.', 'أنا في غرفة المعيشة. im اختصار in dem، وdem هنا Dativ لأننا نصف مكان وجودي.'),
+    LearningItem('Das Buch liegt auf dem Tisch.', 'الكتاب موجود على الطاولة. نسأل Wo liegt das Buch? لذلك auf + dem Tisch.'),
+    LearningItem('Die Lampe steht neben dem Sofa.', 'المصباح موجود بجوار الأريكة. مكان المصباح ثابت؛ neben + dem Sofa.'),
+    LearningItem('Das Bild hängt an der Wand.', 'الصورة معلّقة على الحائط. نسأل: Wo hängt das Bild? لذلك an + der Wand.'),
+    LearningItem('Der Stuhl steht vor dem Fenster.', 'الكرسي موجود أمام النافذة. وصف مكان ثابت؛ vor + dem Fenster.'),
+    LearningItem('Der Teppich liegt unter dem Tisch.', 'السجادة موجودة تحت الطاولة. وصف مكانها؛ unter + dem Tisch.'),
+    LearningItem('Die Katze sitzt hinter dem Sessel.', 'القطة جالسة خلف الكرسي ذي الذراعين. مكان ثابت؛ hinter + dem Sessel.'),
+    LearningItem('Der Schrank steht zwischen dem Bett und der Tür.', 'الخزانة موجودة بين السرير والباب. بين شيئين؛ Dativ مع dem Bett وder Tür.'),
+    LearningItem('Die Schuhe stehen an der Tür.', 'الأحذية موجودة عند الباب. مكان ثابت؛ an + der Tür.'),
+    LearningItem('Die Bücher liegen in der Tasche.', 'الكتب موجودة داخل الحقيبة. مكان ثابت؛ in + der Tasche.'),
+    LearningItem('Die Kinder spielen im Garten.', 'الأطفال يلعبون في الحديقة. يوجد فعل حركة/لعب، لكن السؤال Wo spielen sie? مكان اللعب هو الحديقة؛ لذلك Dativ.'),
+    LearningItem('Ich laufe im Park.', 'أنا أجري في الحديقة. رغم أن الجري حركة، فإن الجملة تحدد مكان حدوثه وليس وجهة الوصول؛ لذلك im Park = Dativ.'),
+    LearningItem('Wir sitzen auf dem Balkon.', 'نحن جالسون على الشرفة. مكان جلوسنا ثابت؛ auf + dem Balkon.'),
+
+    // ========================================================
+    // D) Akkusativ بالتفصيل
+    // ========================================================
+    LearningItem('Akkusativ مع Wohin?', 'عندما نحدد المكان الذي يتجه إليه الشيء أو نضعه فيه، نستخدم Akkusativ بعد حروف الجر المتغيرة.'),
+    LearningItem('Ich gehe in die Küche.', 'أنا أذهب إلى المطبخ. السؤال: Wohin gehe ich? إلى أين أذهب؟ الوجهة هي المطبخ؛ in + die Küche (Akkusativ).'),
+    LearningItem('Ich stelle die Lampe neben das Sofa.', 'أضع المصباح بجوار الأريكة. أنا أنقل المصباح إلى مكان جديد؛ neben + das Sofa (Akkusativ).'),
+    LearningItem('Ich lege das Buch auf den Tisch.', 'أضع الكتاب على الطاولة. وجهة وضع الكتاب هي الطاولة؛ auf + den Tisch.'),
+    LearningItem('Ich hänge das Bild an die Wand.', 'أعلّق الصورة على الحائط. الصورة تنتقل إلى موضع التعليق؛ an + die Wand.'),
+    LearningItem('Wir gehen in den Garten.', 'نحن نذهب إلى الحديقة. السؤال Wohin? والوجهة der Garten؛ في Akkusativ تصبح den Garten.'),
+    LearningItem('Er setzt sich auf den Stuhl.', 'هو يجلس على الكرسي. يغيّر وضعه وينتقل إلى الجلوس على الكرسي؛ auf + den Stuhl.'),
+    LearningItem('Ich stelle den Stuhl vor das Fenster.', 'أضع الكرسي أمام النافذة. أحدد المكان الجديد الذي أضع الكرسي فيه؛ vor + das Fenster.'),
+    LearningItem('Sie legt die Kleidung in den Schrank.', 'هي تضع الملابس داخل الخزانة. الملابس تنتقل إلى داخل الخزانة؛ in + den Schrank.'),
+    LearningItem('Wir hängen die Lampe über den Tisch.', 'نعلّق المصباح فوق الطاولة. نحدد موضع التعليق الجديد؛ über + den Tisch.'),
+    LearningItem('Die Katze läuft unter das Bett.', 'القطة تجري إلى أسفل السرير/وتدخل تحته. الوجهة هي أسفل السرير؛ unter + das Bett.'),
+    LearningItem('Stell bitte die Tasche neben die Tür.', 'ضع الحقيبة بجوار الباب من فضلك. أمر بوضعها في مكان جديد؛ neben + die Tür.'),
+
+    // ========================================================
+    // E) جدول أدوات التعريف bestimmter Artikel
+    // ========================================================
+    LearningItem('Nominativ – Maskulin', 'der Tisch = الطاولة (مذكر). هذه صورة الأداة في حالة الفاعل.'),
+    LearningItem('Akkusativ – Maskulin', 'der تتحول إلى den: Ich sehe den Tisch. ومع حروف الجر: auf den Tisch عندما تكون وجهة.'),
+    LearningItem('Dativ – Maskulin', 'der تتحول إلى dem: auf dem Tisch عندما نصف مكانًا ثابتًا.'),
+    LearningItem('Nominativ – Neutral', 'das Bett = السرير (محايد).'),
+    LearningItem('Akkusativ – Neutral', 'تبقى das: Ich stelle das Bett hierhin. وبعد حرف جر متغير: in das Zimmer.'),
+    LearningItem('Dativ – Neutral', 'تتحول das إلى dem: im Zimmer = in dem Zimmer.'),
+    LearningItem('Nominativ – Feminin', 'die Lampe = المصباح (مؤنث).'),
+    LearningItem('Akkusativ – Feminin', 'تبقى die: Ich stelle die Lampe neben das Sofa. / Ich hänge das Bild an die Wand.'),
+    LearningItem('Dativ – Feminin', 'تتحول die إلى der: Die Lampe steht neben der Tür.'),
+    LearningItem('Nominativ – Plural', 'die Stühle = الكراسي (جمع).'),
+    LearningItem('Akkusativ – Plural', 'تبقى die: Ich stelle die Stühle ins Zimmer.'),
+    LearningItem('Dativ – Plural', 'تصبح den، وغالبًا نضيف n للاسم إذا لم يكن منتهيًا بـ n أو s: zwischen den Stühlen.'),
+    LearningItem('جدول سريع للمذكر', 'Nominativ: der Tisch / Akkusativ: den Tisch / Dativ: dem Tisch.'),
+    LearningItem('جدول سريع للمحايد', 'Nominativ: das Bett / Akkusativ: das Bett / Dativ: dem Bett.'),
+    LearningItem('جدول سريع للمؤنث', 'Nominativ: die Lampe / Akkusativ: die Lampe / Dativ: der Lampe.'),
+    LearningItem('جدول سريع للجمع', 'Nominativ: die Stühle / Akkusativ: die Stühle / Dativ: den Stühlen.'),
+
+    // ========================================================
+    // F) أدوات النكرة unbestimmte Artikel
+    // ========================================================
+    LearningItem('ein – مذكر Nominativ', 'ein Tisch: طاولة واحدة، عندما تكون فاعلًا أو في حالة Nominativ.'),
+    LearningItem('einen – مذكر Akkusativ', 'ein تتحول إلى einen: Ich stelle einen Tisch ins Zimmer.'),
+    LearningItem('einem – مذكر Dativ', 'ein تتحول إلى einem: Die Lampe steht neben einem Tisch.'),
+    LearningItem('ein – محايد Nominativ/Akkusativ', 'تبقى ein: ein Bett. مثال: Ich kaufe ein Bett.'),
+    LearningItem('einem – محايد Dativ', 'تصبح einem: Das Bild hängt über einem Bett.'),
+    LearningItem('eine – مؤنث Nominativ/Akkusativ', 'تبقى eine: eine Lampe. مثال: Ich kaufe eine Lampe.'),
+    LearningItem('einer – مؤنث Dativ', 'تصبح einer: Der Tisch steht neben einer Lampe.'),
+    LearningItem('ملحوظة عن الجمع', 'لا توجد أداة نكرة مباشرة للجمع في الألمانية؛ نقول Stühle وليس ein Stühle.'),
+
+    // ========================================================
+    // G) الاختصارات المهمة
+    // ========================================================
+    LearningItem('in + das = ins', 'اختصار صحيح وشائع: Ich gehe ins Wohnzimmer. إلى داخل غرفة المعيشة. das هنا Akkusativ.'),
+    LearningItem('in + dem = im', 'اختصار صحيح وشائع: Ich bin im Wohnzimmer. أنا في غرفة المعيشة. dem هنا Dativ.'),
+    LearningItem('an + das = ans', 'اختصار: Ich hänge das Bild ans Fenster. أعلّق الصورة عند/على النافذة. ans = an das.'),
+    LearningItem('an + dem = am', 'اختصار: Das Bild hängt am Fenster. الصورة معلّقة عند النافذة. am = an dem.'),
+    LearningItem('zu + dem = zum', 'اختصار مع zu: Ich gehe zum Bahnhof. أذهب إلى محطة القطار.'),
+    LearningItem('zu + der = zur', 'اختصار مع zu: Ich gehe zur Universität. أذهب إلى الجامعة.'),
+    LearningItem('الفرق بين ins و im', 'ins يدل غالبًا على الدخول/الوجهة: Ich gehe ins Bad. أما im فيدل على المكان: Ich bin im Bad.'),
+    LearningItem('الفرق بين ans و am', 'ans = إلى موضع التعليق/الاتجاه: Ich hänge das Bild ans Fenster. am = مكان ثابت: Das Bild hängt am Fenster.'),
+
+    // ========================================================
+    // H) أفعال الوضع والمكان: Akkusativ مقابل Dativ
+    // ========================================================
+    LearningItem('stellen – stehen', 'stellen = يضع شيئًا في وضع قائم أو رأسي، وغالبًا نذكر الوجهة مع Akkusativ. stehen = يكون الشيء قائمًا في مكانه، ونصف مكانه مع Dativ.'),
+    LearningItem('Ich stelle den Laptop auf den Tisch.', 'أضع الكمبيوتر المحمول على الطاولة. stellen فعل وضع؛ السؤال Wohin? لذلك auf den Tisch.'),
+    LearningItem('Der Laptop steht auf dem Tisch.', 'الكمبيوتر المحمول موجود على الطاولة. stehen يصف مكانه الحالي؛ السؤال Wo? لذلك auf dem Tisch.'),
+    LearningItem('legen – liegen', 'legen = يضع شيئًا مستلقيًا/أفقيًا. liegen = يكون الشيء موضوعًا أو مستلقيًا. انتبه: legen مع وجهة Akkusativ، وliegen مع مكان Dativ.'),
+    LearningItem('Ich lege das Buch neben die Kommode.', 'أضع الكتاب بجوار خزانة الأدراج. legen يعبّر عن وضع الكتاب في موضع جديد؛ neben die Kommode.'),
+    LearningItem('Das Buch liegt neben der Kommode.', 'الكتاب موجود بجوار خزانة الأدراج. liegen يصف مكان الكتاب؛ neben der Kommode.'),
+    LearningItem('setzen – sitzen', 'setzen = يُجلِس شخصًا أو يجعل نفسه في وضع الجلوس. sitzen = يكون جالسًا بالفعل. الوجهة مع setzen تأخذ Akkusativ، والمكان مع sitzen يأخذ Dativ.'),
+    LearningItem('Die Mutter setzt das Kind in den Sessel.', 'الأم تُجلِس الطفل على الكرسي ذي الذراعين. الطفل ينتقل إلى هذا المكان؛ in den Sessel.'),
+    LearningItem('Das Kind sitzt in dem Sessel.', 'الطفل جالس على الكرسي ذي الذراعين. مكان ثابت؛ in dem Sessel، ويمكن اختصارها im Sessel.'),
+    LearningItem('hängen – hängen', 'الفعل له نفس الكتابة في الحالتين: حركة تعليق شيء = Akkusativ. وصف مكان شيء معلّق بالفعل = Dativ.'),
+    LearningItem('Petra hängt das Bild an die Wand.', 'بيترا تعلّق الصورة على الحائط. عملية التعليق والوجهة؛ an die Wand.'),
+    LearningItem('Das Bild hängt an der Wand.', 'الصورة معلّقة على الحائط. نصف مكان الصورة بعد التعليق؛ an der Wand.'),
+    LearningItem('احفظ الأزواج', 'stellen → stehen / legen → liegen / setzen → sitzen / hängen → hängen. الأول غالبًا يصف فعل النقل أو الوضع، والثاني يصف الحالة أو المكان الناتج.'),
+
+    // ========================================================
+    // I) كيف نكوّن السؤال والإجابة؟
+    // ========================================================
+    LearningItem('السؤال عن المكان الثابت', 'Wo + فعل + فاعل؟ مثال: Wo steht der Tisch? أين توجد الطاولة؟'),
+    LearningItem('الإجابة عن المكان الثابت', 'Der Tisch steht neben dem Sofa. الطاولة موجودة بجوار الأريكة. neben dem Sofa = Dativ.'),
+    LearningItem('السؤال عن وجهة الوضع', 'Wohin + فعل + فاعل؟ مثال: Wohin stellst du den Tisch? إلى أين تضع الطاولة؟'),
+    LearningItem('الإجابة عن الوجهة', 'Ich stelle den Tisch neben das Sofa. أضع الطاولة بجوار الأريكة. neben das Sofa = Akkusativ.'),
+    LearningItem('Wohin stellst du den Laptop?', 'إلى أين تضع الكمبيوتر المحمول؟ سؤال عن وجهة وضعه.'),
+    LearningItem('Ich stelle den Laptop auf den Tisch.', 'أضع الكمبيوتر المحمول على الطاولة. الإجابة عن Wohin، لذلك Akkusativ.'),
+    LearningItem('Wo hängt das Bild?', 'أين الصورة معلّقة؟ سؤال عن مكان ثابت.'),
+    LearningItem('Das Bild hängt an der Wand.', 'الصورة معلّقة على الحائط. الإجابة عن Wo، لذلك Dativ.'),
+    LearningItem('Wo liegt das Handy?', 'أين الهاتف؟'),
+    LearningItem('Das Handy liegt auf dem Bett.', 'الهاتف موجود على السرير.'),
+    LearningItem('Wohin legst du das Handy?', 'إلى أين تضع الهاتف؟'),
+    LearningItem('Ich lege das Handy auf das Bett.', 'أضع الهاتف على السرير.'),
+    LearningItem('Wo sitzt der Mann?', 'أين يجلس الرجل؟'),
+    LearningItem('Der Mann sitzt auf dem Stuhl.', 'الرجل جالس على الكرسي.'),
+    LearningItem('Wohin setzt sich der Mann?', 'إلى أين يجلس الرجل؟'),
+    LearningItem('Der Mann setzt sich auf den Stuhl.', 'يجلس الرجل على الكرسي.'),
+
+    // ========================================================
+    // J) لا تخلط بين مفعول الفعل وحالة حرف الجر
+    // ========================================================
+    LearningItem('den Laptop في الجملة', 'في Ich stelle den Laptop auf den Tisch: den Laptop مفعول به للفعل stellen، وهو Akkusativ. وauf den Tisch أيضًا Akkusativ لأن الطاولة هي وجهة وضع اللابتوب.'),
+    LearningItem('dem Tisch في الجملة', 'في Der Laptop steht auf dem Tisch: اللابتوب هو الفاعل، وdem Tisch جاء بعد auf لأننا نصف مكانه الثابت؛ لذلك Dativ.'),
+    LearningItem('اسأل سؤالين عند التحليل', 'أولًا: ما المفعول به الذي وقع عليه الفعل؟ ثانيًا: هل حرف الجر يصف مكانًا أم وجهة؟ لا تخلط بين الحالتين؛ فقد يظهر Akkusativ للمفعول وDativ للمكان في جملة واحدة.'),
+    LearningItem('Ich stelle den Laptop auf dem Tisch ab.', 'أضع/أترك الكمبيوتر على الطاولة. في هذا المثال den Laptop مفعول به Akkusativ، أما auf dem Tisch فيصف مكان حدوث الوضع/الاستقرار في صياغة الفعل abstellen.'),
+
+    // ========================================================
+    // K) bestehen aus + Dativ كما في وصف الشقة
+    // ========================================================
+    LearningItem('bestehen aus + Dativ', 'الفعل bestehen aus بمعنى يتكوّن من، وحرف الجر aus يأخذ Dativ دائمًا.'),
+    LearningItem('Meine Wohnung besteht aus einem Schlafzimmer und einer Küche.', 'تتكوّن شقتي من غرفة نوم ومطبخ. einem Schlafzimmer مذكر/محايد Dativ، وeiner Küche مؤنث Dativ.'),
+    LearningItem('Das Haus besteht aus drei Zimmern.', 'يتكوّن المنزل من ثلاث غرف. Zimmern جاءت في Dativ جمع، مع إضافة n.'),
+    LearningItem('Der Kurs besteht aus zehn Lektionen.', 'تتكوّن الدورة من عشرة دروس. aus + Dativ.'),
+
+    // ========================================================
+    // L) أمثلة تطبيقية من موضوع الشقة والأثاث
+    // ========================================================
+    LearningItem('Der Fernseher steht im Wohnzimmer.', 'التلفاز موجود في غرفة المعيشة. مكان ثابت؛ im Wohnzimmer.'),
+    LearningItem('Wir stellen den Fernseher ins Wohnzimmer.', 'نضع التلفاز في غرفة المعيشة. وجهة وضعه؛ ins Wohnzimmer.'),
+    LearningItem('Der Kühlschrank steht in der Küche.', 'الثلاجة موجودة في المطبخ.'),
+    LearningItem('Ich stelle den Kühlschrank in die Küche.', 'أضع الثلاجة في المطبخ.'),
+    LearningItem('Das Regal steht im Arbeitszimmer.', 'الرف/المكتبة موجود في غرفة العمل.'),
+    LearningItem('Wir stellen das Regal ins Arbeitszimmer.', 'نضع الرف/المكتبة في غرفة العمل.'),
+    LearningItem('Die Jacke hängt hinter der Tür.', 'السترة معلّقة خلف الباب.'),
+    LearningItem('Ich hänge die Jacke hinter die Tür.', 'أعلّق السترة خلف الباب.'),
+    LearningItem('Der Teppich liegt vor dem Sofa.', 'السجادة موجودة أمام الأريكة.'),
+    LearningItem('Ich lege den Teppich vor das Sofa.', 'أضع السجادة أمام الأريكة.'),
+    LearningItem('Die Blumen stehen auf dem Balkon.', 'الزهور موجودة على الشرفة.'),
+    LearningItem('Ich stelle die Blumen auf den Balkon.', 'أضع الزهور على الشرفة.'),
+    LearningItem('Die Schuhe stehen unter der Bank.', 'الأحذية موجودة تحت المقعد.'),
+    LearningItem('Ich stelle die Schuhe unter die Bank.', 'أضع الأحذية تحت المقعد.'),
+
+    // ========================================================
+    // M) تكوين الجملة وترتيب الكلمات
+    // ========================================================
+    LearningItem('ترتيب الجملة الخبرية', 'الترتيب الأساسي: الفاعل + الفعل المصرف في المركز الثاني + باقي الجملة. مثال: Der Laptop steht auf dem Tisch.'),
+    LearningItem('Meine Wohnung hat einen Balkon.', 'شقتي بها شرفة. Meine Wohnung فاعل، hat الفعل في المركز الثاني، einen Balkon مفعول به.'),
+    LearningItem('Ich wohne in einer Wohnung.', 'أنا أسكن في شقة. الفعل wohne في المركز الثاني، وin einer Wohnung يوضح المكان.'),
+    LearningItem('ترتيب سؤال Wo', 'Wo + الفعل المصرف + الفاعل + باقي الجملة؟ مثال: Wo steht die Lampe?'),
+    LearningItem('ترتيب سؤال Wohin', 'Wohin + الفعل المصرف + الفاعل + باقي الجملة؟ مثال: Wohin stellst du die Lampe?'),
+    LearningItem('Frage: Wie groß ist deine Wohnung?', 'ما مساحة شقتك؟ نستخدم Wie groß للسؤال عن الحجم/المساحة.'),
+    LearningItem('Frage: Wie viele Zimmer hat die Wohnung?', 'كم غرفة في الشقة؟ Wie viele للسؤال عن عدد الأشياء المعدودة.'),
+    LearningItem('Frage: Was ist dein Lieblingszimmer?', 'ما غرفتك المفضلة؟'),
+
+    // ========================================================
+    // N) صفات وصف الشقة وربطها بالقواعد
+    // ========================================================
+    LearningItem('Die Wohnung ist hell und ruhig.', 'الشقة مضيئة وهادئة. الصفات بعد sein لا تتغير نهايتها هنا.'),
+    LearningItem('Das Zimmer ist klein, aber gemütlich.', 'الغرفة صغيرة لكنها مريحة.'),
+    LearningItem('Die Küche ist modern und sauber.', 'المطبخ حديث ونظيف.'),
+    LearningItem('Der Balkon ist groß und schön.', 'الشرفة كبيرة وجميلة.'),
+    LearningItem('Die Wohnung liegt im Zentrum.', 'تقع الشقة في وسط المدينة. im = in dem، مكان ثابت.'),
+    LearningItem('Das Zimmer liegt im Erdgeschoss.', 'تقع الغرفة في الطابق الأرضي. im Erdgeschoss = مكان ثابت.'),
+
+    // ========================================================
+    // O) نماذج قصيرة تجمع القاعدة
+    // ========================================================
+    LearningItem('نموذج: وصف غرفة', 'In meinem Zimmer steht ein Bett. Neben dem Bett steht ein Schrank. Über dem Bett hängt ein Bild. Auf dem Tisch liegt ein Buch. كل الجمل تصف أماكن ثابتة، لذلك Dativ.'),
+    LearningItem('نموذج: ترتيب الأثاث', 'Ich stelle das Bett an die Wand. Dann stelle ich den Schrank neben das Bett. Ich lege den Teppich vor das Bett. هنا نحدد أماكن جديدة للأثاث، لذلك Akkusativ.'),
+    LearningItem('نموذج: أين الأثاث؟', 'Das Bett steht an der Wand. Der Schrank steht neben dem Bett. Der Teppich liegt vor dem Bett. هنا نصف الوضع بعد الترتيب، لذلك Dativ.'),
+    LearningItem('نموذج: الشقة', 'Meine Wohnung besteht aus einem Wohnzimmer, einem Schlafzimmer, einer Küche und einem Bad. Im Wohnzimmer steht ein Sofa. An der Wand hängt ein Bild.'),
+
+    // ========================================================
+    // P) أخطاء شائعة وتصحيحها
+    // ========================================================
+    LearningItem('خطأ: Ich bin in die Küche.', 'إذا كنت بالفعل داخل المطبخ وتصف مكانك، الصحيح: Ich bin in der Küche. لأن السؤال Wo? والإجابة Dativ.'),
+    LearningItem('خطأ: Ich gehe in der Küche.', 'إذا كنت تقصد أنك تذهب إلى داخل المطبخ، الصحيح: Ich gehe in die Küche. لأن السؤال Wohin? والإجابة Akkusativ.'),
+    LearningItem('خطأ: Das Bild hängt an die Wand.', 'إذا كانت الصورة معلّقة بالفعل، الصحيح: Das Bild hängt an der Wand. أما فعل التعليق: Ich hänge das Bild an die Wand.'),
+    LearningItem('خطأ: Ich lege das Buch auf dem Tisch.', 'إذا كنت تقصد أضع الكتاب على الطاولة، الصحيح: Ich lege das Buch auf den Tisch. أما بعد وضعه: Das Buch liegt auf dem Tisch.'),
+    LearningItem('خطأ: Ich stelle die Lampe neben dem Sofa.', 'إذا كنت تنقل المصباح إلى جوار الأريكة، الصحيح: Ich stelle die Lampe neben das Sofa. أما مكانه بعد ذلك: Die Lampe steht neben dem Sofa.'),
+    LearningItem('تذكّر دائمًا', 'لا تحفظ أن in تأخذ Dativ أو أن auf تأخذ Akkusativ؛ الحرف نفسه يتغير حسب المعنى. احفظ السؤال: Wo? = Dativ، وWohin? = Akkusativ.'),
+  ];
+
+
+  // أمثلة وجمل إضافية مستقلة لتطبيق القواعد عمليًا
+  final List<LearningItem> sentences = const [
+    // 1) Wechselpräpositionen: Dativ - Wo?
+    LearningItem('Die Vase steht auf dem Tisch.', 'المزهرية موجودة على الطاولة. Wo? مكان ثابت؛ لذلك Dativ.'),
+    LearningItem('Der Hund liegt unter dem Stuhl.', 'الكلب مستلقٍ تحت الكرسي. مكان ثابت؛ unter dem Stuhl.'),
+    LearningItem('Das Bild hängt über dem Sofa.', 'الصورة معلّقة فوق الأريكة. نسأل Wo? لذلك über dem Sofa.'),
+    LearningItem('Die Schuhe stehen vor der Tür.', 'الأحذية موجودة أمام الباب. مكان ثابت؛ vor der Tür.'),
+    LearningItem('Der Schrank steht hinter dem Bett.', 'الخزانة موجودة خلف السرير. hinter dem Bett = Dativ.'),
+    LearningItem('Der Tisch steht neben dem Fenster.', 'الطاولة موجودة بجوار النافذة. neben dem Fenster.'),
+    LearningItem('Der Teppich liegt zwischen dem Sofa und dem Sessel.', 'السجادة موجودة بين الأريكة والكرسي. بين شيئين؛ Dativ.'),
+    LearningItem('Meine Tasche liegt in der Küche.', 'حقيبتي موجودة في المطبخ. in der Küche = مكان ثابت.'),
+    LearningItem('Wir sitzen auf dem Balkon.', 'نحن جالسون على الشرفة. auf dem Balkon = Dativ.'),
+    LearningItem('Die Kinder spielen im Kinderzimmer.', 'الأطفال يلعبون في غرفة الأطفال. im = in dem، مكان حدوث اللعب.'),
+
+    // 2) Wechselpräpositionen: Akkusativ - Wohin?
+    LearningItem('Ich stelle die Vase auf den Tisch.', 'أضع المزهرية على الطاولة. Wohin? وجهة جديدة؛ Akkusativ.'),
+    LearningItem('Der Hund läuft unter den Tisch.', 'يجري الكلب إلى أسفل الطاولة. الوجهة تحت الطاولة؛ Akkusativ.'),
+    LearningItem('Wir hängen das Bild über das Sofa.', 'نعلّق الصورة فوق الأريكة. موضع التعليق الجديد؛ über das Sofa.'),
+    LearningItem('Ich stelle die Schuhe vor die Tür.', 'أضع الأحذية أمام الباب. وجهة الوضع؛ vor die Tür.'),
+    LearningItem('Sie stellt den Schrank hinter das Bett.', 'هي تضع الخزانة خلف السرير. hinter das Bett = Akkusativ.'),
+    LearningItem('Stell den Tisch bitte neben das Fenster.', 'ضع الطاولة بجوار النافذة من فضلك. neben das Fenster.'),
+    LearningItem('Ich lege den Teppich zwischen das Sofa und den Sessel.', 'أضع السجادة بين الأريكة والكرسي. نحدد مكانًا جديدًا؛ Akkusativ.'),
+    LearningItem('Er legt seine Tasche in die Küche.', 'يضع حقيبته في المطبخ. إلى داخل المطبخ؛ in die Küche.'),
+    LearningItem('Die Kinder gehen auf den Balkon.', 'يذهب الأطفال إلى الشرفة. الوجهة؛ auf den Balkon.'),
+    LearningItem('Wir stellen das Bett ins Schlafzimmer.', 'نضع السرير في غرفة النوم. ins = in das؛ Akkusativ.'),
+
+    // 3) Wo oder Wohin? - قارن بين المعنى والحالة
+    LearningItem('Wo ist der Schlüssel? – Er liegt auf dem Tisch.', 'أين المفتاح؟ إنه موجود على الطاولة. سؤال Wo وإجابة Dativ.'),
+    LearningItem('Wohin legst du den Schlüssel? – Ich lege ihn auf den Tisch.', 'إلى أين تضع المفتاح؟ أضعه على الطاولة. سؤال Wohin وإجابة Akkusativ.'),
+    LearningItem('Wo steht der Stuhl? – Er steht neben dem Bett.', 'أين يوجد الكرسي؟ بجوار السرير. مكان ثابت؛ Dativ.'),
+    LearningItem('Wohin stellst du den Stuhl? – Ich stelle ihn neben das Bett.', 'إلى أين تضع الكرسي؟ أضعه بجوار السرير. وجهة؛ Akkusativ.'),
+    LearningItem('Wo hängt die Lampe? – Sie hängt an der Decke.', 'أين المصباح معلّق؟ إنه معلّق في السقف. مكان ثابت؛ Dativ.'),
+    LearningItem('Wohin hängst du die Lampe? – Ich hänge sie an die Decke.', 'أين ستعلّق المصباح؟ سأعلّقه في السقف. موضع جديد؛ Akkusativ.'),
+
+    // 4) أفعال الوضع والحالة
+    LearningItem('Ich stelle den Schrank ins Schlafzimmer.', 'أضع الخزانة في غرفة النوم. stellen يصف نقل شيء ووضعه قائمًا.'),
+    LearningItem('Der Schrank steht im Schlafzimmer.', 'الخزانة موجودة في غرفة النوم. stehen يصف مكانها الحالي.'),
+    LearningItem('Mona legt das Handy auf das Bett.', 'تضع منى الهاتف على السرير. legen = وضع شيء أفقيًا.'),
+    LearningItem('Das Handy liegt auf dem Bett.', 'الهاتف موجود على السرير. liegen = حالة الشيء بعد وضعه.'),
+    LearningItem('Der Vater setzt das Kind auf den Stuhl.', 'الأب يُجلِس الطفل على الكرسي. setzen = يجعل شخصًا يجلس.'),
+    LearningItem('Das Kind sitzt auf dem Stuhl.', 'الطفل جالس على الكرسي. sitzen = حالة الجلوس.'),
+    LearningItem('Ich hänge den Mantel an die Tür.', 'أعلّق المعطف على الباب. فعل التعليق والوجهة؛ Akkusativ.'),
+    LearningItem('Der Mantel hängt an der Tür.', 'المعطف معلّق على الباب. وصف مكانه؛ Dativ.'),
+
+    // 5) Artikel: Akkusativ und Dativ
+    LearningItem('Ich stelle einen Stuhl neben den Tisch.', 'أضع كرسيًا بجوار الطاولة. einen Stuhl مفعول به، وneben den Tisch وجهة؛ Akkusativ.'),
+    LearningItem('Ein Stuhl steht neben einem Tisch.', 'يوجد كرسي بجوار طاولة. einem Tisch بعد neben في Dativ.'),
+    LearningItem('Wir legen ein Kissen auf das Sofa.', 'نضع وسادة على الأريكة. auf das Sofa وجهة؛ Akkusativ.'),
+    LearningItem('Ein Kissen liegt auf dem Sofa.', 'وسادة موجودة على الأريكة. auf dem Sofa مكان ثابت؛ Dativ.'),
+    LearningItem('Sie hängt eine Uhr an die Wand.', 'هي تعلّق ساعة على الحائط. an die Wand وجهة التعليق.'),
+    LearningItem('Eine Uhr hängt an der Wand.', 'ساعة معلّقة على الحائط. an der Wand مكان ثابت.'),
+
+    // 6) اختصارات حروف الجر
+    LearningItem('Ich gehe ins Bad.', 'أذهب إلى الحمّام. ins = in das، وتدل هنا على الوجهة.'),
+    LearningItem('Ich bin im Bad.', 'أنا في الحمّام. im = in dem، وتدل على المكان.'),
+    LearningItem('Wir gehen ans Fenster.', 'نذهب إلى النافذة. ans = an das.'),
+    LearningItem('Wir stehen am Fenster.', 'نحن نقف عند النافذة. am = an dem.'),
+    LearningItem('Er geht zum Bahnhof.', 'هو يذهب إلى محطة القطار. zum = zu dem.'),
+    LearningItem('Sie geht zur Universität.', 'هي تذهب إلى الجامعة. zur = zu der.'),
+
+    // 7) وصف الغرفة والشقة
+    LearningItem('In meinem Zimmer steht ein großes Bett.', 'يوجد سرير كبير في غرفتي. in meinem Zimmer مكان ثابت؛ Dativ.'),
+    LearningItem('Neben dem Bett steht ein kleiner Tisch.', 'توجد طاولة صغيرة بجوار السرير. neben dem Bett؛ Dativ.'),
+    LearningItem('Auf dem Tisch liegt ein Buch.', 'يوجد كتاب على الطاولة. auf dem Tisch؛ Dativ.'),
+    LearningItem('An der Wand hängt ein schönes Bild.', 'توجد صورة جميلة معلّقة على الحائط. an der Wand؛ Dativ.'),
+    LearningItem('Vor dem Fenster steht eine Pflanze.', 'توجد نبتة أمام النافذة. vor dem Fenster؛ Dativ.'),
+    LearningItem('Meine Wohnung hat ein Wohnzimmer und zwei Schlafzimmer.', 'شقتي تحتوي على غرفة معيشة وغرفتي نوم.'),
+    LearningItem('Die Küche ist klein, aber sehr modern.', 'المطبخ صغير لكنه حديث جدًا.'),
+    LearningItem('Der Balkon ist hell und gemütlich.', 'الشرفة مضيئة ومريحة.'),
+
+    // 8) bestehen aus + Dativ
+    LearningItem('Unsere Wohnung besteht aus drei Zimmern.', 'تتكوّن شقتنا من ثلاث غرف. aus يأتي دائمًا مع Dativ.'),
+    LearningItem('Das Schlafzimmer besteht aus einem Bett und einem Schrank.', 'تتكوّن غرفة النوم من سرير وخزانة. einem بعد aus في Dativ.'),
+    LearningItem('Die Küche besteht aus einem Tisch, vier Stühlen und einem Herd.', 'يتكوّن المطبخ من طاولة وأربعة كراسٍ وموقد.'),
+
+    // 9) أسئلة وأجوبة للتدريب
+    LearningItem('Wo steht der Fernseher?', 'أين يوجد التلفاز؟ – Der Fernseher steht im Wohnzimmer. التلفاز موجود في غرفة المعيشة.'),
+    LearningItem('Wohin stellst du den Fernseher?', 'إلى أين تضع التلفاز؟ – Ich stelle den Fernseher ins Wohnzimmer. أضع التلفاز في غرفة المعيشة.'),
+    LearningItem('Wo liegt das Buch?', 'أين الكتاب؟ – Das Buch liegt unter dem Heft. الكتاب تحت الكراسة.'),
+    LearningItem('Wohin legst du das Buch?', 'إلى أين تضع الكتاب؟ – Ich lege das Buch unter das Heft. أضع الكتاب تحت الكراسة.'),
+    LearningItem('Wo sitzt deine Schwester?', 'أين تجلس أختك؟ – Sie sitzt auf dem Sofa. إنها جالسة على الأريكة.'),
+    LearningItem('Wohin setzt sich dein Bruder?', 'إلى أين يجلس أخوك؟ – Er setzt sich auf den Sessel. يجلس على الكرسي ذي الذراعين.'),
+    LearningItem('Wo hängt der Spiegel?', 'أين المرآة معلّقة؟ – Der Spiegel hängt neben der Tür. المرآة معلّقة بجوار الباب.'),
+    LearningItem('Wohin hängst du den Spiegel?', 'أين ستعلّق المرآة؟ – Ich hänge den Spiegel neben die Tür. أعلّق المرآة بجوار الباب.'),
+
+    // 10) أخطاء للتصحيح والتثبيت
+    LearningItem('Ich bin im Wohnzimmer, nicht ins Wohnzimmer.', 'أنا موجود في غرفة المعيشة: im Wohnzimmer. لا نستخدم ins لأننا لا نتحدث عن وجهة.'),
+    LearningItem('Ich gehe ins Wohnzimmer, nicht im Wohnzimmer.', 'أنا أذهب إلى غرفة المعيشة: ins Wohnzimmer. نستخدم Akkusativ للوجهة.'),
+    LearningItem('Das Buch liegt auf dem Tisch.', 'الصحيح عند وصف مكان الكتاب: auf dem Tisch، وليس auf den Tisch.'),
+    LearningItem('Ich lege das Buch auf den Tisch.', 'الصحيح عند وضع الكتاب: auf den Tisch، وليس auf dem Tisch.'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 9 Modul 1 - القواعد والتدريبات',
+      words: words,
+      sentences: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+
+
+
+
+// ============================================================
+// Netzwerk neu A1 - Kapitel 9 - Modul 2
+// Meine Wohnung - Wohnen, Wohnungssuche und Möbel
+// المفردات + الجمل والمحادثات + شرح القواعد والتدريبات
+//
+// المحتوى مبني على تفريغ شرح Modul 2 وملف Kapitel 9 المرفق.
+// ============================================================
+
+// ============================================================
+// 1) WORTSCHATZ - المفردات
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_9Modul2CardsScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_9Modul2CardsScreenDwa({super.key});
+
+  final List<LearningCard> cards = const [
+    // Wohnformen - أنواع السكن
+    LearningCard('das Hochhaus', 'مبنى سكني مرتفع'),
+    LearningCard('das Loft', 'شقة واسعة مفتوحة / لوفت'),
+    LearningCard('das Reihenhaus', 'منزل متلاصق في صف من المنازل'),
+    LearningCard('das Fachwerkhaus', 'منزل تقليدي ذو هيكل خشبي'),
+    LearningCard('die Altbauwohnung', 'شقة في مبنى قديم'),
+    LearningCard('die Wohnung', 'الشقة'),
+    LearningCard('das Apartment', 'شقة صغيرة'),
+    LearningCard('die WG (Wohngemeinschaft)', 'سكن مشترك'),
+    LearningCard('das Einfamilienhaus', 'منزل لعائلة واحدة'),
+    LearningCard('das Mehrfamilienhaus', 'مبنى يضم عدة شقق'),
+    LearningCard('das Zentrum', 'وسط المدينة'),
+    LearningCard('die Stadt', 'المدينة'),
+    LearningCard('das Land', 'الريف / البلاد'),
+    LearningCard('der Garten', 'الحديقة'),
+    LearningCard('die Terrasse', 'التراس / الشرفة الأرضية'),
+    LearningCard('der Balkon', 'الشرفة'),
+    LearningCard('der Raum', 'المساحة / الغرفة'),
+    LearningCard('die Decke', 'السقف'),
+    LearningCard('das Erdgeschoss', 'الطابق الأرضي'),
+    LearningCard('der Aufzug', 'المصعد'),
+    LearningCard('die Treppe', 'السلم'),
+    LearningCard('die Straße', 'الشارع'),
+    LearningCard('die Lage', 'الموقع'),
+    LearningCard('die Universität', 'الجامعة'),
+    LearningCard('der Nachbar', 'الجار'),
+    LearningCard('die Nachbarin', 'الجارة'),
+
+    // Wohnung und Zimmer - الشقة والغرف
+    LearningCard('das Wohnzimmer', 'غرفة المعيشة'),
+    LearningCard('das Schlafzimmer', 'غرفة النوم'),
+    LearningCard('die Küche', 'المطبخ'),
+    LearningCard('das Bad', 'الحمّام'),
+    LearningCard('die Toilette', 'المرحاض'),
+    LearningCard('das Arbeitszimmer', 'غرفة العمل'),
+    LearningCard('das Kinderzimmer', 'غرفة الأطفال'),
+    LearningCard('der Flur', 'الممر'),
+    LearningCard('das Fenster', 'النافذة'),
+    LearningCard('die Dusche', 'الدش'),
+    LearningCard('die Garage', 'الجراج'),
+    LearningCard('das Zimmer', 'الغرفة'),
+    LearningCard('die Wohnungstür', 'باب الشقة'),
+
+    // Möbel und Einrichtung - الأثاث والتجهيزات
+    LearningCard('das Möbel', 'قطعة الأثاث'),
+    LearningCard('die Möbel', 'الأثاث'),
+    LearningCard('das Sofa', 'الأريكة'),
+    LearningCard('der Sessel', 'الكرسي ذو الذراعين'),
+    LearningCard('der Tisch', 'الطاولة'),
+    LearningCard('der Esstisch', 'طاولة الطعام'),
+    LearningCard('der Stuhl', 'الكرسي'),
+    LearningCard('das Bett', 'السرير'),
+    LearningCard('der Schrank', 'الخزانة'),
+    LearningCard('das Regal', 'الرف / المكتبة'),
+    LearningCard('die Regale', 'الأرفف'),
+    LearningCard('die Kommode', 'خزانة الأدراج'),
+    LearningCard('der Teppich', 'السجادة'),
+    LearningCard('die Lampe', 'المصباح'),
+    LearningCard('das Bild', 'الصورة / اللوحة'),
+    LearningCard('der Fernseher', 'التلفاز'),
+    LearningCard('die Waschmaschine', 'الغسالة'),
+    LearningCard('der Kühlschrank', 'الثلاجة'),
+    LearningCard('der Herd', 'الموقد'),
+    LearningCard('der Vorhang', 'الستارة'),
+
+    // Farben - الألوان
+    LearningCard('schwarz', 'أسود'),
+    LearningCard('braun', 'بني'),
+    LearningCard('grau', 'رمادي'),
+    LearningCard('rot', 'أحمر'),
+    LearningCard('orange', 'برتقالي'),
+    LearningCard('gelb', 'أصفر'),
+    LearningCard('blau', 'أزرق'),
+    LearningCard('grün', 'أخضر'),
+    LearningCard('lila', 'بنفسجي'),
+    LearningCard('weiß', 'أبيض'),
+    LearningCard('die Lieblingsfarbe', 'اللون المفضل'),
+    LearningCard('die Lieblingsfarben', 'الألوان المفضلة'),
+
+    // Adjektive - صفات
+    LearningCard('groß', 'كبير'),
+    LearningCard('klein', 'صغير'),
+    LearningCard('hell', 'مضيء'),
+    LearningCard('dunkel', 'مظلم'),
+    LearningCard('ruhig', 'هادئ'),
+    LearningCard('laut', 'صاخب'),
+    LearningCard('gemütlich', 'مريح / دافئ'),
+    LearningCard('schön', 'جميل'),
+    LearningCard('hässlich', 'قبيح'),
+    LearningCard('alt', 'قديم'),
+    LearningCard('neu', 'جديد'),
+    LearningCard('modern', 'حديث'),
+    LearningCard('teuer', 'غالي'),
+    LearningCard('billig', 'رخيص'),
+    LearningCard('günstig', 'سعره مناسب'),
+    LearningCard('kaputt', 'تالف / مكسور'),
+    LearningCard('langweilig', 'ممل'),
+    LearningCard('lustig', 'مضحك / طريف'),
+    LearningCard('interessant', 'مثير للاهتمام'),
+    LearningCard('zufrieden', 'راضٍ'),
+    LearningCard('zentral', 'في موقع مركزي'),
+    LearningCard('praktisch', 'عملي'),
+    LearningCard('freundlich', 'ودود'),
+    LearningCard('frei', 'شاغر / متاح'),
+    LearningCard('perfekt', 'مثالي'),
+    LearningCard('gemütlich', 'مريح / لطيف'),
+    LearningCard('Sonne', 'الشمس'),
+    LearningCard('hell', 'مضيء'),
+    LearningCard('dunkel', 'مظلم'),
+
+    // Wohnungssuche und Miete - البحث عن شقة والإيجار
+    LearningCard('die Wohnungssuche', 'البحث عن شقة'),
+    LearningCard('die Anzeige', 'الإعلان'),
+    LearningCard('die Miete', 'الإيجار'),
+    LearningCard('die Nebenkosten', 'المصاريف الإضافية'),
+    LearningCard('der Vermieter', 'مؤجّر العقار'),
+    LearningCard('die Vermieterin', 'مؤجّرة العقار'),
+    LearningCard('der Mieter', 'المستأجر'),
+    LearningCard('die Mieterin', 'المستأجرة'),
+    LearningCard('der Makler', 'الوسيط العقاري'),
+    LearningCard('die Telefonnummer', 'رقم الهاتف'),
+    LearningCard('die Hausnummer', 'رقم المنزل'),
+    LearningCard('die Quadratmeter', 'الأمتار المربعة'),
+    LearningCard('der Monat', 'الشهر'),
+    LearningCard('der Preis', 'السعر'),
+    LearningCard('das Angebot', 'العرض / التخفيض'),
+    LearningCard('der Tipp', 'النصيحة'),
+    LearningCard('die Einladung', 'الدعوة'),
+    LearningCard('die Party', 'الحفلة'),
+
+    // Verben und Redemittel - أفعال وتعبيرات
+    LearningCard('wohnen', 'يسكن'),
+    LearningCard('leben', 'يعيش'),
+    LearningCard('suchen', 'يبحث عن'),
+    LearningCard('finden', 'يجد / يرى'),
+    LearningCard('zeigen', 'يُري / يعرض'),
+    LearningCard('gefallen', 'يعجب'),
+    LearningCard('brauchen', 'يحتاج'),
+    LearningCard('kaufen', 'يشتري'),
+    LearningCard('kosten', 'يكلّف'),
+    LearningCard('bezahlen', 'يدفع'),
+    LearningCard('reparieren', 'يصلح'),
+    LearningCard('anrufen', 'يتصل هاتفيًا'),
+    LearningCard('umziehen', 'ينتقل إلى سكن آخر'),
+    LearningCard('einziehen', 'ينتقل إلى منزل جديد'),
+    LearningCard('grillen', 'يشوي'),
+    LearningCard('spielen', 'يلعب'),
+    LearningCard('kennen', 'يعرف'),
+    LearningCard('hören', 'يسمع'),
+    LearningCard('mögen', 'يحب'),
+    LearningCard('passen', 'يناسب'),
+    LearningCard('bestellen', 'يطلب'),
+    LearningCard('abholen', 'يذهب لإحضار شيء'),
+    LearningCard('sich freuen', 'يفرح'),
+    LearningCard('sich fühlen', 'يشعر'),
+    LearningCard('müssen', 'يجب / يضطر'),
+    LearningCard('können', 'يستطيع'),
+    LearningCard('wollen', 'يريد'),
+    LearningCard('möchten', 'يودّ'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 9 Modul 2',
+      cards: cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) SÄTZE UND DIALOGE - الجمل والمحادثات
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_9Modul2SintinceScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_9Modul2SintinceScreenDwa({super.key});
+
+  final List<LearningItem> sentences = const [
+    // Wohnformen - أنواع السكن
+    LearningItem('Ich wohne in einem Hochhaus.', 'أنا أسكن في مبنى سكني مرتفع.'),
+    LearningItem('Ich wohne in einem Loft.', 'أنا أسكن في شقة واسعة مفتوحة.'),
+    LearningItem('Wir wohnen in einem Reihenhaus.', 'نحن نسكن في منزل متلاصق.'),
+    LearningItem('Meine Frau und ich wohnen in einem Fachwerkhaus.', 'أنا وزوجتي نسكن في منزل تقليدي ذي هيكل خشبي.'),
+    LearningItem('Wir wohnen in einer Altbauwohnung in der Stadt.', 'نحن نسكن في شقة في مبنى قديم داخل المدينة.'),
+    LearningItem('Ich wohne mit meiner Familie in einem Haus.', 'أنا أسكن مع عائلتي في منزل.'),
+    LearningItem('Sie wohnt in einer WG.', 'هي تسكن في سكن مشترك.'),
+    LearningItem('Das Haus ist über 200 Jahre alt.', 'عمر المنزل أكثر من 200 عام.'),
+    LearningItem('Das Haus hat eine lange Geschichte.', 'للمنزل تاريخ طويل.'),
+    LearningItem('Die Häuser sehen alle gleich aus.', 'كل المنازل تبدو متشابهة.'),
+
+    // Vorteile und Nachteile - المميزات والعيوب
+    LearningItem('Die Zimmer sind hell.', 'الغرف مضيئة.'),
+    LearningItem('Die Zimmer sind groß und die Decken sind hoch.', 'الغرف كبيرة والأسقف مرتفعة.'),
+    LearningItem('Die Wohnung ist ruhig und zentral.', 'الشقة هادئة وفي موقع مركزي.'),
+    LearningItem('Die Wohnung ist klein, aber schön.', 'الشقة صغيرة لكنها جميلة.'),
+    LearningItem('Das Zimmer ist gemütlich, aber dunkel und laut.', 'الغرفة مريحة لكنها مظلمة وصاخبة.'),
+    LearningItem('Die Nachbarn sind sehr nett.', 'الجيران لطفاء جدًا.'),
+    LearningItem('Man kennt die Nachbarn.', 'المرء يعرف الجيران.'),
+    LearningItem('Man hört die Nachbarn.', 'يمكن سماع الجيران.'),
+    LearningItem('Es gibt keinen Aufzug, nur eine Treppe.', 'لا يوجد مصعد، يوجد سلم فقط.'),
+    LearningItem('Im Winter ist die Wohnung oft kalt.', 'في الشتاء تكون الشقة باردة غالبًا.'),
+    LearningItem('Der Garten ist klein, aber die Kinder können dort spielen.', 'الحديقة صغيرة، لكن الأطفال يستطيعون اللعب هناك.'),
+    LearningItem('Wir können im Garten grillen.', 'نستطيع الشواء في الحديقة.'),
+    LearningItem('Im Garten ist man nicht wirklich allein.', 'لا يكون المرء وحده حقًا في الحديقة.'),
+    LearningItem('Die Zimmer sind leider etwas dunkel.', 'الغرف مظلمة قليلًا للأسف.'),
+    LearningItem('Das Badezimmer ist alt und hässlich.', 'الحمّام قديم وقبيح.'),
+    LearningItem('Man muss an einem alten Haus immer etwas machen.', 'يجب دائمًا القيام ببعض الأعمال في منزل قديم.'),
+
+    // Farben und Lieblingsfarben - الألوان
+    LearningItem('Was ist deine Lieblingsfarbe?', 'ما لونك المفضل؟'),
+    LearningItem('Meine Lieblingsfarbe ist Weiß.', 'لوني المفضل هو الأبيض.'),
+    LearningItem('Meine Lieblingsfarbe ist Orange.', 'لوني المفضل هو البرتقالي.'),
+    LearningItem('Meine Lieblingsfarbe ist Grün.', 'لوني المفضل هو الأخضر.'),
+    LearningItem('Meine Lieblingsfarbe ist Rot.', 'لوني المفضل هو الأحمر.'),
+    LearningItem('Meine Lieblingsfarben sind Schwarz, Rot und Weiß.', 'ألواني المفضلة هي الأسود والأحمر والأبيض.'),
+    LearningItem('Der Tisch ist braun.', 'الطاولة بنية.'),
+    LearningItem('Der Laptop ist grau.', 'الكمبيوتر المحمول رمادي.'),
+    LearningItem('Die Lampe ist orange.', 'المصباح برتقالي.'),
+    LearningItem('Das Sofa ist gelb.', 'الأريكة صفراء.'),
+    LearningItem('Die Waschmaschine ist weiß.', 'الغسالة بيضاء.'),
+    LearningItem('Der Sessel ist lila.', 'الكرسي ذو الذراعين بنفسجي.'),
+    LearningItem('Das Regal ist braun.', 'الرف بني.'),
+    LearningItem('Die Lampe ist schwarz.', 'المصباح أسود.'),
+
+    // Wohnung zeigen - جولة في الشقة
+    LearningItem('Hallo Sonja, komm rein!', 'مرحبًا يا سونيا، تفضلي بالدخول!'),
+    LearningItem('Schön, dass ich eure neue Wohnung endlich sehe.', 'سعيدة لأنني أرى شقتكم الجديدة أخيرًا.'),
+    LearningItem('Ich zeige dir gleich alles.', 'سأريك كل شيء بعد قليل.'),
+    LearningItem('Hier ist das Wohnzimmer.', 'هنا غرفة المعيشة.'),
+    LearningItem('Das Wohnzimmer ist hell und hat einen Balkon.', 'غرفة المعيشة مضيئة وبها شرفة.'),
+    LearningItem('Das ist die Küche.', 'هذا هو المطبخ.'),
+    LearningItem('Da mache ich uns gleich einen Kaffee.', 'سأعد لنا قهوة هناك بعد قليل.'),
+    LearningItem('Hier ist unser Schlafzimmer.', 'هنا غرفة نومنا.'),
+    LearningItem('Daneben ist gleich das Bad.', 'وبجوارها مباشرة الحمّام.'),
+    LearningItem('Das Bad hat ein Fenster.', 'الحمّام به نافذة.'),
+    LearningItem('Das ist wirklich eine schöne Wohnung.', 'هذه شقة جميلة حقًا.'),
+
+    // Möbel kaufen - شراء الأثاث
+    LearningItem('Guten Tag. Wie kann ich Ihnen helfen?', 'مرحبًا. كيف يمكنني مساعدتك؟'),
+    LearningItem('Ich suche ein neues Sofa.', 'أبحث عن أريكة جديدة.'),
+    LearningItem('Unsere Sofas stehen dort rechts.', 'الأرائك لدينا موجودة هناك على اليمين.'),
+    LearningItem('Das Bild ist ganz billig. Es kostet nur 25 Euro.', 'الصورة رخيصة جدًا. سعرها 25 يورو فقط.'),
+    LearningItem('Das ist ein guter Preis.', 'هذا سعر جيد.'),
+    LearningItem('Ich brauche ja kein Bild.', 'أنا لا أحتاج إلى صورة.'),
+    LearningItem('Wie gefällt Ihnen dieses Sofa?', 'ما رأيك في هذه الأريكة؟'),
+    LearningItem('Die Farbe ist okay, aber das Sofa ist viel zu klein.', 'اللون مقبول، لكن الأريكة صغيرة جدًا.'),
+    LearningItem('Der Tisch ist sehr schön.', 'الطاولة جميلة جدًا.'),
+    LearningItem('Wie viel kostet der Tisch?', 'كم سعر الطاولة؟'),
+    LearningItem('Der Tisch ist im Angebot. Nur 175 Euro.', 'الطاولة عليها عرض. 175 يورو فقط.'),
+    LearningItem('Der Tisch ist ein bisschen teuer.', 'الطاولة غالية بعض الشيء.'),
+    LearningItem('Der Tisch gefällt mir wirklich gut.', 'الطاولة تعجبني حقًا.'),
+    LearningItem('Der Tisch passt sehr gut zu diesem Sofa.', 'الطاولة تناسب هذه الأريكة جدًا.'),
+    LearningItem('Ich muss erst meine Frau fragen.', 'يجب أن أسأل زوجتي أولًا.'),
+    LearningItem('Sie finden alle unsere Möbel im Internet.', 'يمكنك أن تجد كل أثاثنا على الإنترنت.'),
+    LearningItem('Ich zeige meiner Frau alles.', 'سأري زوجتي كل شيء.'),
+    LearningItem('Dann komme ich morgen wieder.', 'إذن سأعود غدًا.'),
+
+    // Wohnung suchen - البحث عن شقة
+    LearningItem('Ich habe gehört, dass du eine Wohnung suchst.', 'سمعت أنك تبحث عن شقة.'),
+    LearningItem('Bei meinen Eltern im Haus ist eine Wohnung frei.', 'توجد شقة شاغرة في منزل والديّ.'),
+    LearningItem('In welcher Straße ist die Wohnung?', 'في أي شارع تقع الشقة؟'),
+    LearningItem('Die Wohnung ist in der Kittlerstraße 60.', 'الشقة في شارع كيتلر رقم 60.'),
+    LearningItem('Wie groß ist die Wohnung?', 'ما مساحة الشقة؟'),
+    LearningItem('Die Wohnung hat drei Zimmer.', 'الشقة بها ثلاث غرف.'),
+    LearningItem('Wie teuer ist sie?', 'كم سعر إيجارها؟'),
+    LearningItem('Sie kostet 600 Euro im Monat.', 'تكلف 600 يورو شهريًا.'),
+    LearningItem('Das klingt gut.', 'هذا يبدو جيدًا.'),
+    LearningItem('Ich gebe dir die Telefonnummer vom Vermieter.', 'سأعطيك رقم هاتف المؤجّر.'),
+    LearningItem('Dann kannst du einfach anrufen.', 'عندها يمكنك الاتصال ببساطة.'),
+    LearningItem('Warte, ich hole schnell einen Stift.', 'انتظر، سأحضر قلمًا بسرعة.'),
+    LearningItem('Ich rufe Herrn Bergmann gleich an.', 'سأتصل بالسيد بيرغمان حالًا.'),
+
+    // Paula zieht um - انتقال باولا
+    LearningItem('Hast du die Wohnung bekommen?', 'هل حصلت على الشقة؟'),
+    LearningItem('Ja, ich habe die Wohnung bekommen.', 'نعم، حصلت على الشقة.'),
+    LearningItem('Bist du schon umgezogen?', 'هل انتقلت إلى السكن الجديد بالفعل؟'),
+    LearningItem('Nein, der Vermieter muss noch einige Dinge reparieren.', 'لا، يجب على المؤجّر إصلاح بعض الأشياء أولًا.'),
+    LearningItem('Im Juni kann ich dann in die Wohnung ziehen.', 'يمكنني الانتقال إلى الشقة في يونيو.'),
+    LearningItem('Meine Schwester wohnt auch dort.', 'أختي ستسكن هناك أيضًا.'),
+    LearningItem('Wir bezahlen die Wohnung zusammen.', 'سندفع إيجار الشقة معًا.'),
+    LearningItem('Ich freue mich sehr.', 'أنا سعيدة جدًا.'),
+    LearningItem('Zur Uni sind es nur fünf Minuten zu Fuß.', 'الجامعة تبعد خمس دقائق فقط سيرًا على الأقدام.'),
+    LearningItem('Ich mache im Juni eine Party.', 'سأقيم حفلة في يونيو.'),
+    LearningItem('Natürlich komme ich.', 'بالطبع سأحضر.'),
+
+    // Fragen und Antworten - أسئلة وإجابات
+    LearningItem('Wie wohnst du?', 'كيف تسكن؟ / ما نوع سكنك؟'),
+    LearningItem('Wohnst du in einer Wohnung oder in einem Haus?', 'هل تسكن في شقة أم في منزل؟'),
+    LearningItem('Was gefällt dir an deiner Wohnung?', 'ما الذي يعجبك في شقتك؟'),
+    LearningItem('Was gefällt dir nicht?', 'ما الذي لا يعجبك؟'),
+    LearningItem('Wie ist die Lage?', 'كيف موقع السكن؟'),
+    LearningItem('Ist die Wohnung teuer?', 'هل الشقة غالية؟'),
+    LearningItem('Ist das Zimmer groß oder klein?', 'هل الغرفة كبيرة أم صغيرة؟'),
+    LearningItem('Wie viele Zimmer hat die Wohnung?', 'كم غرفة في الشقة؟'),
+    LearningItem('Was möchtest du kaufen?', 'ماذا تريد أن تشتري؟'),
+    LearningItem('Wann ziehst du um?', 'متى ستنتقل إلى السكن الجديد؟'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: 'Netzwerk Neu A1 - Kapitel 9 Modul 2',
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) GRAMMATIK - القواعد والتدريبات
+// ============================================================
+
+class NetzwerkNeuA1Kapitel_9Modul2GrammatikScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_9Modul2GrammatikScreenDwa({super.key});
+
+  final List<LearningItem> words = const [
+    // A) وصف نوع السكن
+    LearningItem('Wie wohnen Sie?', 'كيف تسكن حضرتك؟ / ما نوع السكن الذي تعيش فيه؟'),
+    LearningItem('Ich wohne in einem Hochhaus.', 'أسكن في مبنى سكني مرتفع. نستخدم in einem مع الاسم المحايد/المذكر في Dativ عند وصف مكان السكن.'),
+    LearningItem('Ich wohne in einem Loft.', 'أسكن في شقة Loft.'),
+    LearningItem('Wir wohnen in einem Reihenhaus.', 'نسكن في منزل متلاصق.'),
+    LearningItem('Sie wohnt in einer WG.', 'هي تسكن في سكن مشترك.'),
+    LearningItem('Wir wohnen in einer Altbauwohnung.', 'نسكن في شقة داخل مبنى قديم.'),
+    LearningItem('Meine Frau und ich wohnen in einem Fachwerkhaus.', 'أنا وزوجتي نسكن في منزل ذي هيكل خشبي.'),
+    LearningItem('ملاحظة: in einem / in einer', 'عند الإجابة عن Wo? ووصف مكان السكن نستخدم Dativ: in einem Haus، in einer Wohnung.'),
+
+    // B) وصف الصفات والمميزات والعيوب
+    LearningItem('groß ↔ klein', 'كبير ↔ صغير. مثال: Das Zimmer ist groß. / Das Zimmer ist klein.'),
+    LearningItem('hell ↔ dunkel', 'مضيء ↔ مظلم. مثال: Die Wohnung ist hell. / Das Zimmer ist dunkel.'),
+    LearningItem('ruhig ↔ laut', 'هادئ ↔ صاخب. مثال: Die Straße ist laut.'),
+    LearningItem('schön ↔ hässlich', 'جميل ↔ قبيح. مثال: Die Lampe ist schön, aber das Bild ist hässlich.'),
+    LearningItem('teuer ↔ billig / günstig', 'غالي ↔ رخيص / سعره مناسب. billig وgünstig متقاربان، وgünstig ألطف في وصف السعر.'),
+    LearningItem('neu ↔ alt', 'جديد ↔ قديم. مثال: Das Badezimmer ist alt.'),
+    LearningItem('gemütlich', 'مريح ودافئ. مثال: Das Zimmer ist gemütlich.'),
+    LearningItem('zufrieden', 'راضٍ. مثال: Noah ist mit seiner Wohnung zufrieden.'),
+    LearningItem('تركيب الوصف مع sein', 'الفاعل + sein المصرف + الصفة. مثال: Die Wohnung ist hell. / Die Zimmer sind groß. الصفة لا تأخذ نهاية هنا لأنها جاءت بعد sein.'),
+    LearningItem('المفرد والجمع مع sein', 'Das Zimmer ist groß. = الغرفة كبيرة. Die Zimmer sind groß. = الغرف كبيرة.'),
+    LearningItem('aber', 'لكن: نستخدم aber لربط ميزتين متعارضتين. مثال: Das Zimmer ist klein, aber gemütlich.'),
+    LearningItem('leider', 'للأسف. مثال: Die Zimmer sind leider dunkel.'),
+    LearningItem('nicht so', 'ليس ... جدًا / ليس إلى هذا الحد. مثال: Die Lage ist nicht so gut.'),
+    LearningItem('zu + Adjektiv', 'تعني أكثر من اللازم. مثال: Das Sofa ist zu klein. = الأريكة صغيرة أكثر من اللازم.'),
+    LearningItem('viel zu klein', 'صغير جدًا / أصغر مما ينبغي. مثال: Das Sofa ist viel zu klein.'),
+    LearningItem('ein bisschen', 'قليلًا / إلى حد ما. مثال: Der Tisch ist ein bisschen teuer.'),
+
+    // C) التعبير عن المميزات والعيوب
+    LearningItem('Was ist gut?', 'ما الجيد؟ يمكن الإجابة: Die Zimmer sind hell. / Der Garten ist schön.'),
+    LearningItem('Was ist nicht so gut?', 'ما الشيء غير الجيد؟ مثال: Es gibt keinen Aufzug.'),
+    LearningItem('Das ist super.', 'هذا رائع.'),
+    LearningItem('Das finde ich toll.', 'أرى أن هذا رائع.'),
+    LearningItem('Das finde ich nicht so schön.', 'لا أرى أن هذا جميل جدًا.'),
+    LearningItem('Das mag ich nicht.', 'أنا لا أحب ذلك.'),
+    LearningItem('Das gefällt mir.', 'هذا يعجبني.'),
+    LearningItem('Das gefällt mir nicht.', 'هذا لا يعجبني.'),
+    LearningItem('الفرق بين schön و gemütlich', 'schön = جميل من حيث الشكل، وgemütlich = مريح ويعطي إحساسًا بالدفء والراحة.'),
+
+    // D) gefallen - التعبير عما يعجبنا
+    LearningItem('gefallen', 'فعل بمعنى يعجب. الشيء الذي يعجب يأتي فاعلًا، والشخص الذي يشعر بالإعجاب يأتي غالبًا في Dativ: Das Sofa gefällt mir.'),
+    LearningItem('Das Sofa gefällt mir.', 'الأريكة تعجبني. mir = لي / Dativ.'),
+    LearningItem('Die Wohnung gefällt uns.', 'الشقة تعجبنا. uns = لنا / Dativ.'),
+    LearningItem('Wie gefällt Ihnen dieses Sofa?', 'ما رأي حضرتك في هذه الأريكة؟ Ihnen صيغة الاحترام في Dativ.'),
+    LearningItem('Der Tisch gefällt mir wirklich gut.', 'الطاولة تعجبني حقًا.'),
+    LearningItem('Das Bild gefällt ihm nicht.', 'الصورة لا تعجبه.'),
+
+    // E) السؤال عن السكن والمساحة والغرف
+    LearningItem('Wie wohnst du?', 'كيف تسكن؟ / ما نوع السكن الذي تعيش فيه؟'),
+    LearningItem('Wo wohnst du?', 'أين تسكن؟'),
+    LearningItem('Wie groß ist die Wohnung?', 'ما مساحة الشقة؟'),
+    LearningItem('Wie viele Zimmer hat die Wohnung?', 'كم غرفة في الشقة؟ Wie viele للسؤال عن عدد الأشياء المعدودة.'),
+    LearningItem('Wie teuer ist die Wohnung?', 'كم إيجار الشقة؟'),
+    LearningItem('In welcher Straße ist die Wohnung?', 'في أي شارع تقع الشقة؟ welcher مع Straße المؤنث في Dativ بعد in للسؤال عن مكان ثابت.'),
+    LearningItem('Was ist dein Lieblingszimmer?', 'ما غرفتك المفضلة؟'),
+    LearningItem('Was ist deine Lieblingsfarbe?', 'ما لونك المفضل؟'),
+    LearningItem('Meine Lieblingsfarbe ist Blau.', 'لوني المفضل هو الأزرق.'),
+    LearningItem('Meine Lieblingsfarben sind Schwarz, Rot und Weiß.', 'ألواني المفضلة هي الأسود والأحمر والأبيض.'),
+
+    // F) Wohnungssuche - البحث عن شقة
+    LearningItem('eine Wohnung suchen', 'يبحث عن شقة. مثال: Paula sucht eine Wohnung.'),
+    LearningItem('eine Wohnung ist frei', 'الشقة شاغرة / متاحة. مثال: Bei meinen Eltern ist eine Wohnung frei.'),
+    LearningItem('Die Wohnung hat drei Zimmer.', 'الشقة بها ثلاث غرف.'),
+    LearningItem('Die Wohnung kostet 600 Euro im Monat.', 'إيجار الشقة 600 يورو شهريًا.'),
+    LearningItem('im Monat', 'شهريًا. im = in dem، وتأتي هنا في التعبير الزمني.'),
+    LearningItem('die Telefonnummer vom Vermieter', 'رقم هاتف المؤجّر. vom = von dem.'),
+    LearningItem('Ich rufe den Vermieter an.', 'أتصل بالمؤجّر. anrufen فعل منفصل: rufe ... an.'),
+    LearningItem('jemandem eine Telefonnummer geben', 'يعطي شخصًا رقم هاتف. مثال: Ich gebe dir die Telefonnummer.'),
+    LearningItem('eine Wohnung bekommen', 'يحصل على شقة. مثال: Paula hat die Wohnung bekommen.'),
+    LearningItem('der Vermieter repariert etwas', 'المؤجّر يصلح شيئًا. مثال: Der Vermieter muss einige Dinge reparieren.'),
+    LearningItem('eine Wohnung bezahlen', 'يدفع إيجار شقة. مثال: Wir bezahlen die Wohnung zusammen.'),
+    LearningItem('zusammen', 'معًا. مثال: Meine Schwester und ich bezahlen zusammen.'),
+    LearningItem('in der Nähe', 'بالقرب. مثال: Die Wohnung liegt in der Nähe der Universität.'),
+    LearningItem('zu Fuß', 'سيرًا على الأقدام. مثال: Zur Uni sind es fünf Minuten zu Fuß.'),
+
+    // G) müssen - الاضطرار والوجوب
+    LearningItem('ich muss', 'يجب عليّ / أضطر.'),
+    LearningItem('du musst', 'يجب عليك.'),
+    LearningItem('er / sie / es muss', 'يجب عليه / عليها.'),
+    LearningItem('wir müssen', 'يجب علينا.'),
+    LearningItem('ihr müsst', 'يجب عليكم.'),
+    LearningItem('sie / Sie müssen', 'يجب عليهم / على حضرتك.'),
+    LearningItem('تركيب müssen', 'الفاعل + müssen المصرف + باقي الجملة + المصدر في نهاية الجملة. مثال: Ich muss meine Frau fragen.'),
+    LearningItem('Der Vermieter muss die Wohnung reparieren.', 'يجب على المؤجّر إصلاح الشقة. المصدر reparieren في نهاية الجملة.'),
+    LearningItem('Ich muss erst meine Frau fragen.', 'يجب أن أسأل زوجتي أولًا.'),
+    LearningItem('Ich muss mit dem Auto fahren.', 'يجب أن أذهب بالسيارة.'),
+    LearningItem('Man muss etwas machen.', 'يجب على المرء أن يفعل شيئًا.'),
+
+    // H) Modalverben können و möchten في سياق الدرس
+    LearningItem('ich kann', 'أنا أستطيع.'),
+    LearningItem('du kannst', 'أنت تستطيع.'),
+    LearningItem('er / sie / es kann', 'هو / هي يستطيع / تستطيع.'),
+    LearningItem('wir können', 'نحن نستطيع.'),
+    LearningItem('Die Kinder können dort spielen.', 'الأطفال يستطيعون اللعب هناك.'),
+    LearningItem('Wir können im Garten grillen.', 'نستطيع الشواء في الحديقة.'),
+    LearningItem('Ich kann dann im Juni umziehen.', 'أستطيع الانتقال في يونيو.'),
+    LearningItem('möchten', 'يودّ / يرغب بأدب. مثال: Ich möchte ein neues Sofa kaufen.'),
+    LearningItem('Ich möchte das Badezimmer neu machen.', 'أود تجديد الحمّام.'),
+
+    // I) الزمن والانتقال إلى منزل جديد
+    LearningItem('umziehen', 'ينتقل من سكن إلى آخر. مثال: Paula ist noch nicht umgezogen.'),
+    LearningItem('einziehen', 'ينتقل إلى داخل منزل جديد. مثال: Im Juni kann Paula einziehen.'),
+    LearningItem('ausziehen', 'يترك السكن / ينتقل خارجه.'),
+    LearningItem('im Mai', 'في شهر مايو. im + اسم الشهر.'),
+    LearningItem('im Juni', 'في شهر يونيو.'),
+    LearningItem('nächstes Jahr', 'العام القادم. مثال: Nächstes Jahr möchte ich das Badezimmer neu machen.'),
+    LearningItem('morgen', 'غدًا. مثال: Dann komme ich morgen wieder.'),
+    LearningItem('schon', 'بالفعل / منذ الآن. مثال: Bist du schon umgezogen?'),
+    LearningItem('noch', 'ما زال / لا يزال. مثال: Der Vermieter muss noch etwas reparieren.'),
+    LearningItem('erst', 'أولًا / ليس قبل ذلك. مثال: Ich muss erst meine Frau fragen.'),
+
+    // J) التعبير عن القرب والمسافة
+    LearningItem('nicht weit', 'ليس بعيدًا. مثال: Die Wohnung ist nicht weit von der Uni.'),
+    LearningItem('in der Nähe der Universität', 'بالقرب من الجامعة.'),
+    LearningItem('fünf Minuten zu Fuß', 'خمس دقائق سيرًا على الأقدام.'),
+    LearningItem('weit von der Stadt', 'بعيد عن المدينة.'),
+    LearningItem('zentral', 'في موقع مركزي. مثال: Die Wohnung liegt zentral.'),
+
+    // K) مراجعة Wechselpräpositionen المرتبطة بوصف الشقة
+    LearningItem('Die neun Wechselpräpositionen', 'an, auf, hinter, in, neben, über, unter, vor, zwischen. يمكن أن تأتي مع Akkusativ أو Dativ حسب المعنى.'),
+    LearningItem('Wo? + Dativ', 'نسأل Wo? عن المكان الثابت: Wo steht der Herd? Der Herd steht neben dem Regal.'),
+    LearningItem('Wohin? + Akkusativ', 'نسأل Wohin? عن الوجهة: Wohin stellst du den Herd? Ich stelle den Herd neben das Regal.'),
+    LearningItem('Der Herd steht neben dem Regal.', 'الموقد موجود بجوار الرف. مكان ثابت؛ dem Regal = Dativ.'),
+    LearningItem('Ich stelle den Herd neben das Regal.', 'أضع الموقد بجوار الرف. وجهة جديدة؛ das Regal = Akkusativ.'),
+    LearningItem('Der Sessel steht vor dem Fenster.', 'الكرسي ذو الذراعين موجود أمام النافذة. vor dem Fenster = Dativ.'),
+    LearningItem('Ich stelle den Sessel vor das Fenster.', 'أضع الكرسي أمام النافذة. vor das Fenster = Akkusativ.'),
+    LearningItem('Das Bild hängt über dem Fernseher.', 'الصورة معلّقة فوق التلفاز. über dem Fernseher = Dativ.'),
+    LearningItem('Ich hänge das Bild über den Fernseher.', 'أعلّق الصورة فوق التلفاز. über den Fernseher = Akkusativ.'),
+    LearningItem('Ich gehe in das Kino = ins Kino.', 'أذهب إلى السينما. حركة ووجهة؛ Akkusativ.'),
+    LearningItem('Ich bin in dem Kino = im Kino.', 'أنا في السينما. مكان ثابت؛ Dativ.'),
+    LearningItem('لا تحفظ الحرف وحده', 'auf أو in أو neben لا تأخذ حالة واحدة دائمًا؛ حدّد أولًا هل السؤال Wo? أم Wohin؟'),
+
+    // L) نموذج وصف منزل من الدرس
+    LearningItem('Noah wohnt in einem Hochhaus.', 'نوح يسكن في مبنى سكني مرتفع.'),
+    LearningItem('Seine Wohnung ist klein, aber schön.', 'شقتُه صغيرة لكنها جميلة.'),
+    LearningItem('Er hat einen großen Balkon mit Blumen.', 'لديه شرفة كبيرة بها زهور.'),
+    LearningItem('Die Wohnung ist ruhig und zentral.', 'الشقة هادئة وفي موقع مركزي.'),
+    LearningItem('Noah ist zufrieden.', 'نوح راضٍ.'),
+    LearningItem('Kim wohnt in einer WG in einem Fachwerkhaus.', 'كيم تسكن في سكن مشترك داخل منزل ذي هيكل خشبي.'),
+    LearningItem('Ihr Zimmer ist gemütlich, aber dunkel und laut.', 'غرفتها مريحة لكنها مظلمة وصاخبة.'),
+    LearningItem('Das Zimmer liegt im Erdgeschoss.', 'الغرفة تقع في الطابق الأرضي.'),
+    LearningItem('Es ist nicht weit zur Uni.', 'المكان ليس بعيدًا عن الجامعة.'),
+    LearningItem('Die Nachbarn sind nett und das Zimmer ist günstig.', 'الجيران لطفاء والغرفة سعرها مناسب.'),
+    LearningItem('Maximilian lebt mit seiner Familie in einem Reihenhaus.', 'ماكسيميليان يعيش مع عائلته في منزل متلاصق.'),
+    LearningItem('Das Haus ist groß und hell.', 'المنزل كبير ومضيء.'),
+    LearningItem('Das Haus hat eine Terrasse.', 'المنزل به تراس.'),
+    LearningItem('Er muss mit dem Auto fahren.', 'يجب عليه الذهاب بالسيارة.'),
+    LearningItem('Vielleicht ziehen sie später in die Stadt.', 'ربما ينتقلون لاحقًا إلى المدينة.'),
+
+    // M) نموذج حوار شراء الأثاث
+    LearningItem('Ich suche ein neues Sofa.', 'أبحث عن أريكة جديدة.'),
+    LearningItem('Wie gefällt Ihnen dieses Sofa?', 'ما رأيك في هذه الأريكة؟'),
+    LearningItem('Es ist viel zu klein.', 'إنها صغيرة جدًا.'),
+    LearningItem('Wie viel kostet der Tisch?', 'كم سعر الطاولة؟'),
+    LearningItem('Der Tisch ist im Angebot.', 'الطاولة عليها تخفيض.'),
+    LearningItem('Ich muss erst meine Frau fragen.', 'يجب أن أسأل زوجتي أولًا.'),
+    LearningItem('Ich zeige meiner Frau die Möbel.', 'سأري زوجتي قطع الأثاث.'),
+
+    // N) أسئلة فهم واستيعاب على نصوص السكن
+    LearningItem('Wo wohnt Noah?', 'أين يسكن نوح؟ – Er wohnt in einem Hochhaus.'),
+    LearningItem('Wie ist Noahs Wohnung?', 'كيف شقة نوح؟ – Sie ist klein, schön, ruhig und zentral.'),
+    LearningItem('Was hat Noah auf dem Balkon?', 'ماذا يوجد في شرفة نوح؟ – Blumen.'),
+    LearningItem('Mit wem wohnt Kim?', 'مع من تسكن كيم؟ – Sie wohnt in einer WG.'),
+    LearningItem('Was gefällt Kim nicht?', 'ما الذي لا يعجب كيم؟ – Ihr Zimmer ist dunkel und laut.'),
+    LearningItem('Warum ist Kims Lage trotzdem gut?', 'لماذا موقع كيم جيد رغم ذلك؟ – Das Zimmer ist nicht weit von der Uni.'),
+    LearningItem('Wo wohnt Maximilian?', 'أين يسكن ماكسيميليان؟ – In einem Reihenhaus.'),
+    LearningItem('Was gefällt Maximilian nicht?', 'ما الذي لا يعجب ماكسيميليان؟ – Das Haus ist nicht in der Stadt und er muss mit dem Auto fahren.'),
+
+    // O) أخطاء شائعة للتصحيح
+    LearningItem('خطأ: Das Zimmer ist gemütliche.', 'الصحيح: Das Zimmer ist gemütlich. بعد sein نستخدم الصفة دون نهاية.'),
+    LearningItem('خطأ: Die Zimmer ist groß.', 'الصحيح: Die Zimmer sind groß. Zimmer جمع، لذلك نستخدم sind.'),
+    LearningItem('خطأ: Ich bin in das Wohnzimmer.', 'إذا كنت تصف مكانك داخل الغرفة: Ich bin im Wohnzimmer.'),
+    LearningItem('خطأ: Ich gehe im Wohnzimmer.', 'إذا كنت تقصد الذهاب إلى غرفة المعيشة: Ich gehe ins Wohnzimmer.'),
+    LearningItem('خطأ: Das Sofa gefällt ich.', 'الصحيح: Das Sofa gefällt mir. الفعل gefallen يحتاج Dativ للشخص الذي يعجبه الشيء.'),
+    LearningItem('خطأ: Ich muss fragen meine Frau.', 'الصحيح: Ich muss meine Frau fragen. مصدر الفعل يأتي في نهاية الجملة.'),
+    LearningItem('خطأ: Die Wohnung kostet 600 Euro pro Monat im.', 'الأبسط كما في الدرس: Die Wohnung kostet 600 Euro im Monat.'),
+    LearningItem('خطأ: Ich wohne in ein Hochhaus.', 'الصحيح: Ich wohne in einem Hochhaus. لأننا نصف مكان السكن ونستخدم Dativ.'),
+    LearningItem('تذكّر الدرس', 'عند وصف السكن استخدم: نوع السكن + الصفات + المميزات والعيوب. وعند البحث عن شقة اسأل عن الشارع وعدد الغرف والسعر ورقم هاتف المؤجّر.'),
+  ];
+
+  final List<LearningItem> sentences = const [
+    LearningItem('Ich wohne in einem Hochhaus, aber meine Wohnung ist klein.', 'أسكن في مبنى مرتفع، لكن شقتي صغيرة.'),
+    LearningItem('Meine Wohnung ist hell und gemütlich.', 'شقتي مضيئة ومريحة.'),
+    LearningItem('Im Wohnzimmer steht ein großes Sofa.', 'توجد أريكة كبيرة في غرفة المعيشة.'),
+    LearningItem('In der Küche steht ein brauner Tisch.', 'توجد طاولة بنية في المطبخ.'),
+    LearningItem('Die Lampe ist orange und die Wand ist weiß.', 'المصباح برتقالي والحائط أبيض.'),
+    LearningItem('Mein Lieblingszimmer ist das Schlafzimmer.', 'غرفتي المفضلة هي غرفة النوم.'),
+    LearningItem('Für mich ist ein Balkon sehr wichtig.', 'الشرفة مهمة جدًا بالنسبة لي.'),
+    LearningItem('Ich wohne gern im Zentrum.', 'أحب السكن في وسط المدينة.'),
+    LearningItem('Die Wohnung ist nicht weit von der Universität.', 'الشقة ليست بعيدة عن الجامعة.'),
+    LearningItem('Das Haus ist alt, aber sehr schön.', 'المنزل قديم لكنه جميل جدًا.'),
+    LearningItem('Die Nachbarn sind nett, aber die Straße ist laut.', 'الجيران لطفاء، لكن الشارع صاخب.'),
+    LearningItem('Im Winter ist mein Zimmer oft kalt.', 'في الشتاء تكون غرفتي باردة غالبًا.'),
+    LearningItem('Wir haben einen kleinen Garten und eine Terrasse.', 'لدينا حديقة صغيرة وتراس.'),
+    LearningItem('Die Kinder spielen im Garten und wir grillen.', 'الأطفال يلعبون في الحديقة ونحن نشوي.'),
+    LearningItem('Ich möchte eine Wohnung mit drei Zimmern.', 'أريد شقة بها ثلاث غرف.'),
+    LearningItem('Wie groß ist die Wohnung in Quadratmetern?', 'كم مساحة الشقة بالمتر المربع؟'),
+    LearningItem('Die Wohnung kostet 600 Euro im Monat.', 'إيجار الشقة 600 يورو شهريًا.'),
+    LearningItem('Der Vermieter muss das Bad reparieren.', 'يجب على المؤجّر إصلاح الحمّام.'),
+    LearningItem('Meine Schwester und ich wohnen zusammen.', 'أنا وأختي نسكن معًا.'),
+    LearningItem('Wir bezahlen die Miete zusammen.', 'ندفع الإيجار معًا.'),
+    LearningItem('Ich rufe den Vermieter heute an.', 'سأتصل بالمؤجّر اليوم.'),
+    LearningItem('Die Wohnung ist frei und wir können sie besichtigen.', 'الشقة شاغرة ويمكننا معاينتها.'),
+    LearningItem('Ich suche eine ruhige Wohnung in der Stadt.', 'أبحث عن شقة هادئة في المدينة.'),
+    LearningItem('Das Sofa gefällt mir, aber es ist zu klein.', 'الأريكة تعجبني، لكنها صغيرة جدًا.'),
+    LearningItem('Der Tisch ist teuer, aber sehr schön.', 'الطاولة غالية لكنها جميلة جدًا.'),
+    LearningItem('Das Bild kostet nur 25 Euro.', 'سعر الصورة 25 يورو فقط.'),
+    LearningItem('Der Tisch kostet im Angebot 175 Euro.', 'سعر الطاولة في العرض 175 يورو.'),
+    LearningItem('Ich muss zuerst meine Frau fragen.', 'يجب أن أسأل زوجتي أولًا.'),
+    LearningItem('Morgen komme ich wieder in das Möbelgeschäft.', 'سأعود غدًا إلى متجر الأثاث.'),
+    LearningItem('Paula sucht eine Wohnung in der Kittlerstraße 60.', 'باولا تبحث عن شقة في شارع كيتلر رقم 60.'),
+    LearningItem('Die Wohnung hat drei Zimmer und kostet 600 Euro.', 'الشقة بها ثلاث غرف وتكلف 600 يورو.'),
+    LearningItem('Der Vermieter heißt Herr Bergmann.', 'اسم المؤجّر السيد بيرغمان.'),
+    LearningItem('Paula ruft Herrn Bergmann an.', 'باولا تتصل بالسيد بيرغمان.'),
+    LearningItem('Im Mai repariert der Vermieter einige Dinge.', 'في مايو يصلح المؤجّر بعض الأشياء.'),
+    LearningItem('Im Juni zieht Paula in die Wohnung ein.', 'في يونيو تنتقل باولا إلى الشقة.'),
+    LearningItem('Ihre Schwester wohnt auch in der Wohnung.', 'أختها تسكن أيضًا في الشقة.'),
+    LearningItem('Sie bezahlen die Miete zusammen.', 'هما تدفعان الإيجار معًا.'),
+    LearningItem('Die Universität ist fünf Minuten zu Fuß entfernt.', 'الجامعة تبعد خمس دقائق سيرًا على الأقدام.'),
+    LearningItem('Paula macht im Juni eine Party.', 'باولا تقيم حفلة في يونيو.'),
+    LearningItem('Frederik kommt natürlich zur Party.', 'فريدريك سيحضر الحفلة بالطبع.'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 9 Modul 2 - القواعد والتدريبات',
+      words: words,
+      sentences: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+
+
+
+
+// ============================================================
+// Netzwerk Neu A1 - Kapitel 10 - Modul 1
+// Studium und Beruf | Wortschatz + Sätze/Dialoge + Grammatik
+// يعتمد على شرح المدرّس وملف Kapitel 10، مع أمثلة تدريبية إضافية.
+// يعتمد على الكلاسات المشتركة الموجودة في المشروع:
+// LearningCard, LearningItem, LearningCardsScreenDwa,
+// GenericListScreenDwa, CombinedLearningWidget.
+// ============================================================
+
+// ============================================================
+// 1) WORTSCHATZ - المفردات والشرح
+// ============================================================
+class NetzwerkNeuA1Kapitel_10Modul1CardsScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_10Modul1CardsScreenDwa({super.key});
+
+  final List<LearningCard> cards = const [
+    // Thema: Studium und Beruf
+    LearningCard('das Studium', 'الدراسة الجامعية'),
+    LearningCard('studieren', 'يدرس في الجامعة'),
+    LearningCard('das Fach', 'التخصص أو المادة الدراسية.'),
+    LearningCard('die Universität (die Uni)', 'الجامعة.'),
+    LearningCard('der Student / die Studentin', 'طالب جامعي / طالبة جامعية.'),
+    LearningCard('die Prüfung', 'الامتحان.'),
+    LearningCard('für eine Prüfung lernen', 'يذاكر من أجل امتحان.'),
+    LearningCard('das Seminar', 'حلقة دراسية أو محاضرة تفاعلية.'),
+    LearningCard('langweilig', 'ممل.'),
+    LearningCard('der Professor / die Professorin', 'الأستاذ الجامعي / الأستاذة الجامعية.'),
+    LearningCard('die Gruppe', 'المجموعة.'),
+    LearningCard('die Präsentation', 'العرض التقديمي.'),
+    LearningCard('planen', 'يخطط.'),
+    LearningCard('sechs Stunden lang', 'لمدة ست ساعات.'),
+    LearningCard('hungrig', 'جائع.'),
+    LearningCard('der Kühlschrank', 'الثلاجة.'),
+    LearningCard('leer', 'فارغ.'),
+    LearningCard('sich eine Pizza holen', 'يذهب ليحضر لنفسه بيتزا.'),
+    LearningCard('Feierabend machen', 'ينتهي من العمل / ينهي يوم العمل.'),
+    LearningCard('die Arbeit', 'العمل.'),
+    LearningCard('der Beruf', 'المهنة أو الوظيفة.'),
+    LearningCard('beruflich', 'من الناحية المهنية؛ متعلق بالعمل.'),
+    LearningCard('zufrieden', 'راضٍ.'),
+    LearningCard('unzufrieden', 'غير راضٍ.'),
+    LearningCard('arbeitslos', 'عاطل عن العمل.'),
+    LearningCard('der Vorteil', 'الميزة؛ نقطة إيجابية.'),
+    LearningCard('der Nachteil', 'العيب؛ نقطة سلبية.'),
+    LearningCard('reden über + Akkusativ', 'يتحدث عن موضوع. مثال: Wir reden über Arbeit.'),
+    LearningCard('sprechen über + Akkusativ', 'يتكلم عن.'),
+    LearningCard('der Anruf', 'المكالمة الهاتفية.'),
+    LearningCard('anrufen', 'يتصل هاتفيًا.'),
+    LearningCard('bei jedem Wetter', 'في كل أنواع الطقس؛ صيفًا وشتاءً وربيعًا وخريفًا.'),
+    LearningCard('das Geld verdienen', 'يكسب المال.'),
+    LearningCard('verdienen', 'يكسب / يتقاضى أجرًا.'),
+    LearningCard('gefallen', 'يعجب؛ Was gefällt Ihnen? = ما الذي يعجبك؟'),
+    LearningCard('noch keinen Beruf haben', 'ليس لديه مهنة حتى الآن.'),
+    LearningCard('wo ich will', 'حيثما أريد.'),
+    LearningCard('Stress haben', 'يعاني من ضغط العمل.'),
+    LearningCard('wenig Zeit haben', 'لديه وقت قليل.'),
+    LearningCard('der Freund / die Freundin', 'الصديق / الصديقة.'),
+    LearningCard('das Team', 'فريق العمل.'),
+    LearningCard('der Kollege / die Kollegin', 'زميل العمل / زميلة العمل.'),
+    LearningCard('nett', 'لطيف.'),
+    LearningCard('oft', 'غالبًا.'),
+    LearningCard('manchmal', 'أحيانًا.'),
+    LearningCard('das Hobby', 'الهواية.'),
+    LearningCard('die Künstlerin / der Künstler', 'فنانة / فنان.'),
+    LearningCard('das Bild', 'صورة أو لوحة فنية.'),
+    LearningCard('malen', 'يرسم أو يلوّن لوحة.'),
+    LearningCard('Bilder malen', 'يرسم لوحات.'),
+    LearningCard('verkaufen', 'يبيع.'),
+    LearningCard('die Architektin / der Architekt', 'مهندسة معمارية / مهندس معماري.'),
+    LearningCard('der Reiseführer / die Reiseführerin', 'مرشد سياحي / مرشدة سياحية.'),
+    LearningCard('die Reise', 'الرحلة.'),
+    LearningCard('reisen', 'يسافر.'),
+    LearningCard('der Ausflug', 'رحلة قصيرة أو نزهة.'),
+    LearningCard('die Reisegruppe', 'مجموعة سياحية.'),
+    LearningCard('die Stadt zeigen', 'يعرض المدينة أو يعرّف الآخرين عليها.'),
+    LearningCard('die Stadtführung', 'جولة إرشادية في المدينة.'),
+    LearningCard('die Segellehrerin / der Segellehrer', 'مدرّسة إبحار شراعي / مدرّس إبحار.'),
+    LearningCard('segeln', 'يبحر بقارب شراعي.'),
+    LearningCard('das Segelboot', 'قارب شراعي.'),
+    LearningCard('das Segeln', 'الإبحار الشراعي.'),
+    LearningCard('im Freien', 'في الهواء الطلق.'),
+    LearningCard('draußen', 'في الخارج.'),
+    LearningCard('drinnen', 'في الداخل.'),
+    LearningCard('der Segelschüler / die Segelschülerin', 'متعلم الإبحار / متعلمة الإبحار.'),
+    LearningCard('der Unterricht', 'الدرس أو الحصة التعليمية.'),
+    LearningCard('Unterricht geben', 'يعطي درسًا / يدرّس.'),
+    LearningCard('der Kellner / die Kellnerin', 'النادل / النادلة.'),
+    LearningCard('der Job', 'الوظيفة أو العمل.'),
+    LearningCard('der Erzieher / die Erzieherin', 'مربّي أطفال / مربية أطفال.'),
+    LearningCard('der Kindergarten', 'روضة الأطفال.'),
+    LearningCard('die Kindertagesstätte (Kita)', 'دار رعاية الأطفال.'),
+    LearningCard('Kinder betreuen', 'يرعى الأطفال ويهتم بهم.'),
+    LearningCard('mit Kindern arbeiten', 'يعمل مع الأطفال.'),
+    LearningCard('spielen', 'يلعب.'),
+    LearningCard('lernen', 'يتعلم / يذاكر.'),
+    LearningCard('recherchieren', 'يبحث ويجمع معلومات.'),
+    LearningCard('suchen', 'يبحث عن.'),
+    LearningCard('viele Kontakte haben', 'لديه علاقات ومعارف كثيرة.'),
+    LearningCard('im Team arbeiten', 'يعمل ضمن فريق.'),
+    LearningCard('Karriere machen', 'يحقق تقدمًا مهنيًا.'),
+    LearningCard('die Karriere', 'المسيرة المهنية.'),
+    LearningCard('anstrengend', 'مُرهق أو يتطلب مجهودًا.'),
+    LearningCard('Spaß machen', 'يكون ممتعًا.'),
+    LearningCard('Spaß haben', 'يستمتع.'),
+    LearningCard('schön', 'جميل.'),
+    LearningCard('wichtig', 'مهم.'),
+    LearningCard('schade', 'مؤسف / يا للخسارة.'),
+    LearningCard('echt', 'حقًا / فعلًا؛ كلمة دارجة للتأكيد.'),
+    LearningCard('kaum', 'بالكاد / نادرًا.'),
+    LearningCard('gerade', 'حاليًا / في هذه اللحظة.'),
+    LearningCard('nach dem Studium', 'بعد الدراسة الجامعية.'),
+    LearningCard('als Informatikerin arbeiten', 'يعمل كمتخصصة في علوم الكمبيوتر.'),
+    LearningCard('die Informatik', 'علوم الكمبيوتر / المعلوماتية.'),
+    LearningCard('der Informatiker / die Informatikerin', 'متخصص / متخصصة في علوم الكمبيوتر.'),
+    LearningCard('vor dem Studium', 'قبل الدراسة الجامعية.'),
+    LearningCard('vier Jahre lang', 'لمدة أربع سنوات.'),
+    LearningCard('die Bank', 'البنك.'),
+    LearningCard('Arbeit finden', 'يجد عملًا.'),
+    LearningCard('zu viel arbeiten', 'يعمل أكثر من اللازم.'),
+    LearningCard('Urlaub nehmen', 'يحصل على إجازة.'),
+    LearningCard('die Ferien', 'العطلة.'),
+    LearningCard('treffen', 'يقابل.'),
+    LearningCard('etwas anderes machen', 'يفعل شيئًا آخر.'),
+    LearningCard('wissen', 'يعرف / يعلم.'),
+    LearningCard('im Moment', 'في الوقت الحالي.'),
+    LearningCard('zu Hause', 'في المنزل.'),
+    LearningCard('die Freunde', 'الأصدقاء.'),
+    LearningCard('das Geld', 'المال.'),
+    LearningCard('das Wetter', 'الطقس.'),
+    LearningCard('das Boot', 'القارب.'),
+    LearningCard('das Wasser', 'الماء.'),
+    LearningCard('die Sportkleidung', 'الملابس الرياضية.'),
+    LearningCard('die Schwimmweste', 'سترة النجاة.'),
+    LearningCard('die Leinwand', 'لوحة الرسم / قماش الرسم.'),
+    LearningCard('die Farben', 'الألوان.'),
+    LearningCard('der Pinsel', 'فرشاة الرسم.'),
+    LearningCard('kreativ', 'مبدع.'),
+    LearningCard('ruhig', 'هادئ.'),
+    LearningCard('konzentriert', 'مركّز.'),
+    LearningCard('der Arbeitgeber', 'صاحب العمل؛ الجهة التي توظّف العامل.'),
+    LearningCard('der Arbeitnehmer', 'العامل أو الموظف.'),
+    LearningCard('das Arbeitsklima', 'جو العمل والعلاقة بين الزملاء.'),
+    LearningCard('die Arbeitserfahrung', 'الخبرة العملية.'),
+    LearningCard('der Arbeitskollege', 'زميل العمل.'),
+    LearningCard('die Arbeitslosigkeit', 'البطالة.'),
+    LearningCard('die Berufsausbildung', 'التدريب أو التأهيل المهني.'),
+    LearningCard('der Arbeitsplatz', 'مكان العمل / الوظيفة.'),
+    LearningCard('die Arbeitswoche', 'أسبوع العمل.'),
+    LearningCard('die Arbeitstätigkeit', 'النشاط أو طبيعة العمل.'),
+    LearningCard('die Arbeitszeit', 'ساعات العمل.'),
+    LearningCard('die Bewerbung', 'طلب التوظيف / التقديم لوظيفة.'),
+    LearningCard('sich bewerben', 'يتقدم لوظيفة.'),
+    LearningCard('sich bewerben bei + Dativ', 'يتقدم لدى شركة أو جهة: bei der Firma.'),
+    LearningCard('sich bewerben um + Akkusativ', 'يتقدم للحصول على وظيفة: um eine Stelle.'),
+    LearningCard('die Stelle', 'وظيفة شاغرة / منصب.'),
+    LearningCard('der Lebenslauf', 'السيرة الذاتية.'),
+    LearningCard('das Profil', 'الملف الشخصي.'),
+    LearningCard('die Anzeige', 'إعلان، مثل إعلان وظيفة.'),
+    LearningCard('die Zeitung', 'الجريدة.'),
+    LearningCard('das Internet', 'الإنترنت.'),
+    LearningCard('die Firma', 'الشركة.'),
+    LearningCard('der Chef / die Chefin', 'المدير / المديرة.'),
+    LearningCard('suchen', 'يبحث عن.'),
+    LearningCard('bekommen', 'يحصل على.'),
+    LearningCard('die Arbeitsagentur', 'وكالة العمل / مكتب التوظيف.'),
+    LearningCard('das Heimatland', 'الوطن؛ البلد الذي تنتمي إليه أو تشعر أنه بلدك.'),
+    LearningCard('das Ausland', 'الخارج؛ البلدان الأخرى غير وطنك.'),
+    LearningCard('im Heimatland', 'في الوطن.'),
+    LearningCard('im Ausland', 'في الخارج.'),
+    LearningCard('die Lebensqualität', 'جودة الحياة.'),
+    LearningCard('die Karriere aufbauen', 'يبني مسيرته المهنية.'),
+    LearningCard('die Karriere vorantreiben', 'يدفع مسيرته المهنية إلى الأمام.'),
+    LearningCard('Morgens', 'في الصباح / كل صباح عند استعمالها كظرف تكرار.'),
+    LearningCard('abends', 'في المساء / كل مساء.'),
+    LearningCard('montags', 'كل يوم اثنين.'),
+    LearningCard('freitags', 'كل يوم جمعة.'),
+    LearningCard('Ich verstehe nur Bahnhof.', 'تعبير اصطلاحي: لا أفهم شيئًا مما يقال.'),
+    LearningCard('Alles in Butter!', 'تعبير دارج: كل شيء تمام / الأمور بخير.'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 10 Modul 1 - Studium und Beruf',
+      cards: cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) SÄTZE UND DIALOGE - الجمل والمحادثات
+// ============================================================
+class NetzwerkNeuA1Kapitel_10Modul1SintinceScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_10Modul1SintinceScreenDwa({super.key});
+
+  final List<LearningItem> sentences = const [
+    // وصف الصور الخمس
+    LearningItem('Auf dem Bild sehen wir zwei Personen auf einem Segelboot.', 'في الصورة نرى شخصين على قارب شراعي.'),
+    LearningItem('Sie sind auf dem Wasser und tragen Sportkleidung.', 'هما على الماء ويرتديان ملابس رياضية.'),
+    LearningItem('Beide tragen eine Schwimmweste.', 'كلاهما يرتدي سترة نجاة.'),
+    LearningItem('Sie segeln zusammen und haben Spaß.', 'هما يبحران معًا ويستمتعان.'),
+    LearningItem('Eine Frau malt ein Bild.', 'امرأة ترسم لوحة.'),
+    LearningItem('Sie sitzt vor einer Leinwand und hat Farben in der Hand.', 'تجلس أمام لوحة رسم وتمسك ألوانًا بيدها.'),
+    LearningItem('Sie arbeitet ruhig und kreativ.', 'هي تعمل بهدوء وإبداع.'),
+    LearningItem('Eine Gruppe von Menschen steht vor einem Bus.', 'مجموعة من الأشخاص تقف أمام حافلة.'),
+    LearningItem('Ein Mann erklärt etwas.', 'رجل يشرح شيئًا.'),
+    LearningItem('Vielleicht machen sie eine Reise oder einen Ausflug.', 'ربما يقومون برحلة أو نزهة.'),
+    LearningItem('Ein Mann arbeitet mit Kindern.', 'رجل يعمل مع أطفال.'),
+    LearningItem('Die Kinder spielen und lernen zusammen.', 'الأطفال يلعبون ويتعلمون معًا.'),
+    LearningItem('Der Mann betreut die Kinder und hilft ihnen.', 'الرجل يرعى الأطفال ويساعدهم.'),
+    LearningItem('Eine Frau sitzt im Park.', 'امرأة تجلس في الحديقة.'),
+    LearningItem('Sie hat einen Laptop und hört Musik.', 'لديها كمبيوتر محمول وتستمع إلى الموسيقى.'),
+    LearningItem('Sie arbeitet oder lernt draußen im Freien.', 'هي تعمل أو تدرس في الخارج في الهواء الطلق.'),
+
+    // الأفعال المرتبطة بالصور والعمل
+    LearningItem('Bilder malen macht Spaß.', 'رسم اللوحات ممتع.'),
+    LearningItem('Kinder betreuen ist eine wichtige Arbeit.', 'رعاية الأطفال عمل مهم.'),
+    LearningItem('Ich lerne für eine Prüfung.', 'أنا أذاكر من أجل امتحان.'),
+    LearningItem('Wir segeln am Wochenende.', 'نحن نبحر بقارب شراعي في عطلة نهاية الأسبوع.'),
+    LearningItem('Der Reiseführer zeigt den Touristen die Stadt.', 'المرشد السياحي يعرّف السياح بالمدينة.'),
+    LearningItem('Die Lehrerin gibt Unterricht.', 'المعلمة تعطي درسًا.'),
+    LearningItem('Die Kinder spielen im Kindergarten.', 'الأطفال يلعبون في روضة الأطفال.'),
+    LearningItem('Die Studentin recherchiert im Internet.', 'الطالبة تبحث على الإنترنت.'),
+    LearningItem('Wir arbeiten gern im Team.', 'نحن نحب العمل ضمن فريق.'),
+    LearningItem('In diesem Beruf hat man viele Kontakte.', 'في هذه المهنة يكون لدى الشخص علاقات كثيرة.'),
+    LearningItem('Sie möchte Karriere machen.', 'هي تريد تحقيق تقدم مهني.'),
+
+    // التعبير عن المهنة والرضا
+    LearningItem('Was sind Sie von Beruf?', 'ما مهنتك؟ بصيغة الاحترام.'),
+    LearningItem('Was bist du von Beruf?', 'ما مهنتك؟ بصيغة du.'),
+    LearningItem('Ich bin Architektin.', 'أنا مهندسة معمارية.'),
+    LearningItem('Ich bin Reiseführer.', 'أنا مرشد سياحي.'),
+    LearningItem('Ich bin Segellehrerin.', 'أنا مدرّسة إبحار شراعي.'),
+    LearningItem('Ich bin Erzieher.', 'أنا مربّي أطفال.'),
+    LearningItem('Ich studiere Informatik.', 'أنا أدرس علوم الكمبيوتر.'),
+    LearningItem('Ich arbeite als Informatikerin.', 'أعمل كمتخصصة في علوم الكمبيوتر.'),
+    LearningItem('Bist du mit deinem Beruf zufrieden?', 'هل أنت راضٍ عن مهنتك؟'),
+    LearningItem('Ja, ich bin mit meinem Beruf zufrieden.', 'نعم، أنا راضٍ عن مهنتي.'),
+    LearningItem('Nein, ich bin unzufrieden.', 'لا، أنا غير راضٍ.'),
+    LearningItem('Ich bin arbeitslos.', 'أنا عاطل عن العمل.'),
+    LearningItem('Hast du schon einmal gearbeitet?', 'هل سبق لك أن عملت؟'),
+    LearningItem('Was gefällt Ihnen an Ihrem Beruf?', 'ما الذي يعجبك في مهنتك؟'),
+    LearningItem('Was gefällt Ihnen nicht so gut?', 'ما الشيء الذي لا يعجبك كثيرًا؟'),
+    LearningItem('Welche Vorteile hat Ihr Beruf?', 'ما مميزات مهنتك؟'),
+    LearningItem('Welche Nachteile hat Ihr Beruf?', 'ما عيوب مهنتك؟'),
+    LearningItem('Mein Beruf macht mir viel Spaß.', 'مهنتي ممتعة جدًا بالنسبة لي.'),
+    LearningItem('Mein Beruf ist interessant, aber manchmal anstrengend.', 'مهنتي ممتعة، لكنها مرهقة أحيانًا.'),
+    LearningItem('Ich verdiene gutes Geld.', 'أنا أكسب مالًا جيدًا.'),
+    LearningItem('Ich verdiene noch kein Geld.', 'أنا لا أكسب المال حتى الآن.'),
+    LearningItem('Ich habe wenig Zeit für meine Freunde.', 'لدي وقت قليل لأصدقائي.'),
+    LearningItem('Ich habe oft Stress.', 'أعاني من ضغط العمل كثيرًا.'),
+    LearningItem('Meine Kollegen sind sehr nett.', 'زملائي لطفاء جدًا.'),
+    LearningItem('Wir sind ein super Team.', 'نحن فريق رائع.'),
+
+    // مقابلة إذاعية: Julia Wimmer
+    LearningItem('Hallo, hier ist Martina Horwart von Radio 4.', 'مرحبًا، معكم مارتينا هورفارت من إذاعة راديو 4.'),
+    LearningItem('Heute reden wir über Beruf und Arbeit.', 'اليوم نتحدث عن المهنة والعمل.'),
+    LearningItem('Sind Sie zufrieden? Macht Ihr Beruf Spaß?', 'هل أنت راضٍ؟ هل مهنتك ممتعة؟'),
+    LearningItem('Rufen Sie an!', 'اتصلوا بنا!'),
+    LearningItem('Mein Name ist Julia Wimmer.', 'اسمي جوليا فيمر.'),
+    LearningItem('Ich segle sehr gern. Segeln ist auch mein Beruf.', 'أحب الإبحار الشراعي جدًا، وهو أيضًا مهنتي.'),
+    LearningItem('Ich bin fast jeden Tag im Freien.', 'أنا في الهواء الطلق تقريبًا كل يوم.'),
+    LearningItem('Ich bin sehr gern draußen.', 'أحب الوجود في الخارج جدًا.'),
+    LearningItem('Segeln ist cool und ich kann damit mein Geld verdienen.', 'الإبحار رائع وأستطيع كسب المال منه.'),
+    LearningItem('Im Winter kann ich nur Kurse für die Segelschüler geben.', 'في الشتاء أستطيع فقط إعطاء دورات لمتعلمي الإبحار.'),
+    LearningItem('Ich kann im Winter nicht mit ihnen segeln.', 'لا أستطيع الإبحار معهم في الشتاء.'),
+    LearningItem('Dann habe ich auch einen Job als Kellnerin.', 'بعد ذلك أعمل أيضًا في وظيفة نادلة.'),
+    LearningItem('Das ist auch okay, aber es macht nicht so viel Spaß.', 'هذا مقبول أيضًا، لكنه ليس ممتعًا كثيرًا.'),
+
+    // مقابلة: Miriam Sommer
+    LearningItem('Ich habe noch keinen Beruf, aber ich arbeite auch viel.', 'ليس لدي مهنة حتى الآن، لكنني أعمل كثيرًا أيضًا.'),
+    LearningItem('Ich studiere.', 'أنا أدرس في الجامعة.'),
+    LearningItem('Viele Leute denken, Studenten arbeiten nicht.', 'يعتقد كثير من الناس أن الطلاب لا يعملون.'),
+    LearningItem('Aber das stimmt nicht.', 'لكن هذا غير صحيح.'),
+    LearningItem('Studenten machen nicht nur Party.', 'الطلاب لا يقتصرون على إقامة الحفلات فقط.'),
+    LearningItem('Ich lerne gerade für eine Prüfung.', 'أنا أذاكر حاليًا من أجل امتحان.'),
+    LearningItem('Ich kann lernen, wo ich will.', 'أستطيع المذاكرة أينما أريد.'),
+    LearningItem('Ich lerne gern draußen im Freien.', 'أحب المذاكرة في الخارج في الهواء الطلق.'),
+    LearningItem('Ich verdiene noch kein Geld.', 'أنا لا أكسب المال حتى الآن.'),
+    LearningItem('Was machen Sie nach dem Studium?', 'ماذا ستفعلين بعد الدراسة الجامعية؟'),
+    LearningItem('Ich möchte dann als Informatikerin arbeiten.', 'أريد بعد ذلك العمل كمتخصصة في علوم الكمبيوتر.'),
+
+    // مقابلة: Beratrix Hattig
+    LearningItem('Ich bin Architektin.', 'أنا مهندسة معمارية.'),
+    LearningItem('Mein Beruf macht mir viel Spaß.', 'مهنتي ممتعة جدًا بالنسبة لي.'),
+    LearningItem('Die Kollegen sind sehr nett.', 'الزملاء لطفاء جدًا.'),
+    LearningItem('Aber oft haben wir auch Stress.', 'لكننا نعاني من ضغط العمل كثيرًا أيضًا.'),
+    LearningItem('Dann male ich.', 'عندها أرسم.'),
+    LearningItem('Das ist mein Hobby.', 'هذه هوايتي.'),
+    LearningItem('Manchmal verkaufe ich auch ein Bild.', 'أحيانًا أبيع لوحة أيضًا.'),
+    LearningItem('Ich bin keine Künstlerin.', 'أنا لست فنانة.'),
+    LearningItem('Malen ist nicht mein Beruf.', 'الرسم ليس مهنتي.'),
+
+    // مقابلة: Stefan Schmiedinger
+    LearningItem('Mein Hobby ist Reisen und es ist auch mein Beruf.', 'هوايتي هي السفر، وهو أيضًا مهنتي.'),
+    LearningItem('Ich bin Reiseführer.', 'أنا مرشد سياحي.'),
+    LearningItem('Im Moment bin ich in Heidelberg.', 'أنا حاليًا في هايدلبرغ.'),
+    LearningItem('Der Beruf ist schön, aber ich bin nicht oft zu Hause.', 'العمل جميل، لكنني لا أكون في المنزل كثيرًا.'),
+    LearningItem('Ich habe wenig Zeit für meine Freunde.', 'لدي وقت قليل لأصدقائي.'),
+    LearningItem('Ich sehe so viele Städte und auch andere Länder.', 'أرى مدنًا كثيرة وبلدانًا أخرى أيضًا.'),
+    LearningItem('Das mag ich.', 'هذا يعجبني.'),
+    LearningItem('Ich habe oft nette Leute in der Reisegruppe.', 'غالبًا ما يكون معي أشخاص لطفاء في المجموعة السياحية.'),
+
+    // مقابلة: Sven Kolb
+    LearningItem('Ich bin Erzieher und arbeite in einem Kindergarten.', 'أنا مربّي أطفال وأعمل في روضة أطفال.'),
+    LearningItem('Die Kinder in unserer Gruppe sind drei bis sechs Jahre alt.', 'الأطفال في مجموعتنا تتراوح أعمارهم بين ثلاث وست سنوات.'),
+    LearningItem('Ich mag Kinder und arbeite gern mit Kindern.', 'أنا أحب الأطفال وأحب العمل معهم.'),
+    LearningItem('Leider verdiene ich nicht so gut.', 'للأسف لا أكسب مالًا جيدًا.'),
+    LearningItem('Das ist echt schade.', 'هذا مؤسف حقًا.'),
+    LearningItem('Dabei ist mein Beruf so wichtig.', 'مع أن مهنتي مهمة جدًا.'),
+
+    // الدراسة والعمل السابق - Daniel
+    LearningItem('Ich habe vor dem Studium vier Jahre lang gearbeitet.', 'عملت لمدة أربع سنوات قبل الدراسة الجامعية.'),
+    LearningItem('Ich habe also noch ein bisschen Geld.', 'لذلك ما زال لدي بعض المال.'),
+    LearningItem('Wo hast du denn gearbeitet?', 'أين عملت إذن؟'),
+    LearningItem('Nach der Schule habe ich Arbeit bei einer Bank gefunden.', 'بعد المدرسة وجدت عملًا في بنك.'),
+    LearningItem('Wie war die Arbeit?', 'كيف كان العمل؟'),
+    LearningItem('Ganz gut. Vor allem das Geld war gut.', 'كان جيدًا إلى حد كبير، وخاصة الراتب كان جيدًا.'),
+    LearningItem('Aber es hat auch Probleme gegeben.', 'لكن كانت هناك مشكلات أيضًا.'),
+    LearningItem('Es war nicht einfach.', 'لم يكن الأمر سهلًا.'),
+    LearningItem('Ich habe zu viel gearbeitet.', 'عملت أكثر من اللازم.'),
+    LearningItem('Ich habe meine Freunde kaum gesehen.', 'بالكاد رأيت أصدقائي.'),
+    LearningItem('Ich hatte nie Zeit und viel Stress.', 'لم يكن لدي وقت أبدًا وكان لدي ضغط كبير.'),
+    LearningItem('Ich habe dann vier Wochen Urlaub genommen.', 'بعد ذلك حصلت على إجازة لمدة أربعة أسابيع.'),
+    LearningItem('Im Urlaub habe ich meine Freundin Maja getroffen.', 'قابلت صديقتي مايا في الإجازة.'),
+    LearningItem('Es war klar: Ich muss etwas anderes machen.', 'كان واضحًا: يجب أن أفعل شيئًا آخر.'),
+    LearningItem('Jetzt studiere ich.', 'أنا أدرس الآن في الجامعة.'),
+    LearningItem('Ich weiß noch nicht, was ich genau machen will.', 'لا أعرف حتى الآن بالضبط ماذا أريد أن أفعل.'),
+
+    // أسئلة عن الوطن والخارج والعمل
+    LearningItem('Möchtest du im Heimatland oder im Ausland arbeiten?', 'هل تريد العمل في وطنك أم في الخارج؟'),
+    LearningItem('Ich möchte in meinem Heimatland arbeiten.', 'أريد العمل في وطني.'),
+    LearningItem('Ich möchte im Ausland arbeiten.', 'أريد العمل في الخارج.'),
+    LearningItem('Ich möchte meine Karriere aufbauen.', 'أريد بناء مسيرتي المهنية.'),
+    LearningItem('Ich möchte meine Karriere vorantreiben.', 'أريد دفع مسيرتي المهنية إلى الأمام.'),
+    LearningItem('Ich möchte viel Geld verdienen.', 'أريد كسب الكثير من المال.'),
+    LearningItem('Ich wünsche mir eine bessere Lebensqualität.', 'أتمنى الحصول على جودة حياة أفضل.'),
+    LearningItem('In meinem Heimatland habe ich Familie und Freunde.', 'في وطني لدي عائلة وأصدقاء.'),
+    LearningItem('Im Ausland kann ich neue Erfahrungen sammeln.', 'في الخارج أستطيع اكتساب خبرات جديدة.'),
+
+    // مفردات العمل المركبة والتعبيرات
+    LearningItem('Der Arbeitgeber ist die Deutsche Welt Akademie.', 'صاحب العمل هو أكاديمية دويتشه فيلت.'),
+    LearningItem('Herr Khaled ist der Arbeitnehmer.', 'السيد خالد هو الموظف / العامل.'),
+    LearningItem('Die Deutsche Welt Akademie ist mein Arbeitsplatz.', 'أكاديمية دويتشه فيلت هي مكان عملي.'),
+    LearningItem('Ich arbeite bei einer Sprachschule.', 'أعمل لدى مدرسة لغات.'),
+    LearningItem('Ich bin Kursleiter.', 'أنا مشرف / مدرس دورة.'),
+    LearningItem('Ich verstehe nur Bahnhof.', 'تعبير اصطلاحي: لا أفهم شيئًا.'),
+    LearningItem('Alles in Butter!', 'كل شيء على ما يرام.'),
+    LearningItem('Morgens arbeite ich im Büro.', 'أعمل في المكتب كل صباح.'),
+    LearningItem('Abends lerne ich Deutsch.', 'أذاكر الألمانية كل مساء.'),
+    LearningItem('Montags habe ich einen Deutschkurs.', 'لدي دورة ألماني كل يوم اثنين.'),
+    LearningItem('Freitags treffe ich meine Freunde.', 'أقابل أصدقائي كل يوم جمعة.'),
+
+    // Bewerbung - التقديم لوظيفة
+    LearningItem('Ich bewerbe mich bei der Deutschen Welt Akademie um eine Stelle als Kursleiter.', 'أتقدم لدى أكاديمية دويتشه فيلت للحصول على وظيفة مشرف دورة.'),
+    LearningItem('Ich bewerbe mich bei einer Firma.', 'أتقدم للعمل لدى شركة.'),
+    LearningItem('Ich bewerbe mich um eine Stelle als Verkäufer.', 'أتقدم لوظيفة بائع.'),
+    LearningItem('Die Firma sucht eine Sekretärin.', 'الشركة تبحث عن سكرتيرة.'),
+    LearningItem('Ich habe eine Anzeige im Internet gesehen.', 'رأيت إعلانًا على الإنترنت.'),
+    LearningItem('Ich habe mich beworben.', 'لقد تقدمت للوظيفة.'),
+
+    // حوار الهاتف 1: مشكلة الكمبيوتر
+    LearningItem('Guten Tag, mein Name ist Meier.', 'مرحبًا، اسمي ماير.'),
+    LearningItem('Ich habe eine Frage zu einem Computerproblem.', 'لدي سؤال بخصوص مشكلة في الكمبيوتر.'),
+    LearningItem('Kann ich bitte mit Frau Stadler sprechen?', 'هل يمكنني التحدث مع السيدة شتادلر من فضلك؟'),
+    LearningItem('Frau Stadler ist leider gerade im Gespräch.', 'السيدة شتادلر تتحدث في مكالمة حاليًا للأسف.'),
+    LearningItem('Herr Maurer kann Ihnen auch helfen.', 'السيد ماورر يستطيع مساعدتك أيضًا.'),
+    LearningItem('Worum geht es genau?', 'ما الموضوع بالتحديد؟'),
+    LearningItem('Mein Computer startet nicht mehr.', 'جهازي لم يعد يعمل / لا يبدأ التشغيل.'),
+    LearningItem('Ich sehe nur einen schwarzen Bildschirm.', 'لا أرى سوى شاشة سوداء.'),
+    LearningItem('Haben Sie den Computer schon neu gestartet?', 'هل أعدت تشغيل الكمبيوتر بالفعل؟'),
+    LearningItem('Ja, das habe ich schon versucht.', 'نعم، لقد جربت ذلك بالفعل.'),
+    LearningItem('Dann verbinde ich Sie jetzt mit Herrn Maurer.', 'إذن سأحوّلك الآن إلى السيد ماورر.'),
+    LearningItem('Er kann Ihnen bestimmt helfen.', 'بالتأكيد يستطيع مساعدتك.'),
+    LearningItem('Vielen Dank für Ihre Hilfe!', 'شكرًا جزيلًا على مساعدتك!'),
+
+    // حوار الهاتف 2: مواعيد الامتحان
+    LearningItem('Guten Tag, hier spricht Ali Hassan.', 'مرحبًا، معك علي حسن.'),
+    LearningItem('Ich bin neu in der Sprachschule.', 'أنا طالب جديد في مدرسة اللغات.'),
+    LearningItem('Können Sie mir bitte sagen, wann die Prüfungstermine sind?', 'هل يمكنكم إخباري من فضلكم بمواعيد الامتحانات؟'),
+    LearningItem('Das weiß ich leider nicht genau.', 'للأسف لا أعرف ذلك بالتحديد.'),
+    LearningItem('Herr Krämer kennt die Termine.', 'السيد كريمر يعرف المواعيد.'),
+    LearningItem('Ich verbinde Sie.', 'سأحوّلك إليه.'),
+    LearningItem('Wie kann ich Ihnen helfen?', 'كيف يمكنني مساعدتك؟'),
+    LearningItem('Ich möchte wissen, wann die nächsten Prüfungen sind.', 'أريد أن أعرف متى ستكون الامتحانات القادمة.'),
+    LearningItem('Die nächste Prüfung ist am 15. Juli.', 'الامتحان القادم يوم 15 يوليو.'),
+    LearningItem('Die Anmeldung ist bis zum 5. Juli möglich.', 'التسجيل متاح حتى 5 يوليو.'),
+    LearningItem('Super, vielen Dank!', 'رائع، شكرًا جزيلًا!'),
+
+    // يومي في Präsens ثم Perfekt
+    LearningItem('Ich stehe um sieben Uhr auf.', 'أستيقظ الساعة السابعة.'),
+    LearningItem('Dann wasche ich mich und ziehe mich an.', 'ثم أغتسل / أغسل نفسي وأرتدي ملابسي.'),
+    LearningItem('Ich esse ein kleines Frühstück.', 'أتناول إفطارًا صغيرًا.'),
+    LearningItem('Ich gehe zur Arbeit.', 'أذهب إلى العمل.'),
+    LearningItem('Dort arbeite ich acht Stunden.', 'أعمل هناك ثماني ساعات.'),
+    LearningItem('Am Abend koche ich etwas und sehe fern.', 'في المساء أطبخ شيئًا وأشاهد التلفاز.'),
+    LearningItem('Um 22 Uhr gehe ich ins Bett.', 'أذهب إلى السرير الساعة العاشرة مساءً.'),
+    LearningItem('Ich telefoniere mit meiner Mutter.', 'أتحدث هاتفيًا مع أمي.'),
+    LearningItem('Dann schlafe ich.', 'ثم أنام.'),
+    LearningItem('Ich bin um sieben Uhr aufgestanden.', 'استيقظت الساعة السابعة.'),
+    LearningItem('Dann habe ich mich gewaschen und angezogen.', 'ثم اغتسلت وارتديت ملابسي.'),
+    LearningItem('Ich habe ein kleines Frühstück gegessen.', 'تناولت إفطارًا صغيرًا.'),
+    LearningItem('Ich bin zur Arbeit gegangen.', 'ذهبت إلى العمل.'),
+    LearningItem('Dort habe ich acht Stunden gearbeitet.', 'عملت هناك ثماني ساعات.'),
+    LearningItem('Am Abend habe ich etwas gekocht und ferngesehen.', 'في المساء طبخت شيئًا وشاهدت التلفاز.'),
+    LearningItem('Ich bin um 22 Uhr ins Bett gegangen.', 'ذهبت إلى السرير الساعة العاشرة مساءً.'),
+    LearningItem('Ich habe mit meiner Mutter telefoniert.', 'تحدثت هاتفيًا مع أمي.'),
+    LearningItem('Dann habe ich geschlafen.', 'ثم نمت.'),
+
+    // أسئلة محادثة مفتوحة
+    LearningItem('Was hast du am letzten Wochenende gemacht?', 'ماذا فعلت في عطلة نهاية الأسبوع الماضية؟'),
+    LearningItem('Am Wochenende habe ich meine Familie besucht.', 'في عطلة نهاية الأسبوع زرت عائلتي.'),
+    LearningItem('Ich habe Deutsch gelernt und Musik gehört.', 'ذاكرت الألمانية واستمعت إلى الموسيقى.'),
+    LearningItem('Ich bin mit meinen Freunden ins Kino gegangen.', 'ذهبت إلى السينما مع أصدقائي.'),
+    LearningItem('Was hast du gestern gemacht?', 'ماذا فعلت أمس؟'),
+    LearningItem('Gestern habe ich den ganzen Tag gearbeitet.', 'عملت طوال اليوم أمس.'),
+    LearningItem('Ich habe eine Präsentation geplant und E-Mails geschickt.', 'خططت عرضًا تقديميًا وأرسلت رسائل بريد إلكتروني.'),
+    LearningItem('Dann habe ich Gemüse gekauft und zu Hause gekocht.', 'ثم اشتريت خضروات وطبخت في المنزل.'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: 'Netzwerk Neu A1 - Kapitel 10 Modul 1 - Sätze und Dialoge',
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) GRAMMATIK - Perfekt: الشرح والتدريبات
+// ============================================================
+class NetzwerkNeuA1Kapitel_10Modul1GrammatikScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_10Modul1GrammatikScreenDwa({super.key});
+
+  final List<LearningItem> words = const [
+    // A) معنى Perfekt واستخدامه
+    LearningItem('Was ist das Perfekt?', 'زمن الماضي المحكي في الألمانية. نستخدمه للحديث عن أحداث انتهت في الماضي، خصوصًا في المحادثات اليومية.'),
+    LearningItem('Perfekt = haben/sein + Partizip II', 'يتكوّن من جزأين: فعل مساعد haben أو sein مُصرّف حسب الفاعل، ثم Partizip II في نهاية الجملة الرئيسية.'),
+    LearningItem('Ich lerne Deutsch. → Ich habe Deutsch gelernt.', 'أتعلم الألمانية ← تعلمت الألمانية. Präsens يتحول إلى Perfekt.'),
+    LearningItem('Ich gehe nach Hause. → Ich bin nach Hause gegangen.', 'أذهب إلى المنزل ← ذهبت إلى المنزل. الفعل gehen يأخذ sein.'),
+    LearningItem('Ich esse Pizza. → Ich habe Pizza gegessen.', 'آكل بيتزا ← أكلت بيتزا. الفعل essen يأخذ haben.'),
+    LearningItem('متى نستخدم Perfekt؟', 'عند حكي ما فعلناه أمس أو الأسبوع الماضي أو في تجربة سابقة، وخاصة في الكلام اليومي.'),
+    LearningItem('Gestern, letzte Woche, am Wochenende', 'أمس، الأسبوع الماضي، في عطلة نهاية الأسبوع؛ تعبيرات زمنية شائعة مع الماضي.'),
+
+    // B) تصريف haben و sein
+    LearningItem('haben - ich', 'ich habe = أنا لديّ / الفعل المساعد مع ich.'),
+    LearningItem('haben - du', 'du hast = أنت لديك.'),
+    LearningItem('haben - er/sie/es', 'er hat / sie hat / es hat = هو / هي / هو لغير العاقل لديه.'),
+    LearningItem('haben - wir', 'wir haben = نحن لدينا.'),
+    LearningItem('haben - ihr', 'ihr habt = أنتم لديكم.'),
+    LearningItem('haben - sie/Sie', 'sie haben = هم لديهم؛ Sie haben = حضرتك / حضراتكم لديكم.'),
+    LearningItem('sein - ich', 'ich bin = أنا أكون / الفعل المساعد مع ich.'),
+    LearningItem('sein - du', 'du bist = أنت تكون.'),
+    LearningItem('sein - er/sie/es', 'er ist / sie ist / es ist = هو / هي يكون.'),
+    LearningItem('sein - wir', 'wir sind = نحن نكون.'),
+    LearningItem('sein - ihr', 'ihr seid = أنتم تكونون.'),
+    LearningItem('sein - sie/Sie', 'sie sind = هم يكونون؛ Sie sind = حضرتك / حضراتكم.'),
+    LearningItem('جدول سريع', 'haben: habe, hast, hat, haben, habt, haben. sein: bin, bist, ist, sind, seid, sind.'),
+
+    // C) متى نستخدم haben؟
+    LearningItem('Perfekt mit haben', 'نستخدم haben مع أغلب الأفعال، خصوصًا الأفعال التي لا تعبّر عن انتقال من مكان إلى آخر.'),
+    LearningItem('machen → hat gemacht', 'يفعل → فعل. مثال: Ich habe die Hausaufgabe gemacht.'),
+    LearningItem('lernen → hat gelernt', 'يتعلم → تعلم. مثال: Ich habe Deutsch gelernt.'),
+    LearningItem('arbeiten → hat gearbeitet', 'يعمل → عمل. مثال: Ich habe gestern gearbeitet.'),
+    LearningItem('wohnen → hat gewohnt', 'يسكن → سكن.'),
+    LearningItem('schreiben → hat geschrieben', 'يكتب → كتب.'),
+    LearningItem('essen → hat gegessen', 'يأكل → أكل.'),
+    LearningItem('trinken → hat getrunken', 'يشرب → شرب.'),
+    LearningItem('telefonieren → hat telefoniert', 'يتحدث هاتفيًا → تحدث هاتفيًا.'),
+    LearningItem('anrufen → hat angerufen', 'يتصل → اتصل.'),
+    LearningItem('einkaufen → hat eingekauft', 'يتسوق → تسوق.'),
+    LearningItem('haben → hat gehabt', 'يمتلك → امتلك.'),
+
+    // D) متى نستخدم sein؟
+    LearningItem('Perfekt mit sein', 'نستخدم sein غالبًا مع أفعال الانتقال من مكان إلى مكان، ومع أفعال تغيّر الحالة مثل الاستيقاظ والنوم.'),
+    LearningItem('gehen → ist gegangen', 'يذهب → ذهب. مثال: Wir sind ins Kino gegangen.'),
+    LearningItem('fahren → ist gefahren', 'يسافر / يقود → سافر. مثال: Ich bin nach Berlin gefahren.'),
+    LearningItem('kommen → ist gekommen', 'يأتي → أتى.'),
+    LearningItem('fliegen → ist geflogen', 'يطير / يسافر بالطائرة → سافر بالطائرة.'),
+    LearningItem('aufstehen → ist aufgestanden', 'يستيقظ / ينهض → استيقظ.'),
+    LearningItem('einschlafen → ist eingeschlafen', 'يغفو / ينام → غفا.'),
+    LearningItem('bleiben → ist geblieben', 'يبقى → بقي.'),
+    LearningItem('sein → ist gewesen', 'يكون → كان / وُجد.'),
+    LearningItem('passieren → ist passiert', 'يحدث → حدث.'),
+    LearningItem('spazieren gehen → ist spazieren gegangen', 'يتمشى → تمشى.'),
+    LearningItem('قاعدة مهمة', 'لا تعتمد على وجود حركة جسدية فقط؛ احفظ الأفعال الشائعة مع haben أو sein، وانتبه هل الفعل يدل على انتقال أو تغير حالة.'),
+
+    // E) Partizip II للأفعال المنتظمة
+    LearningItem('Regelmäßige Verben', 'الأفعال المنتظمة غالبًا: ge + جذر الفعل + t.'),
+    LearningItem('machen → gemacht', 'machen: نحذف en ونضيف ge في البداية وt في النهاية.'),
+    LearningItem('lernen → gelernt', 'تعلم → متعلَّم / تعلم.'),
+    LearningItem('spielen → gespielt', 'لعب → لعب.'),
+    LearningItem('wohnen → gewohnt', 'سكن → سكن.'),
+    LearningItem('leben → gelebt', 'عاش → عاش.'),
+    LearningItem('fragen → gefragt', 'سأل → سأل.'),
+    LearningItem('antworten → geantwortet', 'أجاب → أجاب. أضفنا et لأن الجذر ينتهي بصوت يسهل نطقه بهذه الصورة.'),
+    LearningItem('arbeiten → gearbeitet', 'عمل → عمل. نستخدم ge + arbeit + et.'),
+    LearningItem('warten → gewartet', 'انتظر → انتظر.'),
+    LearningItem('kosten → gekostet', 'كلّف → كلّف.'),
+    LearningItem('feiern → gefeiert', 'احتفل → احتفل.'),
+    LearningItem('kaufen → gekauft', 'اشترى → اشترى.'),
+    LearningItem('kochen → gekocht', 'طبخ → طبخ.'),
+    LearningItem('hören → gehört', 'استمع → استمع.'),
+    LearningItem('holen → geholt', 'أحضر → أحضر.'),
+
+    // F) الأفعال غير المنتظمة وتغير حرف العلة
+    LearningItem('Unregelmäßige Verben', 'الأفعال غير المنتظمة يتغير شكل Partizip II فيها، وغالبًا يجب حفظ التصريف الثالث مع الفعل.'),
+    LearningItem('schreiben → geschrieben', 'يكتب → كتب. مثال: Ich habe einen Text geschrieben.'),
+    LearningItem('bleiben → geblieben', 'يبقى → بقي. مثال: Ich bin zu Hause geblieben.'),
+    LearningItem('steigen → gestiegen', 'يصعد → صعد.'),
+    LearningItem('fliegen → geflogen', 'يطير → طار / سافر بالطائرة.'),
+    LearningItem('sprechen → gesprochen', 'يتحدث → تحدث.'),
+    LearningItem('treffen → getroffen', 'يقابل → قابل.'),
+    LearningItem('nehmen → genommen', 'يأخذ → أخذ.'),
+    LearningItem('essen → gegessen', 'يأكل → أكل.'),
+    LearningItem('sehen → gesehen', 'يرى → رأى.'),
+    LearningItem('finden → gefunden', 'يجد → وجد.'),
+    LearningItem('singen → gesungen', 'يغني → غنّى.'),
+    LearningItem('trinken → getrunken', 'يشرب → شرب.'),
+    LearningItem('helfen → geholfen', 'يساعد → ساعد.'),
+    LearningItem('rufen → gerufen', 'ينادي / يتصل → نادى.'),
+    LearningItem('schlafen → geschlafen', 'ينام → نام.'),
+    LearningItem('geben → gegeben', 'يعطي → أعطى.'),
+    LearningItem('lesen → gelesen', 'يقرأ → قرأ.'),
+    LearningItem('kommen → gekommen', 'يأتي → أتى.'),
+    LearningItem('fahren → gefahren', 'يسافر / يقود → سافر.'),
+    LearningItem('nehmen → genommen', 'يأخذ → أخذ.'),
+    LearningItem('gewinnen → gewonnen', 'يفوز → فاز.'),
+    LearningItem('wissen → gewusst', 'يعرف → عرف.'),
+    LearningItem('beginnen → begonnen', 'يبدأ → بدأ.'),
+    LearningItem('bringen → gebracht', 'يحضر / يجلب → أحضر.'),
+    LearningItem('denken → gedacht', 'يفكر → فكّر.'),
+    LearningItem('sein → gewesen', 'يكون → كان.'),
+
+    // G) أنماط حروف العلة التي شرحها المدرس
+    LearningItem('ei → ie', 'في بعض الأفعال يتغير ei إلى ie في Partizip II: schreiben → geschrieben، bleiben → geblieben، steigen → gestiegen.'),
+    LearningItem('ie → o', 'في بعض الأفعال يتغير ie إلى o: fliegen → geflogen، fliehen → geflohen.'),
+    LearningItem('e → o', 'في بعض الأفعال يتغير e إلى o: sprechen → gesprochen، treffen → getroffen، helfen → geholfen.'),
+    LearningItem('i → u', 'في بعض الأفعال يتغير i إلى u: finden → gefunden، singen → gesungen، trinken → getrunken.'),
+    LearningItem('أفعال غير منتظمة خاصة', 'bringen → gebracht، denken → gedacht، wissen → gewusst، sein → gewesen. لا نطبق عليها قاعدة ge + Stamm + t بصورة آلية.'),
+
+    // H) الأفعال المنتهية بـ -ieren
+    LearningItem('Verben auf -ieren', 'الأفعال التي تنتهي بـ -ieren لا تأخذ ge في Partizip II، ونضيف t إلى نهاية الفعل.'),
+    LearningItem('studieren → studiert', 'يدرس جامعيًا → درس.'),
+    LearningItem('telefonieren → telefoniert', 'يتحدث هاتفيًا → تحدث.'),
+    LearningItem('fotografieren → fotografiert', 'يصور → صوّر.'),
+    LearningItem('Ich habe Informatik studiert.', 'درست علوم الكمبيوتر. لا نضع ge قبل studiert.'),
+
+    // I) الأفعال القابلة للانفصال
+    LearningItem('Trennbare Verben', 'في الأفعال المنفصلة يدخل ge بين السابقة والفعل في Partizip II.'),
+    LearningItem('aufstehen → aufgestanden', 'يستيقظ → استيقظ. auf + ge + standen.'),
+    LearningItem('anrufen → angerufen', 'يتصل → اتصل.'),
+    LearningItem('einkaufen → eingekauft', 'يتسوق → تسوق.'),
+    LearningItem('abholen → abgeholt', 'يذهب لإحضار شخص / شيء → أحضر.'),
+    LearningItem('Ich habe meine Mutter angerufen.', 'اتصلت بأمي.'),
+    LearningItem('Ich bin früh aufgestanden.', 'استيقظت مبكرًا.'),
+
+    // J) ترتيب الجملة في Perfekt
+    LearningItem('Satzbau im Perfekt', 'في الجملة الخبرية: الفعل المساعد haben/sein في المركز الثاني، وPartizip II في نهاية الجملة.'),
+    LearningItem('Ich habe gestern die Aufgabe gemacht.', 'أنجزت الواجب أمس. habe في المركز الثاني وgemacht في النهاية.'),
+    LearningItem('Ich bin letzte Woche nach Alexandria gefahren.', 'سافرت إلى الإسكندرية الأسبوع الماضي. bin في المركز الثاني وgefahren في النهاية.'),
+    LearningItem('Am Abend habe ich zu Hause gekocht.', 'في المساء طبخت في المنزل. يمكن أن تبدأ الجملة بظرف زمان، ويبقى الفعل المساعد في المركز الثاني.'),
+    LearningItem('Ich habe den ganzen Tag gearbeitet.', 'عملت طوال اليوم. Partizip II في آخر الجملة.'),
+    LearningItem('Frage im Perfekt', 'في سؤال نعم/لا يأتي الفعل المساعد أولًا: Hast du gelernt? هل ذاكرت؟'),
+    LearningItem('W-Frage im Perfekt', 'في سؤال بأداة استفهام: Wann bist du gekommen? متى أتيت؟ يأتي الفعل المساعد بعد أداة السؤال.'),
+    LearningItem('النفي في Perfekt', 'ضع nicht أو kein في موضع النفي المناسب، مع بقاء Partizip II في نهاية الجملة غالبًا: Ich habe nicht gearbeitet.'),
+
+    // K) الأفعال الانعكاسية في Perfekt
+    LearningItem('Reflexive Verben im Perfekt', 'مع الفعل الانعكاسي نستخدم الضمير الانعكاسي المناسب، ويأتي عادة بعد الفعل المساعد: Ich habe mich gewaschen.'),
+    LearningItem('sich waschen → hat sich gewaschen', 'يغتسل → اغتسل. مثال: Ich habe mich gewaschen.'),
+    LearningItem('sich anziehen → hat sich angezogen', 'يرتدي ملابسه → ارتدى ملابسه.'),
+    LearningItem('Ich habe mich angezogen.', 'ارتديت ملابسي.'),
+
+    // L) أمثلة من شرح المدرس والنص
+    LearningItem('Gestern habe ich geduscht.', 'استحممت أمس.'),
+    LearningItem('Das Frühstück hat geschmeckt.', 'كان الإفطار لذيذًا.'),
+    LearningItem('Ich habe den ganzen Tag gelernt.', 'ذاكرت طوال اليوم.'),
+    LearningItem('Wir haben Geburtstag gefeiert.', 'احتفلنا بعيد الميلاد.'),
+    LearningItem('Ich habe eine Präsentation geplant.', 'خططت عرضًا تقديميًا.'),
+    LearningItem('Ich habe E-Mails geschickt.', 'أرسلت رسائل بريد إلكتروني.'),
+    LearningItem('Ich habe Gemüse gekauft.', 'اشتريت خضروات.'),
+    LearningItem('Ich habe zu Hause gekocht.', 'طبخت في المنزل.'),
+    LearningItem('Ich habe Musik gehört.', 'استمعت إلى الموسيقى.'),
+    LearningItem('Ich habe meine Freundin getroffen.', 'قابلت صديقتي.'),
+    LearningItem('Es hat Probleme gegeben.', 'كانت هناك مشكلات.'),
+    LearningItem('Ich habe Urlaub genommen.', 'حصلت على إجازة.'),
+    LearningItem('Ich habe meine Freunde kaum gesehen.', 'بالكاد رأيت أصدقائي.'),
+
+    // M) ملاحظات وأخطاء شائعة
+    LearningItem('لا تضع Partizip II في المركز الثاني', 'خطأ: Ich gelernt habe Deutsch. الصحيح في الجملة الرئيسية: Ich habe Deutsch gelernt.'),
+    LearningItem('لا تنسَ الفعل المساعد', 'خطأ: Ich gestern gearbeitet. الصحيح: Ich habe gestern gearbeitet.'),
+    LearningItem('اختيار haben أو sein', 'خطأ: Ich habe nach Hause gegangen. الصحيح: Ich bin nach Hause gegangen.'),
+    LearningItem('الأفعال -ieren', 'خطأ: Ich habe gestudiert. الصحيح: Ich habe studiert.'),
+    LearningItem('Partizip II غير المنتظم', 'لا تقل: gegeht أو geesst. الصحيح: gegangen وgegessen.'),
+    LearningItem('فرق مهم', 'Ich habe gearbeitet = عملت. Ich bin zur Arbeit gegangen = ذهبت إلى العمل. arbeiten مع haben، وgehen مع sein.'),
+  ];
+
+  final List<LearningItem> sentences = const [
+    // 1) Perfekt مع haben
+    LearningItem('Ich habe gestern Deutsch gelernt.', 'ذاكرت الألمانية أمس. gelernt في النهاية، وhabe هو الفعل المساعد.'),
+    LearningItem('Du hast eine Pizza gegessen.', 'أكلت بيتزا.'),
+    LearningItem('Er hat einen Brief geschrieben.', 'كتب خطابًا.'),
+    LearningItem('Wir haben zusammen gespielt.', 'لعبنا معًا.'),
+    LearningItem('Ihr habt viel gearbeitet.', 'عملتم كثيرًا.'),
+    LearningItem('Sie haben Musik gehört.', 'استمعوا إلى الموسيقى.'),
+    LearningItem('Ich habe meine Hausaufgaben gemacht.', 'أنجزت واجباتي.'),
+    LearningItem('Mona hat einen Kaffee getrunken.', 'شربت منى قهوة.'),
+    LearningItem('Wir haben im Restaurant gegessen.', 'أكلنا في المطعم.'),
+    LearningItem('Ich habe meine Mutter angerufen.', 'اتصلت بأمي.'),
+    LearningItem('Er hat im Internet recherchiert.', 'بحث على الإنترنت.'),
+    LearningItem('Sie hat ein Bild gemalt.', 'رسمت لوحة.'),
+    LearningItem('Der Lehrer hat Unterricht gegeben.', 'أعطى المدرس درسًا.'),
+
+    // 2) Perfekt مع sein
+    LearningItem('Ich bin früh aufgestanden.', 'استيقظت مبكرًا.'),
+    LearningItem('Du bist nach Hause gegangen.', 'ذهبت إلى المنزل.'),
+    LearningItem('Er ist nach Berlin gefahren.', 'سافر إلى برلين.'),
+    LearningItem('Wir sind spät gekommen.', 'وصلنا متأخرين.'),
+    LearningItem('Ihr seid im Park geblieben.', 'بقيتم في الحديقة.'),
+    LearningItem('Sie sind nach Deutschland geflogen.', 'سافروا إلى ألمانيا بالطائرة.'),
+    LearningItem('Ich bin um zehn Uhr eingeschlafen.', 'غفوت الساعة العاشرة.'),
+    LearningItem('Meine Schwester ist zu Hause geblieben.', 'بقيت أختي في المنزل.'),
+    LearningItem('Wir sind ins Kino gegangen.', 'ذهبنا إلى السينما.'),
+    LearningItem('Was ist passiert?', 'ماذا حدث؟'),
+
+    // 3) يوم كامل من Präsens إلى Perfekt
+    LearningItem('Ich stehe jeden Tag um sieben Uhr auf. → Ich bin jeden Tag um sieben Uhr aufgestanden.', 'أستيقظ كل يوم الساعة السابعة ← استيقظت كل يوم الساعة السابعة. aufstehen يأخذ sein.'),
+    LearningItem('Ich wasche mein Gesicht. → Ich habe mein Gesicht gewaschen.', 'أغسل وجهي ← غسلت وجهي.'),
+    LearningItem('Ich putze meine Zähne. → Ich habe meine Zähne geputzt.', 'أنظف أسناني ← نظفت أسناني.'),
+    LearningItem('Ich frühstücke mit meiner Familie. → Ich habe mit meiner Familie gefrühstückt.', 'أتناول الإفطار مع عائلتي ← تناولت الإفطار مع عائلتي.'),
+    LearningItem('Ich trinke einen Tee. → Ich habe einen Tee getrunken.', 'أشرب شايًا ← شربت شايًا.'),
+    LearningItem('Ich esse ein Brötchen mit Käse. → Ich habe ein Brötchen mit Käse gegessen.', 'آكل خبزًا صغيرًا بالجبن ← أكلت خبزًا صغيرًا بالجبن.'),
+    LearningItem('Ich gehe zur Arbeit. → Ich bin zur Arbeit gegangen.', 'أذهب إلى العمل ← ذهبت إلى العمل.'),
+    LearningItem('Ich arbeite in einem Büro. → Ich habe in einem Büro gearbeitet.', 'أعمل في مكتب ← عملت في مكتب.'),
+    LearningItem('Ich schreibe viele E-Mails. → Ich habe viele E-Mails geschrieben.', 'أكتب رسائل بريد إلكتروني كثيرة ← كتبت رسائل كثيرة.'),
+    LearningItem('Ich telefoniere mit Kunden. → Ich habe mit Kunden telefoniert.', 'أتحدث هاتفيًا مع العملاء ← تحدثت مع العملاء.'),
+    LearningItem('Ich esse mit Kollegen. → Ich habe mit Kollegen gegessen.', 'آكل مع الزملاء ← أكلت مع الزملاء.'),
+    LearningItem('Ich koche etwas Leckeres. → Ich habe etwas Leckeres gekocht.', 'أطبخ شيئًا لذيذًا ← طبخت شيئًا لذيذًا.'),
+    LearningItem('Ich sehe fern. → Ich habe ferngesehen.', 'أشاهد التلفاز ← شاهدت التلفاز.'),
+    LearningItem('Ich lese ein Buch. → Ich habe ein Buch gelesen.', 'أقرأ كتابًا ← قرأت كتابًا.'),
+    LearningItem('Ich gehe ins Bett. → Ich bin ins Bett gegangen.', 'أذهب إلى السرير ← ذهبت إلى السرير.'),
+
+    // 4) أمثلة من أحداث أمس
+    LearningItem('Gestern habe ich geduscht.', 'استحممت أمس.'),
+    LearningItem('Danach habe ich gefrühstückt.', 'بعد ذلك تناولت الإفطار.'),
+    LearningItem('Das Frühstück hat gut geschmeckt.', 'كان الإفطار لذيذًا.'),
+    LearningItem('Ich war in der Unibibliothek und habe gelernt.', 'كنت في مكتبة الجامعة وذاكرت.'),
+    LearningItem('Am Abend haben wir Geburtstag gefeiert.', 'في المساء احتفلنا بعيد الميلاد.'),
+    LearningItem('Gestern habe ich den ganzen Tag gearbeitet.', 'عملت طوال اليوم أمس.'),
+    LearningItem('Ich habe eine Präsentation geplant.', 'خططت عرضًا تقديميًا.'),
+    LearningItem('Ich habe viele E-Mails geschickt.', 'أرسلت رسائل بريد إلكتروني كثيرة.'),
+    LearningItem('Dann habe ich im Supermarkt Gemüse gekauft.', 'ثم اشتريت خضروات من السوبر ماركت.'),
+    LearningItem('Am Abend habe ich zu Hause gekocht und Musik gehört.', 'في المساء طبخت في المنزل واستمعت إلى الموسيقى.'),
+
+    // 5) أسئلة وأجوبة Perfekt
+    LearningItem('Was hast du gestern gemacht? – Ich habe Deutsch gelernt.', 'ماذا فعلت أمس؟ – ذاكرت الألمانية.'),
+    LearningItem('Wann bist du aufgestanden? – Ich bin um sieben Uhr aufgestanden.', 'متى استيقظت؟ – استيقظت الساعة السابعة.'),
+    LearningItem('Wohin bist du gefahren? – Ich bin nach Berlin gefahren.', 'إلى أين سافرت؟ – سافرت إلى برلين.'),
+    LearningItem('Hast du Pizza gegessen? – Ja, ich habe Pizza gegessen.', 'هل أكلت بيتزا؟ – نعم، أكلت بيتزا.'),
+    LearningItem('Bist du zu Hause geblieben? – Ja, ich bin zu Hause geblieben.', 'هل بقيت في المنزل؟ – نعم، بقيت في المنزل.'),
+    LearningItem('Habt ihr Musik gehört? – Ja, wir haben Musik gehört.', 'هل استمعتم إلى الموسيقى؟ – نعم، استمعنا إلى الموسيقى.'),
+
+    // 6) جمل عن العمل والدراسة في الماضي
+    LearningItem('Ich habe vier Jahre bei einer Bank gearbeitet.', 'عملت أربع سنوات في بنك.'),
+    LearningItem('Nach der Schule habe ich eine Arbeit gefunden.', 'وجدت عملًا بعد المدرسة.'),
+    LearningItem('Ich habe zu viel gearbeitet und viel Stress gehabt.', 'عملت أكثر من اللازم وعانيت من ضغط كبير.'),
+    LearningItem('Ich habe meine Freunde kaum gesehen.', 'بالكاد رأيت أصدقائي.'),
+    LearningItem('Ich habe vier Wochen Urlaub genommen.', 'حصلت على إجازة لمدة أربعة أسابيع.'),
+    LearningItem('Im Urlaub habe ich Maja getroffen.', 'قابلت مايا في الإجازة.'),
+    LearningItem('Danach habe ich etwas anderes gemacht.', 'بعد ذلك فعلت شيئًا آخر.'),
+    LearningItem('Jetzt habe ich mit dem Studium begonnen.', 'بدأت الدراسة الجامعية الآن.'),
+
+    // 7) Bewerbung وصياغة العمل
+    LearningItem('Ich habe eine Anzeige im Internet gesehen.', 'رأيت إعلانًا على الإنترنت.'),
+    LearningItem('Ich habe mich bei einer Firma beworben.', 'تقدمت للعمل لدى شركة.'),
+    LearningItem('Der Chef hat mein Profil gesehen.', 'رأى المدير ملفي الشخصي.'),
+    LearningItem('Er hat mir geschrieben.', 'كتب لي.'),
+    LearningItem('Ich habe den Job bekommen.', 'حصلت على الوظيفة.'),
+    LearningItem('Die Firma hat eine Sekretärin gesucht.', 'كانت الشركة تبحث عن سكرتيرة.'),
+
+    // 8) تحويل جمل متنوعة
+    LearningItem('Präsens: Ich kaufe Gemüse. | Perfekt: Ich habe Gemüse gekauft.', 'أشتري خضروات | اشتريت خضروات.'),
+    LearningItem('Präsens: Er findet einen Job. | Perfekt: Er hat einen Job gefunden.', 'يجد وظيفة | وجد وظيفة.'),
+    LearningItem('Präsens: Sie spricht Deutsch. | Perfekt: Sie hat Deutsch gesprochen.', 'تتحدث الألمانية | تحدثت الألمانية.'),
+    LearningItem('Präsens: Wir treffen Freunde. | Perfekt: Wir haben Freunde getroffen.', 'نقابل أصدقاء | قابلنا أصدقاء.'),
+    LearningItem('Präsens: Ich nehme den Bus. | Perfekt: Ich habe den Bus genommen.', 'أستقل الحافلة | استقللت الحافلة.'),
+    LearningItem('Präsens: Er kommt spät. | Perfekt: Er ist spät gekommen.', 'يأتي متأخرًا | أتى متأخرًا.'),
+    LearningItem('Präsens: Wir bleiben zu Hause. | Perfekt: Wir sind zu Hause geblieben.', 'نبقى في المنزل | بقينا في المنزل.'),
+    LearningItem('Präsens: Sie studiert Informatik. | Perfekt: Sie hat Informatik studiert.', 'تدرس علوم الكمبيوتر | درست علوم الكمبيوتر.'),
+
+    // 9) أخطاء وتصحيح
+    LearningItem('Falsch: Ich habe nach Hause gegangen. | Richtig: Ich bin nach Hause gegangen.', 'خطأ: استخدمنا haben مع gehen. الصحيح sein لأن gehen فعل انتقال.'),
+    LearningItem('Falsch: Ich bin Pizza gegessen. | Richtig: Ich habe Pizza gegessen.', 'خطأ: essen يأخذ haben.'),
+    LearningItem('Falsch: Ich habe gestudiert. | Richtig: Ich habe studiert.', 'أفعال -ieren لا تأخذ ge.'),
+    LearningItem('Falsch: Ich habe gestern arbeiten. | Richtig: Ich habe gestern gearbeitet.', 'يجب استخدام Partizip II في نهاية الجملة.'),
+    LearningItem('Falsch: Gestern ich habe gelernt. | Richtig: Gestern habe ich gelernt.', 'إذا بدأنا بظرف زمان يأتي الفعل المساعد في المركز الثاني مباشرة.'),
+
+    // 10) موضوعات للتحدث والكتابة
+    LearningItem('Was hast du am letzten Wochenende gemacht?', 'تحدث عن عطلة نهاية الأسبوع الماضية باستخدام Perfekt: Am Samstag habe ich ...'),
+    LearningItem('Wie war dein letzter Arbeitstag?', 'صف يوم عملك الماضي: Ich bin um ... aufgestanden. Dann habe ich ...'),
+    LearningItem('Warum möchtest du im Ausland arbeiten?', 'أجب باستخدام weil: Ich möchte im Ausland arbeiten, weil ich neue Erfahrungen sammeln möchte.'),
+    LearningItem('Was sind die Vorteile und Nachteile deines Berufs?', 'اذكر ميزتين وعيبين: Ein Vorteil ist ... / Ein Nachteil ist ...'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 10 Modul 1 - Perfekt',
+      words: words,
+      sentences: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+
+
+
+
+// ============================================================
+// Netzwerk Neu A1 - Kapitel 10 - Modul 2
+// Perfekt | Telefonieren | Feste und saisonale Arbeit
+// يعتمد على مستند Kapitel 10 Modul 2 وشرح المدرّس المرفق.
+// يعتمد على الكلاسات المشتركة الموجودة في المشروع:
+// LearningCard, LearningItem, LearningCardsScreenDwa,
+// GenericListScreenDwa, CombinedLearningWidget.
+// ============================================================
+
+// ============================================================
+// 1) WORTSCHATZ - المفردات
+// كل كارت يحتوي على كلمة أو تعبير قصير ومعناه فقط.
+// ============================================================
+class NetzwerkNeuA1Kapitel_10Modul2CardsScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_10Modul2CardsScreenDwa({super.key});
+
+  final List<LearningCard> cards = const [
+    // Perfekt und Tagesablauf
+    LearningCard('das Perfekt', 'زمن الماضي المحكي'),
+    LearningCard('das Partizip II', 'التصريف الثالث للفعل'),
+    LearningCard('regelmäßig', 'منتظم'),
+    LearningCard('unregelmäßig', 'غير منتظم'),
+    LearningCard('die Zeitform', 'صيغة الزمن'),
+    LearningCard('die Vergangenheit', 'الماضي'),
+    LearningCard('der Stamm', 'جذر الفعل'),
+    LearningCard('die Endung', 'النهاية'),
+    LearningCard('aufstehen', 'يستيقظ'),
+    LearningCard('sich waschen', 'يغتسل'),
+    LearningCard('sich anziehen', 'يرتدي ملابسه'),
+    LearningCard('Zähne putzen', 'ينظف الأسنان'),
+    LearningCard('frühstücken', 'يتناول الإفطار'),
+    LearningCard('das Brötchen', 'خبز صغير'),
+    LearningCard('der Käse', 'الجبن'),
+    LearningCard('die Kantine', 'المطعم الداخلي'),
+    LearningCard('die Pause', 'الاستراحة'),
+    LearningCard('fernsehen', 'يشاهد التلفاز'),
+    LearningCard('einschlafen', 'يغفو'),
+    LearningCard('spazieren gehen', 'يتمشى'),
+    LearningCard('passieren', 'يحدث'),
+
+    // Telefonieren
+    LearningCard('das Telefongespräch', 'المحادثة الهاتفية'),
+    LearningCard('der Anruf', 'المكالمة'),
+    LearningCard('anrufen', 'يتصل هاتفيًا'),
+    LearningCard('der Ansprechpartner', 'الشخص المسؤول للتواصل'),
+    LearningCard('die Durchwahl', 'الرقم الداخلي'),
+    LearningCard('verbinden', 'يحوّل المكالمة'),
+    LearningCard('buchstabieren', 'يتهجّى'),
+    LearningCard('wiederholen', 'يكرر'),
+    LearningCard('der Name', 'الاسم'),
+    LearningCard('die Firma', 'الشركة'),
+    LearningCard('das Gespräch', 'المحادثة'),
+    LearningCard('der Mitarbeiter', 'الموظف'),
+    LearningCard('die Mitarbeiterin', 'الموظفة'),
+    LearningCard('der Kunde', 'العميل'),
+    LearningCard('die Kundin', 'العميلة'),
+    LearningCard('der Moment', 'اللحظة'),
+    LearningCard('leider', 'للأسف'),
+    LearningCard('natürlich', 'بالطبع'),
+    LearningCard('erreichen', 'يتمكن من الوصول إلى'),
+
+    // Arbeit und Beruf
+    LearningCard('die Stelle', 'الوظيفة الشاغرة'),
+    LearningCard('der Koch', 'الطاهي'),
+    LearningCard('die Köchin', 'الطاهية'),
+    LearningCard('der Krankenpfleger', 'ممرض'),
+    LearningCard('die Krankenpflegerin', 'ممرضة'),
+    LearningCard('die Sekretärin', 'السكرتيرة'),
+    LearningCard('der Statist', 'ممثل إضافي'),
+    LearningCard('die Statistin', 'ممثلة إضافية'),
+    LearningCard('der Schauspieler', 'الممثل'),
+    LearningCard('die Schauspielerin', 'الممثلة'),
+    LearningCard('der Händler', 'التاجر'),
+    LearningCard('die Händlerin', 'التاجرة'),
+    LearningCard('der Kellner', 'النادل'),
+    LearningCard('die Kellnerin', 'النادلة'),
+    LearningCard('der Arbeitgeber', 'صاحب العمل'),
+    LearningCard('der Arbeitnehmer', 'العامل / الموظف'),
+    LearningCard('der Arbeitsplatz', 'مكان العمل'),
+    LearningCard('die Arbeitsagentur', 'وكالة العمل'),
+    LearningCard('die Bewerbung', 'طلب التوظيف'),
+    LearningCard('der Lebenslauf', 'السيرة الذاتية'),
+    LearningCard('das Profil', 'الملف الشخصي'),
+    LearningCard('die Anzeige', 'الإعلان'),
+    LearningCard('das Jobportal', 'موقع الوظائف'),
+    LearningCard('die Heimat', 'الوطن'),
+    LearningCard('das Heimatland', 'البلد الأصلي'),
+    LearningCard('das Ausland', 'الخارج'),
+    LearningCard('die Karriere', 'المسيرة المهنية'),
+    LearningCard('die Lebensqualität', 'جودة الحياة'),
+    LearningCard('anstrengend', 'مُرهق'),
+    LearningCard('verdienen', 'يكسب المال'),
+    LearningCard('das Gehalt', 'الراتب'),
+    LearningCard('die Kraft', 'القوة'),
+    LearningCard('müde', 'متعب'),
+    LearningCard('weh tun', 'يؤلم'),
+    LearningCard('gut gelaunt', 'بمزاج جيد'),
+    LearningCard('das Hobby', 'الهواية'),
+    LearningCard('der Vorteil', 'الميزة'),
+    LearningCard('der Nachteil', 'العيب'),
+
+    // Feste und Veranstaltungen
+    LearningCard('das Fest', 'الاحتفال'),
+    LearningCard('das Volksfest', 'مهرجان شعبي'),
+    LearningCard('das Oktoberfest', 'مهرجان أكتوبر'),
+    LearningCard('der Weihnachtsmarkt', 'سوق عيد الميلاد'),
+    LearningCard('der Striezelmarkt', 'سوق شتريتسل'),
+    LearningCard('das Kulturfestival', 'مهرجان ثقافي'),
+    LearningCard('die Festspiele', 'المهرجانات الفنية'),
+    LearningCard('die Bühne', 'خشبة المسرح'),
+    LearningCard('der See', 'البحيرة'),
+    LearningCard('der Zuschauer', 'المتفرج'),
+    LearningCard('der Besucher', 'الزائر'),
+    LearningCard('der Händlerstand', 'كشك التاجر'),
+    LearningCard('die Ware', 'البضاعة'),
+    LearningCard('das Produkt', 'المنتج'),
+    LearningCard('die Spezialität', 'الصنف المميز'),
+    LearningCard('der Stollen', 'كعكة عيد الميلاد الألمانية'),
+    LearningCard('der Lebkuchen', 'خبز الزنجبيل'),
+    LearningCard('das Fahrgeschäft', 'لعبة الملاهي'),
+    LearningCard('das Karussell', 'الدوّامة'),
+    LearningCard('die Oper', 'الأوبرا'),
+    LearningCard('die Probe', 'البروفة'),
+    LearningCard('der Statist', 'ممثل في الخلفية'),
+    LearningCard('das Ausland', 'الدول الأجنبية'),
+    LearningCard('jährlich', 'سنويًا'),
+    LearningCard('täglich', 'يوميًا'),
+    LearningCard('geöffnet', 'مفتوح'),
+    LearningCard('stattfinden', 'يُقام'),
+    LearningCard('dauern', 'يستغرق / يستمر'),
+    LearningCard('insgesamt', 'إجمالًا'),
+    LearningCard('berühmt', 'مشهور'),
+    LearningCard('besonders', 'بشكل خاص'),
+    LearningCard('die Attraktion', 'عامل الجذب'),
+    LearningCard('die Menschenmenge', 'حشد من الناس'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 10 Modul 2 - Wortschatz',
+      cards: cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) SÄTZE UND DIALOGE - الجمل والمحادثات
+// ============================================================
+class NetzwerkNeuA1Kapitel_10Modul2SintinceScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_10Modul2SintinceScreenDwa({super.key});
+
+  final List<LearningItem> sentences = const [
+    // A) Perfekt - Alltag und Tagesablauf
+    LearningItem('Ich bin jeden Tag um sieben Uhr aufgestanden.', 'استيقظت كل يوم الساعة السابعة.'),
+    LearningItem('Dann habe ich mein Gesicht gewaschen.', 'ثم غسلت وجهي.'),
+    LearningItem('Ich habe meine Zähne geputzt.', 'نظفت أسناني.'),
+    LearningItem('Danach habe ich mit meiner Familie gefrühstückt.', 'بعد ذلك تناولت الإفطار مع عائلتي.'),
+    LearningItem('Ich habe einen Tee getrunken.', 'شربت كوبًا من الشاي.'),
+    LearningItem('Ich habe ein Brötchen mit Käse gegessen.', 'أكلت خبزًا صغيرًا بالجبن.'),
+    LearningItem('Um acht Uhr bin ich zur Arbeit gegangen.', 'ذهبت إلى العمل الساعة الثامنة.'),
+    LearningItem('Ich habe in einem Büro gearbeitet.', 'عملت في مكتب.'),
+    LearningItem('Dort habe ich viele E-Mails geschrieben.', 'كتبت هناك رسائل بريد إلكتروني كثيرة.'),
+    LearningItem('Ich habe mit Kunden telefoniert.', 'تحدثت هاتفيًا مع العملاء.'),
+    LearningItem('Meine Arbeit hat mir Spaß gemacht.', 'استمتعت بعملي.'),
+    LearningItem('Mittags habe ich mit meinen Kollegen in der Kantine gegessen.', 'تناولت الغداء ظهرًا مع زملائي في المطعم الداخلي.'),
+    LearningItem('Nach der Pause habe ich bis siebzehn Uhr weitergearbeitet.', 'واصلت العمل بعد الاستراحة حتى الساعة الخامسة.'),
+    LearningItem('Am Abend bin ich zu Hause gewesen.', 'كنت في المنزل مساءً.'),
+    LearningItem('Ich habe etwas Leckeres gekocht.', 'طبخت شيئًا لذيذًا.'),
+    LearningItem('Danach habe ich ein bisschen ferngesehen.', 'بعد ذلك شاهدت التلفاز قليلًا.'),
+    LearningItem('Ich habe ein Buch gelesen.', 'قرأت كتابًا.'),
+    LearningItem('Um zehn Uhr bin ich ins Bett gegangen.', 'ذهبت إلى السرير الساعة العاشرة.'),
+
+    // B) تحويل Präsens إلى Perfekt
+    LearningItem('Ich stehe jeden Tag um sieben Uhr auf. → Ich bin um sieben Uhr aufgestanden.', 'أستيقظ كل يوم الساعة السابعة ← استيقظت الساعة السابعة.'),
+    LearningItem('Ich wasche mein Gesicht. → Ich habe mein Gesicht gewaschen.', 'أغسل وجهي ← غسلت وجهي.'),
+    LearningItem('Ich putze meine Zähne. → Ich habe meine Zähne geputzt.', 'أنظف أسناني ← نظفت أسناني.'),
+    LearningItem('Ich frühstücke mit meiner Familie. → Ich habe mit meiner Familie gefrühstückt.', 'أتناول الإفطار مع عائلتي ← تناولت الإفطار مع عائلتي.'),
+    LearningItem('Ich trinke einen Tee. → Ich habe einen Tee getrunken.', 'أشرب شايًا ← شربت شايًا.'),
+    LearningItem('Ich esse ein Brötchen. → Ich habe ein Brötchen gegessen.', 'آكل خبزًا صغيرًا ← أكلت خبزًا صغيرًا.'),
+    LearningItem('Ich gehe zur Arbeit. → Ich bin zur Arbeit gegangen.', 'أذهب إلى العمل ← ذهبت إلى العمل.'),
+    LearningItem('Ich arbeite im Büro. → Ich habe im Büro gearbeitet.', 'أعمل في المكتب ← عملت في المكتب.'),
+    LearningItem('Ich schreibe E-Mails. → Ich habe E-Mails geschrieben.', 'أكتب رسائل إلكترونية ← كتبت رسائل إلكترونية.'),
+    LearningItem('Ich telefoniere mit Kunden. → Ich habe mit Kunden telefoniert.', 'أتحدث مع العملاء هاتفيًا ← تحدثت معهم هاتفيًا.'),
+    LearningItem('Ich esse in der Kantine. → Ich habe in der Kantine gegessen.', 'آكل في المطعم الداخلي ← أكلت في المطعم الداخلي.'),
+    LearningItem('Ich sehe fern. → Ich habe ferngesehen.', 'أشاهد التلفاز ← شاهدت التلفاز.'),
+    LearningItem('Ich lese ein Buch. → Ich habe ein Buch gelesen.', 'أقرأ كتابًا ← قرأت كتابًا.'),
+    LearningItem('Ich gehe ins Bett. → Ich bin ins Bett gegangen.', 'أذهب إلى السرير ← ذهبت إلى السرير.'),
+
+    // C) Fragen zum Perfekt
+    LearningItem('Was hast du gestern gemacht?', 'ماذا فعلت أمس؟'),
+    LearningItem('Gestern habe ich Deutsch gelernt und Musik gehört.', 'ذاكرت الألمانية واستمعت إلى الموسيقى أمس.'),
+    LearningItem('Wann bist du aufgestanden?', 'متى استيقظت؟'),
+    LearningItem('Ich bin um halb sieben aufgestanden.', 'استيقظت الساعة السادسة والنصف.'),
+    LearningItem('Bist du heute zur Arbeit gegangen?', 'هل ذهبت إلى العمل اليوم؟'),
+    LearningItem('Ja, ich bin heute zur Arbeit gegangen.', 'نعم، ذهبت إلى العمل اليوم.'),
+    LearningItem('Hast du gestern Deutsch gelernt?', 'هل ذاكرت الألمانية أمس؟'),
+    LearningItem('Ja, ich habe gestern zwei Stunden Deutsch gelernt.', 'نعم، ذاكرت الألمانية ساعتين أمس.'),
+    LearningItem('Bist du schon nach Deutschland geflogen?', 'هل سافرت إلى ألمانيا بالطائرة من قبل؟'),
+    LearningItem('Nein, ich bin noch nicht nach Deutschland geflogen.', 'لا، لم أسافر إلى ألمانيا بالطائرة حتى الآن.'),
+    LearningItem('Wo bist du zur Schule gegangen?', 'أين ذهبت إلى المدرسة؟'),
+    LearningItem('Ich bin in Kairo zur Schule gegangen.', 'ذهبت إلى المدرسة في القاهرة.'),
+    LearningItem('Was hast du studiert?', 'ماذا درست في الجامعة؟'),
+    LearningItem('Ich habe Informatik studiert.', 'درست علوم الكمبيوتر.'),
+    LearningItem('Wie hast du deine Stelle gefunden?', 'كيف وجدت وظيفتك؟'),
+    LearningItem('Ich habe meine Stelle über ein Jobportal gefunden.', 'وجدت وظيفتي عن طريق موقع للوظائف.'),
+    LearningItem('Wann bist du nach Deutschland gekommen?', 'متى أتيت إلى ألمانيا؟'),
+    LearningItem('Ich bin vor zwei Jahren nach Deutschland gekommen.', 'أتيت إلى ألمانيا منذ عامين.'),
+    LearningItem('Wo hast du letztes Jahr gearbeitet?', 'أين عملت العام الماضي؟'),
+    LearningItem('Ich habe letztes Jahr in einem Hotel gearbeitet.', 'عملت العام الماضي في فندق.'),
+
+    // D) Vier Personen - Weg zum Job
+    LearningItem('Felix hat eine Anzeige im Internet gesehen.', 'رأى فيليكس إعلانًا على الإنترنت.'),
+    LearningItem('Er hat sich sofort beworben.', 'تقدم فورًا للوظيفة.'),
+    LearningItem('Vier Wochen später ist er nach Berlin gekommen.', 'بعد أربعة أسابيع وصل إلى برلين.'),
+    LearningItem('Jetzt arbeitet er als Krankenpfleger.', 'يعمل الآن ممرضًا.'),
+    LearningItem('Das Krankenhaus ist gut und die Kollegen sind nett.', 'المستشفى جيد والزملاء لطفاء.'),
+    LearningItem('Er hat dort auch seine Frau kennengelernt.', 'تعرّف هناك أيضًا على زوجته.'),
+    LearningItem('Lea ist vor drei Jahren nach Spanien geflogen.', 'سافرت ليا إلى إسبانيا بالطائرة منذ ثلاث سنوات.'),
+    LearningItem('Sie hat in einem Hotel gearbeitet.', 'عملت في فندق.'),
+    LearningItem('Jetzt ist sie wieder in ihrer Heimat.', 'هي الآن عادت إلى وطنها.'),
+    LearningItem('Sie hat online eine Stelle in einem Hotel gefunden.', 'وجدت وظيفة في فندق عبر الإنترنت.'),
+    LearningItem('Der Chef hat ihr Profil gesehen und ihr geschrieben.', 'رأى المدير ملفها الشخصي وكتب لها.'),
+    LearningItem('Claudia hat früher jeden Tag zwei Stunden zur Arbeit gebraucht.', 'كانت كلوديا تحتاج سابقًا إلى ساعتين يوميًا للوصول إلى العمل.'),
+    LearningItem('Die Firma hat eine Sekretärin gesucht.', 'كانت الشركة تبحث عن سكرتيرة.'),
+    LearningItem('Claudia hat eine Anzeige in der Zeitung gesehen.', 'رأت كلوديا إعلانًا في الجريدة.'),
+    LearningItem('Sie hat sich beworben und den Job bekommen.', 'تقدمت للوظيفة وحصلت عليها.'),
+    LearningItem('Jetzt braucht sie nur fünfzehn Minuten zur Arbeit.', 'تحتاج الآن إلى خمس عشرة دقيقة فقط للوصول إلى العمل.'),
+    LearningItem('Freddy war zwei Jahre arbeitslos.', 'كان فريدي عاطلًا عن العمل لمدة عامين.'),
+    LearningItem('Er ist oft zur Arbeitsagentur gegangen.', 'ذهب كثيرًا إلى وكالة العمل.'),
+    LearningItem('Aber nichts ist passiert.', 'لكن لم يحدث شيء.'),
+    LearningItem('Ein Restaurant in seiner Straße hat einen Koch gesucht.', 'كان مطعم في شارعه يبحث عن طاهٍ.'),
+    LearningItem('Er hat die Chefin gefragt, ob er dort arbeiten kann.', 'سأل المديرة إن كان يستطيع العمل هناك.'),
+    LearningItem('Sie hat sofort Ja gesagt.', 'وافقت فورًا.'),
+
+    // E) Telefongespräch - allgemeine Wendungen
+    LearningItem('Guten Tag, mein Name ist Ali Hassan.', 'مرحبًا، اسمي علي حسن.'),
+    LearningItem('Guten Tag, hier spricht Frau Lange.', 'مرحبًا، معك السيدة لانجه.'),
+    LearningItem('Sie sprechen mit Tom Müller.', 'أنتم تتحدثون مع توم مولر.'),
+    LearningItem('Kann ich bitte mit Frau Stadler sprechen?', 'هل يمكنني التحدث مع السيدة شتادلر من فضلك؟'),
+    LearningItem('Kann ich bitte mit Herrn Maurer sprechen?', 'هل يمكنني التحدث مع السيد ماورر من فضلك؟'),
+    LearningItem('Kann ich Sie etwas fragen?', 'هل يمكنني أن أسألك شيئًا؟'),
+    LearningItem('Ich habe eine Frage zu Ihrer Anzeige.', 'لدي سؤال بخصوص إعلانكم.'),
+    LearningItem('Kann ich Ihnen helfen?', 'هل يمكنني مساعدتك؟'),
+    LearningItem('Einen Moment bitte.', 'لحظة من فضلك.'),
+    LearningItem('Ich verbinde Sie mit Herrn Maurer.', 'سأحوّلك إلى السيد ماورر.'),
+    LearningItem('Frau Stadler ist leider nicht da.', 'السيدة شتادلر غير موجودة للأسف.'),
+    LearningItem('Frau Weiß ist heute leider nicht da.', 'السيدة فايس غير موجودة اليوم للأسف.'),
+    LearningItem('Können Sie mir die Durchwahl geben?', 'هل يمكنك إعطائي الرقم الداخلي؟'),
+    LearningItem('Die Durchwahl ist die 791.', 'الرقم الداخلي هو 791.'),
+    LearningItem('Können Sie mich bitte mit Frau Florin verbinden?', 'هل يمكنك تحويلي إلى السيدة فلورين من فضلك؟'),
+    LearningItem('Er arbeitet mit Frau Florin zusammen.', 'هو يعمل مع السيدة فلورين.'),
+    LearningItem('Entschuldigung, das habe ich nicht verstanden.', 'عذرًا، لم أفهم ذلك.'),
+    LearningItem('Können Sie das bitte wiederholen?', 'هل يمكنك تكرار ذلك من فضلك؟'),
+    LearningItem('Können Sie den Namen bitte buchstabieren?', 'هل يمكنك تهجئة الاسم من فضلك؟'),
+    LearningItem('Wie schreibt man Ihren Namen?', 'كيف يُكتب اسمك؟'),
+    LearningItem('Ja, natürlich.', 'نعم، بالطبع.'),
+    LearningItem('Tut mir leid, da kann ich Ihnen nicht helfen.', 'آسف، لا أستطيع مساعدتك في ذلك.'),
+    LearningItem('Können Sie morgen noch einmal anrufen?', 'هل يمكنك الاتصال مرة أخرى غدًا؟'),
+    LearningItem('Vielen Dank für Ihre Hilfe.', 'شكرًا جزيلًا على مساعدتك.'),
+    LearningItem('Gerne geschehen.', 'على الرحب والسعة.'),
+    LearningItem('Auf Wiederhören.', 'إلى اللقاء في الهاتف.'),
+
+    // F) Dialog 1 - Computerfirma
+    LearningItem('Computerfirma Gruber, guten Tag.', 'شركة جروبر للكمبيوتر، مرحبًا.'),
+    LearningItem('Guten Tag, mein Name ist Meier.', 'مرحبًا، اسمي ماير.'),
+    LearningItem('Kann ich bitte mit Frau Stadler sprechen?', 'هل يمكنني التحدث مع السيدة شتادلر؟'),
+    LearningItem('Frau Stadler ist leider gerade im Gespräch.', 'السيدة شتادلر تتحدث الآن للأسف.'),
+    LearningItem('Aber Herr Maurer kann Ihnen auch helfen.', 'لكن السيد ماورر يستطيع مساعدتك أيضًا.'),
+    LearningItem('Worum geht es genau?', 'ما موضوع الأمر بالتحديد؟'),
+    LearningItem('Ich habe ein Computerproblem.', 'لدي مشكلة في الكمبيوتر.'),
+    LearningItem('Mein Computer startet nicht mehr.', 'جهاز الكمبيوتر لم يعد يعمل.'),
+    LearningItem('Ich sehe nur einen schwarzen Bildschirm.', 'لا أرى سوى شاشة سوداء.'),
+    LearningItem('Haben Sie den Computer schon neu gestartet?', 'هل أعدت تشغيل الكمبيوتر بالفعل؟'),
+    LearningItem('Ja, das habe ich schon versucht.', 'نعم، لقد جربت ذلك بالفعل.'),
+    LearningItem('Dann verbinde ich Sie jetzt mit Herrn Maurer.', 'إذن سأحوّلك الآن إلى السيد ماورر.'),
+    LearningItem('Er kann Ihnen bestimmt helfen.', 'يمكنه مساعدتك بالتأكيد.'),
+    LearningItem('Vielen Dank!', 'شكرًا جزيلًا!'),
+
+    // G) Dialog 2 - Sprachschule
+    LearningItem('Guten Tag, hier spricht Ali Hassan.', 'مرحبًا، معك علي حسن.'),
+    LearningItem('Ich bin neu in der Sprachschule.', 'أنا طالب جديد في مدرسة اللغات.'),
+    LearningItem('Wann sind die Prüfungstermine?', 'متى مواعيد الامتحانات؟'),
+    LearningItem('Das weiß ich leider nicht genau.', 'للأسف لا أعرف ذلك بالتحديد.'),
+    LearningItem('Herr Krämer kennt die Termine.', 'السيد كريمر يعرف المواعيد.'),
+    LearningItem('Ich verbinde Sie mit Herrn Krämer.', 'سأحوّلك إلى السيد كريمر.'),
+    LearningItem('Wie kann ich Ihnen helfen?', 'كيف يمكنني مساعدتك؟'),
+    LearningItem('Ich möchte wissen, wann die nächsten Prüfungen sind.', 'أريد أن أعرف متى الامتحانات القادمة.'),
+    LearningItem('Die nächste Prüfung ist am fünfzehnten Juli.', 'الامتحان القادم يوم الخامس عشر من يوليو.'),
+    LearningItem('Die Anmeldung ist bis zum fünften Juli möglich.', 'التسجيل متاح حتى الخامس من يوليو.'),
+    LearningItem('Super, vielen Dank!', 'رائع، شكرًا جزيلًا!'),
+
+    // H) Dialog 3 - Stelle als Koch
+    LearningItem('Restaurant am Markt, guten Tag.', 'مطعم آم ماركت، مرحبًا.'),
+    LearningItem('Mein Name ist Peter Wolan.', 'اسمي بيتر فولان.'),
+    LearningItem('Ist die Stelle als Koch noch frei?', 'هل وظيفة الطاهي ما زالت شاغرة؟'),
+    LearningItem('Da müssen Sie mit Herrn Skrypalle sprechen.', 'يجب أن تتحدث مع السيد سكريباله.'),
+    LearningItem('Können Sie den Namen bitte wiederholen?', 'هل يمكنك تكرار الاسم من فضلك؟'),
+    LearningItem('Können Sie den Namen bitte buchstabieren?', 'هل يمكنك تهجئة الاسم من فضلك؟'),
+    LearningItem('Ist Herr Skrypalle da?', 'هل السيد سكريباله موجود؟'),
+    LearningItem('Nein, tut mir leid.', 'لا، آسف.'),
+    LearningItem('Können Sie morgen noch einmal anrufen?', 'هل يمكنك الاتصال مرة أخرى غدًا؟'),
+    LearningItem('Ja, das mache ich.', 'نعم، سأفعل ذلك.'),
+
+    // I) Jobs rund ums Jahr - Nordsee
+    LearningItem('Ich arbeite jeden Sommer in einem Hotel an der Nordsee.', 'أعمل كل صيف في فندق على بحر الشمال.'),
+    LearningItem('Im Juli und August kommen besonders viele Leute.', 'يأتي عدد كبير جدًا من الناس في يوليو وأغسطس.'),
+    LearningItem('Ich muss in der Küche helfen.', 'يجب أن أساعد في المطبخ.'),
+    LearningItem('Manchmal muss ich auch im Restaurant arbeiten.', 'أحيانًا يجب أن أعمل أيضًا في المطعم.'),
+    LearningItem('Die Arbeit ist anstrengend, aber sie macht Spaß.', 'العمل مرهق، لكنه ممتع.'),
+    LearningItem('Ich mache um sechs Uhr das Frühstück.', 'أُعد الإفطار الساعة السادسة.'),
+    LearningItem('Ich mache die Zimmer sauber.', 'أنظف الغرف.'),
+    LearningItem('Mittags habe ich drei Stunden Pause.', 'لدي استراحة ثلاث ساعات وقت الظهيرة.'),
+    LearningItem('Danach arbeite ich weiter.', 'بعد ذلك أواصل العمل.'),
+    LearningItem('Ich treffe viele Leute.', 'أقابل أشخاصًا كثيرين.'),
+    LearningItem('Ich verdiene auch gut.', 'وأكسب مالًا جيدًا أيضًا.'),
+
+    // J) Drei saisonale Berufe und Veranstaltungen
+    LearningItem('Ich arbeite jeden Sommer als Statist bei den Bregenzer Festspielen.', 'أعمل كل صيف ممثلًا إضافيًا في مهرجانات بريغنتس.'),
+    LearningItem('Ich bin kein Schauspieler.', 'أنا لست ممثلًا.'),
+    LearningItem('Ich muss keinen Text lernen.', 'لا يجب عليّ حفظ أي نص.'),
+    LearningItem('Ich muss nichts sagen.', 'لا يجب عليّ قول أي شيء.'),
+    LearningItem('Aber ich bin jeden Abend auf der Bühne.', 'لكنني أكون على خشبة المسرح كل مساء.'),
+    LearningItem('Ich mag Opern sehr.', 'أحب الأوبرا كثيرًا.'),
+    LearningItem('Das ist wirklich toll und interessant.', 'هذا رائع ومثير للاهتمام حقًا.'),
+    LearningItem('Man verdient nicht viel Geld.', 'لا يكسب المرء مالًا كثيرًا.'),
+    LearningItem('Es ist mehr ein Hobby.', 'إنه أقرب إلى هواية.'),
+    LearningItem('Meine Frau und ich haben einen Stand auf dem Striezelmarkt.', 'أنا وزوجتي لدينا كشك في سوق شتريتسل.'),
+    LearningItem('Wir verkaufen den berühmten Dresdner Stollen.', 'نبيع كعكة دريسدن الشهيرة.'),
+    LearningItem('Die Leute wollen den Stollen immer kaufen.', 'يريد الناس دائمًا شراء كعكة شتولن.'),
+    LearningItem('Die vier Wochen Arbeit machen jedes Jahr wieder Spaß.', 'أسابيع العمل الأربعة ممتعة من جديد كل عام.'),
+    LearningItem('Ich arbeite jedes Jahr als Kellnerin auf dem Oktoberfest.', 'أعمل كل عام نادلة في مهرجان أكتوبر.'),
+    LearningItem('Man braucht viel Kraft.', 'يحتاج المرء إلى قوة كبيرة.'),
+    LearningItem('Wir tragen zwanzig Kilogramm.', 'نحمل عشرين كيلوجرامًا.'),
+    LearningItem('Die Gläser sind schwer.', 'الأكواب ثقيلة.'),
+    LearningItem('Nach der Arbeit bin ich sehr müde.', 'أكون متعبة جدًا بعد العمل.'),
+    LearningItem('Alles tut weh.', 'كل شيء يؤلمني.'),
+    LearningItem('Aber ich verdiene in zweieinhalb Wochen viel Geld.', 'لكنني أكسب مالًا كثيرًا خلال أسبوعين ونصف.'),
+    LearningItem('Die Leute sind gut gelaunt und feiern.', 'الناس في مزاج جيد ويحتفلون.'),
+
+    // K) Feste und Veranstaltungen - Fakten aus den Lesetexten
+    LearningItem('Das Oktoberfest gibt es seit 1810.', 'مهرجان أكتوبر موجود منذ عام 1810.'),
+    LearningItem('Es beginnt im September und dauert bis Anfang Oktober.', 'يبدأ في سبتمبر ويستمر حتى بداية أكتوبر.'),
+    LearningItem('Das Fest dauert ungefähr zwei bis drei Wochen.', 'يستمر المهرجان نحو أسبوعين إلى ثلاثة أسابيع.'),
+    LearningItem('Man kann essen, trinken und Karussell fahren.', 'يمكن للمرء تناول الطعام والشراب وركوب الدوّامة.'),
+    LearningItem('Jedes Jahr kommen viele Besucher aus dem Ausland.', 'يأتي كل عام زوار كثيرون من الخارج.'),
+    LearningItem('Auf dem Oktoberfest arbeiten jedes Jahr ungefähr dreizehntausend Menschen.', 'يعمل في مهرجان أكتوبر نحو ثلاثة عشر ألف شخص كل عام.'),
+    LearningItem('Den Dresdner Weihnachtsmarkt gibt es seit 1434.', 'سوق عيد الميلاد في دريسدن موجود منذ عام 1434.'),
+    LearningItem('Er heißt auch Striezelmarkt.', 'يُسمى أيضًا سوق شتريتسل.'),
+    LearningItem('Er ist der älteste Weihnachtsmarkt in Deutschland.', 'إنه أقدم سوق لعيد الميلاد في ألمانيا.'),
+    LearningItem('Jedes Jahr kommen etwa zweieinhalb Millionen Besucher.', 'يأتي نحو مليونين ونصف زائر كل عام.'),
+    LearningItem('Rund 240 Händler verkaufen ihre Produkte.', 'يبيع نحو 240 تاجرًا منتجاتهم.'),
+    LearningItem('Eine bekannte Spezialität ist der Dresdner Stollen.', 'من الأصناف المشهورة كعكة دريسدن شتولن.'),
+    LearningItem('Der Markt ist von Ende November bis zum 24. Dezember geöffnet.', 'السوق مفتوح من نهاية نوفمبر حتى 24 ديسمبر.'),
+    LearningItem('Die Bregenzer Festspiele gibt es seit 1946.', 'مهرجانات بريغنتس موجودة منذ عام 1946.'),
+    LearningItem('Sie finden jedes Jahr im Juli und August statt.', 'تُقام كل عام في يوليو وأغسطس.'),
+    LearningItem('Besonders bekannt ist die Bühne im See.', 'تشتهر بشكل خاص خشبة المسرح الموجودة في البحيرة.'),
+    LearningItem('Dort können siebentausend Zuschauer Platz nehmen.', 'يمكن لسبعة آلاف متفرج الجلوس هناك.'),
+    LearningItem('Jährlich besuchen ungefähr 250.000 Menschen das Festival.', 'يزور المهرجان نحو 250 ألف شخص سنويًا.'),
+
+    // L) رأي ومقارنة في العمل
+    LearningItem('Bist du mit deinem Beruf zufrieden?', 'هل أنت راضٍ عن مهنتك؟'),
+    LearningItem('Ja, ich bin mit meinem Beruf zufrieden.', 'نعم، أنا راضٍ عن مهنتي.'),
+    LearningItem('Nein, ich bin mit meinem Beruf unzufrieden.', 'لا، أنا غير راضٍ عن مهنتي.'),
+    LearningItem('Möchtest du im Heimatland oder im Ausland arbeiten?', 'هل تريد العمل في وطنك أم في الخارج؟'),
+    LearningItem('Ich möchte im Ausland arbeiten, weil ich neue Erfahrungen sammeln möchte.', 'أريد العمل في الخارج لأنني أريد اكتساب خبرات جديدة.'),
+    LearningItem('Ein Vorteil ist, dass ich viel Geld verdienen kann.', 'من المزايا أنني أستطيع كسب مال كثير.'),
+    LearningItem('Ein Nachteil ist, dass ich wenig Zeit für meine Freunde habe.', 'من العيوب أن وقتي قليل لأصدقائي.'),
+    LearningItem('Mein Beruf macht Spaß, aber oft haben wir Stress.', 'مهنتي ممتعة، لكننا غالبًا نعاني من الضغط.'),
+    LearningItem('Ich kann lernen, wo ich will.', 'أستطيع الدراسة أينما أريد.'),
+    LearningItem('Ich bin arbeitslos und verdiene kein Geld.', 'أنا عاطل عن العمل ولا أكسب مالًا.'),
+    LearningItem('Ich möchte meine Karriere aufbauen.', 'أريد بناء مسيرتي المهنية.'),
+    LearningItem('Ich wünsche mir eine bessere Lebensqualität.', 'أتمنى الحصول على جودة حياة أفضل.'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: 'Netzwerk Neu A1 - Kapitel 10 Modul 2 - Sätze und Dialoge',
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) GRAMMATIK - Perfekt + Telefonieren + Redemittel
+// هنا الشرح التفصيلي والأمثلة والتدريبات، وليس كروت مفردات.
+// ============================================================
+class NetzwerkNeuA1Kapitel_10Modul2GrammatikScreenDwa extends StatelessWidget {
+  NetzwerkNeuA1Kapitel_10Modul2GrammatikScreenDwa({super.key});
+
+  final List<LearningItem> words = const [
+    // A) ما هو Perfekt؟
+    LearningItem('Was ist das Perfekt?', 'Perfekt هو زمن الماضي الذي نستخدمه للحديث عن أحداث انتهت في الماضي، ويظهر كثيرًا في اللغة الألمانية المحكية والمحادثات اليومية.'),
+    LearningItem('Perfekt = haben oder sein + Partizip II', 'يتكون Perfekt من جزأين: فعل مساعد مُصرّف haben أو sein، ثم Partizip II في نهاية الجملة.'),
+    LearningItem('Ich lerne Deutsch. → Ich habe Deutsch gelernt.', 'Präsens: أتعلم الألمانية. Perfekt: تعلمت الألمانية. الفعل المساعد habe في المركز الثاني وgelernt في النهاية.'),
+    LearningItem('Ich fahre nach Berlin. → Ich bin nach Berlin gefahren.', 'أذهب / أسافر إلى برلين ← سافرت إلى برلين. نستخدم sein مع فعل الانتقال fahren.'),
+    LearningItem('متى نستخدم Perfekt؟', 'نستخدمه للتعبير عن أحداث ماضية مكتملة، خاصة عند التحدث عن أمس أو الأسبوع الماضي أو تجربة سابقة.'),
+
+    // B) تكوين Partizip II للأفعال المنتظمة
+    LearningItem('Regelmäßige Verben', 'الأفعال المنتظمة غالبًا تتكون من ge + جذر الفعل + t. نحذف -en أو -n من المصدر ثم نضيف ge في البداية وt في النهاية.'),
+    LearningItem('machen → gemacht', 'يفعل → فعل. ge + mach + t.'),
+    LearningItem('spielen → gespielt', 'يلعب → لعب.'),
+    LearningItem('lernen → gelernt', 'يتعلم → تعلم.'),
+    LearningItem('wohnen → gewohnt', 'يسكن → سكن.'),
+    LearningItem('leben → gelebt', 'يعيش → عاش.'),
+    LearningItem('arbeiten → gearbeitet', 'يعمل → عمل. نضيف -et لأن جذر الفعل ينتهي بـ t أو d.'),
+    LearningItem('fragen → gefragt', 'يسأل → سأل.'),
+    LearningItem('suchen → gesucht', 'يبحث → بحث.'),
+    LearningItem('kaufen → gekauft', 'يشتري → اشترى.'),
+    LearningItem('hören → gehört', 'يسمع → سمع.'),
+    LearningItem('kochen → gekocht', 'يطبخ → طبخ.'),
+    LearningItem('putzen → geputzt', 'ينظف → نظف.'),
+    LearningItem('duschen → geduscht', 'يستحم → استحم.'),
+    LearningItem('machen → gemacht / arbeiten → gearbeitet', 'لاحظ أن arbeiten لا تصبح gearbeit، بل gearbeitet بسبب سهولة النطق وإضافة e قبل t.'),
+
+    // C) الأفعال غير المنتظمة
+    LearningItem('Unregelmäßige Verben', 'الأفعال غير المنتظمة لا تتبع دائمًا قاعدة ge + Stamm + t. يتغير شكل الجذر أو تنتهي بـ -en، لذلك يجب حفظ Partizip II.'),
+    LearningItem('gehen → gegangen', 'يذهب → ذهب.'),
+    LearningItem('sehen → gesehen', 'يرى → رأى.'),
+    LearningItem('essen → gegessen', 'يأكل → أكل.'),
+    LearningItem('trinken → getrunken', 'يشرب → شرب.'),
+    LearningItem('finden → gefunden', 'يجد → وجد.'),
+    LearningItem('schreiben → geschrieben', 'يكتب → كتب.'),
+    LearningItem('steigen → gestiegen', 'يصعد → صعد.'),
+    LearningItem('bleiben → geblieben', 'يبقى → بقي.'),
+    LearningItem('beginnen → begonnen', 'يبدأ → بدأ.'),
+    LearningItem('fliegen → geflogen', 'يسافر بالطائرة → سافر بالطائرة.'),
+    LearningItem('fliehen → geflohen', 'يهرب → هرب.'),
+    LearningItem('verlieren → verloren', 'يفقد / يخسر → فقد / خسر.'),
+    LearningItem('sprechen → gesprochen', 'يتحدث → تحدث.'),
+    LearningItem('treffen → getroffen', 'يقابل → قابل.'),
+    LearningItem('nehmen → genommen', 'يأخذ → أخذ.'),
+    LearningItem('helfen → geholfen', 'يساعد → ساعد.'),
+    LearningItem('sterben → gestorben', 'يموت → مات.'),
+    LearningItem('kommen → gekommen', 'يأتي → أتى.'),
+    LearningItem('fahren → gefahren', 'يسافر / يقود → سافر / قاد.'),
+    LearningItem('lesen → gelesen', 'يقرأ → قرأ.'),
+    LearningItem('rufen → gerufen', 'ينادي → نادى.'),
+    LearningItem('schlafen → geschlafen', 'ينام → نام.'),
+    LearningItem('singen → gesungen', 'يغني → غنّى.'),
+    LearningItem('geben → gegeben', 'يعطي → أعطى.'),
+    LearningItem('gewinnen → gewonnen', 'يفوز → فاز.'),
+    LearningItem('wissen → gewusst', 'يعرف → عرف.'),
+    LearningItem('bringen → gebracht', 'يحضر / يجلب → أحضر / جلب.'),
+    LearningItem('denken → gedacht', 'يفكر → فكّر.'),
+    LearningItem('sein → gewesen', 'يكون → كان.'),
+    LearningItem('haben → gehabt', 'يمتلك → امتلك.'),
+    LearningItem('passieren → passiert', 'يحدث → حدث. لاحظ أن Partizip II هو passiert.'),
+
+    // D) تغيّر حروف العلة في الأفعال غير المنتظمة
+    LearningItem('ei → ie', 'في بعض الأفعال يتغير ei إلى ie في Partizip II: schreiben → geschrieben، steigen → gestiegen، bleiben → geblieben.'),
+    LearningItem('ie → o', 'في بعض الأفعال يتغير ie إلى o: fliegen → geflogen، fliehen → geflohen.'),
+    LearningItem('e → o', 'في بعض الأفعال يتغير e إلى o: sprechen → gesprochen، treffen → getroffen، helfen → geholfen.'),
+    LearningItem('i → u', 'في بعض الأفعال يتغير i إلى u: finden → gefunden، singen → gesungen، trinken → getrunken.'),
+    LearningItem('أفعال بتغييرات خاصة', 'هناك أفعال لا تكفي معها ملاحظة تغيير حرف واحد، مثل: nehmen → genommen، beginnen → begonnen، gewinnen → gewonnen.'),
+    LearningItem('أفعال خاصة يجب حفظها', 'bringen → gebracht، denken → gedacht، wissen → gewusst، sein → gewesen. لا نكوّن هذه الأفعال آليًا بإضافة ge + t.'),
+
+    // E) الأفعال المنتهية بـ -ieren
+    LearningItem('Verben auf -ieren', 'الأفعال التي تنتهي بـ -ieren لا تأخذ ge في Partizip II، ونضيف t في النهاية.'),
+    LearningItem('studieren → studiert', 'يدرس جامعيًا → درس. لا نقول gestudiert.'),
+    LearningItem('telefonieren → telefoniert', 'يتحدث هاتفيًا → تحدث هاتفيًا.'),
+    LearningItem('fotografieren → fotografiert', 'يصور → صوّر.'),
+    LearningItem('Ich habe Informatik studiert.', 'درست علوم الكمبيوتر. الفعل studiert لا يحتوي على ge.'),
+    LearningItem('Ich habe gestern telefoniert.', 'تحدثت هاتفيًا أمس.'),
+
+    // F) الأفعال المنفصلة
+    LearningItem('Trennbare Verben', 'في الأفعال القابلة للانفصال يدخل ge بين السابقة والفعل في Partizip II.'),
+    LearningItem('aufstehen → aufgestanden', 'يستيقظ → استيقظ. تتكون من auf + ge + standen.'),
+    LearningItem('anrufen → angerufen', 'يتصل هاتفيًا → اتصل.'),
+    LearningItem('einkaufen → eingekauft', 'يتسوق → تسوق.'),
+    LearningItem('abholen → abgeholt', 'يذهب لإحضار شخص أو شيء → أحضر.'),
+    LearningItem('fernsehen → ferngesehen', 'يشاهد التلفاز → شاهد التلفاز.'),
+    LearningItem('spazieren gehen → spazieren gegangen', 'يتمشى → تمشى. الجزء gehen يأخذ gegangen.'),
+    LearningItem('Ich bin früh aufgestanden.', 'استيقظت مبكرًا. الفعل المساعد sein.'),
+    LearningItem('Ich habe meine Mutter angerufen.', 'اتصلت بأمي. الفعل المساعد haben.'),
+
+    // G) اختيار haben أو sein
+    LearningItem('Perfekt mit haben', 'نستخدم haben مع معظم الأفعال، وخاصة الأفعال التي لا تعبّر عن انتقال من مكان إلى آخر، مثل arbeiten وlernen وessen وtelefonieren وschreiben.'),
+    LearningItem('Perfekt mit sein', 'نستخدم sein مع أفعال الانتقال من مكان إلى آخر، مثل gehen وfahren وfliegen وkommen، وكذلك بعض أفعال تغير الحالة.'),
+    LearningItem('Bewegung von A nach B', 'المقصود بالحركة هنا انتقال الشخص من نقطة أو مكان A إلى مكان B، وليس مجرد تحريك شيء.'),
+    LearningItem('arbeiten → hat gearbeitet', 'arbeiten يأخذ haben: Ich habe gestern gearbeitet. = عملت أمس.'),
+    LearningItem('lernen → hat gelernt', 'lernen يأخذ haben: Ich habe Deutsch gelernt. = تعلمت الألمانية.'),
+    LearningItem('essen → hat gegessen', 'essen يأخذ haben: Ich habe Pizza gegessen. = أكلت بيتزا.'),
+    LearningItem('telefonieren → hat telefoniert', 'telefonieren يأخذ haben: Ich habe mit meiner Mutter telefoniert. = تحدثت هاتفيًا مع أمي.'),
+    LearningItem('gehen → ist gegangen', 'gehen يأخذ sein: Ich bin nach Hause gegangen. = ذهبت إلى المنزل.'),
+    LearningItem('fahren → ist gefahren', 'fahren يأخذ sein عندما يعني الانتقال أو السفر: Ich bin nach Berlin gefahren.'),
+    LearningItem('fliegen → ist geflogen', 'fliegen يأخذ sein عند السفر بالطائرة إلى مكان: Sie ist nach Spanien geflogen.'),
+    LearningItem('kommen → ist gekommen', 'kommen يأخذ sein: Er ist spät gekommen. = أتى متأخرًا.'),
+    LearningItem('bleiben → ist geblieben', 'bleiben يأخذ sein: Wir sind zu Hause geblieben. = بقينا في المنزل.'),
+    LearningItem('passieren → ist passiert', 'passieren يأتي مع sein: Was ist passiert? = ماذا حدث؟'),
+    LearningItem('الفرق بين arbeiten وgehen', 'Ich habe gearbeitet = عملت. أما Ich bin zur Arbeit gegangen = ذهبت إلى العمل. الأول نشاط عمل والثاني انتقال إلى مكان.'),
+
+    // H) تصريف الفعل المساعد haben
+    LearningItem('haben - ich habe', 'أنا لدي / الفعل المساعد مع ich.'),
+    LearningItem('haben - du hast', 'أنت لديك.'),
+    LearningItem('haben - er / sie / es hat', 'هو / هي لديه.'),
+    LearningItem('haben - wir haben', 'نحن لدينا.'),
+    LearningItem('haben - ihr habt', 'أنتم لديكم.'),
+    LearningItem('haben - sie / Sie haben', 'هم / حضرتك لديكم.'),
+
+    // I) تصريف الفعل المساعد sein
+    LearningItem('sein - ich bin', 'أنا أكون / الفعل المساعد مع ich.'),
+    LearningItem('sein - du bist', 'أنت تكون.'),
+    LearningItem('sein - er / sie / es ist', 'هو / هي يكون.'),
+    LearningItem('sein - wir sind', 'نحن نكون.'),
+    LearningItem('sein - ihr seid', 'أنتم تكونون.'),
+    LearningItem('sein - sie / Sie sind', 'هم / حضرتك تكونون.'),
+
+    // J) ترتيب الجملة في Perfekt
+    LearningItem('Satzbau im Perfekt', 'في الجملة الخبرية يأتي الفعل المساعد haben أو sein في المركز الثاني، ويأتي Partizip II في نهاية الجملة.'),
+    LearningItem('Ich habe gestern die Aufgabe gemacht.', 'أنجزت الواجب أمس. habe في المركز الثاني وgemacht في نهاية الجملة.'),
+    LearningItem('Ich bin letzte Woche nach Alexandria gefahren.', 'سافرت إلى الإسكندرية الأسبوع الماضي. bin في المركز الثاني وgefahren في النهاية.'),
+    LearningItem('Am Abend habe ich zu Hause gekocht.', 'في المساء طبخت في المنزل. إذا بدأنا بظرف زمان، يأتي الفعل المساعد بعده مباشرة في المركز الثاني.'),
+    LearningItem('Ich habe sechs Stunden lang gelernt.', 'ذاكرت لمدة ست ساعات. Partizip II في نهاية الجملة.'),
+    LearningItem('Frage im Perfekt', 'في سؤال نعم أو لا يأتي الفعل المساعد في بداية السؤال: Hast du gelernt? هل ذاكرت؟'),
+    LearningItem('W-Frage im Perfekt', 'في سؤال بأداة استفهام تأتي أداة السؤال أولًا، ثم الفعل المساعد، ثم الفاعل: Wann bist du gekommen?'),
+    LearningItem('النفي في Perfekt', 'نستخدم nicht أو kein للنفي، مع بقاء Partizip II في نهاية الجملة غالبًا: Ich habe heute nicht gearbeitet.'),
+    LearningItem('الإجابة القصيرة', 'Hast du gelernt? – Ja, ich habe gelernt. / Nein, ich habe nicht gelernt.'),
+
+    // K) أفعال انعكاسية في Perfekt
+    LearningItem('Reflexive Verben im Perfekt', 'الأفعال الانعكاسية تأخذ غالبًا haben، ويأتي الضمير الانعكاسي بعد الفعل المساعد: Ich habe mich gewaschen.'),
+    LearningItem('sich waschen → hat sich gewaschen', 'يغتسل → اغتسل. مثال: Ich habe mich gewaschen.'),
+    LearningItem('sich anziehen → hat sich angezogen', 'يرتدي ملابسه → ارتدى ملابسه. مثال: Ich habe mich angezogen.'),
+    LearningItem('Ich habe mich gewaschen und angezogen.', 'اغتسلت وارتديت ملابسي.'),
+
+    // L) مفردات العمل وحروف الجر
+    LearningItem('sich bewerben bei + Dativ', 'نستخدم bei مع الشركة أو الجهة التي نتقدم إليها، وبعدها Dativ: Ich bewerbe mich bei einer Firma. = أتقدم للعمل لدى شركة.'),
+    LearningItem('sich bewerben um + Akkusativ', 'نستخدم um مع الوظيفة أو المنصب الذي نريد الحصول عليه: Ich bewerbe mich um eine Stelle. = أتقدم للحصول على وظيفة.'),
+    LearningItem('bei = الجهة / الشركة', 'bei تحدد الجهة التي نرسل إليها طلب التوظيف، ويأتي بعدها Dativ.'),
+    LearningItem('um = الوظيفة المطلوبة', 'um تحدد الوظيفة أو المنصب الذي نريد الحصول عليه، ويأتي بعدها Akkusativ.'),
+    LearningItem('Ich bewerbe mich bei der Deutschen Welt Akademie um eine Stelle als Kursleiter.', 'أتقدم لدى أكاديمية دويتشه فيلت للحصول على وظيفة مشرف دورة. bei للجهة وum للوظيفة.'),
+    LearningItem('arbeiten bei + Dativ', 'نستخدم bei مع المؤسسة أو الشركة: Ich arbeite bei einer Sprachschule. = أعمل في مدرسة لغات.'),
+    LearningItem('arbeiten als + Beruf', 'نستخدم als قبل اسم المهنة: Ich arbeite als Koch. = أعمل طاهيًا.'),
+    LearningItem('Arbeitgeber und Arbeitnehmer', 'Arbeitgeber هو صاحب العمل أو المؤسسة التي توظف، وArbeitnehmer هو الشخص الذي يعمل لديها.'),
+    LearningItem('Heimatland und Ausland', 'Heimatland هو البلد الذي تنتمي إليه أو تشعر أنه وطنك، أما Ausland فهو كل بلد آخر خارج وطنك.'),
+    LearningItem('Vorteil und Nachteil', 'Vorteil تعني ميزة أو نقطة إيجابية، وNachteil تعني عيبًا أو جانبًا سلبيًا.'),
+
+    // M) Redewendungen من الدرس
+    LearningItem('Ich verstehe nur Bahnhof.', 'تعبير اصطلاحي معناه: لا أفهم شيئًا على الإطلاق.'),
+    LearningItem('Alles in Butter!', 'تعبير معناه: كل شيء على ما يرام.'),
+    LearningItem('Geld verdienen', 'يكسب المال من العمل.'),
+    LearningItem('Karriere aufbauen', 'يبني مسيرته المهنية.'),
+    LearningItem('eine bessere Lebensqualität', 'جودة حياة أفضل.'),
+
+    // N) Telefonieren - قواعد وعبارات مهمة
+    LearningItem('Wie meldet man sich am Telefon?', 'عند الرد على الهاتف يمكن ذكر اسم الشركة ثم التحية والاسم: Firma Müller, guten Tag. Sie sprechen mit ...'),
+    LearningItem('Hier spricht ...', 'نستخدمها للتعريف بالنفس في الهاتف: Guten Tag, hier spricht Ali Hassan. = مرحبًا، معك علي حسن.'),
+    LearningItem('Kann ich bitte mit ... sprechen?', 'صيغة مهذبة لطلب التحدث مع شخص: Kann ich bitte mit Frau Weiß sprechen?'),
+    LearningItem('Können Sie mich mit ... verbinden?', 'صيغة مهذبة لطلب تحويل المكالمة إلى شخص آخر.'),
+    LearningItem('Ich verbinde Sie mit ...', 'يقولها الموظف عندما يحوّل المتصل إلى موظف آخر.'),
+    LearningItem('Frau ... ist heute leider nicht da.', 'طريقة مهذبة لإخبار المتصل أن الشخص المطلوب غير موجود اليوم.'),
+    LearningItem('Können Sie mir die Durchwahl geben?', 'طلب الرقم الداخلي للشخص المطلوب.'),
+    LearningItem('Entschuldigung, wie bitte?', 'نستخدمها عندما لا نسمع أو لا نفهم ما قاله الطرف الآخر.'),
+    LearningItem('Können Sie das bitte wiederholen?', 'طلب إعادة الكلام بطريقة مهذبة.'),
+    LearningItem('Können Sie das bitte buchstabieren?', 'طلب تهجئة الاسم أو الكلمة حرفًا حرفًا.'),
+    LearningItem('Einen Moment bitte.', 'نطلب من المتصل الانتظار قليلًا.'),
+    LearningItem('Auf Wiederhören.', 'تُستخدم لإنهاء المكالمة الهاتفية، بينما Auf Wiedersehen تُستخدم غالبًا عند اللقاء وجهًا لوجه.'),
+
+    // O) تصحيح الأخطاء الشائعة في Perfekt
+    LearningItem('Falsch: Ich habe nach Hause gegangen.', 'الصحيح: Ich bin nach Hause gegangen. لأن gehen يأخذ sein.'),
+    LearningItem('Falsch: Ich bin Pizza gegessen.', 'الصحيح: Ich habe Pizza gegessen. لأن essen يأخذ haben.'),
+    LearningItem('Falsch: Ich habe gestudiert.', 'الصحيح: Ich habe studiert. أفعال -ieren لا تأخذ ge.'),
+    LearningItem('Falsch: Ich habe gestern arbeiten.', 'الصحيح: Ich habe gestern gearbeitet. يجب استعمال Partizip II.'),
+    LearningItem('Falsch: Gestern ich habe gelernt.', 'الصحيح: Gestern habe ich gelernt. الفعل المصرف في المركز الثاني.'),
+    LearningItem('Falsch: Ich bin nach Berlin gefahrt.', 'الصحيح: Ich bin nach Berlin gefahren. Partizip II من fahren هو gefahren.'),
+    LearningItem('Falsch: Ich habe getrunken? → Ich habe getrinken.', 'الصحيح getrunken وليس getrinken.'),
+    LearningItem('Falsch: Ich habe geschreiben.', 'الصحيح geschrieben.'),
+    LearningItem('Falsch: Ich habe gegeht.', 'الصحيح gegangen، ومعه الفعل المساعد sein.'),
+    LearningItem('Falsch: Ich habe telefoniert mit meiner Mutter.', 'الأفضل في الجملة العادية: Ich habe mit meiner Mutter telefoniert. يأتي الجزء المكمل قبل Partizip II.'),
+
+    // P) أمثلة تطبيقية من الدرس
+    LearningItem('Ich habe eine Anzeige im Internet gesehen.', 'رأيت إعلانًا على الإنترنت.'),
+    LearningItem('Ich habe mich bei einer Firma beworben.', 'تقدمت للعمل لدى شركة.'),
+    LearningItem('Ich bin nach Berlin gekommen.', 'وصلت إلى برلين.'),
+    LearningItem('Ich habe in einem Hotel gearbeitet.', 'عملت في فندق.'),
+    LearningItem('Ich habe den Job über ein Jobportal gefunden.', 'وجدت الوظيفة عن طريق موقع وظائف.'),
+    LearningItem('Der Chef hat mein Profil gesehen.', 'رأى المدير ملفي الشخصي.'),
+    LearningItem('Er hat mir eine Nachricht geschrieben.', 'كتب لي رسالة.'),
+    LearningItem('Wir haben miteinander gesprochen.', 'تحدثنا معًا.'),
+    LearningItem('Ich bin zwei Stunden zur Arbeit gefahren.', 'استغرقت ساعتين في الذهاب إلى العمل.'),
+    LearningItem('Die Firma hat mich genommen.', 'قبلتني الشركة.'),
+    LearningItem('Ich bin jede Woche zur Arbeitsagentur gegangen.', 'ذهبت كل أسبوع إلى وكالة العمل.'),
+    LearningItem('Nichts ist passiert.', 'لم يحدث شيء.'),
+    LearningItem('Die Chefin hat sofort Ja gesagt.', 'وافقت المديرة فورًا.'),
+
+    // Q) تدريب كتابة قصة قصيرة في Perfekt
+    LearningItem('Was hast du gestern gemacht?', 'اكتب إجابة مترابطة عن يوم أمس: Gestern bin ich um sieben Uhr aufgestanden. Dann habe ich ...'),
+    LearningItem('Was hast du am letzten Wochenende gemacht?', 'استخدم أفعالًا في Perfekt مثل: besucht, gelernt, gekocht, gesehen, getroffen, gegangen.'),
+    LearningItem('Beschreibe deinen letzten Arbeitstag.', 'صف يوم عملك الماضي بالترتيب: aufgestanden، gefrühstückt، zur Arbeit gegangen، gearbeitet، nach Hause gekommen.'),
+    LearningItem('Erzähle von deiner letzten Reise.', 'استخدم أفعال الحركة مع sein: Ich bin nach ... gefahren / geflogen und dort ... geblieben.'),
+    LearningItem('Erzähle von deiner Jobsuche.', 'استخدم: eine Anzeige gesehen، sich beworben، ein Gespräch geführt، eine Stelle bekommen.'),
+  ];
+
+  final List<LearningItem> sentences = const [
+    // 1) تدريبات Perfekt مع haben
+    LearningItem('Ich habe gestern Deutsch gelernt.', 'ذاكرت الألمانية أمس.'),
+    LearningItem('Du hast eine Pizza gegessen.', 'أكلت بيتزا.'),
+    LearningItem('Er hat einen Brief geschrieben.', 'كتب خطابًا.'),
+    LearningItem('Wir haben zusammen gespielt.', 'لعبنا معًا.'),
+    LearningItem('Ihr habt viel gearbeitet.', 'عملتم كثيرًا.'),
+    LearningItem('Sie haben Musik gehört.', 'استمعوا إلى الموسيقى.'),
+    LearningItem('Ich habe meine Hausaufgaben gemacht.', 'أنجزت واجباتي.'),
+    LearningItem('Mona hat einen Kaffee getrunken.', 'شربت منى قهوة.'),
+    LearningItem('Wir haben im Restaurant gegessen.', 'أكلنا في المطعم.'),
+    LearningItem('Ich habe meine Mutter angerufen.', 'اتصلت بأمي.'),
+    LearningItem('Er hat im Internet recherchiert.', 'بحث على الإنترنت.'),
+    LearningItem('Sie hat ein Bild fotografiert.', 'التقطت صورة.'),
+    LearningItem('Der Lehrer hat Unterricht gegeben.', 'أعطى المدرس درسًا.'),
+    LearningItem('Ich habe das Buch gefunden.', 'وجدت الكتاب.'),
+    LearningItem('Wir haben lange telefoniert.', 'تحدثنا هاتفيًا طويلًا.'),
+
+    // 2) تدريبات Perfekt مع sein
+    LearningItem('Ich bin früh aufgestanden.', 'استيقظت مبكرًا.'),
+    LearningItem('Du bist nach Hause gegangen.', 'ذهبت إلى المنزل.'),
+    LearningItem('Er ist nach Berlin gefahren.', 'سافر إلى برلين.'),
+    LearningItem('Wir sind spät gekommen.', 'وصلنا متأخرين.'),
+    LearningItem('Ihr seid im Park geblieben.', 'بقيتم في الحديقة.'),
+    LearningItem('Sie sind nach Deutschland geflogen.', 'سافروا إلى ألمانيا بالطائرة.'),
+    LearningItem('Meine Schwester ist zu Hause geblieben.', 'بقيت أختي في المنزل.'),
+    LearningItem('Wir sind ins Kino gegangen.', 'ذهبنا إلى السينما.'),
+    LearningItem('Was ist passiert?', 'ماذا حدث؟'),
+    LearningItem('Ich bin gestern spazieren gegangen.', 'تمشيت أمس.'),
+
+    // 3) تغيير أشكال الأفعال
+    LearningItem('Ich schreibe einen Brief. → Ich habe einen Brief geschrieben.', 'أكتب خطابًا ← كتبت خطابًا.'),
+    LearningItem('Ich steige in den Bus. → Ich bin in den Bus gestiegen.', 'أصعد إلى الحافلة ← صعدت إلى الحافلة.'),
+    LearningItem('Ich bleibe zu Hause. → Ich bin zu Hause geblieben.', 'أبقى في المنزل ← بقيت في المنزل.'),
+    LearningItem('Ich fliege nach Spanien. → Ich bin nach Spanien geflogen.', 'أسافر إلى إسبانيا بالطائرة ← سافرت إلى إسبانيا بالطائرة.'),
+    LearningItem('Ich spreche mit dem Lehrer. → Ich habe mit dem Lehrer gesprochen.', 'أتحدث مع المدرس ← تحدثت مع المدرس.'),
+    LearningItem('Ich treffe meinen Freund. → Ich habe meinen Freund getroffen.', 'أقابل صديقي ← قابلت صديقي.'),
+    LearningItem('Ich nehme den Bus. → Ich habe den Bus genommen.', 'أستقل الحافلة ← استقللت الحافلة.'),
+    LearningItem('Ich helfe meiner Mutter. → Ich habe meiner Mutter geholfen.', 'أساعد أمي ← ساعدت أمي.'),
+    LearningItem('Ich finde mein Handy. → Ich habe mein Handy gefunden.', 'أجد هاتفي ← وجدت هاتفي.'),
+    LearningItem('Ich trinke Wasser. → Ich habe Wasser getrunken.', 'أشرب الماء ← شربت الماء.'),
+    LearningItem('Ich beginne den Kurs. → Ich habe den Kurs begonnen.', 'أبدأ الدورة ← بدأت الدورة.'),
+    LearningItem('Ich bringe das Buch. → Ich habe das Buch gebracht.', 'أحضر الكتاب ← أحضرت الكتاب.'),
+    LearningItem('Ich denke an dich. → Ich habe an dich gedacht.', 'أفكر فيك ← فكرت فيك.'),
+
+    // 4) قصة يوم كامل في Perfekt
+    LearningItem('Ich bin um sieben Uhr aufgestanden.', 'استيقظت الساعة السابعة.'),
+    LearningItem('Dann habe ich mich gewaschen und angezogen.', 'ثم اغتسلت وارتديت ملابسي.'),
+    LearningItem('Ich habe ein kleines Frühstück gegessen.', 'تناولت إفطارًا خفيفًا.'),
+    LearningItem('Danach bin ich zur Arbeit gegangen.', 'بعد ذلك ذهبت إلى العمل.'),
+    LearningItem('Dort habe ich acht Stunden gearbeitet.', 'عملت هناك ثماني ساعات.'),
+    LearningItem('Am Abend habe ich etwas gekocht.', 'طبخت شيئًا في المساء.'),
+    LearningItem('Ich habe ein bisschen ferngesehen.', 'شاهدت التلفاز قليلًا.'),
+    LearningItem('Um zweiundzwanzig Uhr bin ich ins Bett gegangen.', 'ذهبت إلى السرير الساعة العاشرة مساءً.'),
+    LearningItem('Ich bin müde gewesen, aber der Tag ist gut gewesen.', 'كنت متعبًا، لكن اليوم كان جيدًا.'),
+    LearningItem('Ich habe noch mit meiner Mutter telefoniert.', 'تحدثت هاتفيًا مع أمي أيضًا.'),
+    LearningItem('Dann habe ich ein Glas Wasser getrunken.', 'ثم شربت كوبًا من الماء.'),
+    LearningItem('Danach habe ich geschlafen.', 'بعد ذلك نمت.'),
+
+    // 5) محادثة قصيرة عن الأمس
+    LearningItem('A: Was hast du gestern gemacht?', 'أ: ماذا فعلت أمس؟'),
+    LearningItem('B: Ich bin früh aufgestanden und zur Arbeit gegangen.', 'ب: استيقظت مبكرًا وذهبت إلى العمل.'),
+    LearningItem('A: Hast du lange gearbeitet?', 'أ: هل عملت طويلًا؟'),
+    LearningItem('B: Ja, ich habe acht Stunden gearbeitet.', 'ب: نعم، عملت ثماني ساعات.'),
+    LearningItem('A: Was hast du am Abend gemacht?', 'أ: ماذا فعلت في المساء؟'),
+    LearningItem('B: Ich habe gekocht und einen Film gesehen.', 'ب: طبخت وشاهدت فيلمًا.'),
+
+    // 6) أسئلة وأجوبة عن العمل والسيرة
+    LearningItem('Warum hat sich Felix beworben?', 'لماذا تقدم فيليكس للوظيفة؟ – Er hat eine Anzeige im Internet gesehen.'),
+    LearningItem('Wohin ist Felix gekommen?', 'إلى أين وصل فيليكس؟ – Er ist nach Berlin gekommen.'),
+    LearningItem('Was ist Felix von Beruf?', 'ما مهنة فيليكس؟ – Er arbeitet als Krankenpfleger.'),
+    LearningItem('Wo hat Lea gearbeitet?', 'أين عملت ليا؟ – Sie hat in einem Hotel in Spanien gearbeitet.'),
+    LearningItem('Wie hat Lea ihre Stelle gefunden?', 'كيف وجدت ليا وظيفتها؟ – Sie hat die Stelle online gefunden.'),
+    LearningItem('Wie lange war Claudia unterwegs?', 'كم استغرقت كلوديا في الطريق؟ – Früher hat sie täglich zwei Stunden gebraucht.'),
+    LearningItem('Wie lange braucht Claudia jetzt?', 'كم تحتاج كلوديا الآن؟ – Sie braucht nur fünfzehn Minuten.'),
+    LearningItem('Wie lange war Freddy arbeitslos?', 'كم ظل فريدي عاطلًا؟ – Er war zwei Jahre arbeitslos.'),
+    LearningItem('Wie hat Freddy die Stelle bekommen?', 'كيف حصل فريدي على الوظيفة؟ – Er hat die Chefin gefragt.'),
+
+    // 7) مكالمة هاتفية - طلب التحدث بشخص
+    LearningItem('A: Guten Tag, hier ist Claudia Lange.', 'أ: مرحبًا، معك كلوديا لانجه.'),
+    LearningItem('B: Firma Hölke, guten Tag. Sie sprechen mit Tom Müller.', 'ب: شركة هولكه، مرحبًا. تتحدث مع توم مولر.'),
+    LearningItem('A: Ich habe Ihre Anzeige gesehen. Sie suchen eine Sekretärin.', 'أ: رأيت إعلانكم. أنتم تبحثون عن سكرتيرة.'),
+    LearningItem('A: Ich habe eine Frage zu der Anzeige.', 'أ: لدي سؤال بخصوص الإعلان.'),
+    LearningItem('B: Tut mir leid, da kann ich Ihnen nicht helfen.', 'ب: آسف، لا أستطيع مساعدتك في ذلك.'),
+    LearningItem('B: Sie müssen mit Frau Selmitsch sprechen.', 'ب: يجب أن تتحدثي مع السيدة زيلمِتش.'),
+    LearningItem('A: Können Sie den Namen bitte wiederholen?', 'أ: هل يمكنك تكرار الاسم من فضلك؟'),
+    LearningItem('B: Selmitsch. S-E-L-M-I-T-S-C-H.', 'ب: زيلمِتش. تهجئة الاسم حرفًا حرفًا.'),
+    LearningItem('A: Können Sie mich mit Frau Selmitsch verbinden?', 'أ: هل يمكنك تحويلي إلى السيدة زيلمِتش؟'),
+    LearningItem('B: Frau Selmitsch ist heute leider nicht da.', 'ب: السيدة زيلمِتش غير موجودة اليوم للأسف.'),
+    LearningItem('B: Können Sie morgen noch einmal anrufen?', 'ب: هل يمكنك الاتصال مرة أخرى غدًا؟'),
+    LearningItem('A: Können Sie mir die Durchwahl geben?', 'أ: هل يمكنك إعطائي الرقم الداخلي؟'),
+    LearningItem('B: Ja, das ist die 4319.', 'ب: نعم، الرقم هو 4319.'),
+    LearningItem('A: Vielen Dank. Auf Wiederhören.', 'أ: شكرًا جزيلًا. إلى اللقاء.'),
+
+    // 8) مكالمة الفندق
+    LearningItem('A: Hotel am See, guten Tag. Sie sprechen mit Petra Kotke.', 'أ: فندق آم زي، مرحبًا. تتحدث مع بيترا كوتكه.'),
+    LearningItem('B: Guten Tag, mein Name ist Frederik Meyer.', 'ب: مرحبًا، اسمي فريدريك ماير.'),
+    LearningItem('B: Kann ich bitte mit Frau Weiß sprechen?', 'ب: هل يمكنني التحدث مع السيدة فايس؟'),
+    LearningItem('A: Frau Weiß ist heute leider nicht da.', 'أ: السيدة فايس غير موجودة اليوم للأسف.'),
+    LearningItem('B: Können Sie mir die Durchwahl von Frau Weiß geben?', 'ب: هل يمكنك إعطائي الرقم الداخلي للسيدة فايس؟'),
+    LearningItem('A: Ja, natürlich. Das ist die 791.', 'أ: نعم بالطبع. الرقم هو 791.'),
+    LearningItem('B: Vielen Dank. Auf Wiederhören.', 'ب: شكرًا جزيلًا. إلى اللقاء.'),
+
+    // 9) مكالمة الشركة والتحويل
+    LearningItem('A: Firma Goldmann, guten Tag.', 'أ: شركة جولدمان، مرحبًا.'),
+    LearningItem('B: Guten Tag, hier ist Laura Esposito.', 'ب: مرحبًا، معك لورا إسبوزيتو.'),
+    LearningItem('B: Können Sie mich bitte mit Frau Florin verbinden?', 'ب: هل يمكنك تحويلي إلى السيدة فلورين من فضلك؟'),
+    LearningItem('A: Frau Florin ist heute nicht da.', 'أ: السيدة فلورين غير موجودة اليوم.'),
+    LearningItem('A: Ich kann Sie mit Herrn Kowalschik verbinden.', 'أ: يمكنني تحويلك إلى السيد كوفالتشيك.'),
+    LearningItem('A: Er arbeitet mit Frau Florin zusammen.', 'أ: هو يعمل مع السيدة فلورين.'),
+    LearningItem('B: Können Sie das bitte buchstabieren?', 'ب: هل يمكنك تهجئة ذلك من فضلك؟'),
+    LearningItem('A: Gerne. Einen Moment.', 'أ: بالتأكيد. لحظة من فضلك.'),
+
+    // 10) مكالمة المطعم عن وظيفة الطاهي
+    LearningItem('A: Restaurant am Markt, guten Tag.', 'أ: مطعم آم ماركت، مرحبًا.'),
+    LearningItem('B: Guten Tag, mein Name ist Peter Wolan.', 'ب: مرحبًا، اسمي بيتر فولان.'),
+    LearningItem('B: Ist die Stelle als Koch noch frei?', 'ب: هل وظيفة الطاهي ما زالت شاغرة؟'),
+    LearningItem('A: Da müssen Sie mit Herrn Skrypalle sprechen.', 'أ: يجب أن تتحدث مع السيد سكريباله.'),
+    LearningItem('B: Entschuldigung, können Sie den Namen bitte wiederholen?', 'ب: عذرًا، هل يمكنك تكرار الاسم من فضلك؟'),
+    LearningItem('A: S-K-R-Y-P-A-L-L-E.', 'أ: تهجئة الاسم حرفًا حرفًا.'),
+    LearningItem('B: Ist Herr Skrypalle da?', 'ب: هل السيد سكريباله موجود؟'),
+    LearningItem('A: Nein, tut mir leid. Können Sie morgen noch einmal anrufen?', 'أ: لا، آسف. هل يمكنك الاتصال مرة أخرى غدًا؟'),
+    LearningItem('B: Ja, okay, das mache ich. Vielen Dank.', 'ب: نعم، حسنًا، سأفعل ذلك. شكرًا جزيلًا.'),
+
+    // 11) Jobs rund ums Jahr
+    LearningItem('Person 1: Ich arbeite jeden Sommer als Statist bei den Bregenzer Festspielen.', 'الشخص الأول: أعمل كل صيف ممثلًا إضافيًا في مهرجانات بريغنتس.'),
+    LearningItem('Ich bin kein Schauspieler und muss keinen Text lernen.', 'لست ممثلًا ولا يجب عليّ حفظ نص.'),
+    LearningItem('Ich bin jeden Abend auf der Bühne.', 'أكون على خشبة المسرح كل مساء.'),
+    LearningItem('Ich mag Opern sehr, aber man verdient nicht viel Geld.', 'أحب الأوبرا كثيرًا، لكن المرء لا يكسب مالًا كثيرًا.'),
+    LearningItem('Es ist mehr ein Hobby.', 'إنه أقرب إلى هواية.'),
+    LearningItem('Person 2: Meine Frau und ich haben einen Stand auf dem Striezelmarkt.', 'الشخص الثاني: أنا وزوجتي لدينا كشك في سوق شتريتسل.'),
+    LearningItem('Wir verkaufen den berühmten Dresdner Stollen.', 'نبيع كعكة دريسدن الشهيرة.'),
+    LearningItem('Die vier Wochen Arbeit machen jedes Jahr wieder Spaß.', 'أسابيع العمل الأربعة ممتعة كل عام.'),
+    LearningItem('Person 3: Ich arbeite jedes Jahr als Kellnerin auf dem Oktoberfest.', 'الشخص الثالث: أعمل كل عام نادلة في مهرجان أكتوبر.'),
+    LearningItem('Wir tragen schwere Gläser und brauchen viel Kraft.', 'نحمل أكوابًا ثقيلة ونحتاج إلى قوة كبيرة.'),
+    LearningItem('Nach der Arbeit bin ich sehr müde und alles tut weh.', 'بعد العمل أكون متعبة جدًا وكل شيء يؤلمني.'),
+    LearningItem('Aber ich verdiene in zweieinhalb Wochen viel Geld.', 'لكنني أكسب مالًا كثيرًا خلال أسبوعين ونصف.'),
+
+    // 12) فهم نصوص المهرجانات
+    LearningItem('Seit wann gibt es das Oktoberfest?', 'منذ متى يوجد مهرجان أكتوبر؟ – Seit 1810.'),
+    LearningItem('Wann beginnt das Oktoberfest?', 'متى يبدأ مهرجان أكتوبر؟ – Im September.'),
+    LearningItem('Wie lange dauert das Oktoberfest?', 'كم يستمر مهرجان أكتوبر؟ – Bis Anfang Oktober, ungefähr zwei bis drei Wochen.'),
+    LearningItem('Was kann man auf dem Oktoberfest machen?', 'ماذا يمكن أن نفعل في مهرجان أكتوبر؟ – Essen, trinken und Karussell fahren.'),
+    LearningItem('Wie viele Menschen arbeiten dort?', 'كم شخصًا يعمل هناك؟ – Ungefähr 13.000 Menschen.'),
+    LearningItem('Seit wann gibt es den Striezelmarkt?', 'منذ متى يوجد سوق شتريتسل؟ – Seit 1434.'),
+    LearningItem('Warum ist der Striezelmarkt besonders?', 'لماذا سوق شتريتسل مميز؟ – Er ist der älteste Weihnachtsmarkt in Deutschland.'),
+    LearningItem('Wie viele Besucher kommen jedes Jahr?', 'كم زائرًا يأتي كل عام؟ – Etwa 2,5 Millionen.'),
+    LearningItem('Was verkaufen die Händler?', 'ماذا يبيع التجار؟ – Sie verkaufen ihre Waren und Produkte.'),
+    LearningItem('Wann ist der Weihnachtsmarkt geöffnet?', 'متى يكون سوق عيد الميلاد مفتوحًا؟ – Von Ende November bis zum 24. Dezember.'),
+    LearningItem('Seit wann gibt es die Bregenzer Festspiele?', 'منذ متى توجد مهرجانات بريغنتس؟ – Seit 1946.'),
+    LearningItem('Wann finden die Festspiele statt?', 'متى تُقام المهرجانات؟ – Im Juli und August.'),
+    LearningItem('Was ist die besondere Attraktion?', 'ما عامل الجذب المميز؟ – Die Bühne im See.'),
+    LearningItem('Wie viele Zuschauer haben dort Platz?', 'كم متفرجًا يمكنه الجلوس هناك؟ – 7.000 Zuschauer.'),
+    LearningItem('Wie viele Menschen besuchen das Festival jährlich?', 'كم شخصًا يزور المهرجان سنويًا؟ – Ungefähr 250.000.'),
+
+    // 13) أسئلة عن الرأي والعمل
+    LearningItem('Was ist ein Vorteil von deinem Beruf?', 'ما ميزة مهنتك؟ – Ein Vorteil ist, dass ich viel lernen kann.'),
+    LearningItem('Was ist ein Nachteil von deinem Beruf?', 'ما عيب مهنتك؟ – Ein Nachteil ist, dass ich wenig Freizeit habe.'),
+    LearningItem('Bist du mit deiner Arbeit zufrieden?', 'هل أنت راضٍ عن عملك؟ – Ja, ich bin zufrieden.'),
+    LearningItem('Möchtest du im Ausland arbeiten?', 'هل تريد العمل في الخارج؟ – Ja, ich möchte im Ausland arbeiten.'),
+    LearningItem('Warum möchtest du im Ausland arbeiten?', 'لماذا تريد العمل في الخارج؟ – Weil ich meine Karriere aufbauen möchte.'),
+    LearningItem('Was ist dir wichtiger: Geld oder Freizeit?', 'ما الأهم بالنسبة لك: المال أم وقت الفراغ؟ – Für mich ist Freizeit wichtiger.'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 10 Modul 2 - Perfekt, Telefonieren und Feste',
+      words: words,
+      sentences: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+
+
+
+// Kapitel 11 – Modul 1
+// ثلاث شاشات: المفردات، الجمل والمحادثات، القواعد.
+// يعتمد هذا الملف على الكلاسات الموجودة بالفعل في المشروع:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa, CombinedLearningWidget
+// لا يحتوي هذا الملف على Modul 2.
+
+class Kapitel11Modul1CardsScreen extends StatelessWidget {
+  Kapitel11Modul1CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // 1. صفات الملابس والمقاس والشكل
+    LearningCard(primaryText: "eng", secondaryText: "ضيق"),
+    LearningCard(primaryText: "weit", secondaryText: "واسع"),
+    LearningCard(primaryText: "kurz", secondaryText: "قصير"),
+    LearningCard(primaryText: "lang", secondaryText: "طويل"),
+    LearningCard(primaryText: "schön", secondaryText: "جميل"),
+    LearningCard(primaryText: "hässlich", secondaryText: "قبيح"),
+    LearningCard(primaryText: "billig", secondaryText: "رخيص"),
+    LearningCard(primaryText: "teuer", secondaryText: "غالي"),
+    LearningCard(primaryText: "doof", secondaryText: "سيئ / سخيف"),
+    LearningCard(primaryText: "super", secondaryText: "رائع"),
+    LearningCard(primaryText: "schick", secondaryText: "أنيق"),
+    LearningCard(primaryText: "bunt", secondaryText: "مليء بالألوان"),
+    LearningCard(primaryText: "schrecklich", secondaryText: "فظيع"),
+    LearningCard(primaryText: "langweilig", secondaryText: "ممل"),
+    LearningCard(primaryText: "cool", secondaryText: "رائع / عصري"),
+    LearningCard(primaryText: "neu", secondaryText: "جديد"),
+    LearningCard(primaryText: "alt", secondaryText: "قديم"),
+    LearningCard(primaryText: "bequem", secondaryText: "مريح"),
+    LearningCard(primaryText: "glücklich", secondaryText: "سعيد"),
+    LearningCard(primaryText: "unglücklich", secondaryText: "غير سعيد / حزين"),
+    LearningCard(primaryText: "freundlich", secondaryText: "ودود"),
+    LearningCard(primaryText: "praktisch", secondaryText: "عملي"),
+
+    // 2. الملابس الأساسية
+    LearningCard(primaryText: "die Kleidung", secondaryText: "الملابس"),
+    LearningCard(primaryText: "das Kleid", secondaryText: "الفستان"),
+    LearningCard(primaryText: "der Rock", secondaryText: "التنورة"),
+    LearningCard(primaryText: "die Hose", secondaryText: "البنطلون"),
+    LearningCard(primaryText: "die Jeans", secondaryText: "الجينز"),
+    LearningCard(primaryText: "das Hemd", secondaryText: "القميص"),
+    LearningCard(primaryText: "das T-Shirt", secondaryText: "التيشيرت"),
+    LearningCard(primaryText: "die Bluse", secondaryText: "البلوزة"),
+    LearningCard(primaryText: "der Pullover", secondaryText: "البلوفر"),
+    LearningCard(primaryText: "das Sweatshirt", secondaryText: "السويت شيرت"),
+    LearningCard(primaryText: "der Anzug", secondaryText: "البدلة"),
+    LearningCard(primaryText: "das Sakko", secondaryText: "الجاكيت الرسمي"),
+    LearningCard(primaryText: "die Jacke", secondaryText: "الجاكيت"),
+    LearningCard(primaryText: "der Mantel", secondaryText: "المعطف"),
+    LearningCard(primaryText: "die Winterjacke", secondaryText: "جاكيت الشتاء"),
+    LearningCard(primaryText: "die Regenjacke", secondaryText: "جاكيت المطر"),
+    LearningCard(primaryText: "der Schlafanzug", secondaryText: "البيجامة"),
+    LearningCard(primaryText: "der Trainingsanzug", secondaryText: "البدلة الرياضية"),
+    LearningCard(primaryText: "der Badeanzug", secondaryText: "مايوه قطعة واحدة"),
+    LearningCard(primaryText: "die Badehose", secondaryText: "شورت السباحة"),
+    LearningCard(primaryText: "die Unterhose", secondaryText: "الملابس الداخلية"),
+    LearningCard(primaryText: "der BH", secondaryText: "حمالة الصدر"),
+    LearningCard(primaryText: "die Boxershorts", secondaryText: "بوكسر"),
+    LearningCard(primaryText: "die Socke", secondaryText: "الشراب"),
+    LearningCard(primaryText: "die Socken", secondaryText: "الجوارب"),
+    LearningCard(primaryText: "der Schuh", secondaryText: "الحذاء"),
+    LearningCard(primaryText: "die Schuhe", secondaryText: "الأحذية"),
+    LearningCard(primaryText: "der Sportschuh", secondaryText: "حذاء رياضي"),
+    LearningCard(primaryText: "der Wanderschuh", secondaryText: "حذاء المشي والرحلات"),
+    LearningCard(primaryText: "der Stiefel", secondaryText: "البوت"),
+    LearningCard(primaryText: "die Sandale", secondaryText: "الصندل"),
+    LearningCard(primaryText: "der Hut", secondaryText: "القبعة"),
+    LearningCard(primaryText: "die Mütze", secondaryText: "طاقية / قبعة صوف"),
+    LearningCard(primaryText: "die Kappe", secondaryText: "كاب"),
+    LearningCard(primaryText: "der Schal", secondaryText: "الكوفية / الوشاح"),
+    LearningCard(primaryText: "das Tuch", secondaryText: "وشاح / قطعة قماش"),
+    LearningCard(primaryText: "der Handschuh", secondaryText: "القفاز"),
+    LearningCard(primaryText: "der Gürtel", secondaryText: "الحزام"),
+    LearningCard(primaryText: "die Krawatte", secondaryText: "الكرافتة"),
+    LearningCard(primaryText: "die Uhr", secondaryText: "الساعة"),
+    LearningCard(primaryText: "die Sonnenbrille", secondaryText: "النظارة الشمسية"),
+    LearningCard(primaryText: "die Tasche", secondaryText: "الحقيبة"),
+    LearningCard(primaryText: "die Einkaufstasche", secondaryText: "حقيبة التسوق"),
+
+    // 3. أماكن التسوق
+    LearningCard(primaryText: "das Geschäft", secondaryText: "المحل / المتجر"),
+    LearningCard(primaryText: "das Kleidergeschäft", secondaryText: "محل الملابس"),
+    LearningCard(primaryText: "das Kaufhaus", secondaryText: "المتجر الكبير / المول"),
+    LearningCard(primaryText: "der Markt", secondaryText: "السوق"),
+    LearningCard(primaryText: "der Supermarkt", secondaryText: "السوبر ماركت"),
+    LearningCard(primaryText: "das Internet", secondaryText: "الإنترنت"),
+    LearningCard(primaryText: "der Secondhandladen", secondaryText: "محل الملابس المستعملة"),
+    LearningCard(primaryText: "das Schaufenster", secondaryText: "واجهة عرض المحل"),
+    LearningCard(primaryText: "die Umkleidekabine", secondaryText: "غرفة قياس الملابس"),
+    LearningCard(primaryText: "der Spiegel", secondaryText: "المرآة"),
+    LearningCard(primaryText: "die Kasse", secondaryText: "الكاشير / صندوق الدفع"),
+    LearningCard(primaryText: "die Rolltreppe", secondaryText: "السلم الكهربائي"),
+    LearningCard(primaryText: "der Stock", secondaryText: "الطابق"),
+    LearningCard(primaryText: "das Erdgeschoss", secondaryText: "الطابق الأرضي"),
+    LearningCard(primaryText: "die Abteilung", secondaryText: "القسم"),
+    LearningCard(primaryText: "der Preis", secondaryText: "السعر"),
+    LearningCard(primaryText: "die Größe", secondaryText: "المقاس"),
+    LearningCard(primaryText: "die Farbe", secondaryText: "اللون"),
+    LearningCard(primaryText: "der Warenkorb", secondaryText: "سلة المشتريات"),
+
+    // 4. أفعال الملابس والتسوق
+    LearningCard(primaryText: "anziehen", secondaryText: "يرتدي / يلبس"),
+    LearningCard(primaryText: "anhaben", secondaryText: "يكون مرتديًا"),
+    LearningCard(primaryText: "tragen", secondaryText: "يرتدي / يحمل"),
+    LearningCard(primaryText: "aussehen", secondaryText: "يبدو / يظهر بمظهر"),
+    LearningCard(primaryText: "anprobieren", secondaryText: "يجرب الملابس"),
+    LearningCard(primaryText: "passen", secondaryText: "يناسب المقاس"),
+    LearningCard(primaryText: "stehen", secondaryText: "يليق بشخص (عن الملابس)"),
+    LearningCard(primaryText: "gefallen", secondaryText: "يعجب شخصًا"),
+    LearningCard(primaryText: "finden", secondaryText: "يجد / يرى أن"),
+    LearningCard(primaryText: "kaufen", secondaryText: "يشتري"),
+    LearningCard(primaryText: "einkaufen", secondaryText: "يتسوق"),
+    LearningCard(primaryText: "verkaufen", secondaryText: "يبيع"),
+    LearningCard(primaryText: "bestellen", secondaryText: "يطلب / يشتري بالطلب"),
+    LearningCard(primaryText: "bezahlen", secondaryText: "يدفع"),
+    LearningCard(primaryText: "kosten", secondaryText: "يكلّف / سعره"),
+    LearningCard(primaryText: "umtauschen", secondaryText: "يستبدل"),
+    LearningCard(primaryText: "zurückschicken", secondaryText: "يعيد إرساله"),
+    LearningCard(primaryText: "empfehlen", secondaryText: "ينصح بـ / يوصي بـ"),
+    LearningCard(primaryText: "entdecken", secondaryText: "يكتشف"),
+    LearningCard(primaryText: "erzählen", secondaryText: "يحكي"),
+    LearningCard(primaryText: "verstehen", secondaryText: "يفهم"),
+    LearningCard(primaryText: "lachen", secondaryText: "يضحك"),
+    LearningCard(primaryText: "sich unterhalten", secondaryText: "يتحدث / يتبادل الحديث"),
+    LearningCard(primaryText: "sprechen", secondaryText: "يتحدث"),
+    LearningCard(primaryText: "warten", secondaryText: "ينتظر"),
+    LearningCard(primaryText: "mitkommen", secondaryText: "يأتي مع"),
+    LearningCard(primaryText: "aufstehen", secondaryText: "ينهض / يستيقظ"),
+    LearningCard(primaryText: "ankommen", secondaryText: "يصل"),
+    LearningCard(primaryText: "umsteigen", secondaryText: "يبدّل وسيلة المواصلات"),
+
+    // 5. كلمات وتعبيرات مهمة
+    LearningCard(primaryText: "Was ziehe ich an?", secondaryText: "ماذا أرتدي؟"),
+    LearningCard(primaryText: "zum Anziehen", secondaryText: "للارتداء"),
+    LearningCard(primaryText: "die Einladung", secondaryText: "الدعوة"),
+    LearningCard(primaryText: "die Hochzeit", secondaryText: "حفل الزفاف"),
+    LearningCard(primaryText: "der Anlass", secondaryText: "المناسبة"),
+    LearningCard(primaryText: "egal", secondaryText: "لا يهم / على أي حال"),
+    LearningCard(primaryText: "hoffentlich", secondaryText: "آمل أن"),
+    LearningCard(primaryText: "vielleicht", secondaryText: "ربما"),
+    LearningCard(primaryText: "leider", secondaryText: "للأسف"),
+    LearningCard(primaryText: "echt", secondaryText: "حقًا / فعلًا"),
+    LearningCard(primaryText: "überhaupt nicht", secondaryText: "إطلاقًا / أبدًا"),
+    LearningCard(primaryText: "viel zu", secondaryText: "أكثر من اللازم"),
+    LearningCard(primaryText: "ganz rechts", secondaryText: "في أقصى اليمين"),
+    LearningCard(primaryText: "daneben", secondaryText: "بجواره"),
+    LearningCard(primaryText: "zur Kasse", secondaryText: "إلى الكاشير"),
+    LearningCard(primaryText: "im Warenkorb", secondaryText: "في سلة المشتريات"),
+    LearningCard(primaryText: "Secondhand", secondaryText: "ملابس مستعملة"),
+    LearningCard(primaryText: "sowohl ... als auch", secondaryText: "كلاهما ... وكذلك"),
+    LearningCard(primaryText: "je nach Anlass", secondaryText: "حسب المناسبة"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Kapitel 11 Modul 1 - مفردات الملابس والتسوق",
+      cards: cards,
+    );
+  }
+}
+
+
+// ======================================================
+// 2. شاشة الجمل والمحادثات – Kapitel 11 Modul 1
+// ======================================================
+
+class Kapitel11Modul1SentencesScreen extends StatelessWidget {
+  Kapitel11Modul1SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // 1. وصف الصور A-H
+    ItemCard(english: "Ein Mädchen und ein Junge sitzen zusammen in einem Café.",
+        arabic: "فتاة وولد يجلسان معًا في مقهى."),
+    ItemCard(english: "Das Mädchen arbeitet am Laptop, der Junge trinkt ein Glas Saft.",
+        arabic: "الفتاة تعمل على اللابتوب، والولد يشرب كوبًا من العصير."),
+    ItemCard(english: "Auf dem Handy erscheint eine Nachricht: Heute Party! Bis später!",
+        arabic: "تظهر رسالة على هاتفها: حفلة اليوم! أراك لاحقًا!"),
+    ItemCard(english: "Wir gehen heute Abend auf die Party, oder?",
+        arabic: "سنذهب إلى الحفلة مساء اليوم، أليس كذلك؟"),
+    ItemCard(english: "Klar, ich freue mich schon!",
+        arabic: "بالتأكيد، أنا متحمس بالفعل!"),
+    ItemCard(english: "Wie findest du die Hose?",
+        arabic: "ما رأيك في البنطلون؟"),
+    ItemCard(english: "Steht dir gut! Ich probiere auch noch eine an.",
+        arabic: "إنه يليق بك! سأجرب واحدًا آخر أيضًا."),
+    ItemCard(english: "Warte auf mich! Ich komme gleich nach!",
+        arabic: "انتظرني! سألحق بك حالًا!"),
+    ItemCard(english: "Das Kleid gefällt mir. Ich probiere es an.",
+        arabic: "الفستان يعجبني. سأجربه."),
+    ItemCard(english: "Das Hemd steht Ihnen sehr gut!",
+        arabic: "القميص يليق بحضرتك جدًا!"),
+    ItemCard(english: "Ich habe das Hemd genommen. Und du?",
+        arabic: "اخترت القميص. وأنت؟"),
+    ItemCard(english: "Ich habe das Kleid gekauft.",
+        arabic: "اشتريت الفستان."),
+    ItemCard(english: "Der Einkauf war echt toll.",
+        arabic: "التسوق كان رائعًا فعلًا."),
+    ItemCard(english: "Ja, das hat Spaß gemacht!",
+        arabic: "نعم، لقد كان ذلك ممتعًا!"),
+    ItemCard(english: "Die Musik ist super! Lass uns weiter tanzen!",
+        arabic: "الموسيقى رائعة! هيا نواصل الرقص!"),
+
+    // 2. وصف الملابس وما نرتديه
+    ItemCard(english: "Zu Hause trage ich meistens einen Pullover und eine bequeme Jogginghose.",
+        arabic: "في المنزل أرتدي غالبًا بلوفرًا وبنطلونًا رياضيًا مريحًا."),
+    ItemCard(english: "Bei der Arbeit oder in der Schule trage ich oft einen Anzug oder ein Hemd mit Jeans.",
+        arabic: "في العمل أو المدرسة أرتدي غالبًا بدلة أو قميصًا مع جينز."),
+    ItemCard(english: "Eine Krawatte ziehe ich nur selten an.",
+        arabic: "نادراً ما أرتدي كرافتة."),
+    ItemCard(english: "Beim Sport trage ich Sportschuhe, ein T-Shirt und eine Sporthose.",
+        arabic: "أثناء الرياضة أرتدي حذاءً رياضيًا وتيشيرت وبنطلونًا رياضيًا."),
+    ItemCard(english: "Beim Ausgehen ziehe ich gern ein schönes Kleid oder ein Hemd mit Jacke an.",
+        arabic: "عند الخروج أحب ارتداء فستان جميل أو قميص مع جاكيت."),
+    ItemCard(english: "Was ziehe ich nur an?",
+        arabic: "ماذا أرتدي يا ترى؟"),
+    ItemCard(english: "Das Hemd und die Hose stehen Ihnen sehr gut.",
+        arabic: "القميص والبنطلون يليقان بحضرتك جدًا."),
+    ItemCard(english: "Das T-Shirt ist zu weit und viel zu lang.",
+        arabic: "التيشيرت واسع جدًا وطويل أكثر من اللازم."),
+    ItemCard(english: "Ich muss einkaufen. Hoffentlich finde ich hier etwas.",
+        arabic: "يجب أن أتسوق. آمل أن أجد شيئًا هنا."),
+    ItemCard(english: "Oh, hallo! Was machst du denn hier?",
+        arabic: "أوه، مرحبًا! ماذا تفعل هنا؟"),
+    ItemCard(english: "Das ist aber schön und teuer.",
+        arabic: "هذا جميل، لكنه غالي."),
+    ItemCard(english: "Egal, ich kaufe es.",
+        arabic: "لا يهم، سأشتريه."),
+    ItemCard(english: "Der Rock ist zu kurz und die Hose ist zu eng.",
+        arabic: "التنورة قصيرة جدًا والبنطلون ضيق جدًا."),
+    ItemCard(english: "Du siehst aber toll aus.",
+        arabic: "لكنك تبدو رائعًا."),
+    ItemCard(english: "Das macht 119 Euro, bitte.",
+        arabic: "الحساب 119 يورو، من فضلك."),
+
+    // 3. المحادثة في الحفلة
+    ItemCard(english: "Hallo Hanna! Hallo Felix! Alles klar?",
+        arabic: "مرحبًا هانا! مرحبًا فيليكس! هل كل شيء بخير؟"),
+    ItemCard(english: "Die Party ist toll. Danke für die Einladung.",
+        arabic: "الحفلة رائعة. شكرًا على الدعوة."),
+    ItemCard(english: "Wow, Hanna, das Kleid ist echt schön.",
+        arabic: "واو يا هانا، الفستان جميل فعلًا."),
+    ItemCard(english: "Danke, es ist ganz neu.",
+        arabic: "شكرًا، إنه جديد تمامًا."),
+    ItemCard(english: "Ich war extra noch einkaufen.",
+        arabic: "ذهبت خصيصًا للتسوق."),
+    ItemCard(english: "Ein neues T-Shirt. Es ist da hinten in der Tüte.",
+        arabic: "تيشيرت جديد. إنه هناك في الكيس."),
+    ItemCard(english: "Aber das T-Shirt muss warten. Felix und ich wollen tanzen.",
+        arabic: "لكن التيشيرت يمكنه الانتظار. أنا وفيليكس نريد أن نرقص."),
+    ItemCard(english: "Ach so. Na, dann viel Spaß!",
+        arabic: "آه، فهمت. حسنًا، استمتعا بوقت سعيد!"),
+
+    // 4. محادثة اختيار الملابس لحفل زفاف
+    ItemCard(english: "Schau mal, kann ich das anziehen?",
+        arabic: "انظر، هل يمكنني ارتداء هذا؟"),
+    ItemCard(english: "Klar, das steht dir gut, auch auf einer Hochzeit.",
+        arabic: "بالتأكيد، هذا يليق بك، حتى في حفل زفاف."),
+    ItemCard(english: "Wer heiratet denn?",
+        arabic: "من الذي سيتزوج؟"),
+    ItemCard(english: "Meine Chefin.",
+        arabic: "مديرتي."),
+    ItemCard(english: "Nee, das geht nicht.",
+        arabic: "لا، هذا لا يصلح."),
+    ItemCard(english: "Und wie findest du das?",
+        arabic: "وما رأيك في هذا؟"),
+    ItemCard(english: "Schon besser.",
+        arabic: "هذا أفضل."),
+    ItemCard(english: "Zu einer Hochzeit trägst du am besten einen Anzug.",
+        arabic: "من الأفضل أن ترتدي بدلة في حفل الزفاف."),
+    ItemCard(english: "Das Hemd ist schick.",
+        arabic: "القميص أنيق."),
+    ItemCard(english: "Ich gehe klettern. Das sieht man doch.",
+        arabic: "سأذهب لتسلق الجبال. هذا واضح."),
+    ItemCard(english: "Ihr seht toll zusammen aus.",
+        arabic: "أنتما تبدوان رائعين معًا."),
+
+    // 5. السؤال عن مكان شراء الملابس
+    ItemCard(english: "Wo kaufst du Kleidung?",
+        arabic: "أين تشتري الملابس؟"),
+    ItemCard(english: "Ich kaufe meine Kleidung im Internet.",
+        arabic: "أشتري ملابسي من الإنترنت."),
+    ItemCard(english: "Ich kaufe meine Kleidung im Kleidergeschäft.",
+        arabic: "أشتري ملابسي من محل الملابس."),
+    ItemCard(english: "Ich kaufe sowohl online als auch im Geschäft.",
+        arabic: "أشتري من الإنترنت ومن المتجر أيضًا."),
+    ItemCard(english: "Viele Leute kaufen ihre Kleidung lieber im Geschäft als online.",
+        arabic: "كثير من الناس يفضلون شراء ملابسهم من المتجر بدلًا من الإنترنت."),
+    ItemCard(english: "Im Kaufhaus gibt es verschiedene Marken an einem Ort.",
+        arabic: "في المتجر الكبير توجد ماركات مختلفة في مكان واحد."),
+    ItemCard(english: "Viele Leute kaufen Kleidung auch im Supermarkt.",
+        arabic: "كثير من الناس يشترون الملابس أيضًا من السوبر ماركت."),
+    ItemCard(english: "Kleider im Supermarkt sind oft sehr billig.",
+        arabic: "الملابس في السوبر ماركت غالبًا رخيصة جدًا."),
+    ItemCard(english: "Auf dem Markt gibt es neue Kleidung oder Secondhand.",
+        arabic: "في السوق توجد ملابس جديدة أو مستعملة."),
+
+    // 6. حوار التسوق عبر الإنترنت
+    ItemCard(english: "Mensch, ich brauche echt was Neues zum Anziehen.",
+        arabic: "يا إلهي، أنا فعلًا أحتاج شيئًا جديدًا أرتديه."),
+    ItemCard(english: "Schau doch mal im Internet. Da gibt's super Sachen.",
+        arabic: "ألقِ نظرة على الإنترنت، هناك أشياء رائعة."),
+    ItemCard(english: "Gut, dann mache ich das gleich mal.",
+        arabic: "حسنًا، سأفعل ذلك حالًا."),
+    ItemCard(english: "Dieses T-Shirt ist doch total schön.",
+        arabic: "هذا التيشيرت جميل جدًا."),
+    ItemCard(english: "Welches? Das T-Shirt ganz rechts in Schwarz.",
+        arabic: "أي واحد؟ التيشيرت الموجود في أقصى اليمين باللون الأسود."),
+    ItemCard(english: "Und wie wäre dieses Hemd hier?",
+        arabic: "وما رأيك في هذا القميص هنا؟"),
+    ItemCard(english: "Das sieht doch toll aus.",
+        arabic: "هذا يبدو رائعًا."),
+    ItemCard(english: "Also wirklich nicht. Das ist ja schrecklich.",
+        arabic: "لا، بالتأكيد لا. هذا فظيع."),
+    ItemCard(english: "Der Pullover ist doch toll.",
+        arabic: "البلوفر رائع، أليس كذلك؟"),
+    ItemCard(english: "Nee, der ist viel zu bunt. Das mag ich nicht.",
+        arabic: "لا، إنه مليء بالألوان أكثر من اللازم. لا أحب ذلك."),
+    ItemCard(english: "Du magst immer nur Schwarz oder Grau.",
+        arabic: "أنت دائمًا تحب الأسود أو الرمادي فقط."),
+    ItemCard(english: "Diese Hose ist super, oder?",
+        arabic: "هذا البنطلون رائع، أليس كذلك؟"),
+    ItemCard(english: "Das finde ich echt langweilig.",
+        arabic: "أجد ذلك مملًا فعلًا."),
+    ItemCard(english: "Schau mal, die Jeans. Die sieht gut aus.",
+        arabic: "انظر إلى الجينز. يبدو جيدًا."),
+    ItemCard(english: "Welche meinst du? Diese hier?",
+        arabic: "أي واحدة تقصد؟ هذه هنا؟"),
+    ItemCard(english: "Nee, die mag ich überhaupt nicht.",
+        arabic: "لا، لا أحبها إطلاقًا."),
+    ItemCard(english: "Was suchst du eigentlich?",
+        arabic: "ما الذي تبحث عنه أصلًا؟"),
+    ItemCard(english: "Ich brauche einfach mal wieder was Neues. Irgendwas Cooles.",
+        arabic: "أنا فقط أحتاج شيئًا جديدًا مرة أخرى، أي شيء عصري."),
+    ItemCard(english: "Wie findest du diesen Hut hier?",
+        arabic: "ما رأيك في هذه القبعة هنا؟"),
+    ItemCard(english: "Der ist super. Und dann brauche ich noch ein T-Shirt in Schwarz.",
+        arabic: "إنها رائعة. وأحتاج أيضًا إلى تيشيرت باللون الأسود."),
+    ItemCard(english: "Hut und T-Shirt in den Warenkorb und zur Kasse gehen. Fertig.",
+        arabic: "نضع القبعة والتيشيرت في سلة المشتريات ثم نذهب إلى الدفع. انتهى."),
+    ItemCard(english: "Andreas bestellt einen Hut und ein schwarzes T-Shirt.",
+        arabic: "أندرياس يطلب قبعة وتيشيرت أسود."),
+
+    // 7. حوار عن الملابس التي تم شراؤها وإرجاعها
+    ItemCard(english: "Andreas hat online einen Hut bestellt.",
+        arabic: "طلب أندرياس قبعة عبر الإنترنت."),
+    ItemCard(english: "Der Hut ist angekommen und hat im Internet toll ausgesehen.",
+        arabic: "وصلت القبعة وكانت تبدو رائعة على الإنترنت."),
+    ItemCard(english: "Jana hat ein schwarzes T-Shirt gefunden und gleich gekauft.",
+        arabic: "وجدت يانا تيشيرت أسود واشترته فورًا."),
+    ItemCard(english: "Andreas hat ihr das T-Shirt empfohlen.",
+        arabic: "أندرياس نصحها بشراء التيشيرت."),
+    ItemCard(english: "Das hast du schon erzählt.",
+        arabic: "لقد حكيت ذلك بالفعل."),
+    ItemCard(english: "Ohne Hut siehst du besser aus.",
+        arabic: "تبدو أفضل من دون القبعة."),
+    ItemCard(english: "Ich habe auch online Kleidung gekauft, aber sie hat nicht gepasst.",
+        arabic: "اشتريت ملابس من الإنترنت أيضًا، لكنها لم تكن مناسبة."),
+    ItemCard(english: "Deshalb habe ich alles zurückgeschickt oder umgetauscht.",
+        arabic: "لذلك أعدت كل شيء أو استبدلته."),
+    ItemCard(english: "Wo hast du den Hut entdeckt?",
+        arabic: "أين وجدت القبعة؟"),
+    ItemCard(english: "Wie viel hast du bezahlt?",
+        arabic: "كم دفعت؟"),
+    ItemCard(english: "Der Hut hat 29 Euro gekostet.",
+        arabic: "سعر القبعة كان 29 يورو."),
+
+    // 8. أسئلة وجمل مفيدة داخل المتجر
+    ItemCard(english: "Entschuldigung, ich suche Sportschuhe. Wo finde ich die?",
+        arabic: "عذرًا، أبحث عن حذاء رياضي. أين أجده؟"),
+    ItemCard(english: "Im dritten Stock.",
+        arabic: "في الطابق الثالث."),
+    ItemCard(english: "Kann ich Ihnen helfen?",
+        arabic: "هل يمكنني مساعدتك؟ (بصيغة الاحترام)"),
+    ItemCard(english: "Ich suche eine Winterjacke.",
+        arabic: "أبحث عن جاكيت شتوي."),
+    ItemCard(english: "Welche Größe haben Sie?",
+        arabic: "ما المقاس الذي تريده؟"),
+    ItemCard(english: "Größe 42.",
+        arabic: "المقاس 42."),
+    ItemCard(english: "Wie gefällt Ihnen diese Jacke?",
+        arabic: "ما رأيك في هذا الجاكيت؟"),
+    ItemCard(english: "Die Farbe gefällt mir nicht so gut.",
+        arabic: "اللون لا يعجبني كثيرًا."),
+    ItemCard(english: "Gibt es diesen Pullover auch in Blau?",
+        arabic: "هل يوجد هذا البلوفر باللون الأزرق أيضًا؟"),
+    ItemCard(english: "Nein, tut mir leid. Nur in Grau.",
+        arabic: "لا، آسف. يوجد باللون الرمادي فقط."),
+    ItemCard(english: "Wie viel kostet dieses Kleid?",
+        arabic: "كم سعر هذا الفستان؟"),
+    ItemCard(english: "Ich sehe keinen Preis.",
+        arabic: "لا أرى سعرًا."),
+    ItemCard(english: "Moment, 59,90 Euro.",
+        arabic: "لحظة، 59.90 يورو."),
+    ItemCard(english: "Wie finden Sie diese Bluse?",
+        arabic: "ما رأيك في هذه البلوزة؟"),
+    ItemCard(english: "Schön, aber sie ist zu teuer.",
+        arabic: "جميلة، لكنها غالية جدًا."),
+    ItemCard(english: "Haben Sie auch Wanderschuhe?",
+        arabic: "هل لديكم أحذية للمشي والرحلات أيضًا؟"),
+    ItemCard(english: "Nein, leider nicht. Aber im Sportgeschäft finden Sie Wanderschuhe.",
+        arabic: "لا، للأسف. لكنك ستجد أحذية الرحلات في متجر الرياضة."),
+    ItemCard(english: "Danke. Gern geschehen!",
+        arabic: "شكرًا. على الرحب والسعة!"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Kapitel 11 Modul 1 - Einkaufen und Kleidung",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+
+// ======================================================
+// 3. شاشة القواعد – Kapitel 11 Modul 1
+// ======================================================
+
+class GrammatikKapitel11Modul1Screen extends StatelessWidget {
+  GrammatikKapitel11Modul1Screen({super.key});
+
+  final List<LearningItem> words = [
+    // 1. Welcher? – Dieser
+    LearningItem(
+      primaryText: "➤ 1. أدوات السؤال والإشارة Welcher? – Dieser",
+      secondaryText: "نستخدم welcher / welches / welche للسؤال عن شيء محدد، ونستخدم dieser / dieses / diese للإشارة إلى شيء محدد. تتغير الصيغة حسب جنس الاسم وحالته الإعرابية.",
+    ),
+    LearningItem(
+      primaryText: "Nominativ مع der",
+      secondaryText: "Welcher Mantel? = أي معطف؟\nDieser Mantel. = هذا المعطف.\nمثال: Dieser Mantel ist schön. = هذا المعطف جميل.",
+    ),
+    LearningItem(
+      primaryText: "Nominativ مع das",
+      secondaryText: "Welches Kleid? = أي فستان؟\nDieses Kleid. = هذا الفستان.\nمثال: Dieses Kleid ist sehr schön. = هذا الفستان جميل جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Nominativ مع die",
+      secondaryText: "Welche Jacke? = أي جاكيت؟\nDiese Jacke. = هذا الجاكيت.\nمثال: Diese Jacke ist teuer. = هذا الجاكيت غالي.",
+    ),
+    LearningItem(
+      primaryText: "Nominativ مع الجمع",
+      secondaryText: "Welche Schuhe? = أي أحذية؟\nDiese Schuhe. = هذه الأحذية.\nمثال: Diese Schuhe sind bequem. = هذه الأحذية مريحة.",
+    ),
+    LearningItem(
+      primaryText: "Akkusativ مع der → den",
+      secondaryText: "عندما يكون الاسم مذكرًا مفعولًا به في Akkusativ تتغير أداة السؤال من welcher إلى welchen، وأداة الإشارة من dieser إلى diesen.\nWelchen Mantel kaufst du? = أي معطف تشتري؟\nIch kaufe diesen Mantel. = أشتري هذا المعطف.",
+    ),
+    LearningItem(
+      primaryText: "Akkusativ مع das",
+      secondaryText: "لا تتغير الصيغة مع الاسم المحايد: welches / dieses.\nWelches Kleid kaufst du? = أي فستان تشتري؟\nIch kaufe dieses Kleid. = أشتري هذا الفستان.",
+    ),
+    LearningItem(
+      primaryText: "Akkusativ مع die والجمع",
+      secondaryText: "تبقى الصيغة welche / diese مع المؤنث والجمع.\nWelche Jacke nimmst du? = أي جاكيت تأخذ؟\nIch nehme diese Jacke. = آخذ هذا الجاكيت.\nWelche Schuhe kaufst du? = أي أحذية تشتري؟\nIch kaufe diese Schuhe. = أشتري هذه الأحذية.",
+    ),
+    LearningItem(
+      primaryText: "جدول مختصر: Nominativ",
+      secondaryText: "der Mantel → welcher / dieser\n"
+          "das Kleid → welches / dieses\n"
+          "die Jacke → welche / diese\n"
+          "die Schuhe (Plural) → welche / diese",
+    ),
+    LearningItem(
+      primaryText: "جدول مختصر: Akkusativ",
+      secondaryText: "den Mantel → welchen / diesen\n"
+          "das Kleid → welches / dieses\n"
+          "die Jacke → welche / diese\n"
+          "die Schuhe (Plural) → welche / diese",
+    ),
+    LearningItem(
+      primaryText: "كيف أفرق بين Nominativ و Akkusativ؟",
+      secondaryText: "Nominativ هو الفاعل، أي من يقوم بالفعل أو الشيء الذي نتحدث عنه.\nAkkusativ هو المفعول به المباشر، أي الشيء الذي يقع عليه الفعل.\nمثال Nominativ: Dieser Mantel ist schön. = هذا المعطف جميل.\nمثال Akkusativ: Ich nehme diesen Mantel. = أنا آخذ هذا المعطف.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة إضافية على welcher / dieser",
+      secondaryText: "Welchen Laptop möchtest du kaufen? = أي لابتوب تريد أن تشتري؟\nIch kaufe diesen Laptop. = سأشتري هذا اللابتوب.\nWelches Buch liest du? = أي كتاب تقرأ؟\nIch lese dieses Buch. = أقرأ هذا الكتاب.\nWie findest du diesen Platz? = ما رأيك في هذا المكان؟",
+    ),
+
+    // 2. Dativ والضمائر الشخصية
+    LearningItem(
+      primaryText: "➤ 2. حالة Dativ – المجرور",
+      secondaryText: "Dativ هي الحالة الإعرابية الثالثة في الألمانية، والسؤال الذي نستخدمه لمعرفة صاحبها هو Wem? بمعنى: لمن؟ أو مَن الذي يقع عليه أثر الفعل بصورة غير مباشرة؟",
+    ),
+    LearningItem(
+      primaryText: "ضمائر Dativ",
+      secondaryText: "ich → mir = لي / أنا\n"
+          "du → dir = لك / أنت\n"
+          "er → ihm = له\n"
+          "sie (مفرد) → ihr = لها\n"
+          "es → ihm = له / لها لغير العاقل المحايد\n"
+          "wir → uns = لنا\n"
+          "ihr → euch = لكم\n"
+          "sie (جمع) → ihnen = لهم\n"
+          "Sie (احترام) → Ihnen = لحضرتك / لحضراتكم",
+    ),
+    LearningItem(
+      primaryText: "كيف أتعرف على Dativ؟",
+      secondaryText: "ابحث عن الفعل الذي يحتاج Dativ ثم اسأل: Wem? مثال: Der Pullover passt mir nicht. = لمن لا يناسب البلوفر؟ mir، إذن mir في Dativ.",
+    ),
+    LearningItem(
+      primaryText: "الفعل helfen + Dativ",
+      secondaryText: "helfen = يساعد، والشخص الذي نساعده يأتي في Dativ.\nKann ich Ihnen helfen? = هل يمكنني مساعدتك؟\nIch helfe dir. = أنا أساعدك.\nDie Lehrerin hilft mir. = المعلمة تساعدني.",
+    ),
+    LearningItem(
+      primaryText: "الفعل danken + Dativ",
+      secondaryText: "danken = يشكر، والشخص الذي نشكره يأتي في Dativ.\nIch danke dir. = أشكرك.\nIch danke Ihnen. = أشكر حضرتك.",
+    ),
+    LearningItem(
+      primaryText: "الفعل gehören + Dativ",
+      secondaryText: "gehören = يخص / ملك لـ، وصاحب الشيء يأتي في Dativ.\nDas Auto gehört ihm. = السيارة تخصه.\nDas Buch gehört mir. = الكتاب يخصني.",
+    ),
+    LearningItem(
+      primaryText: "الفعل passen + Dativ",
+      secondaryText: "passen = يناسب من حيث المقاس أو الملاءمة، والشخص يأتي في Dativ.\nDer Pullover passt mir nicht. = البلوفر لا يناسبني.\nDie Hose passt dir gut. = البنطلون يناسبك.",
+    ),
+    LearningItem(
+      primaryText: "الفعل gefallen + Dativ",
+      secondaryText: "gefallen = يعجب شخصًا. الشيء الذي يعجب هو الفاعل، والشخص الذي يعجبه الشيء يأتي في Dativ.\nDas Hemd gefällt mir. = القميص يعجبني.\nGefällt dir die Jacke? = هل يعجبك الجاكيت؟",
+    ),
+    LearningItem(
+      primaryText: "الفعل stehen + Dativ",
+      secondaryText: "stehen مع الملابس تعني يليق بشخص، والشخص يأتي في Dativ.\nDie Jacke steht mir. = الجاكيت يليق بي.\nDas Hemd steht Ihnen sehr gut. = القميص يليق بحضرتك جدًا.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة على ضمائر Dativ",
+      secondaryText: "Das Hemd gefällt mir. = القميص يعجبني.\nBrauchst du Hilfe? Ich kann dir helfen. = هل تحتاج مساعدة؟ أستطيع مساعدتك.\nDas Auto gehört ihm. = السيارة تخصه.\nIch danke ihr. = أنا أشكرها.\nKönnt ihr uns helfen? = هل تستطيعون مساعدتنا؟\nJa, wir helfen euch. = نعم، نحن نساعدكم.",
+    ),
+
+    // 3. الأفعال الثلاثة: anziehen / anhaben / tragen
+    LearningItem(
+      primaryText: "➤ 3. الفرق بين anziehen – anhaben – tragen",
+      secondaryText: "anziehen = يرتدي / يقوم بارتداء الملابس، ويركز على فعل ارتداء الملابس.\nanhaben = يكون مرتديًا شيئًا بالفعل، ويصف الحالة.\ntragen = يرتدي أو يحمل، ويصف ما يرتديه الشخص عادة أو في الوقت الحالي.",
+    ),
+    LearningItem(
+      primaryText: "anziehen",
+      secondaryText: "Ich ziehe jetzt ein Hemd an. = أنا أرتدي قميصًا الآن.\nالفعل قابل للانفصال: ziehe ... an.",
+    ),
+    LearningItem(
+      primaryText: "anhaben",
+      secondaryText: "Ich habe jetzt ein Hemd an. = أنا مرتدٍ قميصًا الآن.\nنصف هنا الملابس التي يرتديها الشخص بالفعل.",
+    ),
+    LearningItem(
+      primaryText: "tragen",
+      secondaryText: "Ich trage jetzt ein Hemd. = أنا أرتدي قميصًا الآن.\nتصريفه: ich trage, du trägst, er/sie/es trägt, wir tragen, ihr tragt, sie/Sie tragen.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة على tragen",
+      secondaryText: "Zu Hause trage ich einen Pullover. = في المنزل أرتدي بلوفرًا.\nBeim Sport trage ich Sportschuhe. = أثناء الرياضة أرتدي حذاءً رياضيًا.\nIch trage gern Jeans. = أحب ارتداء الجينز.",
+    ),
+
+    // 4. الأفعال المنعكسة والتعبيرات
+    LearningItem(
+      primaryText: "➤ 4. الفعل sich unterhalten",
+      secondaryText: "sich unterhalten = يتحدث / يتبادل الحديث مع شخص. يأتي غالبًا مع mit.\nIch unterhalte mich mit meiner Mutter. = أتحدث مع أمي.\nWir unterhalten uns im Café. = نتحدث معًا في المقهى.\nويمكن استخدام sprechen: Ich spreche mit meiner Mutter.",
+    ),
+    LearningItem(
+      primaryText: "الفعل anprobieren",
+      secondaryText: "anprobieren = يجرب قطعة ملابس. وهو فعل قابل للانفصال.\nIch probiere das Kleid an. = أجرب الفستان.\nSie probiert eine Jacke an. = هي تجرب جاكيتًا.",
+    ),
+    LearningItem(
+      primaryText: "الفعل umtauschen",
+      secondaryText: "umtauschen = يستبدل سلعة بأخرى، وغالبًا لأن المقاس أو اللون غير مناسب.\nIch werde die Hose umtauschen. = سأستبدل البنطلون.\nDas Kleid passt nicht. Ich tausche es um. = الفستان لا يناسبني، سأستبدله.",
+    ),
+
+    // 5. Perfekt – الأفعال غير القابلة للانفصال
+    LearningItem(
+      primaryText: "➤ 5. زمن Perfekt مع الأفعال غير القابلة للانفصال",
+      secondaryText: "يتكون Perfekt من فعل مساعد haben أو sein في الحاضر + Partizip II في نهاية الجملة. بعض الأفعال تبدأ ببادئة لا تنفصل عن الفعل، وفي هذه الحالة لا نضيف ge- إلى Partizip II.",
+    ),
+    LearningItem(
+      primaryText: "البادئات غير القابلة للانفصال",
+      secondaryText: "أشهر البادئات: be- / emp- / ent- / er- / ge- / miss- / ver- / zer-.\nمع هذه البادئات لا نضيف ge- في بداية Partizip II.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة: bestellen و empfehlen",
+      secondaryText: "bestellen → bestellt = يطلب.\nIch habe einen Hut bestellt. = طلبت قبعة.\nempfehlen → empfohlen = ينصح / يوصي.\nAndreas hat Jana das T-Shirt empfohlen. = أندرياس نصح يانا بالتيشيرت.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة: erzählen و entdecken",
+      secondaryText: "erzählen → erzählt = يحكي.\nDu hast das schon erzählt. = لقد حكيت ذلك بالفعل.\nentdecken → entdeckt = يكتشف.\nWo hast du den Hut entdeckt? = أين وجدت القبعة؟",
+    ),
+    LearningItem(
+      primaryText: "أمثلة: bezahlen و verstehen",
+      secondaryText: "bezahlen → bezahlt = يدفع.\nIch habe die Rechnung bezahlt. = دفعت الفاتورة.\nverstehen → verstanden = يفهم.\nIch habe dich nicht verstanden. = لم أفهمك.",
+    ),
+    LearningItem(
+      primaryText: "أفعال أخرى غير منفصلة",
+      secondaryText: "bekommen → bekommen = يحصل على.\nverkaufen → verkauft = يبيع.\nempfehlen → empfohlen = يوصي.\nvergessen → vergessen = ينسى.\ngehören → gehört = يخص.\nbeschweren → beschwert = يشتكي.",
+    ),
+
+    // 6. Perfekt – الأفعال القابلة للانفصال
+    LearningItem(
+      primaryText: "➤ 6. زمن Perfekt مع الأفعال القابلة للانفصال",
+      secondaryText: "في الأفعال القابلة للانفصال تنفصل البادئة في الجملة العادية، لكن في Partizip II نضع ge بين البادئة وجسم الفعل.\nمثال: ankommen → angekommen، anrufen → angerufen.",
+    ),
+    LearningItem(
+      primaryText: "قاعدة تكوين Partizip II",
+      secondaryText: "البادئة + ge + جذر الفعل + النهاية المناسبة.\nankommen → an-ge-kommen = angekommen.\naufstehen → auf-ge-standen = aufgestanden.\neinkaufen → ein-ge-kauft = eingekauft.",
+    ),
+    LearningItem(
+      primaryText: "أفعال قابلة للانفصال من الدرس",
+      secondaryText: "ankommen → angekommen = يصل.\nankommen: Das Paket ist angekommen. = وصلت الطرد.\nanziehen → angezogen = يرتدي.\nanprobieren → anprobiert = يجرب.\neinkaufen → eingekauft = يتسوق.\naussehen → ausgesehen = يبدو.\numtauschen → umgetauscht = يستبدل.\nzurückschicken → zurückgeschickt = يعيد الإرسال.",
+    ),
+    LearningItem(
+      primaryText: "أفعال إضافية قابلة للانفصال",
+      secondaryText: "anrufen → angerufen = يتصل هاتفيًا.\nmitbringen → mitgebracht = يحضر معه.\nmitkommen → mitgekommen = يأتي مع.\naufstehen → aufgestanden = يستيقظ / ينهض.\neinsteigen → eingestiegen = يركب وسيلة مواصلات.\nabfliegen → abgeflogen = يقلع.\nlosfahren → losgefahren = ينطلق.",
+    ),
+    LearningItem(
+      primaryText: "Perfekt مع sein أو haben؟",
+      secondaryText: "نستخدم haben مع معظم الأفعال التي تصف نشاطًا أو فعلًا يقع على مفعول به: Ich habe eingekauft. / Ich habe den Hut bestellt.\nنستخدم sein غالبًا مع أفعال الحركة أو الانتقال من مكان لآخر أو تغير الحالة: Das Paket ist angekommen. / Ich bin umgestiegen.\nيجب حفظ الفعل المساعد مع كل فعل عند تعلمه.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة Perfekt من الدرس",
+      secondaryText: "Der Hut hat im Internet toll ausgesehen. = القبعة بدت رائعة على الإنترنت.\nEr ist heute angekommen. = لقد وصل اليوم.\nIch habe alles zurückgeschickt. = أعدت إرسال كل شيء.\nIch habe die Jacke umgetauscht. = استبدلت الجاكيت.\nHast du heute schon eingekauft? = هل تسوقت اليوم بالفعل؟",
+    ),
+
+    // 7. النطق والتشديد في الأفعال ذات البادئات
+    LearningItem(
+      primaryText: "➤ 7. التشديد في الأفعال ذات البادئات",
+      secondaryText: "في الأفعال القابلة للانفصال يكون التشديد غالبًا على البادئة: ZURückschicken، ANziehen، EINkaufen.\nفي الأفعال غير القابلة للانفصال يكون التشديد على جذر الفعل: beSTELLEN، verSTEHEN، beZAHLEN.",
+    ),
+    LearningItem(
+      primaryText: "أمثلة على التشديد",
+      secondaryText: "قابلة للانفصال: MITbringen، ABholen، ANkommen، EINkaufen، AUFstehen، UMtauschen.\nغير قابلة للانفصال: beKOMmen، verKAUfen، verSTEHen، beZAHLen، beSUchen.",
+    ),
+
+    // 8. تراكيب التسوق المهمة
+    LearningItem(
+      primaryText: "➤ 8. التعبير عن المقاس والملاءمة",
+      secondaryText: "zu + صفة تعني أكثر من اللازم.\nzu eng = ضيق أكثر من اللازم.\nzu weit = واسع أكثر من اللازم.\nzu kurz = قصير أكثر من اللازم.\nzu lang = طويل أكثر من اللازم.\nzu teuer = غالي أكثر من اللازم.",
+    ),
+    LearningItem(
+      primaryText: "الفرق بين passen و stehen و gefallen",
+      secondaryText: "passen = يناسب المقاس: Die Hose passt mir.\nstehen = يليق بالشخص: Die Jacke steht dir.\ngefallen = يعجب الشخص: Das Kleid gefällt mir.\nالأفعال الثلاثة ترتبط بضمير Dativ للشخص.",
+    ),
+    LearningItem(
+      primaryText: "السؤال عن السعر والمقاس واللون",
+      secondaryText: "Wie viel kostet das Kleid? = كم سعر الفستان؟\nWelche Größe haben Sie? = ما المقاس الذي تريده؟\nGibt es den Pullover auch in Blau? = هل يوجد البلوفر بالأزرق أيضًا؟\nWie gefällt Ihnen die Jacke? = ما رأيك في الجاكيت؟",
+    ),
+    LearningItem(
+      primaryText: "السؤال عن رأي شخص",
+      secondaryText: "Wie findest du ...? = ما رأيك في ...؟\nWie findest du dieses Hemd? = ما رأيك في هذا القميص؟\nDas finde ich schön. = أرى أن هذا جميل.\nDas mag ich überhaupt nicht. = لا أحب ذلك إطلاقًا.",
+    ),
+    LearningItem(
+      primaryText: "sowohl ... als auch",
+      secondaryText: "تستخدم للتعبير عن الجمع بين شيئين بمعنى: كلاهما ... وكذلك.\nIch kaufe sowohl online als auch im Geschäft. = أشتري من الإنترنت ومن المتجر أيضًا.",
+    ),
+    LearningItem(
+      primaryText: "ترتيب الجملة مع الفعل القابل للانفصال",
+      secondaryText: "في الجملة الرئيسية يتصرف الفعل في المركز الثاني وتذهب البادئة إلى آخر الجملة.\nIch ziehe eine Jacke an. = أرتدي جاكيتًا.\nSie kauft online ein. = هي تتسوق عبر الإنترنت.\nفي Perfekt تأتي البادئة داخل Partizip II: Ich habe eine Jacke angezogen.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    // 1. أمثلة على السؤال والإشارة
+    LearningItem(
+      primaryText: "Welcher Mantel gefällt dir? – Dieser Mantel.",
+      secondaryText: "أي معطف يعجبك؟ – هذا المعطف.",
+    ),
+    LearningItem(
+      primaryText: "Welches Kleid kaufst du? – Ich kaufe dieses Kleid.",
+      secondaryText: "أي فستان تشتري؟ – أشتري هذا الفستان.",
+    ),
+    LearningItem(
+      primaryText: "Welche Jacke nimmst du? – Ich nehme diese Jacke.",
+      secondaryText: "أي جاكيت تأخذ؟ – آخذ هذا الجاكيت.",
+    ),
+    LearningItem(
+      primaryText: "Welchen Laptop möchtest du kaufen? – Diesen Laptop.",
+      secondaryText: "أي لابتوب تريد شراءه؟ – هذا اللابتوب.",
+    ),
+    LearningItem(
+      primaryText: "Dieses Auto ist sehr schnell.",
+      secondaryText: "هذه السيارة سريعة جدًا.",
+    ),
+    LearningItem(
+      primaryText: "Diese Wohnung ist aber schön.",
+      secondaryText: "هذه الشقة جميلة فعلًا.",
+    ),
+
+    // 2. أمثلة على Dativ
+    LearningItem(
+      primaryText: "Kann ich Ihnen helfen?",
+      secondaryText: "هل يمكنني مساعدتك؟ (حضرتك – Dativ)",
+    ),
+    LearningItem(
+      primaryText: "Der Pullover passt mir nicht.",
+      secondaryText: "البلوفر لا يناسبني.",
+    ),
+    LearningItem(
+      primaryText: "Gefällt dir die Jacke?",
+      secondaryText: "هل يعجبك الجاكيت؟",
+    ),
+    LearningItem(
+      primaryText: "Nein, sie steht mir nicht.",
+      secondaryText: "لا، إنها لا تليق بي.",
+    ),
+    LearningItem(
+      primaryText: "Das Hemd gefällt mir.",
+      secondaryText: "القميص يعجبني.",
+    ),
+    LearningItem(
+      primaryText: "Brauchst du Hilfe? Ich kann dir gern helfen.",
+      secondaryText: "هل تحتاج إلى مساعدة؟ يمكنني مساعدتك بكل سرور.",
+    ),
+    LearningItem(
+      primaryText: "Mein Vater hat ein Auto. Das Auto gehört ihm.",
+      secondaryText: "والدي لديه سيارة. السيارة تخصه.",
+    ),
+    LearningItem(
+      primaryText: "Die Lehrerin hat mir super geholfen. Ich danke ihr.",
+      secondaryText: "المعلمة ساعدتني جدًا. أنا أشكرها.",
+    ),
+    LearningItem(
+      primaryText: "Könnt ihr uns helfen? – Ja, wir helfen euch.",
+      secondaryText: "هل تستطيعون مساعدتنا؟ – نعم، نحن نساعدكم.",
+    ),
+
+    // 3. أمثلة على Perfekt مع أفعال غير منفصلة
+    LearningItem(
+      primaryText: "Andreas hat online einen Hut bestellt.",
+      secondaryText: "طلب أندرياس قبعة عبر الإنترنت.",
+    ),
+    LearningItem(
+      primaryText: "Jana hat ein schwarzes T-Shirt gefunden.",
+      secondaryText: "وجدت يانا تيشيرت أسود.",
+    ),
+    LearningItem(
+      primaryText: "Andreas hat Jana das T-Shirt empfohlen.",
+      secondaryText: "أندرياس نصح يانا بالتيشيرت.",
+    ),
+    LearningItem(
+      primaryText: "Das hast du schon erzählt.",
+      secondaryText: "لقد حكيت ذلك بالفعل.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe die Rechnung bezahlt.",
+      secondaryText: "دفعت الفاتورة.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe dich nicht verstanden.",
+      secondaryText: "لم أفهمك.",
+    ),
+
+    // 4. أمثلة على Perfekt مع أفعال قابلة للانفصال
+    LearningItem(
+      primaryText: "Der Hut hat im Internet toll ausgesehen.",
+      secondaryText: "القبعة بدت رائعة على الإنترنت.",
+    ),
+    LearningItem(
+      primaryText: "Das Paket ist heute angekommen.",
+      secondaryText: "وصل الطرد اليوم.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe alles zurückgeschickt.",
+      secondaryText: "أعدت إرسال كل شيء.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe die Kleidung umgetauscht.",
+      secondaryText: "استبدلت الملابس.",
+    ),
+    LearningItem(
+      primaryText: "Hast du heute schon eingekauft?",
+      secondaryText: "هل تسوقت اليوم بالفعل؟",
+    ),
+    LearningItem(
+      primaryText: "Ich habe ein T-Shirt gekauft.",
+      secondaryText: "اشتريت تيشيرت.",
+    ),
+    LearningItem(
+      primaryText: "Er hat den Hut verkauft.",
+      secondaryText: "باع القبعة.",
+    ),
+    LearningItem(
+      primaryText: "Sie hat die Rechnung bezahlt.",
+      secondaryText: "دفعت الفاتورة.",
+    ),
+    LearningItem(
+      primaryText: "Wir haben die Jacke umgetauscht.",
+      secondaryText: "استبدلنا الجاكيت.",
+    ),
+
+    // 5. أفعال الحركة والمواصلات كما وردت في الشرح
+    LearningItem(
+      primaryText: "Ich steige in den Bus ein.",
+      secondaryText: "أركب الحافلة.",
+    ),
+    LearningItem(
+      primaryText: "Dann steige ich in die U-Bahn um.",
+      secondaryText: "ثم أبدّل إلى مترو الأنفاق.",
+    ),
+    LearningItem(
+      primaryText: "Ich bin umgestiegen.",
+      secondaryText: "لقد بدّلت وسيلة المواصلات.",
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "Kapitel 11 Modul 1 - القواعد والجمل",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
+
+// Kapitel 11 – Modul 2
+// ثلاث شاشات: المفردات، الجمل والمحادثات، القواعد.
+// مبني على تسجيل شرح Kapitel 11 Modul 2 المرفق.
+// يعتمد على الكلاسات المشتركة الموجودة بالفعل في المشروع:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa, CombinedLearningWidget,
+// ColorManager.celestial2.
+
+class Kapitel11Modul2CardsScreen extends StatelessWidget {
+  Kapitel11Modul2CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // 1. Personalpronomen im Dativ
+    LearningCard(primaryText: "der Dativ", secondaryText: "حالة المجرور / الداتيف (تجيب عن سؤال Wem? = لمن؟)"),
+    LearningCard(primaryText: "mir", secondaryText: "لي / إليّ (ich)"),
+    LearningCard(primaryText: "dir", secondaryText: "لك / إليك (du)"),
+    LearningCard(primaryText: "ihm", secondaryText: "له / إليه (er أو es)"),
+    LearningCard(primaryText: "ihr", secondaryText: "لها / إليها (sie مفرد)"),
+    LearningCard(primaryText: "uns", secondaryText: "لنا / إلينا (wir)"),
+    LearningCard(primaryText: "euch", secondaryText: "لكم / إليكم (ihr)"),
+    LearningCard(primaryText: "ihnen", secondaryText: "لهم / إليهم (sie جمع)"),
+    LearningCard(primaryText: "Ihnen", secondaryText: "لحضرتك / لحضراتكم (Sie الرسمية)"),
+    LearningCard(primaryText: "das Dativobjekt", secondaryText: "المفعول به في حالة Dativ"),
+    LearningCard(primaryText: "die Präposition", secondaryText: "حرف الجر"),
+    LearningCard(primaryText: "mit", secondaryText: "مع – يأتي بعده Dativ"),
+    LearningCard(primaryText: "zu", secondaryText: "إلى – يأتي بعده Dativ"),
+    LearningCard(primaryText: "bei", secondaryText: "عند / لدى – يأتي بعده Dativ"),
+
+    // 2. أفعال تحتاج إلى Dativ
+    LearningCard(primaryText: "helfen", secondaryText: "يساعد شخصًا"),
+    LearningCard(primaryText: "danken", secondaryText: "يشكر شخصًا"),
+    LearningCard(primaryText: "gratulieren", secondaryText: "يهنئ شخصًا"),
+    LearningCard(primaryText: "schmecken", secondaryText: "يكون مذاقه مستساغًا لشخص"),
+    LearningCard(primaryText: "gefallen", secondaryText: "يعجب شخصًا"),
+    LearningCard(primaryText: "stehen", secondaryText: "يليق بشخص (عن الملابس)"),
+    LearningCard(primaryText: "gehören", secondaryText: "يخص / يكون ملكًا لشخص"),
+    LearningCard(primaryText: "passen", secondaryText: "يناسب شخصًا / مقاسه"),
+    LearningCard(primaryText: "geben", secondaryText: "يعطي"),
+    LearningCard(primaryText: "erklären", secondaryText: "يشرح لشخص"),
+    LearningCard(primaryText: "antworten", secondaryText: "يرد على شخص"),
+    LearningCard(primaryText: "schreiben", secondaryText: "يكتب لشخص"),
+
+    // 3. التسوق والمتجر الكبير
+    LearningCard(primaryText: "das Kaufhaus", secondaryText: "متجر كبير / مول"),
+    LearningCard(primaryText: "das Untergeschoss", secondaryText: "الطابق السفلي"),
+    LearningCard(primaryText: "das Erdgeschoss", secondaryText: "الطابق الأرضي"),
+    LearningCard(primaryText: "der erste Stock", secondaryText: "الطابق الأول"),
+    LearningCard(primaryText: "der zweite Stock", secondaryText: "الطابق الثاني"),
+    LearningCard(primaryText: "der dritte Stock", secondaryText: "الطابق الثالث"),
+    LearningCard(primaryText: "der vierte Stock", secondaryText: "الطابق الرابع"),
+    LearningCard(primaryText: "der fünfte Stock", secondaryText: "الطابق الخامس"),
+    LearningCard(primaryText: "die Abteilung", secondaryText: "القسم"),
+    LearningCard(primaryText: "die Schreibwaren", secondaryText: "الأدوات الكتابية"),
+    LearningCard(primaryText: "die Parfümerie", secondaryText: "قسم العطور"),
+    LearningCard(primaryText: "das Parfüm", secondaryText: "العطر"),
+    LearningCard(primaryText: "das Duschgel", secondaryText: "جل الاستحمام"),
+    LearningCard(primaryText: "der USB-Stick", secondaryText: "ذاكرة USB"),
+    LearningCard(primaryText: "die Tasse", secondaryText: "الفنجان / الكوب"),
+    LearningCard(primaryText: "der Kaffee", secondaryText: "القهوة"),
+    LearningCard(primaryText: "der Tee", secondaryText: "الشاي"),
+    LearningCard(primaryText: "das Geschenk", secondaryText: "الهدية"),
+    LearningCard(primaryText: "der Bleistift", secondaryText: "قلم رصاص"),
+    LearningCard(primaryText: "das Papier", secondaryText: "الورق"),
+    LearningCard(primaryText: "das Handy", secondaryText: "الهاتف المحمول"),
+    LearningCard(primaryText: "die Kamera", secondaryText: "الكاميرا"),
+    LearningCard(primaryText: "das Spielzeug", secondaryText: "لعبة / ألعاب الأطفال"),
+    LearningCard(primaryText: "der Tennisball", secondaryText: "كرة تنس"),
+    LearningCard(primaryText: "die Sportkleidung", secondaryText: "الملابس الرياضية"),
+    LearningCard(primaryText: "das Fitnessgerät", secondaryText: "جهاز رياضي"),
+    LearningCard(primaryText: "die Bademode", secondaryText: "ملابس السباحة"),
+    LearningCard(primaryText: "die Computertechnik", secondaryText: "تقنيات الكمبيوتر"),
+    LearningCard(primaryText: "das Elektrogerät", secondaryText: "جهاز كهربائي"),
+    LearningCard(primaryText: "die CD", secondaryText: "قرص مدمج"),
+    LearningCard(primaryText: "die Herrenmode", secondaryText: "ملابس رجالية"),
+    LearningCard(primaryText: "die Damenmode", secondaryText: "ملابس نسائية"),
+    LearningCard(primaryText: "die Freizeitkleidung", secondaryText: "ملابس وقت الفراغ"),
+    LearningCard(primaryText: "die Abendkleidung", secondaryText: "ملابس السهرة"),
+    LearningCard(primaryText: "die Kosmetik", secondaryText: "مستحضرات التجميل"),
+    LearningCard(primaryText: "die Uhr", secondaryText: "الساعة"),
+    LearningCard(primaryText: "der Schmuck", secondaryText: "الحُلي / المجوهرات"),
+    LearningCard(primaryText: "die Zeitschrift", secondaryText: "المجلة"),
+    LearningCard(primaryText: "das Lebensmittel", secondaryText: "المواد الغذائية"),
+    LearningCard(primaryText: "der Haushaltsartikel", secondaryText: "أدوات / مستلزمات المنزل"),
+    LearningCard(primaryText: "die Kasse", secondaryText: "صندوق الدفع / الكاشير"),
+
+    // 4. الملابس والمظهر
+    LearningCard(primaryText: "die Kleidung", secondaryText: "الملابس"),
+    LearningCard(primaryText: "der Pullover", secondaryText: "البلوفر"),
+    LearningCard(primaryText: "die Hose", secondaryText: "البنطلون"),
+    LearningCard(primaryText: "die Jacke", secondaryText: "الجاكيت"),
+    LearningCard(primaryText: "das Kleid", secondaryText: "الفستان"),
+    LearningCard(primaryText: "der Anzug", secondaryText: "البدلة"),
+    LearningCard(primaryText: "das Hemd", secondaryText: "القميص"),
+    LearningCard(primaryText: "die Bluse", secondaryText: "البلوزة"),
+    LearningCard(primaryText: "der Rock", secondaryText: "التنورة"),
+    LearningCard(primaryText: "die Jeans", secondaryText: "بنطلون جينز"),
+    LearningCard(primaryText: "das T-Shirt", secondaryText: "التيشيرت"),
+    LearningCard(primaryText: "das Sakko", secondaryText: "الجاكيت الرسمي"),
+    LearningCard(primaryText: "der Schal", secondaryText: "الوشاح / الكوفية"),
+    LearningCard(primaryText: "die Schuhe", secondaryText: "الأحذية"),
+    LearningCard(primaryText: "die Sportschuhe", secondaryText: "الأحذية الرياضية"),
+    LearningCard(primaryText: "die Wanderschuhe", secondaryText: "أحذية المشي والرحلات"),
+    LearningCard(primaryText: "die Arbeitsschuhe", secondaryText: "أحذية العمل"),
+    LearningCard(primaryText: "die Größe", secondaryText: "المقاس"),
+    LearningCard(primaryText: "XL / L", secondaryText: "مقاس كبير جدًا / كبير"),
+    LearningCard(primaryText: "günstig", secondaryText: "سعره مناسب / رخيص"),
+    LearningCard(primaryText: "bequem", secondaryText: "مريح"),
+    LearningCard(primaryText: "schick", secondaryText: "أنيق"),
+    LearningCard(primaryText: "zu groß", secondaryText: "كبير أكثر من اللازم"),
+    LearningCard(primaryText: "zu weit", secondaryText: "واسع أكثر من اللازم"),
+    LearningCard(primaryText: "zu teuer", secondaryText: "غالي أكثر من اللازم"),
+    LearningCard(primaryText: "passen", secondaryText: "يناسب المقاس"),
+    LearningCard(primaryText: "anprobieren", secondaryText: "يجرب الملابس"),
+    LearningCard(primaryText: "ausziehen", secondaryText: "يخلع الملابس"),
+    LearningCard(primaryText: "anziehen", secondaryText: "يرتدي / يلبس"),
+    LearningCard(primaryText: "anhaben", secondaryText: "يكون مرتديًا"),
+    LearningCard(primaryText: "tragen", secondaryText: "يرتدي / يحمل"),
+
+    // 5. برلين والتصميم والثقافة
+    LearningCard(primaryText: "Berlin", secondaryText: "برلين"),
+    LearningCard(primaryText: "kreativ", secondaryText: "مبدع"),
+    LearningCard(primaryText: "lebendig", secondaryText: "حيوي"),
+    LearningCard(primaryText: "individuell", secondaryText: "فردي / مميز"),
+    LearningCard(primaryText: "der Modedesigner", secondaryText: "مصمم أزياء"),
+    LearningCard(primaryText: "das Label", secondaryText: "علامة تجارية"),
+    LearningCard(primaryText: "das Geschäft", secondaryText: "المحل / المتجر"),
+    LearningCard(primaryText: "die Modeschule", secondaryText: "مدرسة لتصميم الأزياء"),
+    LearningCard(primaryText: "der Künstler", secondaryText: "الفنان"),
+    LearningCard(primaryText: "die Filmproduktion", secondaryText: "إنتاج الأفلام"),
+    LearningCard(primaryText: "die Fernsehproduktion", secondaryText: "الإنتاج التلفزيوني"),
+    LearningCard(primaryText: "die Musikproduktion", secondaryText: "الإنتاج الموسيقي"),
+    LearningCard(primaryText: "der Architekt", secondaryText: "المهندس المعماري"),
+    LearningCard(primaryText: "der Fotograf", secondaryText: "المصور"),
+    LearningCard(primaryText: "das Designatelier", secondaryText: "مرسم / استوديو تصميم"),
+    LearningCard(primaryText: "die Architektur", secondaryText: "الهندسة المعمارية"),
+    LearningCard(primaryText: "die Ausstellung", secondaryText: "المعرض"),
+    LearningCard(primaryText: "das Museum", secondaryText: "المتحف"),
+    LearningCard(primaryText: "das jüdische Museum", secondaryText: "المتحف اليهودي"),
+    LearningCard(primaryText: "der Reichstag", secondaryText: "الرايخستاغ / مبنى البرلمان"),
+    LearningCard(primaryText: "der Potsdamer Platz", secondaryText: "ميدان بوتسدام"),
+    LearningCard(primaryText: "die Hackeschen Höfe", secondaryText: "ساحات هاكيشه"),
+    LearningCard(primaryText: "das Café", secondaryText: "المقهى"),
+    LearningCard(primaryText: "die Kneipe", secondaryText: "حانة / مكان بسيط للجلوس"),
+    LearningCard(primaryText: "der Alexanderplatz", secondaryText: "ميدان ألكسندر"),
+    LearningCard(primaryText: "der Helmholtzplatz", secondaryText: "ميدان هيلمهولتس"),
+    LearningCard(primaryText: "originell", secondaryText: "أصيل / مبتكر"),
+    LearningCard(primaryText: "praktisch", secondaryText: "عملي"),
+    LearningCard(primaryText: "die Erfindung", secondaryText: "الاختراع"),
+    LearningCard(primaryText: "das Gadget", secondaryText: "أداة / جهاز صغير ذكي"),
+    LearningCard(primaryText: "die Jahreszeit", secondaryText: "فصل السنة"),
+    LearningCard(primaryText: "die Aktivität", secondaryText: "النشاط"),
+    LearningCard(primaryText: "der Schuhfan", secondaryText: "محب الأحذية"),
+    LearningCard(primaryText: "der Individualist", secondaryText: "الشخص الذي يحب التميز"),
+    LearningCard(primaryText: "die Tasche", secondaryText: "الحقيبة"),
+    LearningCard(primaryText: "das Modell", secondaryText: "الموديل / التصميم"),
+    LearningCard(primaryText: "der Deckel", secondaryText: "الغطاء"),
+    LearningCard(primaryText: "bequem", secondaryText: "مريح"),
+    LearningCard(primaryText: "top aktuell", secondaryText: "ما زال عصريًا / حديثًا جدًا"),
+    LearningCard(primaryText: "anstrengend", secondaryText: "مُرهق"),
+    LearningCard(primaryText: "interessant", secondaryText: "مثير للاهتمام"),
+    LearningCard(primaryText: "egal", secondaryText: "لا يهم"),
+    LearningCard(primaryText: "die Pause", secondaryText: "الاستراحة"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Kapitel 11 Modul 2 - Dativ, Kaufhaus, Berlin und Kleidung",
+      cards: cards,
+    );
+  }
+}
+
+// ======================================================
+// 2) الجمل والمحادثات – Modul 2
+// ======================================================
+
+class Kapitel11Modul2SentencesScreen extends StatelessWidget {
+  Kapitel11Modul2SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // A. Dativ في الجمل اليومية
+    ItemCard(english: "Ich helfe dir.", arabic: "أنا أساعدك."),
+    ItemCard(english: "Kannst du mir helfen?", arabic: "هل يمكنك مساعدتي؟"),
+    ItemCard(english: "Ich danke euch.", arabic: "أنا أشكركم."),
+    ItemCard(english: "Wir gratulieren ihm.", arabic: "نحن نهنئه."),
+    ItemCard(english: "Es geht mir gut.", arabic: "أنا بخير."),
+    ItemCard(english: "Das Auto gehört mir.", arabic: "السيارة تخصني / السيارة ملكي."),
+    ItemCard(english: "Der Laptop gehört mir.", arabic: "اللابتوب ملكي."),
+    ItemCard(english: "Die Jacke steht dir sehr gut.", arabic: "الجاكيت يليق بك جدًا."),
+    ItemCard(english: "Ich fahre mit dir nach Alexandria.", arabic: "سأسافر معك إلى الإسكندرية."),
+    ItemCard(english: "Wir sind bei euch.", arabic: "نحن عندكم."),
+    ItemCard(english: "Ich gebe dir das Buch.", arabic: "أنا أعطيك الكتاب."),
+    ItemCard(english: "Der Pullover passt mir nicht.", arabic: "البلوفر لا يناسبني."),
+    ItemCard(english: "Gefällt dir die Jacke?", arabic: "هل يعجبك الجاكيت؟"),
+    ItemCard(english: "Ich kaufe ihm ein Geschenk.", arabic: "أشتري له هدية."),
+    ItemCard(english: "Ich erkläre euch die Aufgabe.", arabic: "أشرح لكم التمرين."),
+    ItemCard(english: "Ich helfe Ihnen gern.", arabic: "يسعدني أن أساعد حضرتك."),
+
+    // B. محادثة شراء بلوفر من المتجر
+    ItemCard(english: "Guten Tag. Kann ich Ihnen helfen?", arabic: "مرحبًا. هل يمكنني مساعدتك؟"),
+    ItemCard(english: "Ja, bitte. Ich suche einen Pullover.", arabic: "نعم، من فضلك. أبحث عن بلوفر."),
+    ItemCard(english: "Welche Größe brauchen Sie?", arabic: "ما المقاس الذي تحتاجه؟"),
+    ItemCard(english: "Ich habe meistens XL, manchmal auch nur L.", arabic: "غالبًا أرتدي XL، وأحيانًا L فقط."),
+    ItemCard(english: "Kommen Sie mit, bitte.", arabic: "تفضل معي من فضلك."),
+    ItemCard(english: "Wie finden Sie den Pullover hier?", arabic: "ما رأيك في هذا البلوفر؟"),
+    ItemCard(english: "Grün steht mir nicht so gut.", arabic: "اللون الأخضر لا يليق بي كثيرًا."),
+    ItemCard(english: "Haben Sie den auch in Blau?", arabic: "هل يوجد منه باللون الأزرق أيضًا؟"),
+    ItemCard(english: "Einen Moment bitte.", arabic: "لحظة من فضلك."),
+    ItemCard(english: "So, hier ist er in Blau.", arabic: "تفضل، هذا هو باللون الأزرق."),
+    ItemCard(english: "Wie gefällt Ihnen der?", arabic: "كيف يعجبك هذا؟"),
+    ItemCard(english: "Oh ja, der ist gut. Wie viel kostet er?", arabic: "نعم، هذا جيد. كم سعره؟"),
+    ItemCard(english: "Er ist sehr günstig, nur 49,90 Euro.", arabic: "سعره مناسب جدًا، 49.90 يورو فقط."),
+    ItemCard(english: "Probieren Sie ihn doch mal an.", arabic: "جرّبه من فضلك."),
+    ItemCard(english: "Und passt Ihnen der Pullover?", arabic: "وهل يناسبك البلوفر؟"),
+    ItemCard(english: "Nicht so richtig. Er ist zu weit.", arabic: "ليس تمامًا. إنه واسع أكثر من اللازم."),
+    ItemCard(english: "Ich habe ihn wieder ausgezogen.", arabic: "لقد خلعته مرة أخرى."),
+    ItemCard(english: "Haben Sie den auch in L?", arabic: "هل يوجد منه مقاس L أيضًا؟"),
+    ItemCard(english: "Ja, ich hole ihn.", arabic: "نعم، سأحضره لك."),
+    ItemCard(english: "Ist das die richtige Größe?", arabic: "هل هذا هو المقاس الصحيح؟"),
+
+    // C. محادثات Dativ مع الملابس
+    ItemCard(english: "Oh, diese Jacke gefällt mir sehr gut.", arabic: "هذا الجاكيت يعجبني جدًا."),
+    ItemCard(english: "Ich glaube, sie passt mir nicht. Sie ist zu groß.", arabic: "أعتقد أنها لا تناسبني. إنها كبيرة جدًا."),
+    ItemCard(english: "Ich probiere sie mal an.", arabic: "سأجربها."),
+    ItemCard(english: "Können Sie uns helfen, bitte?", arabic: "هل يمكنكم مساعدتنا من فضلكم؟"),
+    ItemCard(english: "Die Hose gefällt meinem Sohn, aber sie passt ihm nicht.", arabic: "البنطلون يعجب ابني، لكنه لا يناسبه."),
+    ItemCard(english: "Einen Moment bitte.", arabic: "لحظة من فضلك."),
+    ItemCard(english: "Dieses Kleid steht dir richtig gut.", arabic: "هذا الفستان يليق بك جدًا."),
+    ItemCard(english: "Ja, es gefällt mir sehr, aber es ist zu teuer.", arabic: "نعم، إنه يعجبني جدًا، لكنه غالي جدًا."),
+    ItemCard(english: "Ja, schade.", arabic: "نعم، يا للأسف."),
+
+    // D. حوار التسوق في Kaufhaus
+    ItemCard(english: "Was brauchen wir noch?", arabic: "ماذا نحتاج أيضًا؟"),
+    ItemCard(english: "Die Schuhe haben wir schon.", arabic: "لدينا الأحذية بالفعل."),
+    ItemCard(english: "Ich brauche unbedingt noch ein Parfüm.", arabic: "أحتاج بالتأكيد إلى عطر أيضًا."),
+    ItemCard(english: "Das gibt es im Erdgeschoss. Da ist die Parfümerie.", arabic: "ستجده في الطابق الأرضي. هناك قسم العطور."),
+    ItemCard(english: "Ich brauche noch ein Duschgel.", arabic: "أحتاج إلى جل استحمام أيضًا."),
+    ItemCard(english: "Du brauchst noch einen Schal.", arabic: "أنت تحتاج إلى وشاح أيضًا."),
+    ItemCard(english: "Der passt nicht zum Anzug.", arabic: "إنه لا يتناسب مع البدلة."),
+    ItemCard(english: "Dann gehen wir in den zweiten Stock.", arabic: "إذًا نذهب إلى الطابق الثاني."),
+    ItemCard(english: "Da finden wir bestimmt etwas.", arabic: "سنجد هناك شيئًا بالتأكيد."),
+    ItemCard(english: "Wir brauchen noch einen USB-Stick.", arabic: "نحتاج إلى ذاكرة USB أيضًا."),
+    ItemCard(english: "Dann gehen wir gleich danach in den fünften Stock.", arabic: "ثم نذهب بعد ذلك مباشرة إلى الطابق الخامس."),
+    ItemCard(english: "Eine Tasse Kaffee. Hast du auch Lust?", arabic: "فنجان قهوة. هل ترغب أنت أيضًا؟"),
+    ItemCard(english: "Brauchen wir sonst noch was?", arabic: "هل نحتاج إلى أي شيء آخر؟"),
+    ItemCard(english: "Ein Geschenk für Luzi.", arabic: "هدية من أجل لوتسي."),
+    ItemCard(english: "Sie trinkt doch so gern Tee.", arabic: "فهي تحب شرب الشاي كثيرًا."),
+    ItemCard(english: "Eine Tasse? Nein, das finde ich nicht gut. Aber Tee, das ist gut.", arabic: "كوب؟ لا، لا أرى أن هذه فكرة جيدة. لكن الشاي فكرة جيدة."),
+    ItemCard(english: "Wir fangen am besten mit dem Kaffee ganz oben an.", arabic: "من الأفضل أن نبدأ بالقهوة في الطابق الأعلى."),
+    ItemCard(english: "Gute Idee. Dann fahren wir gleich in den fünften Stock.", arabic: "فكرة جيدة. إذًا نصعد مباشرة إلى الطابق الخامس."),
+
+    // E. السؤال عن أماكن الأقسام والمنتجات
+    ItemCard(english: "Entschuldigung, wo finde ich Kochbücher?", arabic: "عذرًا، أين أجد كتب الطبخ؟"),
+    ItemCard(english: "Im Untergeschoss, bei den Haushaltswaren.", arabic: "في الطابق السفلي، عند مستلزمات المنزل."),
+    ItemCard(english: "Ich suche Bleistifte und Papier.", arabic: "أبحث عن أقلام رصاص وورق."),
+    ItemCard(english: "Das finden Sie im Erdgeschoss, bei den Schreibwaren.", arabic: "ستجد ذلك في الطابق الأرضي عند الأدوات الكتابية."),
+    ItemCard(english: "Mein Vater hat Geburtstag. Ich suche eine Kamera.", arabic: "عيد ميلاد أبي. أبحث عن كاميرا."),
+    ItemCard(english: "Kameras finden Sie im vierten Stock, in der Technikabteilung.", arabic: "ستجد الكاميرات في الطابق الرابع، في قسم التقنية."),
+    ItemCard(english: "Haben Sie Spiele für Kinder?", arabic: "هل لديكم ألعاب للأطفال؟"),
+    ItemCard(english: "Im dritten Stock bei den Spielsachen.", arabic: "في الطابق الثالث عند ألعاب الأطفال."),
+    ItemCard(english: "Wo gibt es Tennisbälle?", arabic: "أين توجد كرات التنس؟"),
+    ItemCard(english: "Im fünften Stock, im Sportbereich.", arabic: "في الطابق الخامس، في قسم الرياضة."),
+    ItemCard(english: "Wo gibt es Tassen?", arabic: "أين توجد الأكواب؟"),
+    ItemCard(english: "Gehen Sie ins Untergeschoss, da finden Sie sie.", arabic: "اذهب إلى الطابق السفلي، وستجدها هناك."),
+    ItemCard(english: "Ich brauche einen USB-Stick.", arabic: "أحتاج إلى ذاكرة USB."),
+    ItemCard(english: "Im vierten Stock ist alles für Computer und Technik.", arabic: "في الطابق الرابع يوجد كل ما يخص الكمبيوتر والتقنية."),
+    ItemCard(english: "Ich suche ein Handy. Wo finde ich das?", arabic: "أبحث عن هاتف محمول. أين أجده؟"),
+    ItemCard(english: "Tut mir leid, wir haben leider keine Handys.", arabic: "آسف، للأسف ليس لدينا هواتف محمولة."),
+    ItemCard(english: "Ich suche Kaffee. Das ist im fünften Stock.", arabic: "أبحث عن القهوة. إنها في الطابق الخامس."),
+    ItemCard(english: "Ich brauche Papier. Wo finde ich das?", arabic: "أحتاج إلى ورق. أين أجده؟"),
+    ItemCard(english: "Das gibt's bei den Schreibwaren im Erdgeschoss.", arabic: "ستجده عند الأدوات الكتابية في الطابق الأرضي."),
+    ItemCard(english: "Wo finde ich Sportschuhe?", arabic: "أين أجد الأحذية الرياضية؟"),
+    ItemCard(english: "Im fünften Stock.", arabic: "في الطابق الخامس."),
+
+    // F. معلومات الطوابق كما وردت في شرح اللوحة
+    ItemCard(english: "Im Untergeschoss: Lebensmittel und Haushaltswaren.", arabic: "الطابق السفلي: المواد الغذائية ومستلزمات المنزل."),
+    ItemCard(english: "Im Erdgeschoss: Kosmetik, Parfüm, Uhren, Schmuck, Schreibwaren, Bücher, Zeitschriften und Kasse.", arabic: "الطابق الأرضي: مستحضرات التجميل والعطور والساعات والمجوهرات والأدوات الكتابية والكتب والمجلات والكاشير."),
+    ItemCard(english: "Im ersten Stock: Damenmode, Freizeitkleidung, Abendkleidung und Schuhe.", arabic: "الطابق الأول: ملابس نسائية وملابس وقت الفراغ وملابس السهرة والأحذية."),
+    ItemCard(english: "Im zweiten Stock: Herrenmode, Anzüge, Hemden und Freizeitkleidung.", arabic: "الطابق الثاني: ملابس رجالية وبدلات وقمصان وملابس وقت الفراغ."),
+    ItemCard(english: "Im dritten Stock: Mode für Kinder und Jugendliche, Spielwaren.", arabic: "الطابق الثالث: ملابس الأطفال والشباب والألعاب."),
+    ItemCard(english: "Im vierten Stock: Computer, Technik, Foto, CDs und Elektrogeräte.", arabic: "الطابق الرابع: الكمبيوتر والتقنية والتصوير والأقراص والأجهزة الكهربائية."),
+    ItemCard(english: "Im fünften Stock: Sportkleidung, Fitnessgeräte, Bademode und Café.", arabic: "الطابق الخامس: الملابس الرياضية وأجهزة اللياقة وملابس السباحة والمقهى."),
+
+    // G. نصوص ومعلومات برلين
+    ItemCard(english: "Berlin ist kreativ. Die Mode ist lebendig und individuell.", arabic: "برلين مدينة مبدعة. والموضة فيها حيوية ومميزة."),
+    ItemCard(english: "Von 600 bis 800 Modedesignern haben ein eigenes Label und oft auch ein eigenes Geschäft.", arabic: "من 600 إلى 800 مصمم أزياء لديهم علامة تجارية خاصة وغالبًا متجر خاص أيضًا."),
+    ItemCard(english: "Rund 1000 Studenten gibt es an den neuen Modeschulen.", arabic: "يوجد نحو 1000 طالب في مدارس الأزياء الجديدة."),
+    ItemCard(english: "Es gibt hier 20.000 Künstler, 1100 Firmen für Film- und Fernsehproduktionen, 500 Firmen für Musikproduktionen, 2700 Architekten, 400 Fotografen und 1300 Designateliers.", arabic: "يوجد هنا 20 ألف فنان، و1100 شركة لإنتاج الأفلام والتلفزيون، و500 شركة للإنتاج الموسيقي، و2700 مهندس معماري، و400 مصور، و1300 استوديو تصميم."),
+    ItemCard(english: "Für Mode- und Designfans ist Berlin auf jeden Fall sehr attraktiv.", arabic: "برلين جذابة جدًا بالتأكيد لمحبي الموضة والتصميم."),
+    ItemCard(english: "Hier gibt es Schuhe in allen Formen und Farben.", arabic: "هنا توجد أحذية بكل الأشكال والألوان."),
+    ItemCard(english: "Die Schuhe sehen toll aus und sind bequem.", arabic: "الأحذية تبدو رائعة ومريحة."),
+    ItemCard(english: "Sie sind nicht nur für eine Saison.", arabic: "وهي ليست لموسم واحد فقط."),
+    ItemCard(english: "Sie finden den Flagship-Store in den Hackeschen Höfen.", arabic: "ستجد المتجر الرئيسي في ساحات هاكيشه."),
+    ItemCard(english: "Taschen gibt es in drei Größen und jedes Modell hat viele verschiedene Deckel.", arabic: "توجد الحقائب بثلاثة أحجام، ولكل موديل أغطية مختلفة كثيرة."),
+    ItemCard(english: "Sie wählen die Tasche nach Wetter, Jahreszeit und Aktivitäten.", arabic: "تختار الحقيبة حسب الطقس وفصل السنة والأنشطة."),
+    ItemCard(english: "Der Shop ist in Berlin am Helmholtzplatz.", arabic: "المتجر في برلين عند ميدان هيلمهولتس."),
+    ItemCard(english: "Im Kaufhaus aus Berlin kann man nur Sachen von Berliner Design kaufen.", arabic: "في متجر برلين الكبير يمكن شراء منتجات من تصميم برلين فقط."),
+    ItemCard(english: "Tolle Architektur, tolle Geschäfte, tolle Cafés.", arabic: "عمارة رائعة ومتاجر رائعة ومقاهٍ رائعة."),
+    ItemCard(english: "Mehr kann man über die Hackeschen Höfe aus dem Jahr 1907 nicht sagen. Immer noch top aktuell.", arabic: "لا يمكن قول أكثر من ذلك عن ساحات هاكيشه التي تعود إلى عام 1907؛ فهي ما زالت عصرية جدًا."),
+    ItemCard(english: "Lieben Sie Erfindungen und Gadgets?", arabic: "هل تحب الاختراعات والأدوات الذكية؟"),
+    ItemCard(english: "Praktische Dinge und Geschenke für Freundinnen, Freunde, Kinder und für sich selbst.", arabic: "أشياء عملية وهدايا للصديقات والأصدقاء والأطفال وللنفس أيضًا."),
+    ItemCard(english: "Sie finden das Geschäft in der ... Straße 8 oder online.", arabic: "يمكنك العثور على المتجر في شارع ... رقم 8 أو عبر الإنترنت."),
+
+    // H. حوار عن زيارة برلين
+    ItemCard(english: "Hallo Bianca! Hey Lara, du siehst gut aus.", arabic: "مرحبًا بيانكا! أهلًا لارا، تبدين بحالة جيدة."),
+    ItemCard(english: "Danke. Du aber auch. Ich habe dich lange nicht gesehen.", arabic: "شكرًا، وأنتِ أيضًا. لم أرك منذ وقت طويل."),
+    ItemCard(english: "Wo warst du?", arabic: "أين كنتِ؟"),
+    ItemCard(english: "Ich war zwei Wochen in Berlin.", arabic: "كنت في برلين لمدة أسبوعين."),
+    ItemCard(english: "Was hast du gemacht?", arabic: "ماذا فعلتِ؟"),
+    ItemCard(english: "Ich habe einen Kurs für meinen Job besucht.", arabic: "حضرت دورة من أجل عملي."),
+    ItemCard(english: "Es war sehr interessant, aber auch anstrengend.", arabic: "كانت ممتعة جدًا، لكنها كانت مرهقة أيضًا."),
+    ItemCard(english: "Ich musste viel lernen.", arabic: "كان عليّ أن أدرس كثيرًا."),
+    ItemCard(english: "Was hast du noch gemacht? Warst du im Theater?", arabic: "ماذا فعلتِ أيضًا؟ هل ذهبتِ إلى المسرح؟"),
+    ItemCard(english: "Nein, aber ich habe drei Ausstellungen besucht.", arabic: "لا، لكنني زرت ثلاثة معارض."),
+    ItemCard(english: "Ich mag gern Design und Architektur.", arabic: "أحب التصميم والهندسة المعمارية."),
+    ItemCard(english: "Ich will bald wieder hinfahren. Die Stadt ist ja so toll.", arabic: "أريد العودة إلى هناك قريبًا. فالمدينة رائعة جدًا."),
+
+    // I. حوار مارك ويِنس عن برلين
+    ItemCard(english: "Hi Jens! Hallo Mark. Und alles okay?", arabic: "مرحبًا ينس! أهلًا مارك، هل كل شيء بخير؟"),
+    ItemCard(english: "Ich war letzte Woche in Berlin. Es war super.", arabic: "كنت في برلين الأسبوع الماضي. كانت الرحلة رائعة."),
+    ItemCard(english: "Hattest du frei?", arabic: "هل كنت في إجازة؟"),
+    ItemCard(english: "Nein, ich war für meine Firma dort, aber ich hatte auch ein bisschen Zeit für mich.", arabic: "لا، كنت هناك من أجل شركتي، لكن كان لدي بعض الوقت لنفسي أيضًا."),
+    ItemCard(english: "Architektur interessiert mich.", arabic: "الهندسة المعمارية تهمني."),
+    ItemCard(english: "Ich war im Reichstag am Potsdamer Platz und habe das jüdische Museum besucht.", arabic: "ذهبت إلى مبنى الرايخستاغ عند ميدان بوتسدام وزرت المتحف اليهودي."),
+    ItemCard(english: "Es hat mir auch sehr gut gefallen.", arabic: "لقد أعجبني هو أيضًا كثيرًا."),
+    ItemCard(english: "Ich mag auch die Hackeschen Höfe. Da gehe ich jedes Mal hin.", arabic: "أحب ساحات هاكيشه أيضًا. أذهب إلى هناك في كل مرة."),
+    ItemCard(english: "Die Geschäfte dort sind mir egal.", arabic: "المتاجر هناك لا تهمني."),
+    ItemCard(english: "Ich liebe einfach Architektur.", arabic: "أنا أحب الهندسة المعمارية فحسب."),
+    ItemCard(english: "Ich brauche keine Geschäfte, nur ein Café oder eine Kneipe für eine Pause.", arabic: "لا أحتاج إلى متاجر، بل مقهى أو حانة للاستراحة فقط."),
+
+    // J. وصف الملابس في العمل والبيت والمساء
+    ItemCard(english: "Mode ist für mich nicht wichtig. Kleidung muss bequem sein und passen.", arabic: "الموضة ليست مهمة بالنسبة لي. يجب أن تكون الملابس مريحة ومناسبة."),
+    ItemCard(english: "Ich bin Mechaniker.", arabic: "أنا ميكانيكي."),
+    ItemCard(english: "Da ist alles schnell schmutzig.", arabic: "هناك تتسخ الأشياء بسرعة."),
+    ItemCard(english: "Ich habe auch immer Arbeitsschuhe an.", arabic: "وأرتدي دائمًا أحذية العمل."),
+    ItemCard(english: "Nach der Arbeit fahre ich nach Hause.", arabic: "بعد العمل أذهب إلى المنزل."),
+    ItemCard(english: "Ich dusche und ziehe ein T-Shirt und Jeans an.", arabic: "أستحم وأرتدي تيشيرت وبنطلون جينز."),
+    ItemCard(english: "Abends im Kino, in einer Bar oder bei Freunden trage ich das Gleiche: Jeans, T-Shirt und eine Jacke.", arabic: "في المساء، في السينما أو في حانة أو عند الأصدقاء، أرتدي الملابس نفسها: جينز وتيشيرت وجاكيت."),
+    ItemCard(english: "Ich arbeite in einer großen Firma und für mich ist Kleidung wichtig.", arabic: "أعمل في شركة كبيرة والملابس مهمة بالنسبة لي."),
+    ItemCard(english: "Ich trage meistens Hosen oder einen Rock und eine Bluse dazu, eine Jacke.", arabic: "غالبًا أرتدي بنطلونًا أو تنورة مع بلوزة وجاكيت."),
+    ItemCard(english: "Zu Hause habe ich am liebsten Jeans und T-Shirts an und einen warmen Pullover.", arabic: "في المنزل أفضل ارتداء الجينز والتيشيرتات وبلوفر دافئ."),
+    ItemCard(english: "Zum Ausgehen am Abend ziehe ich gern schöne Sachen an.", arabic: "عند الخروج مساءً أحب ارتداء ملابس جميلة."),
+    ItemCard(english: "Ich mag Kleider gern, und zwar in Schwarz.", arabic: "أحب الفساتين، وخاصة باللون الأسود."),
+    ItemCard(english: "Die Farbe steht mir gut und passt immer.", arabic: "هذا اللون يليق بي ويناسبني دائمًا."),
+
+    // K. فيديو اختيار الملابس لحفل زفاف
+    ItemCard(english: "Schau mal, kann ich das anziehen?", arabic: "انظر، هل يمكنني ارتداء هذا؟"),
+    ItemCard(english: "Klar, das steht dir gut. Auch auf einer Hochzeit.", arabic: "بالتأكيد، هذا يليق بك. حتى في حفل زفاف."),
+    ItemCard(english: "Wer heiratet denn?", arabic: "من الذي سيتزوج؟"),
+    ItemCard(english: "Meine Chefin.", arabic: "مديرتي."),
+    ItemCard(english: "Nee, das geht nicht. Und wie findest du das?", arabic: "لا، هذا لا يصلح. وما رأيك في هذا؟"),
+    ItemCard(english: "Schon besser. Tolles Sakko!", arabic: "هذا أفضل. جاكيت رسمي رائع!"),
+    ItemCard(english: "Aber zu einer Hochzeit trägst du am besten einen Anzug.", arabic: "لكن من الأفضل أن ترتدي بدلة في حفل زفاف."),
+    ItemCard(english: "Wow, perfekt. Das Hemd ist schick.", arabic: "رائع، مثالي. القميص أنيق."),
+    ItemCard(english: "Ich gehe klettern. Das sieht man doch.", arabic: "سأذهب لتسلق الجبال. أليس هذا واضحًا؟"),
+    ItemCard(english: "Wow, ihr seht toll zusammen aus.", arabic: "رائع، أنتما تبدوان رائعين معًا."),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Kapitel 11 Modul 2 - Dativ, Kaufhaus, Berlin und Kleidung",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ======================================================
+// 3) القواعد – Modul 2
+// ======================================================
+
+class GrammatikKapitel11Modul2Screen extends StatelessWidget {
+  GrammatikKapitel11Modul2Screen({super.key});
+
+  final List<LearningItem> words = [
+    // 1. تعريف Dativ والضمائر الشخصية
+    LearningItem(
+      primaryText: "➤ 1. Personalpronomen im Dativ – ضمائر الشخص في حالة Dativ",
+      secondaryText: "الـ Dativ هو الحالة الإعرابية الثالثة في الألمانية، ونستخدمه غالبًا للمفعول غير المباشر. نسأل عنه بـ Wem? أي: لمن؟ مثال: Ich helfe dir. = أنا أساعدك. نسأل: Wem helfe ich? والإجابة dir.",
+    ),
+    LearningItem(
+      primaryText: "جدول ضمائر Dativ",
+      secondaryText: "ich → mir = لي\n du → dir = لك\n er → ihm = له\n es → ihm = له/لهذا الشيء\n sie (مفرد) → ihr = لها\n wir → uns = لنا\n ihr → euch = لكم\n sie (جمع) → ihnen = لهم\n Sie (رسمي) → Ihnen = لحضرتك / لحضراتكم.",
+    ),
+    LearningItem(
+      primaryText: "مقارنة Nominativ وAkkusativ وDativ",
+      secondaryText: "Nominativ: ich, du, er, es, sie, wir, ihr, sie, Sie.\nAkkusativ: mich, dich, ihn, es, sie, uns, euch, sie, Sie.\nDativ: mir, dir, ihm, ihm, ihr, uns, euch, ihnen, Ihnen.\nانتبه: ich → mich → mir، وdu → dich → dir.",
+    ),
+    LearningItem(
+      primaryText: "كيف أختار الضمير الصحيح؟",
+      secondaryText: "أولًا نحدد الفعل أو حرف الجر. إذا كان الفعل يحتاج Akkusativ نستخدم ضمير Akkusativ، وإذا كان يحتاج Dativ نستخدم ضمير Dativ. مثال: Ich rufe dich an. لأن anrufen يأخذ Akkusativ. لكن: Ich helfe dir. لأن helfen يأخذ Dativ.",
+    ),
+
+    // 2. الأفعال التي تأخذ Dativ
+    LearningItem(
+      primaryText: "➤ 2. Verben mit Dativ – أفعال تحتاج إلى Dativ",
+      secondaryText: "هناك أفعال يأتي بعدها الشخص في حالة Dativ. احفظ الفعل مع السؤال Wem?، ولا تضع ضمير Akkusativ معها.",
+    ),
+    LearningItem(
+      primaryText: "helfen + Dativ",
+      secondaryText: "يساعد شخصًا: Ich helfe dir. = أنا أساعدك.\nKannst du mir helfen? = هل يمكنك مساعدتي؟\nKönnen Sie uns helfen? = هل يمكنكم مساعدتنا؟",
+    ),
+    LearningItem(
+      primaryText: "danken + Dativ",
+      secondaryText: "يشكر شخصًا: Ich danke euch. = أنا أشكركم.\nIch danke Ihnen. = أشكر حضرتك.",
+    ),
+    LearningItem(
+      primaryText: "gratulieren + Dativ",
+      secondaryText: "يهنئ شخصًا: Ali hat die Prüfung bestanden. Wir gratulieren ihm. = علي نجح في الامتحان، ونحن نهنئه.",
+    ),
+    LearningItem(
+      primaryText: "gefallen + Dativ",
+      secondaryText: "يعجب شخصًا. الشيء الذي يعجب يكون فاعل الجملة، والشخص يأتي Dativ:\nDie Jacke gefällt mir. = الجاكيت يعجبني.\nGefällt dir die Jacke? = هل يعجبك الجاكيت؟",
+    ),
+    LearningItem(
+      primaryText: "stehen + Dativ",
+      secondaryText: "يليق بشخص عند الحديث عن الملابس:\nDie Jacke steht dir gut. = الجاكيت يليق بك.\nDieses Kleid steht dir richtig gut. = هذا الفستان يليق بك جدًا.",
+    ),
+    LearningItem(
+      primaryText: "passen + Dativ",
+      secondaryText: "يناسب شخصًا أو مقاسه:\nDer Pullover passt mir nicht. = البلوفر لا يناسبني.\nDie Hose passt ihm nicht. = البنطلون لا يناسبه.",
+    ),
+    LearningItem(
+      primaryText: "gehören + Dativ",
+      secondaryText: "يخص / يكون ملكًا لشخص:\nDas Auto gehört mir. = السيارة ملكي.\nDer Laptop gehört mir. = اللابتوب ملكي.",
+    ),
+    LearningItem(
+      primaryText: "schmecken + Dativ",
+      secondaryText: "يكون مذاقه مستساغًا لشخص:\nDer Tee schmeckt mir. = الشاي يعجبني مذاقه.\nDas Essen schmeckt uns. = الطعام مذاقه يعجبنا.",
+    ),
+    LearningItem(
+      primaryText: "geben / erklären + Dativ",
+      secondaryText: "قد يأتي الشخص الذي يستلم الشيء أو الشرح في Dativ:\nIch gebe dir das Buch. = أعطيك الكتاب.\nIch erkläre euch die Aufgabe. = أشرح لكم التمرين.",
+    ),
+    LearningItem(
+      primaryText: "antworten / schreiben + Dativ",
+      secondaryText: "نستخدم Dativ مع الشخص الذي نرد عليه أو نكتب إليه:\nIch antworte dir. = أرد عليك.\nDer Direktor schreibt uns. = المدير يكتب إلينا.",
+    ),
+
+    // 3. حروف الجر مع Dativ
+    LearningItem(
+      primaryText: "➤ 3. Präpositionen mit Dativ – حروف جر يأتي بعدها Dativ",
+      secondaryText: "ذكر المدرس حروف الجر mit وzu وbei. عندما يأتي بعدها ضمير شخصي نستخدم صيغة Dativ.",
+    ),
+    LearningItem(
+      primaryText: "mit + Dativ",
+      secondaryText: "mit = مع:\nIch fahre mit dir nach Alexandria. = أسافر معك إلى الإسكندرية.\nmit mir = معي، mit ihm = معه، mit uns = معنا.",
+    ),
+    LearningItem(
+      primaryText: "zu + Dativ",
+      secondaryText: "zu = إلى:\nIch gehe zu dir. = أذهب إليك.\nWir gehen zu ihnen. = نذهب إليهم.",
+    ),
+    LearningItem(
+      primaryText: "bei + Dativ",
+      secondaryText: "bei = عند / لدى:\nWir sind bei euch. = نحن عندكم.\nIch bin bei meiner Mutter. = أنا عند أمي.",
+    ),
+
+    // 4. Dativ في حوار الملابس
+    LearningItem(
+      primaryText: "➤ 4. Dativ في التسوق والملابس",
+      secondaryText: "في حوار شراء الملابس تظهر أفعال gefallen وstehen وpassen، وكلها تربط الشخص بصيغة Dativ. اسأل: Wem gefällt der Pullover? → mir/Ihnen. Wem steht die Jacke? → dir. Wem passt die Hose? → ihm.",
+    ),
+    LearningItem(
+      primaryText: "Kann ich Ihnen helfen?",
+      secondaryText: "هل يمكنني مساعدتك؟ Ihnen ضمير Dativ رسمي؛ لأن helfen يأخذ Dativ.",
+    ),
+    LearningItem(
+      primaryText: "Grün steht mir nicht so gut.",
+      secondaryText: "اللون الأخضر لا يليق بي كثيرًا. mir هو Dativ من ich، والفعل stehen هنا بمعنى يليق.",
+    ),
+    LearningItem(
+      primaryText: "Wie gefällt Ihnen der Pullover?",
+      secondaryText: "كيف يعجبك البلوفر؟ Ihnen في Dativ، وder Pullover هو الشيء الذي يعجب الشخص.",
+    ),
+    LearningItem(
+      primaryText: "Passt Ihnen der Pullover?",
+      secondaryText: "هل يناسبك البلوفر؟ Ihnen في Dativ، لأن الفعل passen يأخذ الشخص في Dativ.",
+    ),
+    LearningItem(
+      primaryText: "Die Hose gefällt meinem Sohn, aber sie passt ihm nicht.",
+      secondaryText: "البنطلون يعجب ابني، لكنه لا يناسبه. meinem Sohn هي صيغة Dativ للاسم، وعند استبدالها بضمير نقول ihm.",
+    ),
+    LearningItem(
+      primaryText: "Dieses Kleid steht dir richtig gut.",
+      secondaryText: "هذا الفستان يليق بك جدًا. dir هي صيغة Dativ من du.",
+    ),
+
+    // 5. أماكن الأقسام في المتجر
+    LearningItem(
+      primaryText: "➤ 5. Im Kaufhaus – أقسام المتجر والطوابق",
+      secondaryText: "انتبه إلى أسماء الطوابق وأقسام المتجر؛ فهم المعلومات على اللوحات والإعلانات كان جزءًا مهمًا من شرح المدرس.",
+    ),
+    LearningItem(
+      primaryText: "Im Untergeschoss",
+      secondaryText: "الطابق السفلي: Lebensmittel = مواد غذائية، Haushaltswaren = مستلزمات منزلية.",
+    ),
+    LearningItem(
+      primaryText: "Im Erdgeschoss",
+      secondaryText: "الطابق الأرضي: Kosmetik = مستحضرات تجميل، Parfüm = عطور، Uhren = ساعات، Schmuck = مجوهرات، Schreibwaren = أدوات كتابية، Bücher = كتب، Zeitschriften = مجلات، Kasse = صندوق الدفع.",
+    ),
+    LearningItem(
+      primaryText: "Im ersten Stock",
+      secondaryText: "الطابق الأول: Damenmode = ملابس نسائية، Freizeitkleidung = ملابس وقت الفراغ، Abendkleidung = ملابس السهرة، Schuhe = أحذية.",
+    ),
+    LearningItem(
+      primaryText: "Im zweiten Stock",
+      secondaryText: "الطابق الثاني: Herrenmode = ملابس رجالية، Anzüge = بدلات، Hemden = قمصان، Freizeitkleidung = ملابس وقت الفراغ.",
+    ),
+    LearningItem(
+      primaryText: "Im dritten Stock",
+      secondaryText: "الطابق الثالث: Mode für Kinder und Jugendliche = ملابس الأطفال والشباب، Spielwaren = ألعاب.",
+    ),
+    LearningItem(
+      primaryText: "Im vierten Stock",
+      secondaryText: "الطابق الرابع: Computer, Technik, Foto, CDs und Elektrogeräte = كمبيوتر وتقنية وتصوير وأقراص وأجهزة كهربائية.",
+    ),
+    LearningItem(
+      primaryText: "Im fünften Stock",
+      secondaryText: "الطابق الخامس: Sportkleidung = ملابس رياضية، Fitnessgeräte = أجهزة لياقة، Bademode = ملابس سباحة، Café = مقهى.",
+    ),
+    LearningItem(
+      primaryText: "السؤال عن مكان شيء",
+      secondaryText: "Entschuldigung, wo finde ich ...? = عذرًا، أين أجد ...؟\nWo gibt es ...? = أين يوجد ...؟\nIch suche ... = أبحث عن ...\nIch brauche ... = أحتاج إلى ...\nDas gibt es im ... Stock. = يوجد ذلك في الطابق ...\nGehen Sie ins ... = اذهب إلى ...",
+    ),
+
+    // 6. مفردات ونصوص برلين
+    LearningItem(
+      primaryText: "➤ 6. Berlin – برلين والموضة والتصميم",
+      secondaryText: "وصف الدرس برلين بأنها مدينة kreativ وlebendig وindividuell، أي مبدعة وحيوية ومميزة. وتناول النص مصممي الأزياء والعلامات التجارية والمتاجر والفنانين والإنتاج الفني والهندسة المعمارية والتصميم.",
+    ),
+    LearningItem(
+      primaryText: "Berlin ist kreativ.",
+      secondaryText: "برلين مدينة مبدعة.",
+    ),
+    LearningItem(
+      primaryText: "Die Mode ist lebendig und individuell.",
+      secondaryText: "الموضة حيوية ومميزة / ذات طابع فردي.",
+    ),
+    LearningItem(
+      primaryText: "ein eigenes Label und ein eigenes Geschäft",
+      secondaryText: "علامة تجارية خاصة ومتجر خاص.",
+    ),
+    LearningItem(
+      primaryText: "Künstler, Modedesigner, Architekten und Fotografen",
+      secondaryText: "فنانون ومصممو أزياء ومهندسون معماريون ومصورون.",
+    ),
+    LearningItem(
+      primaryText: "Film- und Fernsehproduktionen / Musikproduktionen",
+      secondaryText: "إنتاج الأفلام والتلفزيون / الإنتاج الموسيقي.",
+    ),
+    LearningItem(
+      primaryText: "Ausstellungen besuchen",
+      secondaryText: "يزور معارض. مثال: Ich habe drei Ausstellungen besucht. = زرت ثلاثة معارض.",
+    ),
+    LearningItem(
+      primaryText: "sich für Architektur interessieren",
+      secondaryText: "يهتم بالهندسة المعمارية. مثال: Architektur interessiert mich. = الهندسة المعمارية تهمني.",
+    ),
+    LearningItem(
+      primaryText: "Die Geschäfte sind mir egal.",
+      secondaryText: "المتاجر لا تهمني. mir هنا Dativ مع egal sein.",
+    ),
+
+    // 7. الأفعال الخاصة بالملابس
+    LearningItem(
+      primaryText: "➤ 7. anziehen – anhaben – tragen",
+      secondaryText: "الأفعال الثلاثة مرتبطة بالملابس، لكن استعمالها مختلف: anziehen يركز على فعل ارتداء الملابس، anhaben يصف ما يرتديه الشخص الآن، tragen يعني يرتدي / يحمل ويستخدم لوصف الملابس المعتادة أو ما يحمله الشخص.",
+    ),
+    LearningItem(
+      primaryText: "anziehen = يرتدي (فعل ارتداء)",
+      secondaryText: "Ich ziehe jetzt ein Hemd an. = أنا أرتدي قميصًا الآن.\nالفعل قابل للانفصال: ziehe ... an.",
+    ),
+    LearningItem(
+      primaryText: "anhaben = يكون مرتديًا",
+      secondaryText: "Ich habe jetzt ein Hemd an. = أنا أرتدي قميصًا الآن.\nيصف الملابس الموجودة على الشخص.",
+    ),
+    LearningItem(
+      primaryText: "tragen = يرتدي / يحمل",
+      secondaryText: "Ich trage jetzt ein Hemd. = أنا أرتدي قميصًا الآن.\nيُستخدم لوصف ما يرتديه الشخص أو يحمله.",
+    ),
+    LearningItem(
+      primaryText: "تصريف tragen في Präsens",
+      secondaryText: "ich trage\n du trägst\n er/es/sie trägt\n wir tragen\n ihr tragt\n sie/Sie tragen.",
+    ),
+    LearningItem(
+      primaryText: "ausziehen = يخلع الملابس",
+      secondaryText: "Ich habe den Pullover wieder ausgezogen. = لقد خلعت البلوفر مرة أخرى.\nالفعل قابل للانفصال: aus + ziehen.",
+    ),
+
+    // 8. وصف الملابس حسب الموقف
+    LearningItem(
+      primaryText: "➤ 8. Kleidung bei der Arbeit, zu Hause und am Abend",
+      secondaryText: "في النص استمعنا إلى ما يرتديه Herr Weber وFrau Juritic في العمل والمنزل والمساء. احفظ التعبيرات التالية لوصف الملابس حسب الموقف.",
+    ),
+    LearningItem(
+      primaryText: "bei der Arbeit",
+      secondaryText: "في العمل. Herr Weber: Arbeitskleidung und Arbeitsschuhe. Frau Juritic: Hosen oder einen Rock, eine Bluse und eine Jacke.",
+    ),
+    LearningItem(
+      primaryText: "zu Hause",
+      secondaryText: "في المنزل. Herr Weber: T-Shirt und Jeans. Frau Juritic: Jeans, T-Shirts und einen warmen Pullover.",
+    ),
+    LearningItem(
+      primaryText: "am Abend / zum Ausgehen",
+      secondaryText: "في المساء / عند الخروج. Herr Weber: Jeans, T-Shirt und eine Jacke. Frau Juritic: schöne Sachen, besonders Kleider in Schwarz.",
+    ),
+    LearningItem(
+      primaryText: "Kleidung muss bequem sein und passen.",
+      secondaryText: "يجب أن تكون الملابس مريحة ومناسبة.",
+    ),
+    LearningItem(
+      primaryText: "Die Farbe steht mir gut und passt immer.",
+      secondaryText: "هذا اللون يليق بي ويناسبني دائمًا.",
+    ),
+
+    // 9. أسئلة وتعبيرات مهمة
+    LearningItem(
+      primaryText: "➤ 9. Redemittel – تعبيرات مهمة",
+      secondaryText: "هذه الجمل تساعدك في المحادثات عن التسوق والملابس والمدينة.",
+    ),
+    LearningItem(
+      primaryText: "Was hast du gemacht?",
+      secondaryText: "ماذا فعلت؟ سؤال عن نشاط حدث في الماضي.",
+    ),
+    LearningItem(
+      primaryText: "Was hast du noch gemacht?",
+      secondaryText: "ماذا فعلت أيضًا؟",
+    ),
+    LearningItem(
+      primaryText: "Ich war zwei Wochen in Berlin.",
+      secondaryText: "كنت في برلين لمدة أسبوعين.",
+    ),
+    LearningItem(
+      primaryText: "Ich war für meine Firma dort.",
+      secondaryText: "كنت هناك من أجل شركتي.",
+    ),
+    LearningItem(
+      primaryText: "Ich hatte auch ein bisschen Zeit für mich.",
+      secondaryText: "كان لدي بعض الوقت لنفسي أيضًا.",
+    ),
+    LearningItem(
+      primaryText: "Ich will bald wieder hinfahren.",
+      secondaryText: "أريد الذهاب إلى هناك مرة أخرى قريبًا.",
+    ),
+    LearningItem(
+      primaryText: "Haben Sie auch ...?",
+      secondaryText: "هل لديكم ... أيضًا؟ مثال: Haben Sie auch Wanderschuhe?",
+    ),
+    LearningItem(
+      primaryText: "Nein, leider nicht.",
+      secondaryText: "لا، للأسف ليس لدينا.",
+    ),
+    LearningItem(
+      primaryText: "Tut mir leid, wir haben leider keine Handys.",
+      secondaryText: "آسف، للأسف ليس لدينا هواتف محمولة.",
+    ),
+    LearningItem(
+      primaryText: "Danke für Ihre Hilfe. / Danke Ihnen.",
+      secondaryText: "شكرًا على مساعدتك / أشكرك.",
+    ),
+    LearningItem(
+      primaryText: "sich unterhalten",
+      secondaryText: "يتحدث / يتحادث. مثال: Ich unterhalte mich mit meiner Mutter. = أتحادث مع أمي.",
+    ),
+    LearningItem(
+      primaryText: "glücklich / unglücklich",
+      secondaryText: "سعيد / غير سعيد. وردت الكلمتان ضمن مراجعة وصف الحالة في الدرس.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(primaryText: "Ich helfe dir.", secondaryText: "أنا أساعدك."),
+    LearningItem(primaryText: "Kannst du mir helfen?", secondaryText: "هل يمكنك مساعدتي؟"),
+    LearningItem(primaryText: "Ich danke euch.", secondaryText: "أنا أشكركم."),
+    LearningItem(primaryText: "Wir gratulieren ihm.", secondaryText: "نحن نهنئه."),
+    LearningItem(primaryText: "Es geht mir gut.", secondaryText: "أنا بخير."),
+    LearningItem(primaryText: "Das Auto gehört mir.", secondaryText: "السيارة ملكي."),
+    LearningItem(primaryText: "Die Jacke steht dir sehr gut.", secondaryText: "الجاكيت يليق بك جدًا."),
+    LearningItem(primaryText: "Ich fahre mit dir nach Alexandria.", secondaryText: "أسافر معك إلى الإسكندرية."),
+    LearningItem(primaryText: "Wir sind bei euch.", secondaryText: "نحن عندكم."),
+    LearningItem(primaryText: "Ich gebe dir das Buch.", secondaryText: "أعطيك الكتاب."),
+    LearningItem(primaryText: "Der Pullover passt mir nicht.", secondaryText: "البلوفر لا يناسبني."),
+    LearningItem(primaryText: "Gefällt dir die Jacke?", secondaryText: "هل يعجبك الجاكيت؟"),
+    LearningItem(primaryText: "Ich kaufe ihm ein Geschenk.", secondaryText: "أشتري له هدية."),
+    LearningItem(primaryText: "Ich erkläre euch die Aufgabe.", secondaryText: "أشرح لكم التمرين."),
+    LearningItem(primaryText: "Ich helfe Ihnen gern.", secondaryText: "يسعدني مساعدتك."),
+    LearningItem(primaryText: "Die Jacke gefällt mir sehr gut.", secondaryText: "الجاكيت يعجبني جدًا."),
+    LearningItem(primaryText: "Sie passt mir nicht. Sie ist zu groß.", secondaryText: "إنها لا تناسبني. إنها كبيرة جدًا."),
+    LearningItem(primaryText: "Die Hose gefällt meinem Sohn, aber sie passt ihm nicht.", secondaryText: "البنطلون يعجب ابني، لكنه لا يناسبه."),
+    LearningItem(primaryText: "Dieses Kleid steht dir richtig gut.", secondaryText: "هذا الفستان يليق بك جدًا."),
+    LearningItem(primaryText: "Es gefällt mir sehr, aber es ist zu teuer.", secondaryText: "إنه يعجبني جدًا، لكنه غالي جدًا."),
+    LearningItem(primaryText: "Ich suche einen Pullover.", secondaryText: "أبحث عن بلوفر."),
+    LearningItem(primaryText: "Welche Größe brauchen Sie?", secondaryText: "ما المقاس الذي تحتاجه؟"),
+    LearningItem(primaryText: "Ich habe meistens XL, manchmal auch nur L.", secondaryText: "غالبًا مقاسي XL وأحيانًا L فقط."),
+    LearningItem(primaryText: "Grün steht mir nicht so gut.", secondaryText: "الأخضر لا يليق بي كثيرًا."),
+    LearningItem(primaryText: "Haben Sie den auch in Blau?", secondaryText: "هل يوجد منه الأزرق أيضًا؟"),
+    LearningItem(primaryText: "Er ist sehr günstig, nur 49,90 Euro.", secondaryText: "سعره مناسب جدًا، 49.90 يورو فقط."),
+    LearningItem(primaryText: "Probieren Sie ihn doch mal an.", secondaryText: "جرّبه من فضلك."),
+    LearningItem(primaryText: "Er ist zu weit.", secondaryText: "إنه واسع أكثر من اللازم."),
+    LearningItem(primaryText: "Ich habe ihn wieder ausgezogen.", secondaryText: "لقد خلعته مرة أخرى."),
+    LearningItem(primaryText: "Im Untergeschoss finden Sie Lebensmittel und Haushaltswaren.", secondaryText: "في الطابق السفلي تجد المواد الغذائية ومستلزمات المنزل."),
+    LearningItem(primaryText: "Die Schreibwaren sind im Erdgeschoss.", secondaryText: "الأدوات الكتابية في الطابق الأرضي."),
+    LearningItem(primaryText: "Die Sportkleidung ist im fünften Stock.", secondaryText: "الملابس الرياضية في الطابق الخامس."),
+    LearningItem(primaryText: "Berlin ist kreativ, lebendig und individuell.", secondaryText: "برلين مبدعة وحيوية ومميزة."),
+    LearningItem(primaryText: "Ich habe einen Kurs für meinen Job besucht.", secondaryText: "حضرت دورة من أجل عملي."),
+    LearningItem(primaryText: "Ich musste viel lernen.", secondaryText: "كان عليّ أن أدرس كثيرًا."),
+    LearningItem(primaryText: "Ich habe drei Ausstellungen besucht.", secondaryText: "زرت ثلاثة معارض."),
+    LearningItem(primaryText: "Architektur interessiert mich.", secondaryText: "الهندسة المعمارية تهمني."),
+    LearningItem(primaryText: "Das Museum hat mir sehr gut gefallen.", secondaryText: "المتحف أعجبني كثيرًا."),
+    LearningItem(primaryText: "Die Geschäfte sind mir egal.", secondaryText: "المتاجر لا تهمني."),
+    LearningItem(primaryText: "Kleidung muss bequem sein und passen.", secondaryText: "يجب أن تكون الملابس مريحة ومناسبة."),
+    LearningItem(primaryText: "Ich ziehe ein T-Shirt und Jeans an.", secondaryText: "أرتدي تيشيرت وبنطلون جينز."),
+    LearningItem(primaryText: "Zu Hause habe ich Jeans und T-Shirts an.", secondaryText: "في المنزل أرتدي الجينز والتيشيرتات."),
+    LearningItem(primaryText: "Am Abend trage ich Jeans, T-Shirt und eine Jacke.", secondaryText: "في المساء أرتدي جينز وتيشيرت وجاكيت."),
+    LearningItem(primaryText: "Zu einer Hochzeit trägst du am besten einen Anzug.", secondaryText: "من الأفضل أن ترتدي بدلة في حفل زفاف."),
+    LearningItem(primaryText: "Das Hemd ist schick.", secondaryText: "القميص أنيق."),
+    LearningItem(primaryText: "Ihr seht toll zusammen aus.", secondaryText: "أنتما تبدوان رائعين معًا."),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "Kapitel 11 Modul 2 - القواعد والجمل",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
+
+
+
+// ============================================================
+// Netzwerk Neu A1 – Kapitel 12 – Modul 1
+// Thema: Ab in den Urlaub! / Reisen / Wetter / Städtereise
+// ثلاث شاشات: المفردات، الجمل والمحادثات، القواعد.
+// تم الاعتماد على ملف Kapitel 12 وشرح المدرّس المرسل.
+// هذا الملف خاص بـ Modul 1 فقط، ولا يتضمن Modul 2.
+// يعتمد على الكلاسات الموجودة بالفعل في المشروع:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa, CombinedLearningWidget.
+// ============================================================
+
+// ============================================================
+// 1) WORTSCHATZ – المفردات
+// ============================================================
+class Kapitel12Modul1CardsScreen extends StatelessWidget {
+  Kapitel12Modul1CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // A. Urlaub und Reise – الإجازة والسفر
+    LearningCard(primaryText: "der Urlaub", secondaryText: "الإجازة / العطلة"),
+    LearningCard(primaryText: "die Ferien", secondaryText: "العطلة المدرسية / الإجازة"),
+    LearningCard(primaryText: "die Reise", secondaryText: "الرحلة / السفر"),
+    LearningCard(primaryText: "reisen", secondaryText: "يسافر"),
+    LearningCard(primaryText: "der Urlaubsort", secondaryText: "مكان قضاء الإجازة"),
+    LearningCard(primaryText: "das Reiseziel", secondaryText: "وجهة السفر"),
+    LearningCard(primaryText: "die Städtereise", secondaryText: "رحلة إلى مدينة"),
+    LearningCard(primaryText: "der Campingurlaub", secondaryText: "إجازة التخييم"),
+    LearningCard(primaryText: "der Campingplatz", secondaryText: "مكان / مخيم التخييم"),
+    LearningCard(primaryText: "der Ausflug", secondaryText: "نزهة / رحلة قصيرة"),
+    LearningCard(primaryText: "die Natur", secondaryText: "الطبيعة"),
+    LearningCard(primaryText: "das Land", secondaryText: "الريف / البلد"),
+    LearningCard(primaryText: "die Stadt", secondaryText: "المدينة"),
+    LearningCard(primaryText: "das Meer", secondaryText: "البحر"),
+    LearningCard(primaryText: "der Strand", secondaryText: "الشاطئ"),
+    LearningCard(primaryText: "die Insel", secondaryText: "الجزيرة"),
+    LearningCard(primaryText: "der Fluss", secondaryText: "النهر"),
+    LearningCard(primaryText: "der See", secondaryText: "البحيرة"),
+    LearningCard(primaryText: "die Berge", secondaryText: "الجبال"),
+    LearningCard(primaryText: "die Landschaft", secondaryText: "المنظر الطبيعي / الطبيعة"),
+    LearningCard(primaryText: "der Norden", secondaryText: "الشمال"),
+    LearningCard(primaryText: "der Süden", secondaryText: "الجنوب"),
+    LearningCard(primaryText: "der Osten", secondaryText: "الشرق"),
+    LearningCard(primaryText: "der Westen", secondaryText: "الغرب"),
+    LearningCard(primaryText: "das Ausland", secondaryText: "الخارج / بلد أجنبي"),
+    LearningCard(primaryText: "das Land (Staat)", secondaryText: "الدولة"),
+
+    // B. Unterkunft und Camping – الإقامة والتخييم
+    LearningCard(primaryText: "das Zelt", secondaryText: "الخيمة"),
+    LearningCard(primaryText: "der Wohnwagen", secondaryText: "الكارافان / العربة السكنية"),
+    LearningCard(primaryText: "der Schlafsack", secondaryText: "كيس النوم"),
+    LearningCard(primaryText: "das Hotel", secondaryText: "الفندق"),
+    LearningCard(primaryText: "das Zimmer", secondaryText: "الغرفة"),
+    LearningCard(primaryText: "die Rezeption", secondaryText: "استقبال الفندق"),
+    LearningCard(primaryText: "die Zimmerkarte", secondaryText: "بطاقة الغرفة"),
+    LearningCard(primaryText: "der Stock", secondaryText: "الطابق"),
+    LearningCard(primaryText: "der dritte Stock", secondaryText: "الطابق الثالث"),
+    LearningCard(primaryText: "der Lift / der Aufzug", secondaryText: "المصعد"),
+    LearningCard(primaryText: "reservieren", secondaryText: "يحجز"),
+    LearningCard(primaryText: "die Reservierung", secondaryText: "الحجز"),
+    LearningCard(primaryText: "ausfüllen", secondaryText: "يملأ (استمارة)"),
+
+    // C. Gepäck und Dinge für den Urlaub – الأمتعة وأغراض السفر
+    LearningCard(primaryText: "der Koffer", secondaryText: "حقيبة السفر"),
+    LearningCard(primaryText: "die Reisetasche", secondaryText: "حقيبة الرحلة"),
+    LearningCard(primaryText: "die Sporttasche", secondaryText: "الحقيبة الرياضية"),
+    LearningCard(primaryText: "der Rucksack", secondaryText: "حقيبة الظهر"),
+    LearningCard(primaryText: "das Gepäck", secondaryText: "الأمتعة"),
+    LearningCard(primaryText: "packen", secondaryText: "يحزم الأمتعة"),
+    LearningCard(primaryText: "einpacken", secondaryText: "يضع داخل الحقيبة / يحزم"),
+    LearningCard(primaryText: "auspacken", secondaryText: "يفرغ الحقيبة"),
+    LearningCard(primaryText: "mitnehmen", secondaryText: "يأخذ معه"),
+    LearningCard(primaryText: "dabei haben", secondaryText: "يكون معه"),
+    LearningCard(primaryText: "passen", secondaryText: "يتسع / يناسب"),
+    LearningCard(primaryText: "hineinpassen", secondaryText: "يتسع بالداخل"),
+    LearningCard(primaryText: "fehlen", secondaryText: "ينقص / يكون غير موجود"),
+    LearningCard(primaryText: "die Sache", secondaryText: "الشيء"),
+    LearningCard(primaryText: "die Badesachen", secondaryText: "أغراض السباحة"),
+    LearningCard(primaryText: "das Buch", secondaryText: "الكتاب"),
+    LearningCard(primaryText: "der Reiseführer", secondaryText: "دليل السفر / المرشد السياحي المكتوب"),
+    LearningCard(primaryText: "die Sonnencreme", secondaryText: "كريم الوقاية من الشمس"),
+    LearningCard(primaryText: "die Sonnenbrille", secondaryText: "النظارة الشمسية"),
+    LearningCard(primaryText: "der Regenschirm", secondaryText: "المظلة"),
+    LearningCard(primaryText: "die Regenjacke", secondaryText: "سترة المطر"),
+    LearningCard(primaryText: "die Winterjacke", secondaryText: "سترة الشتاء"),
+    LearningCard(primaryText: "der Badeanzug", secondaryText: "مايوه قطعة واحدة"),
+    LearningCard(primaryText: "der Bikini", secondaryText: "بيكيني"),
+    LearningCard(primaryText: "die Badehose", secondaryText: "شورت السباحة"),
+    LearningCard(primaryText: "das Handtuch", secondaryText: "المنشفة"),
+    LearningCard(primaryText: "die Seife", secondaryText: "الصابون"),
+    LearningCard(primaryText: "die Handtasche", secondaryText: "حقيبة اليد"),
+    LearningCard(primaryText: "die Mütze", secondaryText: "الطاقية / قبعة الرأس"),
+    LearningCard(primaryText: "die Handschuhe", secondaryText: "القفازات"),
+    LearningCard(primaryText: "der Helm", secondaryText: "خوذة الرأس"),
+    LearningCard(primaryText: "die Tabletten", secondaryText: "الأقراص الدوائية"),
+    LearningCard(primaryText: "die Kopfschmerzen", secondaryText: "الصداع"),
+    LearningCard(primaryText: "das Messer", secondaryText: "السكين"),
+    LearningCard(primaryText: "die Gabel", secondaryText: "الشوكة"),
+    LearningCard(primaryText: "der Löffel", secondaryText: "الملعقة"),
+    LearningCard(primaryText: "das Geschirr", secondaryText: "أدوات المائدة / الأطباق"),
+    LearningCard(primaryText: "der Kräutertee", secondaryText: "شاي الأعشاب"),
+    LearningCard(primaryText: "der Lieblingstee", secondaryText: "الشاي المفضل"),
+    LearningCard(primaryText: "die Tasse", secondaryText: "الفنجان / الكوب"),
+    LearningCard(primaryText: "die Sportschuhe", secondaryText: "الأحذية الرياضية"),
+
+    // D. Aktivitäten im Urlaub – الأنشطة في الإجازة
+    LearningCard(primaryText: "spazieren gehen", secondaryText: "يتمشى"),
+    LearningCard(primaryText: "schwimmen", secondaryText: "يسبح"),
+    LearningCard(primaryText: "Sport machen", secondaryText: "يمارس الرياضة"),
+    LearningCard(primaryText: "wandern", secondaryText: "يمشي في الجبال / يتنزه"),
+    LearningCard(primaryText: "Ski fahren", secondaryText: "يتزلج على الجليد"),
+    LearningCard(primaryText: "shoppen", secondaryText: "يتسوق"),
+    LearningCard(primaryText: "einkaufen", secondaryText: "يتسوق / يشتري"),
+    LearningCard(primaryText: "sich entspannen", secondaryText: "يسترخي"),
+    LearningCard(primaryText: "lesen", secondaryText: "يقرأ"),
+    LearningCard(primaryText: "tanzen", secondaryText: "يرقص"),
+    LearningCard(primaryText: "Musik hören", secondaryText: "يستمع إلى الموسيقى"),
+    LearningCard(primaryText: "Bilder ansehen", secondaryText: "يشاهد الصور"),
+    LearningCard(primaryText: "die Stadt ansehen", secondaryText: "يشاهد المدينة / يتفرج عليها"),
+    LearningCard(primaryText: "die Stadt besichtigen", secondaryText: "يزور معالم المدينة"),
+    LearningCard(primaryText: "ein Museum besuchen", secondaryText: "يزور متحفًا"),
+    LearningCard(primaryText: "eine Burg besuchen", secondaryText: "يزور قلعة"),
+    LearningCard(primaryText: "eine Kirche besichtigen", secondaryText: "يزور كنيسة / يتفقدها"),
+    LearningCard(primaryText: "eine Stadtführung machen", secondaryText: "يقوم بجولة سياحية مع مرشد"),
+    LearningCard(primaryText: "eine Stadttour machen", secondaryText: "يقوم بجولة في المدينة"),
+    LearningCard(primaryText: "eine Bergtour machen", secondaryText: "يقوم برحلة جبلية"),
+    LearningCard(primaryText: "ins Restaurant gehen", secondaryText: "يذهب إلى المطعم"),
+    LearningCard(primaryText: "ins Café gehen", secondaryText: "يذهب إلى المقهى"),
+    LearningCard(primaryText: "ins Theater gehen", secondaryText: "يذهب إلى المسرح"),
+    LearningCard(primaryText: "in einen Club gehen", secondaryText: "يذهب إلى نادٍ ليلي"),
+    LearningCard(primaryText: "Souvenirs kaufen", secondaryText: "يشتري تذكارات"),
+    LearningCard(primaryText: "Sehenswürdigkeiten", secondaryText: "المعالم السياحية"),
+    LearningCard(primaryText: "die Altstadt", secondaryText: "المدينة القديمة"),
+    LearningCard(primaryText: "der Marktplatz", secondaryText: "ساحة السوق"),
+    LearningCard(primaryText: "der Dom", secondaryText: "الكاتدرائية"),
+    LearningCard(primaryText: "das Rathaus", secondaryText: "مبنى البلدية"),
+    LearningCard(primaryText: "das Museum", secondaryText: "المتحف"),
+    LearningCard(primaryText: "das Kunstmuseum", secondaryText: "متحف الفن"),
+    LearningCard(primaryText: "das Designmuseum", secondaryText: "متحف التصميم"),
+    LearningCard(primaryText: "die Architektur", secondaryText: "الهندسة المعمارية"),
+    LearningCard(primaryText: "der Prospekt", secondaryText: "الكتيب / المنشور التعريفي"),
+    LearningCard(primaryText: "der Tipp", secondaryText: "النصيحة / الاقتراح"),
+    LearningCard(primaryText: "der Vorschlag", secondaryText: "الاقتراح"),
+    LearningCard(primaryText: "die Sehenswürdigkeit", secondaryText: "المعلم السياحي"),
+
+    // E. Wetter – الطقس
+    LearningCard(primaryText: "das Wetter", secondaryText: "الطقس"),
+    LearningCard(primaryText: "die Sonne", secondaryText: "الشمس"),
+    LearningCard(primaryText: "der Sonnenschein", secondaryText: "سطوع الشمس"),
+    LearningCard(primaryText: "sonnig", secondaryText: "مشمس"),
+    LearningCard(primaryText: "warm", secondaryText: "دافئ"),
+    LearningCard(primaryText: "heiß", secondaryText: "حار"),
+    LearningCard(primaryText: "kalt", secondaryText: "بارد"),
+    LearningCard(primaryText: "schön", secondaryText: "جميل"),
+    LearningCard(primaryText: "schlecht", secondaryText: "سيئ"),
+    LearningCard(primaryText: "regnen", secondaryText: "تمطر"),
+    LearningCard(primaryText: "es regnet", secondaryText: "إنها تمطر"),
+    LearningCard(primaryText: "schneien", secondaryText: "تتساقط الثلوج"),
+    LearningCard(primaryText: "es schneit", secondaryText: "إنها تثلج"),
+    LearningCard(primaryText: "der Schnee", secondaryText: "الثلج"),
+    LearningCard(primaryText: "der Wind", secondaryText: "الرياح"),
+    LearningCard(primaryText: "windig", secondaryText: "عاصف / كثير الرياح"),
+    LearningCard(primaryText: "die Wolke", secondaryText: "السحابة"),
+    LearningCard(primaryText: "bewölkt", secondaryText: "غائم"),
+    LearningCard(primaryText: "der Himmel", secondaryText: "السماء"),
+    LearningCard(primaryText: "die Temperatur", secondaryText: "درجة الحرارة"),
+    LearningCard(primaryText: "minus vier Grad", secondaryText: "أربع درجات تحت الصفر"),
+    LearningCard(primaryText: "der Frühling", secondaryText: "الربيع"),
+    LearningCard(primaryText: "der Sommer", secondaryText: "الصيف"),
+    LearningCard(primaryText: "der Herbst", secondaryText: "الخريف"),
+    LearningCard(primaryText: "der Winter", secondaryText: "الشتاء"),
+
+    // F. Verkehr und Wegbeschreibung – المواصلات ووصف الطريق
+    LearningCard(primaryText: "der Bahnhof", secondaryText: "محطة القطار"),
+    LearningCard(primaryText: "der Flughafen", secondaryText: "المطار"),
+    LearningCard(primaryText: "der Zug", secondaryText: "القطار"),
+    LearningCard(primaryText: "die U-Bahn", secondaryText: "مترو الأنفاق"),
+    LearningCard(primaryText: "die Tram", secondaryText: "الترام"),
+    LearningCard(primaryText: "die Straßenbahn", secondaryText: "الترام / القطار الكهربائي"),
+    LearningCard(primaryText: "der Bus", secondaryText: "الحافلة"),
+    LearningCard(primaryText: "die Haltestelle", secondaryText: "الموقف / المحطة"),
+    LearningCard(primaryText: "die Abfahrt", secondaryText: "المغادرة"),
+    LearningCard(primaryText: "die Ankunft", secondaryText: "الوصول"),
+    LearningCard(primaryText: "einsteigen", secondaryText: "يركب وسيلة المواصلات"),
+    LearningCard(primaryText: "aussteigen", secondaryText: "ينزل من وسيلة المواصلات"),
+    LearningCard(primaryText: "umsteigen", secondaryText: "يبدّل وسيلة المواصلات"),
+    LearningCard(primaryText: "direkt", secondaryText: "مباشرةً"),
+    LearningCard(primaryText: "ohne umsteigen", secondaryText: "من دون تغيير وسيلة المواصلات"),
+    LearningCard(primaryText: "die Tramnummer", secondaryText: "رقم الترام"),
+    LearningCard(primaryText: "der Fahrplan", secondaryText: "جدول المواعيد"),
+    LearningCard(primaryText: "der Weg", secondaryText: "الطريق"),
+    LearningCard(primaryText: "die Wegbeschreibung", secondaryText: "وصف الطريق"),
+    LearningCard(primaryText: "sich verirren", secondaryText: "يضل الطريق"),
+    LearningCard(primaryText: "sich verfahren", secondaryText: "يضل الطريق أثناء القيادة / المواصلات"),
+    LearningCard(primaryText: "der Platz", secondaryText: "الساحة"),
+    LearningCard(primaryText: "der Zentralbahnplatz", secondaryText: "ساحة المحطة المركزية"),
+    LearningCard(primaryText: "der Bankverein", secondaryText: "اسم موقف الترام Bankverein"),
+    LearningCard(primaryText: "rechts", secondaryText: "يمينًا"),
+    LearningCard(primaryText: "links", secondaryText: "يسارًا"),
+
+    // G. Nützliche Verben und Ausdrücke – أفعال وتعبيرات متكررة
+    LearningCard(primaryText: "verschlafen", secondaryText: "ينام أكثر من اللازم / يفوّت الموعد بسبب النوم"),
+    LearningCard(primaryText: "ausschlafen", secondaryText: "ينام حتى يأخذ كفايته من النوم"),
+    LearningCard(primaryText: "schlafen", secondaryText: "ينام"),
+    LearningCard(primaryText: "anziehen", secondaryText: "يرتدي / يلبس"),
+    LearningCard(primaryText: "anhaben", secondaryText: "يكون مرتديًا"),
+    LearningCard(primaryText: "tragen", secondaryText: "يرتدي / يحمل"),
+    LearningCard(primaryText: "besichtigen", secondaryText: "يزور ويتفقد مكانًا أو معلمًا"),
+    LearningCard(primaryText: "empfehlen", secondaryText: "ينصح بـ / يوصي بـ"),
+    LearningCard(primaryText: "probieren", secondaryText: "يجرب / يتذوق"),
+    LearningCard(primaryText: "genießen", secondaryText: "يستمتع بـ"),
+    LearningCard(primaryText: "sich interessieren für", secondaryText: "يهتم بـ"),
+    LearningCard(primaryText: "gefallen", secondaryText: "يعجب"),
+    LearningCard(primaryText: "dauern", secondaryText: "يستغرق"),
+    LearningCard(primaryText: "starten", secondaryText: "يبدأ / ينطلق"),
+    LearningCard(primaryText: "anmelden", secondaryText: "يسجل"),
+    LearningCard(primaryText: "aussehen", secondaryText: "يبدو / يظهر بمظهر"),
+    LearningCard(primaryText: "zurückkommen", secondaryText: "يعود"),
+    LearningCard(primaryText: "zurückfahren", secondaryText: "يرجع بوسيلة مواصلات"),
+    LearningCard(primaryText: "sich treffen", secondaryText: "يلتقي"),
+    LearningCard(primaryText: "anrufen", secondaryText: "يتصل هاتفيًا"),
+    LearningCard(primaryText: "schreiben", secondaryText: "يكتب"),
+    LearningCard(primaryText: "die Postkarte", secondaryText: "البطاقة البريدية"),
+    LearningCard(primaryText: "die E-Mail", secondaryText: "البريد الإلكتروني"),
+    LearningCard(primaryText: "die Grüße", secondaryText: "التحيات"),
+    LearningCard(primaryText: "zuerst", secondaryText: "أولًا"),
+    LearningCard(primaryText: "dann", secondaryText: "ثم"),
+    LearningCard(primaryText: "danach", secondaryText: "بعد ذلك"),
+    LearningCard(primaryText: "später", secondaryText: "لاحقًا"),
+    LearningCard(primaryText: "zum Schluss", secondaryText: "في النهاية"),
+    LearningCard(primaryText: "am Anfang", secondaryText: "في البداية"),
+    LearningCard(primaryText: "übermorgen", secondaryText: "بعد غد"),
+    LearningCard(primaryText: "vor einer Woche", secondaryText: "منذ أسبوع"),
+    LearningCard(primaryText: "vor einem Monat", secondaryText: "منذ شهر"),
+    LearningCard(primaryText: "endlich", secondaryText: "أخيرًا"),
+    LearningCard(primaryText: "vielleicht", secondaryText: "ربما"),
+    LearningCard(primaryText: "natürlich", secondaryText: "بالطبع"),
+    LearningCard(primaryText: "gemeinsam", secondaryText: "معًا"),
+    LearningCard(primaryText: "typisch", secondaryText: "نموذجي / تقليدي"),
+    LearningCard(primaryText: "historisch", secondaryText: "تاريخي"),
+    LearningCard(primaryText: "praktisch", secondaryText: "عملي"),
+    LearningCard(primaryText: "ruhig", secondaryText: "هادئ"),
+    LearningCard(primaryText: "spannend", secondaryText: "مثير / شيق"),
+    LearningCard(primaryText: "langweilig", secondaryText: "ممل"),
+    LearningCard(primaryText: "voll", secondaryText: "ممتلئ"),
+    LearningCard(primaryText: "das Programm", secondaryText: "البرنامج / الخطة"),
+    LearningCard(primaryText: "die Überraschung", secondaryText: "المفاجأة"),
+    LearningCard(primaryText: "die Spezialität", secondaryText: "الأكلة المميزة / التخصص"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Kapitel 12 Modul 1 - مفردات الإجازة والسفر والطقس",
+      cards: cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) SÄTZE UND DIALOGE – الجمل والمحادثات
+// ============================================================
+class Kapitel12Modul1SentencesScreen extends StatelessWidget {
+  Kapitel12Modul1SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // A. وصف الصور – Bildbeschreibung
+    ItemCard(english: "Auf dem Bild sieht man einen Campingplatz.", arabic: "في الصورة نرى مكانًا للتخييم."),
+    ItemCard(english: "Es gibt mehrere Zelte und einen Wohnwagen.", arabic: "توجد عدة خيام وعربة سكنية."),
+    ItemCard(english: "Der Platz ist grün und es gibt viele Bäume.", arabic: "المكان أخضر وتوجد أشجار كثيرة."),
+    ItemCard(english: "Es ist ein Sommertag und das Wetter ist schön.", arabic: "إنه يوم صيفي والطقس جميل."),
+    ItemCard(english: "Die Menschen machen vielleicht Urlaub in der Natur.", arabic: "ربما يقضي الناس إجازتهم وسط الطبيعة."),
+    ItemCard(english: "Vorne sieht man eine Sporttasche.", arabic: "في المقدمة نرى حقيبة رياضية."),
+    ItemCard(english: "Sie ist für den Campingurlaub.", arabic: "إنها مخصصة لإجازة التخييم."),
+    ItemCard(english: "Auf diesem Bild sieht man eine Stadt am Fluss.", arabic: "في هذه الصورة نرى مدينة على النهر."),
+    ItemCard(english: "Es gibt viele alte Häuser und eine große Kirche mit zwei Türmen.", arabic: "توجد بيوت قديمة كثيرة وكنيسة كبيرة لها برجان."),
+    ItemCard(english: "Die Stadt sieht sehr schön und ruhig aus.", arabic: "تبدو المدينة جميلة وهادئة جدًا."),
+    ItemCard(english: "Der Himmel ist blau und das Wasser ist klar.", arabic: "السماء زرقاء والماء صافٍ."),
+    ItemCard(english: "Vorne sieht man einen Koffer.", arabic: "في المقدمة نرى حقيبة سفر."),
+    ItemCard(english: "Er passt gut für eine Städtereise.", arabic: "إنه مناسب جدًا لرحلة إلى المدينة."),
+    ItemCard(english: "Auf dem Bild sehe ich eine Person beim Snowboarden.", arabic: "في الصورة أرى شخصًا يمارس التزلج على اللوح."),
+    ItemCard(english: "Es ist Winter und es liegt viel Schnee.", arabic: "إنه فصل الشتاء ويوجد ثلج كثير."),
+    ItemCard(english: "Die Person trägt warme Kleidung und hat Spaß.", arabic: "الشخص يرتدي ملابس دافئة ويستمتع بوقته."),
+    ItemCard(english: "Daneben ist ein Rucksack.", arabic: "وبجواره حقيبة ظهر."),
+    ItemCard(english: "Hier sehe ich eine Person am Strand.", arabic: "هنا أرى شخصًا على الشاطئ."),
+    ItemCard(english: "Die Person liegt auf einem Liegestuhl und liest ein Buch.", arabic: "الشخص مستلقٍ على كرسي شاطئ ويقرأ كتابًا."),
+    ItemCard(english: "Das Wetter ist warm und sonnig.", arabic: "الطقس دافئ ومشمس."),
+    ItemCard(english: "Oben ist eine Strandtasche.", arabic: "في الأعلى توجد حقيبة شاطئ."),
+
+    // B. أسئلة السفر والإجازة
+    ItemCard(english: "Wann hast du zuletzt Urlaub gemacht?", arabic: "متى قضيت إجازة آخر مرة؟"),
+    ItemCard(english: "Wohin bist du gefahren?", arabic: "إلى أين سافرت؟"),
+    ItemCard(english: "Vor einer Woche.", arabic: "منذ أسبوع."),
+    ItemCard(english: "Vor einem Monat.", arabic: "منذ شهر."),
+    ItemCard(english: "Welche Länder sind bei den Deutschen beliebt?", arabic: "ما الدول التي يحب الألمان السفر إليها؟"),
+    ItemCard(english: "Deutschland, Spanien und Italien.", arabic: "ألمانيا وإسبانيا وإيطاليا."),
+    ItemCard(english: "Urlaub in der Stadt oder auf dem Land?", arabic: "إجازة في المدينة أم في الريف؟"),
+    ItemCard(english: "Ich möchte gern Urlaub in Berlin machen.", arabic: "أود قضاء الإجازة في برلين."),
+    ItemCard(english: "Ich möchte gern Urlaub in Bayern machen.", arabic: "أود قضاء الإجازة في بافاريا."),
+    ItemCard(english: "Welche Stadt möchtest du besuchen?", arabic: "أي مدينة تود زيارتها؟"),
+    ItemCard(english: "Ich möchte gern Rom besuchen.", arabic: "أود زيارة روما."),
+    ItemCard(english: "Wohin möchtest du gerne reisen?", arabic: "إلى أين تود السفر؟"),
+    ItemCard(english: "Ich fahre nach Alexandria.", arabic: "سأسافر إلى الإسكندرية."),
+    ItemCard(english: "Ich möchte Deutschland besuchen.", arabic: "أود زيارة ألمانيا."),
+    ItemCard(english: "Ich möchte Kairo besuchen.", arabic: "أود زيارة القاهرة."),
+    ItemCard(english: "Wo kann man in Ägypten Urlaub machen?", arabic: "أين يمكن قضاء الإجازة في مصر؟"),
+    ItemCard(english: "Man kann in Kairo, Gizeh, Alexandria, Hurghada, Dahab und Scharm El-Scheich Urlaub machen.", arabic: "يمكن قضاء الإجازة في القاهرة والجيزة والإسكندرية والغردقة ودهب وشرم الشيخ."),
+    ItemCard(english: "In Gizeh kann man die Pyramiden sehen.", arabic: "في الجيزة يمكن مشاهدة الأهرامات."),
+    ItemCard(english: "In Hurghada und Dahab kann man schwimmen.", arabic: "في الغردقة ودهب يمكن السباحة."),
+
+    // C. التعبيرات التي شرحها المدرس
+    ItemCard(english: "Ich habe verschlafen.", arabic: "لقد نمت أكثر من اللازم / استيقظت متأخرًا."),
+    ItemCard(english: "Ich habe einen Termin, aber ich bin spät aufgestanden.", arabic: "لدي موعد، لكنني استيقظت متأخرًا."),
+    ItemCard(english: "Der Termin ist um acht Uhr.", arabic: "الموعد الساعة الثامنة."),
+    ItemCard(english: "Ich bin aber erst um neun Uhr aufgestanden.", arabic: "لكنني استيقظت في الساعة التاسعة فقط."),
+    ItemCard(english: "Am Wochenende schlafe ich aus.", arabic: "في عطلة نهاية الأسبوع أنام حتى آخذ كفايتي."),
+    ItemCard(english: "Ich schlafe normalerweise acht Stunden.", arabic: "أنام عادةً ثماني ساعات."),
+    ItemCard(english: "Am Wochenende schlafe ich zehn Stunden.", arabic: "في عطلة نهاية الأسبوع أنام عشر ساعات."),
+    ItemCard(english: "Ich trage eine Hose.", arabic: "أنا أرتدي بنطلونًا."),
+    ItemCard(english: "Ich ziehe eine Hose an.", arabic: "أنا أرتدي بنطلونًا / أقوم بارتداء بنطلون."),
+    ItemCard(english: "Ich habe eine Hose an.", arabic: "أنا مرتدٍ بنطلونًا."),
+    ItemCard(english: "Wo liegt Basel? – In der Schweiz.", arabic: "أين تقع بازل؟ – في سويسرا."),
+    ItemCard(english: "Man kommt aus Kairo.", arabic: "المرء يأتي من القاهرة / الناس يأتون من القاهرة."),
+    ItemCard(english: "Man arbeitet als Lehrer.", arabic: "يعمل المرء مدرسًا."),
+    ItemCard(english: "Der Mann kommt aus Kairo. Er arbeitet als Lehrer.", arabic: "الرجل يأتي من القاهرة. هو يعمل مدرسًا."),
+
+    // D. Tagesablauf und Reihenfolge
+    ItemCard(english: "Zuerst stehe ich um acht Uhr auf.", arabic: "أولًا أستيقظ الساعة الثامنة."),
+    ItemCard(english: "Dann trinke ich meinen Kaffee.", arabic: "ثم أشرب قهوتي."),
+    ItemCard(english: "Danach gehe ich zur Arbeit.", arabic: "بعد ذلك أذهب إلى العمل."),
+    ItemCard(english: "Später gehe ich zurück nach Hause.", arabic: "لاحقًا أعود إلى المنزل."),
+    ItemCard(english: "Zum Schluss gehe ich um elf Uhr abends schlafen.", arabic: "في النهاية أذهب للنوم الساعة الحادية عشرة مساءً."),
+
+    // E. حوار تجهيز الحقيبة – Koffer packen
+    ItemCard(english: "Endlich Ferien!", arabic: "أخيرًا بدأت الإجازة!"),
+    ItemCard(english: "Was machst du? – Ich muss zum Bahnhof.", arabic: "ماذا تفعل؟ – يجب أن أذهب إلى محطة القطار."),
+    ItemCard(english: "Ich fahre nach Bremen.", arabic: "أنا مسافر إلى بريمن."),
+    ItemCard(english: "Viel Spaß! – Danke. Gute Reise!", arabic: "استمتع بوقتك! – شكرًا. رحلة سعيدة!"),
+    ItemCard(english: "Schau mal, das sieht ja nett aus!", arabic: "انظر، هذا يبدو لطيفًا!"),
+    ItemCard(english: "Ferien auf dem Bauernhof.", arabic: "إجازة في مزرعة."),
+    ItemCard(english: "Wie viel kostet das für eine Woche?", arabic: "كم يكلف هذا لمدة أسبوع؟"),
+    ItemCard(english: "Dreihundert Euro. Das ist nicht teuer.", arabic: "ثلاثمائة يورو. هذا ليس غاليًا."),
+    ItemCard(english: "Hast du Lust?", arabic: "هل لديك رغبة؟ / هل تحب ذلك؟"),
+    ItemCard(english: "Wir fahren zusammen, dann zahlt jeder 150 Euro.", arabic: "سنسافر معًا، وعندها يدفع كل واحد 150 يورو."),
+    ItemCard(english: "Gute Idee!", arabic: "فكرة جيدة!"),
+    ItemCard(english: "Das muss ich auch mal wieder anziehen.", arabic: "يجب أن أرتدي هذا مرة أخرى."),
+    ItemCard(english: "Ja, das nehme ich mit.", arabic: "نعم، سأخذ هذا معي."),
+    ItemCard(english: "Und den Pullover, wenn es mal nicht so warm ist.", arabic: "والبلوفر أيضًا إذا لم يكن الجو دافئًا."),
+    ItemCard(english: "So, jetzt bin ich fertig.", arabic: "حسنًا، انتهيت الآن."),
+    ItemCard(english: "Nur noch alles in den Koffer.", arabic: "لم يتبقَّ سوى وضع كل شيء في حقيبة السفر."),
+    ItemCard(english: "Mist, es passt nicht alles rein.", arabic: "يا للخسارة، لا تتسع الحقيبة لكل شيء."),
+    ItemCard(english: "Bist du schon fertig mit Packen?", arabic: "هل انتهيت بالفعل من حزم الأمتعة؟"),
+    ItemCard(english: "Nein, noch nicht ganz. Ich brauche aber nicht mehr lang.", arabic: "لا، ليس تمامًا بعد. لكنني لن أحتاج إلى وقت طويل."),
+    ItemCard(english: "Nimmst du Badesachen mit? Vielleicht gehen wir ja mal schwimmen.", arabic: "هل ستأخذ أغراض السباحة؟ ربما نذهب للسباحة."),
+    ItemCard(english: "Ach komm, wir gehen hier auch nie schwimmen.", arabic: "هيا، نحن لا نذهب للسباحة هنا أبدًا أيضًا."),
+    ItemCard(english: "Das kannst du doch hier lassen.", arabic: "يمكنك ترك هذا هنا."),
+    ItemCard(english: "Wir wollen doch die Stadt ansehen.", arabic: "فنحن نريد مشاهدة المدينة."),
+    ItemCard(english: "Der Koffer geht nicht zu.", arabic: "حقيبة السفر لا تُغلق."),
+    ItemCard(english: "Dann muss ich halt ein paar Sachen hier lassen.", arabic: "إذًا سأضطر إلى ترك بعض الأشياء هنا."),
+    ItemCard(english: "Brauchen wir eine Winterjacke?", arabic: "هل نحتاج إلى سترة شتوية؟"),
+    ItemCard(english: "Nein, so kalt ist es noch nicht.", arabic: "لا، الجو ليس باردًا إلى هذه الدرجة بعد."),
+    ItemCard(english: "Wenn es kalt ist, gehen wir ja auch mal in ein Café.", arabic: "إذا كان الجو باردًا، يمكننا الذهاب إلى مقهى."),
+    ItemCard(english: "Dann lasse ich die Winterjacke hier.", arabic: "إذًا سأترك سترة الشتاء هنا."),
+    ItemCard(english: "Aber die Regenjacke nehme ich mit.", arabic: "لكنني سأخذ سترة المطر معي."),
+    ItemCard(english: "Ich habe auch einen Regenschirm.", arabic: "لدي مظلة أيضًا."),
+    ItemCard(english: "Hast du den Reiseführer dabei? – Ja, natürlich.", arabic: "هل دليل السفر معك؟ – نعم، بالطبع."),
+    ItemCard(english: "Ich habe zwei Hosen, einen Rock, drei T-Shirts, zwei Blusen und einen Pullover eingepackt.", arabic: "وضعت في الحقيبة بنطلونين وتنورة وثلاثة تيشيرتات وبلوزتين وبلوفرًا."),
+    ItemCard(english: "Meinst du, das reicht? – Klar.", arabic: "هل تعتقد أن هذا يكفي؟ – بالتأكيد."),
+    ItemCard(english: "Wenn uns etwas fehlt, können wir es uns ja kaufen.", arabic: "إذا نقصنا شيء، يمكننا شراؤه هناك."),
+    ItemCard(english: "Wir fahren ja nicht in die Wüste.", arabic: "فنحن لا نسافر إلى الصحراء."),
+
+    // F. Urlaub in einer Stadt – Basel
+    ItemCard(english: "Wir haben ein Zimmer auf den Namen Burger reserviert.", arabic: "حجزنا غرفة باسم بورجر."),
+    ItemCard(english: "Können Sie mir das hier bitte noch ausfüllen?", arabic: "هل يمكنك ملء هذا لي من فضلك؟"),
+    ItemCard(english: "Hier ist die Karte für Ihr Zimmer.", arabic: "هذه بطاقة غرفتك."),
+    ItemCard(english: "Das Zimmer ist im dritten Stock.", arabic: "الغرفة في الطابق الثالث."),
+    ItemCard(english: "Der Lift ist gleich hier rechts.", arabic: "المصعد هنا على اليمين مباشرةً."),
+    ItemCard(english: "Wir sind zum ersten Mal hier in Basel und kennen uns gar nicht aus.", arabic: "نحن هنا في بازل لأول مرة ولا نعرف المكان إطلاقًا."),
+    ItemCard(english: "Was gibt es denn für Sehenswürdigkeiten?", arabic: "ما المعالم السياحية الموجودة هنا؟"),
+    ItemCard(english: "Können Sie uns ein paar Tipps geben?", arabic: "هل يمكنك إعطاؤنا بعض النصائح؟"),
+    ItemCard(english: "Sie können in der Altstadt spazieren gehen oder eine Stadtführung machen.", arabic: "يمكنكم التمشي في المدينة القديمة أو القيام بجولة سياحية مع مرشد."),
+    ItemCard(english: "Da muss man immer so viel gehen.", arabic: "هناك يجب على المرء أن يمشي كثيرًا."),
+    ItemCard(english: "Oder Sie machen eine Stadttour mit einem Oldtimer-Tram.", arabic: "أو يمكنكم القيام بجولة في المدينة بترام قديم."),
+    ItemCard(english: "Das macht wirklich Spaß.", arabic: "هذا ممتع حقًا."),
+    ItemCard(english: "Die Tour startet um 10:30 Uhr oder um 11:45 Uhr und dauert eine Stunde.", arabic: "تبدأ الجولة الساعة 10:30 أو 11:45 وتستغرق ساعة."),
+    ItemCard(english: "Sie sehen die Altstadt, den Marktplatz und noch viel mehr.", arabic: "سترون المدينة القديمة وساحة السوق وأشياء كثيرة أخرى."),
+    ItemCard(english: "Die Abfahrt ist am Zentralbahnplatz.", arabic: "موعد الانطلاق من ساحة المحطة المركزية."),
+    ItemCard(english: "Ich habe hier einen Prospekt für Sie.", arabic: "لدي هنا كتيب تعريفي لكم."),
+    ItemCard(english: "Soll ich Sie gleich anmelden?", arabic: "هل أسجلكم الآن؟"),
+    ItemCard(english: "Um 10:30 Uhr ist gut.", arabic: "الساعة 10:30 مناسبة."),
+    ItemCard(english: "Dann melde ich Sie gleich an.", arabic: "إذًا سأسجلكم الآن."),
+    ItemCard(english: "Interessieren Sie sich auch für Museen?", arabic: "هل تهتمون بالمتاحف أيضًا؟"),
+    ItemCard(english: "Das Kunstmuseum Basel ist sehr bekannt.", arabic: "متحف بازل للفنون مشهور جدًا."),
+    ItemCard(english: "Es ist die älteste öffentliche Kunstsammlung der Welt.", arabic: "إنه أقدم مجموعة فنية عامة في العالم."),
+    ItemCard(english: "Seit 1661 kann man hier Bilder ansehen.", arabic: "يمكن مشاهدة اللوحات هنا منذ عام 1661."),
+    ItemCard(english: "Gibt es auch etwas Moderneres?", arabic: "هل يوجد شيء أكثر حداثة؟"),
+    ItemCard(english: "Ich kann Ihnen das Vitra Designmuseum empfehlen.", arabic: "يمكنني أن أوصيكم بمتحف فيترا للتصميم."),
+    ItemCard(english: "Es ist ein sehr bekanntes Museum für Design und Architektur.", arabic: "إنه متحف مشهور جدًا للتصميم والهندسة المعمارية."),
+    ItemCard(english: "Es ist nicht direkt in Basel, sondern in Weil am Rhein.", arabic: "إنه ليس في بازل نفسها، بل في فايل آم راين."),
+    ItemCard(english: "Sie können mit dem Bus dorthin fahren.", arabic: "يمكنكم الذهاب إلى هناك بالحافلة."),
+    ItemCard(english: "Das hört sich toll an.", arabic: "هذا يبدو رائعًا."),
+    ItemCard(english: "Wir frühstücken zuerst gemütlich hier im Hotel.", arabic: "سنتناول الإفطار أولًا بهدوء هنا في الفندق."),
+    ItemCard(english: "Dann machen wir die Stadttour und danach fahren wir zum Museum.", arabic: "ثم نقوم بالجولة في المدينة وبعد ذلك نذهب إلى المتحف."),
+    ItemCard(english: "Einverstanden? – Ja, super.", arabic: "هل اتفقنا؟ – نعم، رائع."),
+    ItemCard(english: "Wo können wir am Abend etwas essen?", arabic: "أين يمكننا تناول الطعام مساءً؟"),
+    ItemCard(english: "Vielleicht möchten Sie typisches Essen aus Basel probieren.", arabic: "ربما ترغبون في تجربة الطعام التقليدي من بازل."),
+    ItemCard(english: "Da kann ich das Restaurant Löwenzorn empfehlen.", arabic: "يمكنني أن أوصيكم بمطعم لوفنتسورن."),
+    ItemCard(english: "Da kann man gut in historischen Räumen essen.", arabic: "يمكن للمرء تناول الطعام جيدًا في قاعات تاريخية هناك."),
+    ItemCard(english: "Na, da haben wir ja ein volles Programm.", arabic: "حسنًا، أصبح لدينا برنامج مليء بالأنشطة."),
+    ItemCard(english: "Zuerst Frühstück, dann die Stadtführung, danach ins Museum und später Essen.", arabic: "أولًا الإفطار، ثم الجولة السياحية، وبعدها المتحف، ولاحقًا تناول الطعام."),
+    ItemCard(english: "Was machen wir nach dem Essen? Theater?", arabic: "ماذا سنفعل بعد الطعام؟ هل نذهب إلى المسرح؟"),
+    ItemCard(english: "Zum Schluss gehen wir noch in einen Club.", arabic: "وفي النهاية سنذهب أيضًا إلى نادٍ."),
+    ItemCard(english: "Übermorgen schauen wir mal.", arabic: "سنرى بعد غد."),
+
+    // G. طريق الترام في بازل – Wegbeschreibung
+    ItemCard(english: "Wie kommen wir denn jetzt zu der Stadttour?", arabic: "كيف نصل الآن إلى الجولة السياحية؟"),
+    ItemCard(english: "Keine Ahnung. Schau doch mal auf dem Handy nach.", arabic: "لا أعرف. ابحث على الهاتف."),
+    ItemCard(english: "Wie heißt noch mal der Platz? – Zentralbahnplatz.", arabic: "ما اسم الساحة مرة أخرى؟ – ساحة المحطة المركزية."),
+    ItemCard(english: "Wir können mit der Tram fahren.", arabic: "يمكننا الذهاب بالترام."),
+    ItemCard(english: "Wir gehen zur Haltestelle Bankverein.", arabic: "نذهب إلى موقف بانكفراين."),
+    ItemCard(english: "Da steigen wir in die Tram ein.", arabic: "هناك نركب الترام."),
+    ItemCard(english: "Am Zentralbahnplatz steigen wir wieder aus.", arabic: "ننزل مرة أخرى في ساحة المحطة المركزية."),
+    ItemCard(english: "Da muss man nicht umsteigen.", arabic: "لا يحتاج المرء إلى تغيير وسيلة المواصلات هناك."),
+    ItemCard(english: "Die Tram fährt direkt.", arabic: "الترام يسير مباشرةً."),
+    ItemCard(english: "Das ist die Nummer 8 und die Nummer 10.", arabic: "هذا هو الخط رقم 8 والخط رقم 10."),
+    ItemCard(english: "Super, dann mal los!", arabic: "رائع، هيا بنا إذًا!"),
+
+    // H. فقرة نموذجية: Urlaub in einer Stadt
+    ItemCard(english: "Ich mache Urlaub in einer großen Stadt.", arabic: "أقضي إجازتي في مدينة كبيرة."),
+    ItemCard(english: "Die Stadt ist sehr schön und interessant.", arabic: "المدينة جميلة ومثيرة للاهتمام جدًا."),
+    ItemCard(english: "Es gibt viele Sehenswürdigkeiten.", arabic: "توجد معالم سياحية كثيرة."),
+    ItemCard(english: "Am ersten Tag möchte ich eine Stadtführung machen.", arabic: "في اليوم الأول أريد القيام بجولة سياحية مع مرشد."),
+    ItemCard(english: "So kann ich viel über die Stadt lernen.", arabic: "وبذلك أستطيع تعلم الكثير عن المدينة."),
+    ItemCard(english: "Danach möchte ich die Altstadt besichtigen.", arabic: "بعد ذلك أريد زيارة المدينة القديمة."),
+    ItemCard(english: "Dort gibt es viele alte Häuser und schöne Straßen.", arabic: "هناك بيوت قديمة كثيرة وشوارع جميلة."),
+    ItemCard(english: "Außerdem möchte ich ein Museum besuchen.", arabic: "بالإضافة إلى ذلك أريد زيارة متحف."),
+    ItemCard(english: "Ich interessiere mich für Geschichte.", arabic: "أنا مهتم بالتاريخ."),
+    ItemCard(english: "Deshalb finde ich Museen sehr spannend.", arabic: "لذلك أجد المتاحف ممتعة جدًا."),
+    ItemCard(english: "Am Nachmittag möchte ich in ein Café gehen und einen Kaffee trinken.", arabic: "بعد الظهر أريد الذهاب إلى مقهى وشرب القهوة."),
+    ItemCard(english: "Dort kann ich mich entspannen.", arabic: "هناك أستطيع الاسترخاء."),
+    ItemCard(english: "Am Abend möchte ich ins Theater oder in einen Club gehen.", arabic: "في المساء أريد الذهاب إلى المسرح أو إلى نادٍ."),
+    ItemCard(english: "Ich höre gerne Musik und tanze gern.", arabic: "أحب الاستماع إلى الموسيقى وأحب الرقص."),
+    ItemCard(english: "Ich möchte auch Souvenirs kaufen.", arabic: "أريد أيضًا شراء تذكارات."),
+    ItemCard(english: "So kann ich mich später an den Urlaub erinnern.", arabic: "وبذلك أستطيع تذكر الإجازة لاحقًا."),
+    ItemCard(english: "Ich finde, ein Urlaub in der Stadt ist sehr interessant und macht viel Spaß.", arabic: "أرى أن قضاء الإجازة في المدينة ممتع جدًا ويبعث على السرور."),
+
+    // I. بطاقة بريدية من بازل – Postkarte
+    ItemCard(english: "Liebe Tante Rose, lieber Onkel Gert,", arabic: "عمتي العزيزة روز، عمي العزيز جيرت،"),
+    ItemCard(english: "In Basel ist es sehr schön, denn man kann hier sehr viel machen.", arabic: "الجو جميل جدًا في بازل، لأن المرء يستطيع القيام بأشياء كثيرة هنا."),
+    ItemCard(english: "Wir haben heute das Vitra Designmuseum besucht und eine super Stadttour gemacht.", arabic: "زرنا اليوم متحف فيترا للتصميم وقمنا بجولة رائعة في المدينة."),
+    ItemCard(english: "Morgen machen wir einen Spaziergang im Zoo und gehen ein bisschen shoppen.", arabic: "غدًا سنتمشى في حديقة الحيوان ونذهب للتسوق قليلًا."),
+    ItemCard(english: "Bis bald und viele Grüße!", arabic: "إلى اللقاء قريبًا، مع أطيب التحيات!"),
+    ItemCard(english: "Katharina und Johannes", arabic: "كاتارينا ويوهانس."),
+    ItemCard(english: "Wie finden Katharina und Johannes Basel? – Sehr schön.", arabic: "ما رأي كاتارينا ويوهانس في بازل؟ – جميلة جدًا."),
+    ItemCard(english: "Was haben sie in Basel gemacht? – Sie haben das Designmuseum besucht und eine Stadttour gemacht.", arabic: "ماذا فعلا في بازل؟ – زارا متحف التصميم وقاما بجولة في المدينة."),
+    ItemCard(english: "Was machen sie morgen? – Sie machen einen Spaziergang im Zoo und gehen shoppen.", arabic: "ماذا سيفعلان غدًا؟ – سيتنزهان في حديقة الحيوان ويذهبان للتسوق."),
+    ItemCard(english: "An wen schreiben sie? – An Tante Rose und Onkel Gert.", arabic: "إلى من يكتبان؟ – إلى العمة روز والعم جيرت."),
+
+    // J. الطقس ووجهات السفر في ألمانيا
+    ItemCard(english: "Heute sind wir zur Burg gegangen.", arabic: "ذهبنا اليوم إلى القلعة."),
+    ItemCard(english: "Der Blick auf die Stadt und die Berge war sonnig und warm.", arabic: "كان المنظر على المدينة والجبال مشمسًا ودافئًا."),
+    ItemCard(english: "Es gab keinen Wind.", arabic: "لم تكن هناك رياح."),
+    ItemCard(english: "Hier ist es sehr kalt: minus vier Grad.", arabic: "الجو بارد جدًا هنا: أربع درجات تحت الصفر."),
+    ItemCard(english: "Es schneit.", arabic: "إنها تتساقط الثلوج."),
+    ItemCard(english: "Zum Glück gibt es Museen und Cafés.", arabic: "لحسن الحظ توجد متاحف ومقاهٍ."),
+    ItemCard(english: "Heute haben wir Pech. Das Wetter ist nicht gut und es regnet.", arabic: "اليوم حظنا سيئ. الطقس غير جيد وتمطر."),
+    ItemCard(english: "Wir haben viel Zeit zum Shoppen.", arabic: "لدينا وقت كثير للتسوق."),
+    ItemCard(english: "Morgen scheint hoffentlich die Sonne.", arabic: "نأمل أن تشرق الشمس غدًا."),
+    ItemCard(english: "Wir waren den ganzen Tag in der Stadt.", arabic: "كنا في المدينة طوال اليوم."),
+    ItemCard(english: "Das Wetter war schön, warm und sonnig.", arabic: "كان الطقس جميلًا ودافئًا ومشمسًا."),
+    ItemCard(english: "Die Deutschen fahren gerne an die Nordsee oder Ostsee.", arabic: "يحب الألمان السفر إلى بحر الشمال أو بحر البلطيق."),
+    ItemCard(english: "Dort kann man schwimmen, Sport machen und die Natur genießen.", arabic: "هناك يمكن السباحة وممارسة الرياضة والاستمتاع بالطبيعة."),
+    ItemCard(english: "Stadtreisen sind bei den Deutschen sehr beliebt.", arabic: "الرحلات إلى المدن محبوبة جدًا لدى الألمان."),
+    ItemCard(english: "Berlin ist die Hauptstadt.", arabic: "برلين هي العاصمة."),
+    ItemCard(english: "Auch Hamburg, München, Dresden und Köln sind populär.", arabic: "وكذلك هامبورج وميونخ ودريسدن وكولونيا مدن مشهورة."),
+    ItemCard(english: "In den Städten gibt es viele Angebote und Kultur, aber auch viel Natur in den Parks.", arabic: "في المدن توجد أنشطة وثقافة كثيرة، وكذلك طبيعة كثيرة في الحدائق."),
+    ItemCard(english: "Die Berge in Deutschland sind vielleicht nicht so hoch.", arabic: "ربما ليست الجبال في ألمانيا مرتفعة جدًا."),
+    ItemCard(english: "Aber zum Wandern, Skifahren und Naturgenießen sind sie perfekt.", arabic: "لكنها مثالية للمشي الجبلي والتزلج والاستمتاع بالطبيعة."),
+    ItemCard(english: "Die Deutschen fahren gern nach Garmisch-Partenkirchen oder Berchtesgaden.", arabic: "يحب الألمان السفر إلى جارميش-بارتنكيرشن أو بيرشتسجادن."),
+
+    // K. نص: ماذا يأخذ الناس معهم في الإجازة؟
+    ItemCard(english: "Die Ferien beginnen. Viele machen Urlaub und fahren weg.", arabic: "بدأت العطلة. كثيرون يقضون إجازة ويسافرون."),
+    ItemCard(english: "Was nehmen Sie immer mit in den Urlaub?", arabic: "ماذا تأخذ معك دائمًا في الإجازة؟"),
+    ItemCard(english: "Was packen Sie immer ein?", arabic: "ماذا تضع دائمًا في حقيبتك؟"),
+    ItemCard(english: "Ich fahre nie ohne Sonnencreme in den Urlaub.", arabic: "لا أسافر أبدًا في الإجازة من دون كريم الوقاية من الشمس."),
+    ItemCard(english: "Die habe ich immer bei mir.", arabic: "أحمله معي دائمًا."),
+    ItemCard(english: "Ein gutes Buch packe ich auch immer ein, oder zwei.", arabic: "أضع دائمًا كتابًا جيدًا في الحقيبة، أو كتابين."),
+    ItemCard(english: "Natürlich nehme ich meine Sportschuhe mit.", arabic: "وبالطبع آخذ حذائي الرياضي معي."),
+    ItemCard(english: "Ich laufe jeden Tag.", arabic: "أنا أمشي / أركض كل يوم."),
+    ItemCard(english: "Ich habe immer meinen Rucksack dabei.", arabic: "أحمل حقيبة ظهري معي دائمًا."),
+    ItemCard(english: "Er ist nicht groß, aber alles hat Platz.", arabic: "إنها ليست كبيرة، لكن كل شيء يتسع فيها."),
+    ItemCard(english: "Er ist praktisch in der Stadt, auf dem Weg zum Strand oder beim Sport.", arabic: "إنها عملية في المدينة أو في الطريق إلى الشاطئ أو أثناء الرياضة."),
+    ItemCard(english: "Ich nehme immer einen Regenschirm und meinen eigenen Kräutertee mit.", arabic: "آخذ معي دائمًا مظلة وشاي الأعشاب الخاص بي."),
+    ItemCard(english: "Ich trinke keinen Kaffee.", arabic: "أنا لا أشرب القهوة."),
+    ItemCard(english: "Ich brauche jeden Tag mindestens eine Tasse von meinem Lieblingstee.", arabic: "أحتاج كل يوم إلى كوب واحد على الأقل من الشاي المفضل لدي."),
+    ItemCard(english: "Ohne den fahre ich nicht weg.", arabic: "لا أسافر من دونه."),
+    ItemCard(english: "Ich habe immer Tabletten gegen Kopfschmerzen dabei.", arabic: "أحمل معي دائمًا أقراصًا لعلاج الصداع."),
+    ItemCard(english: "Eine Seife und Messer, Gabel und Löffel packe ich auch immer ein.", arabic: "أضع أيضًا دائمًا صابونة وسكينًا وشوكة وملعقة."),
+    ItemCard(english: "Egal, wo ich hinfahre, die Mütze kommt mit.", arabic: "بغض النظر عن المكان الذي أسافر إليه، آخذ الطاقية معي."),
+    ItemCard(english: "Im Sommer oder im Winter – die Mütze kommt mit.", arabic: "في الصيف أو الشتاء – الطاقية تأتي معي."),
+
+    // L. حوار نصائح لزيارة إنسبروك
+    ItemCard(english: "Ich fahre in zwei Wochen mit Alice nach Innsbruck.", arabic: "سأسافر بعد أسبوعين مع أليس إلى إنسبروك."),
+    ItemCard(english: "Da müssen wir uns treffen und ich kann Alice kennenlernen.", arabic: "يجب أن نلتقي هناك حتى أتعرف على أليس."),
+    ItemCard(english: "Hast du ein paar Tipps für uns?", arabic: "هل لديك بعض النصائح لنا؟"),
+    ItemCard(english: "Was können wir denn in Innsbruck alles machen?", arabic: "ما الأنشطة التي يمكننا القيام بها في إنسبروك؟"),
+    ItemCard(english: "Vielleicht geht ihr zuerst in der Altstadt spazieren.", arabic: "ربما تتمشيان أولًا في المدينة القديمة."),
+    ItemCard(english: "Die Altstadt ist nicht groß.", arabic: "المدينة القديمة ليست كبيرة."),
+    ItemCard(english: "Dort könnt ihr auch gleich den Dom besichtigen.", arabic: "وهناك يمكنكما أيضًا زيارة الكاتدرائية مباشرةً."),
+    ItemCard(english: "Ihr müsst auch das Volkskunstmuseum besuchen.", arabic: "يجب عليكما أيضًا زيارة متحف الفن الشعبي."),
+    ItemCard(english: "Wir möchten typisches Essen probieren.", arabic: "نريد تجربة الطعام التقليدي."),
+    ItemCard(english: "Dann geht doch ins Weiße Rössl.", arabic: "إذًا اذهبا إلى مطعم فايسه روسل."),
+    ItemCard(english: "Dort kann man gut Spezialitäten aus Tirol essen.", arabic: "يمكن تناول أطباق تيرول التقليدية جيدًا هناك."),
+    ItemCard(english: "Da gehen wir zusammen hin.", arabic: "سنذهب إلى هناك معًا."),
+    ItemCard(english: "Wir möchten auch ein bisschen shoppen.", arabic: "نريد أيضًا التسوق قليلًا."),
+    ItemCard(english: "Im Zentrum kann man gut shoppen.", arabic: "يمكن التسوق جيدًا في وسط المدينة."),
+    ItemCard(english: "In der Maria-Theresien-Straße.", arabic: "في شارع ماريا تيريزيا."),
+    ItemCard(english: "Gibt es auch Stadtführungen?", arabic: "هل توجد أيضًا جولات سياحية مع مرشد؟"),
+    ItemCard(english: "Natürlich. Ihr könnt auch eine Stadtführung machen.", arabic: "بالطبع. يمكنكما أيضًا القيام بجولة سياحية مع مرشد."),
+    ItemCard(english: "Ich schreibe dir eine E-Mail mit ein paar Tipps und Links.", arabic: "سأكتب لك بريدًا إلكترونيًا به بعض النصائح والروابط."),
+    ItemCard(english: "Dann könnt ihr auswählen.", arabic: "وبعد ذلك يمكنكما الاختيار."),
+    ItemCard(english: "Das ist prima. Danke!", arabic: "هذا ممتاز. شكرًا!"),
+    ItemCard(english: "Wir sehen uns in zwei Wochen.", arabic: "سنرى بعضنا بعد أسبوعين."),
+    ItemCard(english: "Ich rufe dich dann an.", arabic: "سأتصل بك هاتفيًا حينها."),
+
+    // L2. مقتطف الفيديو عن بريمن والطبيعة
+    ItemCard(english: "Zuerst war ich im Museum, dann war ich im Schnurr.", arabic: "أولًا كنت في المتحف، ثم كنت في (المكان المذكور في التسجيل؛ الاسم غير واضح في التفريغ)."),
+    ItemCard(english: "Später habe ich das Rathaus besucht und jetzt sitze ich an der Weser.", arabic: "لاحقًا زرت مبنى البلدية، والآن أجلس عند نهر فيزر."),
+    ItemCard(english: "Bremen ist wirklich toll, aber viel zu viel Stress.", arabic: "بريمن رائعة حقًا، لكنها مليئة بالتوتر / مرهقة جدًا."),
+    ItemCard(english: "Mir gefällt es eigentlich richtig gut hier.", arabic: "في الحقيقة يعجبني المكان هنا جدًا."),
+    ItemCard(english: "Die Natur und die Ruhe sind richtig schön.", arabic: "الطبيعة والهدوء جميلان جدًا."),
+
+    // M. أسئلة تكوين الجمل والتواصل
+    ItemCard(english: "Wie heißt du? – Ich heiße Khaled Nabil.", arabic: "ما اسمك؟ – اسمي خالد نبيل."),
+    ItemCard(english: "Wo wohnst du? – Ich wohne in Kairo.", arabic: "أين تسكن؟ – أسكن في القاهرة."),
+    ItemCard(english: "Was machst du am Wochenende? – Am Wochenende besuche ich meine Oma.", arabic: "ماذا تفعل في عطلة نهاية الأسبوع؟ – أزور جدتي."),
+    ItemCard(english: "Wann besuchst du deine Oma?", arabic: "متى تزور جدتك؟"),
+    ItemCard(english: "Wohin fährst du? – Ich fahre nach Berlin.", arabic: "إلى أين تسافر؟ – أسافر إلى برلين."),
+    ItemCard(english: "Wen besuchst du? – Ich besuche meinen Freund.", arabic: "من تزور؟ – أزور صديقي."),
+    ItemCard(english: "Wir haben Urlaub gemacht.", arabic: "لقد قضينا إجازة."),
+    ItemCard(english: "Wir haben den Weg nicht gefunden.", arabic: "لم نجد الطريق."),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Kapitel 12 Modul 1 - الجمل والمحادثات",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) GRAMMATIK – القواعد والشرح والأمثلة
+// كل قاعدة وشرحها الأساسي في LearningItem واحد، ثم أمثلة تحتها.
+// ============================================================
+class GrammatikKapitel12Modul1Screen extends StatelessWidget {
+  GrammatikKapitel12Modul1Screen({super.key});
+
+  final List<LearningItem> words = [
+    // 1. denn und weil
+    LearningItem(
+      primaryText: "➤ 1. Sätze verbinden mit denn und weil – ربط الجمل باستخدام denn وweil",
+      secondaryText: "الكلمتان لهما معنى واحد: لأن / بسبب (because). نستخدمهما لذكر السبب. الفرق الأساسي في ترتيب الجملة: بعد denn تأتي جملة رئيسية عادية ويظل الفعل في المركز الثاني، أما weil فتدخل جملة فرعية ويأتي الفعل المصرف في نهاية الجملة الفرعية.",
+    ),
+    LearningItem(
+      primaryText: "denn = لأن",
+      secondaryText: "تربط جملتين، وبعد denn نحافظ على ترتيب الجملة الرئيسية: الفاعل ثم الفعل المصرف في المركز الثاني. مثال: Ich bleibe zu Hause, denn ich bin krank. = أبقى في المنزل لأنني مريض.",
+    ),
+    LearningItem(
+      primaryText: "weil = لأن",
+      secondaryText: "تدخل جملة فرعية (Nebensatz)، ولذلك ينتقل الفعل المصرف إلى نهاية الجملة الفرعية. مثال: Ich bleibe zu Hause, weil ich krank bin. = أبقى في المنزل لأنني مريض.",
+    ),
+    LearningItem(
+      primaryText: "Position des Verbs nach denn – مكان الفعل بعد denn",
+      secondaryText: "بعد denn لا يتغير ترتيب الجملة الرئيسية: denn + الفاعل + الفعل المصرف + باقي الجملة. لا نضع الفعل في النهاية بعد denn.",
+    ),
+    LearningItem(
+      primaryText: "Position des Verbs nach weil – مكان الفعل بعد weil",
+      secondaryText: "بعد weil: weil + الفاعل + باقي الجملة + الفعل المصرف في النهاية. إذا كان هناك فعل مساعد أو فعل Modal، يأتي الفعل المصرف في النهاية ويأتي المصدر قبله.",
+    ),
+    LearningItem(
+      primaryText: "Was bedeutet Nebensatz? – ما معنى الجملة الفرعية؟",
+      secondaryText: "Nebensatz هي جملة تابعة لا تقف وحدها في هذا التركيب، وتبدأ هنا بـ weil. الفعل المصرف لا يأتي في المركز الثاني كما في الجملة الرئيسية، بل ينتقل إلى آخر الجملة الفرعية.",
+    ),
+    LearningItem(
+      primaryText: "Beispiel 1: Ich gehe nicht zur Arbeit, denn ich bin krank.",
+      secondaryText: "أنا لا أذهب إلى العمل لأنني مريض. بعد denn: ich bin krank – الفعل bin في المركز الثاني.",
+    ),
+    LearningItem(
+      primaryText: "Beispiel 1 mit weil: Ich gehe nicht zur Arbeit, weil ich krank bin.",
+      secondaryText: "أنا لا أذهب إلى العمل لأنني مريض. بعد weil جاء الفعل bin في نهاية الجملة الفرعية.",
+    ),
+    LearningItem(
+      primaryText: "Beispiel 2: Ich lerne Deutsch, denn ich will nach Deutschland fliegen.",
+      secondaryText: "أتعلم الألمانية لأنني أريد السفر إلى ألمانيا. بعد denn: ich will – الفعل المصرف will في المركز الثاني.",
+    ),
+    LearningItem(
+      primaryText: "Beispiel 2 mit weil: Ich lerne Deutsch, weil ich nach Deutschland fliegen will.",
+      secondaryText: "أتعلم الألمانية لأنني أريد السفر إلى ألمانيا. بعد weil جاء المصدر fliegen ثم الفعل المصرف will في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Ich lerne Deutsch, denn ich habe morgen einen Test.",
+      secondaryText: "أتعلم الألمانية لأن لدي امتحانًا غدًا. الفعل habe في المركز الثاني بعد الفاعل ich.",
+    ),
+    LearningItem(
+      primaryText: "Ich lerne Deutsch, weil ich morgen einen Test habe.",
+      secondaryText: "أتعلم الألمانية لأن لدي امتحانًا غدًا. الفعل habe في نهاية جملة weil.",
+    ),
+    LearningItem(
+      primaryText: "Ich gehe ins Kino, denn ich habe Zeit.",
+      secondaryText: "أذهب إلى السينما لأن لدي وقتًا. denn + ich + habe.",
+    ),
+    LearningItem(
+      primaryText: "Ich gehe ins Kino, weil ich Zeit habe.",
+      secondaryText: "أذهب إلى السينما لأن لدي وقتًا. weil + ich + Zeit + habe.",
+    ),
+    LearningItem(
+      primaryText: "Die Stadt ist toll, denn man kann viel machen.",
+      secondaryText: "المدينة رائعة لأن المرء يستطيع القيام بأشياء كثيرة. بعد denn يظل الفعل المصرف kann في المركز الثاني.",
+    ),
+    LearningItem(
+      primaryText: "Abends sind wir müde, denn wir haben viel gesehen und gemacht.",
+      secondaryText: "في المساء نكون متعبين لأننا شاهدنا وفعلنا أشياء كثيرة. الجملة بعد denn ترتيبها عادي.",
+    ),
+    LearningItem(
+      primaryText: "Ich finde Museen spannend, weil ich mich für Geschichte interessiere.",
+      secondaryText: "أجد المتاحف شيقة لأنني مهتم بالتاريخ. الفعل interessiere في نهاية جملة weil.",
+    ),
+    LearningItem(
+      primaryText: "Ich bleibe zu Hause, weil ich krank bin.",
+      secondaryText: "أبقى في المنزل لأنني مريض. تذكّر: bin في نهاية جملة weil.",
+    ),
+    LearningItem(
+      primaryText: "➤ 2. Die Wortstellung im Hauptsatz und Nebensatz – ترتيب الكلمات في الجملة الرئيسية والفرعية",
+      secondaryText: "Hauptsatz: الجملة الرئيسية، والفعل المصرف غالبًا في المركز الثاني. Nebensatz mit weil: الجملة الفرعية، والفعل المصرف في النهاية. denn لا يغيّر ترتيب الجملة التي بعده، أما weil فيغيّره.",
+    ),
+    LearningItem(
+      primaryText: "Hauptsatz: Ich bin krank.",
+      secondaryText: "أنا مريض. الفعل bin في المركز الثاني.",
+    ),
+    LearningItem(
+      primaryText: "Nebensatz: weil ich krank bin",
+      secondaryText: "لأنني مريض. الفعل bin في نهاية الجملة الفرعية.",
+    ),
+
+    // 2. man und der Mann
+    LearningItem(
+      primaryText: "➤ 3. man oder der Mann – الفرق بين man وder Mann",
+      secondaryText: "man ضمير عام غير محدد معناه: المرء / الشخص / الناس، ويُستخدم للحديث عن شيء يحدث عمومًا. أما der Mann فهو اسم معناه الرجل. نستخدم مع man الفعل بصيغة المفرد الغائب (مثل kommt, arbeitet, kann).",
+    ),
+    LearningItem(
+      primaryText: "man = المرء / الشخص / الناس بشكل عام",
+      secondaryText: "ضمير عام لا يشير إلى رجل بعينه ولا يترجم دائمًا إلى «رجل». مثال: Man kommt aus Kairo. = يأتي المرء من القاهرة.",
+    ),
+    LearningItem(
+      primaryText: "der Mann = الرجل",
+      secondaryText: "اسم مذكر يشير إلى رجل محدد أو رجل نتحدث عنه. مثال: Der Mann kommt aus Kairo. = الرجل يأتي من القاهرة.",
+    ),
+    LearningItem(
+      primaryText: "Man arbeitet als Lehrer.",
+      secondaryText: "يعمل المرء مدرسًا / يعمل الناس مدرسين (بشكل عام). لاحظ أن الفعل arbeitet مفرد.",
+    ),
+    LearningItem(
+      primaryText: "Der Mann kommt aus Kairo. Er arbeitet als Lehrer.",
+      secondaryText: "الرجل يأتي من القاهرة. هو يعمل مدرسًا. هنا نتحدث عن رجل محدد، لذلك نستخدم der Mann ثم er.",
+    ),
+    LearningItem(
+      primaryText: "Man kann in Ägypten Urlaub machen.",
+      secondaryText: "يمكن للمرء قضاء الإجازة في مصر. man + kann (وليس können).",
+    ),
+    LearningItem(
+      primaryText: "➤ 4. Das Verb mit man – تصريف الفعل مع man",
+      secondaryText: "نتعامل مع man مثل er/sie/es، لذلك يأتي الفعل في صيغة المفرد الغائب: man macht, man fährt, man besucht, man kann, man arbeitet.",
+    ),
+    LearningItem(
+      primaryText: "Man besucht die Altstadt.",
+      secondaryText: "يزور المرء المدينة القديمة.",
+    ),
+    LearningItem(
+      primaryText: "Man kann dort viel machen.",
+      secondaryText: "يمكن للمرء القيام بأشياء كثيرة هناك.",
+    ),
+
+    // 3. Verschlafen / ausschlafen
+    LearningItem(
+      primaryText: "➤ 5. schlafen – verschlafen – ausschlafen",
+      secondaryText: "schlafen = ينام. verschlafen = ينام أكثر من اللازم أو يستيقظ متأخرًا فيفوّت موعدًا. ausschlafen = ينام حتى يأخذ كفايته من النوم، مثل النوم مدة أطول في عطلة نهاية الأسبوع.",
+    ),
+    LearningItem(
+      primaryText: "schlafen",
+      secondaryText: "الفعل الأساسي: ينام. مثال: Ich schlafe acht Stunden. = أنام ثماني ساعات.",
+    ),
+    LearningItem(
+      primaryText: "verschlafen – Ich habe verschlafen.",
+      secondaryText: "نمت أكثر من اللازم / استيقظت متأخرًا. مثال الشرح: لدي موعد الساعة الثامنة، لكنني استيقظت الساعة التاسعة؛ لذلك أقول: Ich habe verschlafen.",
+    ),
+    LearningItem(
+      primaryText: "Der Termin ist um 8 Uhr, aber ich bin erst um 9 Uhr aufgestanden.",
+      secondaryText: "الموعد الساعة الثامنة، لكنني استيقظت الساعة التاسعة فقط.",
+    ),
+    LearningItem(
+      primaryText: "ausschlafen – Am Wochenende schlafe ich aus.",
+      secondaryText: "أنام حتى آخذ كفايتي من النوم – في عطلة نهاية الأسبوع أنام حتى أشبع نومًا. الفعل منفصل: schlafe ... aus.",
+    ),
+    LearningItem(
+      primaryText: "Am Wochenende schlafe ich zehn Stunden.",
+      secondaryText: "في عطلة نهاية الأسبوع أنام عشر ساعات.",
+    ),
+
+    // 4. anziehen / anhaben / tragen
+    LearningItem(
+      primaryText: "➤ 6. anziehen – anhaben – tragen",
+      secondaryText: "الأفعال الثلاثة قد تُترجم إلى يرتدي، لكن استخدامها مختلف: anziehen يركز على فعل ارتداء الملابس، anhaben يصف ما يرتديه الشخص الآن، وtragen يعني يرتدي أو يحمل ويُستخدم لوصف الملابس التي يلبسها الشخص.",
+    ),
+    LearningItem(
+      primaryText: "anziehen – Ich ziehe eine Hose an.",
+      secondaryText: "أنا أرتدي بنطلونًا. anziehen فعل قابل للانفصال: ziehe في المركز الثاني وan في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "anhaben – Ich habe eine Hose an.",
+      secondaryText: "أنا مرتدٍ بنطلونًا. التعبير يصف ما أرتديه، وan تأتي في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "tragen – Ich trage eine Hose.",
+      secondaryText: "أنا أرتدي بنطلونًا. tragen فعل غير منفصل، ويأتي مصرفًا في المركز الثاني.",
+    ),
+    LearningItem(
+      primaryText: "Was hast du an? – Ich habe eine Jacke an.",
+      secondaryText: "ماذا ترتدي؟ – أرتدي جاكيتًا.",
+    ),
+
+    // 5. besichtigen und Sehenswürdigkeiten
+    LearningItem(
+      primaryText: "➤ 7. besichtigen – besuchen – ansehen",
+      secondaryText: "besichtigen = يزور ويتفقد مكانًا أو معلمًا سياحيًا، مثل متحف أو مدينة قديمة. besuchen = يزور شخصًا أو مكانًا. ansehen = يشاهد / يتفرج على شيء.",
+    ),
+    LearningItem(
+      primaryText: "Wir möchten die Altstadt besichtigen.",
+      secondaryText: "نريد زيارة المدينة القديمة والتجول في معالمها.",
+    ),
+    LearningItem(
+      primaryText: "Wir besuchen ein Museum.",
+      secondaryText: "نزور متحفًا.",
+    ),
+    LearningItem(
+      primaryText: "Wir sehen uns die Stadt an.",
+      secondaryText: "نتفرج على المدينة / نشاهد المدينة. ansehen فعل قابل للانفصال: sehen ... an.",
+    ),
+    LearningItem(
+      primaryText: "Wo liegt Basel? – In der Schweiz.",
+      secondaryText: "أين تقع بازل؟ – في سويسرا.",
+    ),
+
+    // 6. Verben mit Präfix – أفعال البادئات المنفصلة في المواصلات
+    LearningItem(
+      primaryText: "➤ 8. einsteigen – umsteigen – aussteigen",
+      secondaryText: "الأفعال الثلاثة تتعلق بالمواصلات: einsteigen = يركب، umsteigen = يغيّر وسيلة المواصلات، aussteigen = ينزل. وهي أفعال قابلة للانفصال، لذلك تنفصل البادئة وتأتي في نهاية الجملة في المضارع.",
+    ),
+    LearningItem(
+      primaryText: "einsteigen – Ich steige in den Zug ein.",
+      secondaryText: "أركب القطار. steige في المركز الثاني، وein في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "umsteigen – Ich steige in El-Shohadaa um.",
+      secondaryText: "أغيّر وسيلة المواصلات في محطة الشهداء. um تأتي في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "aussteigen – Ich steige in Maadi aus.",
+      secondaryText: "أنزل في المعادي. aus تأتي في نهاية الجملة.",
+    ),
+    LearningItem(
+      primaryText: "Ich wohne in Shubra. Meine Arbeit ist in Maadi.",
+      secondaryText: "أسكن في شبرا. عملي في المعادي.",
+    ),
+    LearningItem(
+      primaryText: "Ich steige in Shubra ein. Dann steige ich in El-Shohadaa um. Danach steige ich in Maadi aus.",
+      secondaryText: "أركب في شبرا، ثم أغيّر وسيلة المواصلات في الشهداء، وبعد ذلك أنزل في المعادي.",
+    ),
+    LearningItem(
+      primaryText: "Der Zug fährt von Alexandria nach Kairo.",
+      secondaryText: "القطار يسافر من الإسكندرية إلى القاهرة.",
+    ),
+    LearningItem(
+      primaryText: "Ich nehme einen anderen Zug von Kairo nach Assuan.",
+      secondaryText: "أستقل قطارًا آخر من القاهرة إلى أسوان.",
+    ),
+    LearningItem(
+      primaryText: "Wir müssen nicht umsteigen. Die Tram fährt direkt.",
+      secondaryText: "لا نحتاج إلى تغيير وسيلة المواصلات. الترام يسير مباشرةً.",
+    ),
+
+    // 7. Perfekt expressions mentioned in the lesson
+    LearningItem(
+      primaryText: "➤ 9. Perfekt: Urlaub machen – haben + Partizip II",
+      secondaryText: "في الشرح سأل أحد الطلاب هل نقول sein أم haben مع Urlaub. الإجابة: Urlaub machen فعل يأخذ haben في Perfekt، لأن التعبير هو haben + Urlaub gemacht. لا نقول sein Urlaub gemacht.",
+    ),
+    LearningItem(
+      primaryText: "Ich habe Urlaub gemacht.",
+      secondaryText: "لقد قضيت إجازة. haben هو الفعل المساعد، وgemacht هو Partizip II للفعل machen.",
+    ),
+    LearningItem(
+      primaryText: "Wann hast du zuletzt Urlaub gemacht?",
+      secondaryText: "متى قضيت إجازة آخر مرة؟ صيغة السؤال في Perfekt: hast + du + zuletzt + Urlaub + gemacht.",
+    ),
+    LearningItem(
+      primaryText: "Wir haben heute das Vitra Designmuseum besucht.",
+      secondaryText: "زرنا اليوم متحف فيترا للتصميم. haben + besucht.",
+    ),
+    LearningItem(
+      primaryText: "Wir haben eine super Stadttour gemacht.",
+      secondaryText: "قمنا بجولة رائعة في المدينة. haben + gemacht.",
+    ),
+    LearningItem(
+      primaryText: "Wir haben den Weg nicht gefunden.",
+      secondaryText: "لم نجد الطريق. haben + gefunden.",
+    ),
+    LearningItem(
+      primaryText: "➤ 9a. وجهات الإجازة في ألمانيا – Reiseziele in Deutschland",
+      secondaryText: "ذكر الشرح ثلاثة أنواع من العطلات: الشمال عند بحر الشمال أو بحر البلطيق (Nordsee/Ostsee) للاستمتاع بالبحر والطبيعة والرياضة؛ رحلات المدن مثل برلين وهامبورج وميونخ ودريسدن وكولونيا؛ والعطلات في الجبال للمشي والتزلج والطبيعة، مثل Garmisch-Partenkirchen وBerchtesgaden.",
+    ),
+    LearningItem(
+      primaryText: "Die Deutschen fahren gern an die Nordsee oder Ostsee.",
+      secondaryText: "يحب الألمان السفر إلى بحر الشمال أو بحر البلطيق. لاحظ استخدام an die مع أسماء البحار في هذا التعبير.",
+    ),
+    LearningItem(
+      primaryText: "Stadtreisen sind bei den Deutschen sehr beliebt.",
+      secondaryText: "الرحلات إلى المدن محبوبة جدًا لدى الألمان.",
+    ),
+    LearningItem(
+      primaryText: "Die Deutschen fahren gern in die Berge.",
+      secondaryText: "يحب الألمان الذهاب إلى الجبال.",
+    ),
+    LearningItem(
+      primaryText: "➤ 9b. Präpositionen mit Reisezielen – حروف الجر مع وجهات السفر",
+      secondaryText: "كما ورد في أمثلة الدرس: nach + أسماء مدن ودول من دون أداة غالبًا (nach Berlin, nach Deutschland, nach Italien)، in + Akkusativ مع المناطق أو الأماكن ذات الأداة (in die Berge, in die Stadt, in den Norden)، وan + Akkusativ مع الشاطئ/البحر (an die Nordsee). احفظ التعبيرات كما وردت في الأمثلة.",
+    ),
+    LearningItem(
+      primaryText: "Ich fahre nach Berlin.",
+      secondaryText: "أسافر إلى برلين.",
+    ),
+    LearningItem(
+      primaryText: "Ich fahre in die Berge.",
+      secondaryText: "أسافر إلى الجبال.",
+    ),
+    LearningItem(
+      primaryText: "Ich mache Urlaub am Meer.",
+      secondaryText: "أقضي الإجازة عند البحر.",
+    ),
+    LearningItem(
+      primaryText: "➤ 10. ترتيب الأحداث باستخدام كلمات الزمن",
+      secondaryText: "نستخدم هذه الكلمات لترتيب أحداث اليوم أو برنامج الرحلة: zuerst = أولًا، dann = ثم، danach = بعد ذلك، später = لاحقًا، zum Schluss = في النهاية. إذا بدأت الجملة بظرف زمني مثل Zuerst، يأتي الفعل المصرف بعده مباشرةً في المركز الثاني.",
+    ),
+    LearningItem(
+      primaryText: "Zuerst stehe ich auf. Dann trinke ich Kaffee. Danach gehe ich zur Arbeit.",
+      secondaryText: "أولًا أستيقظ. ثم أشرب القهوة. بعد ذلك أذهب إلى العمل. لاحظ: بعد Zuerst وDann وDanach يأتي الفعل مباشرةً.",
+    ),
+    LearningItem(
+      primaryText: "Später gehe ich nach Hause. Zum Schluss schlafe ich.",
+      secondaryText: "لاحقًا أذهب إلى المنزل. وفي النهاية أنام.",
+    ),
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(
+      primaryText: "➤ 11. أسئلة مهمة عن السفر والإجازة",
+      secondaryText: "احفظ أدوات السؤال مع الإجابة المناسبة: Wann? للوقت، Wohin? للوجهة، Wo? للمكان، Welche Stadt? لاختيار مدينة، وWas? للسؤال عن النشاط.",
+    ),
+    LearningItem(primaryText: "Wann hast du zuletzt Urlaub gemacht?", secondaryText: "متى قضيت إجازة آخر مرة؟"),
+    LearningItem(primaryText: "Wohin bist du gefahren?", secondaryText: "إلى أين سافرت؟"),
+    LearningItem(primaryText: "Welche Stadt möchtest du besuchen?", secondaryText: "أي مدينة تود زيارتها؟"),
+    LearningItem(primaryText: "Wo kann man in Ägypten Urlaub machen?", secondaryText: "أين يمكن قضاء الإجازة في مصر؟"),
+    LearningItem(primaryText: "Was kann man dort machen?", secondaryText: "ماذا يمكن للمرء أن يفعل هناك؟"),
+    LearningItem(primaryText: "➤ 12. أسئلة التعارف والمعلومات الشخصية كما وردت في الملف",
+        secondaryText: "تدريب على السؤال والإجابة: Wie heißt du? الاسم؛ Wo wohnst du? السكن؛ Was machst du am Wochenende? النشاط؛ Wann? الوقت؛ Wohin? الاتجاه / الوجهة؛ Wen? الشخص الذي يقع عليه الفعل."),
+    LearningItem(primaryText: "Wie heißt du? – Ich heiße Khaled Nabil.", secondaryText: "ما اسمك؟ – اسمي خالد نبيل."),
+    LearningItem(primaryText: "Wo wohnst du? – Ich wohne in Kairo.", secondaryText: "أين تسكن؟ – أسكن في القاهرة."),
+    LearningItem(primaryText: "Was machst du am Wochenende? – Am Wochenende besuche ich meine Oma.", secondaryText: "ماذا تفعل في عطلة نهاية الأسبوع؟ – أزور جدتي."),
+    LearningItem(primaryText: "Wann besuchst du deine Oma?", secondaryText: "متى تزور جدتك؟"),
+    LearningItem(primaryText: "Wohin fährst du? – Ich fahre nach Berlin.", secondaryText: "إلى أين تسافر؟ – أسافر إلى برلين."),
+    LearningItem(primaryText: "Wen besuchst du? – Ich besuche meinen Freund.", secondaryText: "من تزور؟ – أزور صديقي."),
+    LearningItem(primaryText: "➤ 13. التعبير عن الطقس والفصول",
+        secondaryText: "يمكنك وصف الطقس بجمل قصيرة: Es ist sonnig/warm/kalt. = الجو مشمس/دافئ/بارد. Es regnet. = تمطر. Es schneit. = تتساقط الثلوج. Es ist bewölkt. = الجو غائم."),
+    LearningItem(primaryText: "Wie ist das Wetter? – Das Wetter ist schön und sonnig.", secondaryText: "كيف الطقس؟ – الطقس جميل ومشمس."),
+    LearningItem(primaryText: "Im Winter ist es kalt und es schneit.", secondaryText: "في الشتاء يكون الجو باردًا وتتساقط الثلوج."),
+    LearningItem(primaryText: "Im Sommer ist es oft warm.", secondaryText: "في الصيف يكون الجو دافئًا غالبًا."),
+    LearningItem(primaryText: "Heute regnet es, aber morgen scheint hoffentlich die Sonne.", secondaryText: "تمطر اليوم، لكن نأمل أن تشرق الشمس غدًا."),
+    LearningItem(primaryText: "➤ 14. التعبير عن الاقتراح والاتفاق",
+        secondaryText: "تعبيرات الحوار: Hast du Lust? هل ترغب؟ Gute Idee! فكرة جيدة. Das klingt gut. هذا يبدو جيدًا. Einverstanden? هل اتفقنا؟ Das hört sich toll an. هذا يبدو رائعًا. Dann mal los! هيا بنا."),
+    LearningItem(primaryText: "Hast du Lust? – Ja, gute Idee!", secondaryText: "هل ترغب؟ – نعم، فكرة جيدة!"),
+    LearningItem(primaryText: "Das klingt gut.", secondaryText: "هذا يبدو جيدًا."),
+    LearningItem(primaryText: "Einverstanden? – Ja, super.", secondaryText: "هل اتفقنا؟ – نعم، رائع."),
+    LearningItem(primaryText: "➤ 15. طلب النصيحة وتقديم الاقتراحات",
+        secondaryText: "للطلب بأدب نستخدم: Können Sie ...? = هل يمكن لحضرتك ...؟ ولطلب النصيحة: Können Sie uns ein paar Tipps geben? ولتقديم الاقتراح: Sie können ... أو Ich kann Ihnen ... empfehlen."),
+    LearningItem(primaryText: "Können Sie uns ein paar Tipps geben?", secondaryText: "هل يمكنكم إعطاؤنا بعض النصائح؟"),
+    LearningItem(primaryText: "Ich kann Ihnen das Museum empfehlen.", secondaryText: "يمكنني أن أوصيكم بالمتحف."),
+    LearningItem(primaryText: "Sie können eine Stadtführung machen.", secondaryText: "يمكنكم القيام بجولة سياحية مع مرشد."),
+    LearningItem(primaryText: "➤ 16. ترتيب برنامج الرحلة",
+        secondaryText: "استخدم zuerst, dann, danach, später, zum Schluss لشرح خطة اليوم بترتيب واضح. مثال: الإفطار أولًا، ثم الجولة، بعدها المتحف، ولاحقًا الطعام، وفي النهاية النادي."),
+    LearningItem(primaryText: "Zuerst frühstücken wir, dann machen wir die Stadttour.", secondaryText: "أولًا نتناول الإفطار، ثم نقوم بالجولة في المدينة."),
+    LearningItem(primaryText: "Danach fahren wir zum Museum und später essen wir.", secondaryText: "بعد ذلك نذهب إلى المتحف، ولاحقًا نتناول الطعام."),
+    LearningItem(primaryText: "Zum Schluss gehen wir noch in einen Club.", secondaryText: "في النهاية نذهب أيضًا إلى نادٍ."),
+    LearningItem(primaryText: "➤ 17. وصف الطريق ووسائل المواصلات",
+        secondaryText: "للسؤال عن الوصول: Wie kommen wir zu ...? = كيف نصل إلى ...؟ للإجابة نذكر وسيلة المواصلات والموقف الذي نركب منه والموقف الذي ننزل فيه، ونوضح هل نحتاج إلى umsteigen أم لا."),
+    LearningItem(primaryText: "Wie kommen wir zur Stadttour?", secondaryText: "كيف نصل إلى الجولة السياحية؟"),
+    LearningItem(primaryText: "Wir gehen zur Haltestelle Bankverein.", secondaryText: "نذهب إلى موقف بانكفراين."),
+    LearningItem(primaryText: "Dort steigen wir in die Tram ein.", secondaryText: "هناك نركب الترام."),
+    LearningItem(primaryText: "Am Zentralbahnplatz steigen wir aus.", secondaryText: "ننزل في ساحة المحطة المركزية."),
+    LearningItem(primaryText: "Wir müssen nicht umsteigen, die Tram fährt direkt.", secondaryText: "لا نحتاج إلى تغيير وسيلة المواصلات، فالترام يسير مباشرةً."),
+    LearningItem(primaryText: "➤ 18. كتابة بطاقة بريدية Postkarte",
+        secondaryText: "ابدأ بالتحية: Liebe Tante Rose, lieber Onkel Gert. اكتب أين أنت وكيف ترى المكان، ثم ماذا فعلت اليوم وماذا ستفعل غدًا، واختم بـ Bis bald und viele Grüße ثم الاسم."),
+    LearningItem(primaryText: "In Basel ist es sehr schön, denn man kann hier sehr viel machen.", secondaryText: "في بازل الجو جميل جدًا، لأن المرء يستطيع القيام بأشياء كثيرة هنا."),
+    LearningItem(primaryText: "Wir haben heute das Vitra Designmuseum besucht und eine super Stadttour gemacht.", secondaryText: "زرنا اليوم متحف فيترا للتصميم وقمنا بجولة رائعة في المدينة."),
+    LearningItem(primaryText: "Morgen machen wir einen Spaziergang im Zoo und gehen ein bisschen shoppen.", secondaryText: "غدًا سنتمشى في حديقة الحيوان ونتسوق قليلًا."),
+    LearningItem(primaryText: "Bis bald und viele Grüße!", secondaryText: "إلى اللقاء قريبًا، مع أطيب التحيات!"),
+    LearningItem(primaryText: "➤ 19. التعبير عن الرغبة باستخدام möchten",
+        secondaryText: "möchten تعني يود / يرغب، ويأتي بعدها المصدر في نهاية الجملة. مثال: Ich möchte Rom besuchen. = أود زيارة روما. Ich möchte ins Museum gehen. = أود الذهاب إلى المتحف."),
+    LearningItem(primaryText: "Ich möchte gern Urlaub in Berlin machen.", secondaryText: "أود قضاء الإجازة في برلين."),
+    LearningItem(primaryText: "Wir möchten typisches Essen probieren.", secondaryText: "نود تجربة الطعام التقليدي."),
+    LearningItem(primaryText: "Ich möchte auch ein bisschen shoppen.", secondaryText: "أود أيضًا التسوق قليلًا."),
+    LearningItem(primaryText: "➤ 20. تعبيرات مهمة في محادثات السفر",
+        secondaryText: "zum ersten Mal = لأول مرة؛ sich nicht auskennen = لا يعرف المكان؛ einen Tipp geben = يعطي نصيحة؛ sich anmelden = يسجل؛ etwas klingt gut = شيء يبدو جيدًا؛ etwas dauert eine Stunde = شيء يستغرق ساعة."),
+    LearningItem(primaryText: "Wir sind zum ersten Mal hier.", secondaryText: "نحن هنا لأول مرة."),
+    LearningItem(primaryText: "Wir kennen uns gar nicht aus.", secondaryText: "نحن لا نعرف المكان إطلاقًا."),
+    LearningItem(primaryText: "Die Tour dauert eine Stunde.", secondaryText: "الجولة تستغرق ساعة."),
+    LearningItem(primaryText: "Ich rufe dich dann an.", secondaryText: "سأتصل بك هاتفيًا حينها."),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "Kapitel 12 Modul 1 - القواعد والجمل والشرح",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
+
+
+
+// ============================================================
+// Netzwerk Neu A1 – Kapitel 12 – Modul 2
+// Thema: Reiseberichte / Reisen in Deutschland
+// ثلاث شاشات: المفردات، الجمل والمحادثات، القواعد.
+// مبني على شرح المدرّس المرسل، مع الاستفادة من موضوع Kapitel 12.
+// يعتمد على الكلاسات الموجودة بالفعل في المشروع:
+// LearningCard, ItemCard, LearningItem,
+// LearningCardsScreenDwa, GenericListScreenDwa, CombinedLearningWidget.
+// ============================================================
+
+// ============================================================
+// 1) WORTSCHATZ – المفردات
+// ============================================================
+class Kapitel12Modul2CardsScreen extends StatelessWidget {
+  Kapitel12Modul2CardsScreen({super.key});
+
+  final List<LearningCard> cards = [
+    // A. Reisebericht und Reiseplanung – تقرير الرحلة والتخطيط
+    LearningCard(primaryText: "der Reisebericht", secondaryText: "تقرير الرحلة / حكاية السفر"),
+    LearningCard(primaryText: "der Text", secondaryText: "النص"),
+    LearningCard(primaryText: "die Zusammenfassung", secondaryText: "الملخص"),
+    LearningCard(primaryText: "die Frage", secondaryText: "السؤال"),
+    LearningCard(primaryText: "die Fragewörter", secondaryText: "أدوات الاستفهام"),
+    LearningCard(primaryText: "die Aufgabe", secondaryText: "التدريب / المهمة"),
+    LearningCard(primaryText: "die Antwort", secondaryText: "الإجابة"),
+    LearningCard(primaryText: "die Fragen beantworten", secondaryText: "يجيب عن الأسئلة"),
+    LearningCard(primaryText: "beantworten", secondaryText: "يجيب عن سؤال"),
+    LearningCard(primaryText: "vorlesen", secondaryText: "يقرأ بصوت عالٍ"),
+    LearningCard(primaryText: "lesen", secondaryText: "يقرأ"),
+    LearningCard(primaryText: "die Reise", secondaryText: "الرحلة"),
+    LearningCard(primaryText: "reisen", secondaryText: "يسافر"),
+    LearningCard(primaryText: "der Urlaub", secondaryText: "الإجازة"),
+    LearningCard(primaryText: "die Ferien", secondaryText: "العطلة"),
+    LearningCard(primaryText: "der Urlaubsort", secondaryText: "مكان قضاء الإجازة"),
+    LearningCard(primaryText: "das Reiseziel", secondaryText: "وجهة السفر"),
+    LearningCard(primaryText: "die Städtereise", secondaryText: "رحلة إلى مدينة"),
+    LearningCard(primaryText: "der Freund", secondaryText: "الصديق"),
+    LearningCard(primaryText: "die Freundin", secondaryText: "الصديقة"),
+    LearningCard(primaryText: "die Freunde", secondaryText: "الأصدقاء"),
+    LearningCard(primaryText: "im August", secondaryText: "في شهر أغسطس"),
+    LearningCard(primaryText: "im Herbst", secondaryText: "في الخريف"),
+    LearningCard(primaryText: "im Winter", secondaryText: "في الشتاء"),
+    LearningCard(primaryText: "die Woche", secondaryText: "الأسبوع"),
+    LearningCard(primaryText: "eine Woche lang", secondaryText: "لمدة أسبوع"),
+    LearningCard(primaryText: "nach zwei Tagen", secondaryText: "بعد يومين"),
+    LearningCard(primaryText: "seit vier Wochen", secondaryText: "منذ أربعة أسابيع"),
+    LearningCard(primaryText: "vor der nächsten Reise", secondaryText: "قبل الرحلة القادمة"),
+
+    // B. Unterkunft und Übernachtung – الإقامة والمبيت
+    LearningCard(primaryText: "die Jugendherberge", secondaryText: "بيت / نُزل الشباب"),
+    LearningCard(primaryText: "das Geschäft", secondaryText: "المتجر"),
+    LearningCard(primaryText: "die Geschäfte", secondaryText: "المتاجر"),
+    LearningCard(primaryText: "die Sehenswürdigkeit", secondaryText: "المَعلم السياحي"),
+    LearningCard(primaryText: "die Sehenswürdigkeiten", secondaryText: "المعالم السياحية"),
+    LearningCard(primaryText: "die Pension", secondaryText: "فندق صغير / بنسيون"),
+    LearningCard(primaryText: "die Pensionen", secondaryText: "فنادق صغيرة / بنسيونات"),
+    LearningCard(primaryText: "das Hotel", secondaryText: "الفندق"),
+    LearningCard(primaryText: "das Zimmer", secondaryText: "الغرفة"),
+    LearningCard(primaryText: "außerhalb", secondaryText: "في الخارج / بعيدًا عن المركز"),
+    LearningCard(primaryText: "sauber", secondaryText: "نظيف"),
+    LearningCard(primaryText: "günstig", secondaryText: "رخيص / مناسب السعر"),
+    LearningCard(primaryText: "kosten", secondaryText: "يكلّف"),
+    LearningCard(primaryText: "übernachten", secondaryText: "يبيت / يقضي الليل"),
+    LearningCard(primaryText: "die Übernachtung", secondaryText: "المبيت"),
+
+    // C. Gepäck und persönliche Sachen – الأمتعة والأغراض
+    LearningCard(primaryText: "der Koffer", secondaryText: "حقيبة السفر"),
+    LearningCard(primaryText: "das Gepäck", secondaryText: "الأمتعة"),
+    LearningCard(primaryText: "der Handyakku", secondaryText: "بطارية الهاتف"),
+    LearningCard(primaryText: "die Handyakkus", secondaryText: "بطاريات الهواتف"),
+    LearningCard(primaryText: "leer", secondaryText: "فارغ / منتهي الشحن"),
+    LearningCard(primaryText: "der Akku ist leer", secondaryText: "البطارية فارغة / نفد شحنها"),
+    LearningCard(primaryText: "die Adresse", secondaryText: "العنوان"),
+    LearningCard(primaryText: "das T-Shirt", secondaryText: "قميص تي شيرت"),
+    LearningCard(primaryText: "die T-Shirts", secondaryText: "قمصان تي شيرت"),
+    LearningCard(primaryText: "die Badehose", secondaryText: "ملابس السباحة الرجالية"),
+    LearningCard(primaryText: "die Badehosen", secondaryText: "ملابس السباحة الرجالية"),
+    LearningCard(primaryText: "die Lieblingsfarbe", secondaryText: "اللون المفضل"),
+    LearningCard(primaryText: "grün", secondaryText: "أخضر"),
+    LearningCard(primaryText: "schwarz", secondaryText: "أسود"),
+
+    // D. Verkehr und unterwegs – المواصلات والتنقل
+    LearningCard(primaryText: "das Fahrrad", secondaryText: "الدراجة"),
+    LearningCard(primaryText: "mit dem Fahrrad", secondaryText: "بالدراجة"),
+    LearningCard(primaryText: "der Zug", secondaryText: "القطار"),
+    LearningCard(primaryText: "mit dem Zug", secondaryText: "بالقطار"),
+    LearningCard(primaryText: "das Taxi", secondaryText: "سيارة الأجرة"),
+    LearningCard(primaryText: "der Taxifahrer", secondaryText: "سائق التاكسي"),
+    LearningCard(primaryText: "das Flugzeug", secondaryText: "الطائرة"),
+    LearningCard(primaryText: "der Flughafen", secondaryText: "المطار"),
+    LearningCard(primaryText: "fliegen", secondaryText: "يطير / يسافر بالطائرة"),
+    LearningCard(primaryText: "der Bahnhof", secondaryText: "محطة القطار"),
+    LearningCard(primaryText: "der Schaffner", secondaryText: "مراقب / محصل القطار"),
+    LearningCard(primaryText: "die Ankunft", secondaryText: "الوصول"),
+    LearningCard(primaryText: "der Rückweg", secondaryText: "طريق العودة"),
+    LearningCard(primaryText: "zurückfahren", secondaryText: "يعود بوسيلة مواصلات"),
+    LearningCard(primaryText: "losfahren", secondaryText: "ينطلق / يبدأ الرحلة"),
+    LearningCard(primaryText: "ankommen", secondaryText: "يصل"),
+    LearningCard(primaryText: "wecken", secondaryText: "يوقظ"),
+    LearningCard(primaryText: "verpassen", secondaryText: "يفوّت"),
+    LearningCard(primaryText: "den Bahnhof verpassen", secondaryText: "يفوّت محطة القطار"),
+    LearningCard(primaryText: "sich verfahren", secondaryText: "يضل الطريق أثناء القيادة"),
+    LearningCard(primaryText: "den Weg nicht finden", secondaryText: "لا يجد الطريق"),
+    LearningCard(primaryText: "über", secondaryText: "عبر / عن طريق"),
+
+    // E. Verben und wichtige Ausdrücke – أفعال وتعبيرات مهمة
+    LearningCard(primaryText: "unterwegs sein", secondaryText: "يكون في الطريق / يتنقل"),
+    LearningCard(primaryText: "fragen", secondaryText: "يسأل"),
+    LearningCard(primaryText: "helfen", secondaryText: "يساعد"),
+    LearningCard(primaryText: "Auskunft geben", secondaryText: "يعطي معلومات / إرشادات"),
+    LearningCard(primaryText: "die Auskunft", secondaryText: "المعلومات / الاستعلامات"),
+    LearningCard(primaryText: "die Information", secondaryText: "المعلومة"),
+    LearningCard(primaryText: "suchen", secondaryText: "يبحث"),
+    LearningCard(primaryText: "warten auf + Akkusativ", secondaryText: "ينتظر شيئًا / شخصًا"),
+    LearningCard(primaryText: "merken", secondaryText: "يلاحظ / ينتبه"),
+    LearningCard(primaryText: "öffnen", secondaryText: "يفتح"),
+    LearningCard(primaryText: "aufmachen", secondaryText: "يفتح"),
+    LearningCard(primaryText: "gehören", secondaryText: "يخصّ / يكون ملكًا لـ"),
+    LearningCard(primaryText: "schauen", secondaryText: "يشاهد / ينظر"),
+    LearningCard(primaryText: "Filme schauen", secondaryText: "يشاهد أفلامًا"),
+    LearningCard(primaryText: "Videos schauen", secondaryText: "يشاهد فيديوهات"),
+    LearningCard(primaryText: "chillen", secondaryText: "يسترخي / يقضي الوقت بهدوء"),
+    LearningCard(primaryText: "Ski fahren", secondaryText: "يمارس التزلج"),
+    LearningCard(primaryText: "wandern", secondaryText: "يتنزه سيرًا / يمارس المشي الجبلي"),
+    LearningCard(primaryText: "schwimmen", secondaryText: "يسبح"),
+    LearningCard(primaryText: "Sport machen", secondaryText: "يمارس الرياضة"),
+    LearningCard(primaryText: "genießen", secondaryText: "يستمتع بـ"),
+    LearningCard(primaryText: "besuchen", secondaryText: "يزور"),
+    LearningCard(primaryText: "Bekannte besuchen", secondaryText: "يزور معارف"),
+    LearningCard(primaryText: "die Bekannten", secondaryText: "المعارف"),
+    LearningCard(primaryText: "die Verwandten", secondaryText: "الأقارب"),
+    LearningCard(primaryText: "müde", secondaryText: "متعب"),
+    LearningCard(primaryText: "total müde", secondaryText: "متعب جدًا"),
+    LearningCard(primaryText: "kaputt", secondaryText: "مرهق / منهك"),
+    LearningCard(primaryText: "KO sein", secondaryText: "يكون مرهقًا جدًا"),
+    LearningCard(primaryText: "faul", secondaryText: "كسول"),
+    LearningCard(primaryText: "froh", secondaryText: "سعيد / مسرور"),
+    LearningCard(primaryText: "glücklich", secondaryText: "سعيد"),
+    LearningCard(primaryText: "lustig", secondaryText: "مضحك / ممتع"),
+    LearningCard(primaryText: "anstrengend", secondaryText: "مُرهق / شاق"),
+    LearningCard(primaryText: "wunderbar", secondaryText: "رائع"),
+    LearningCard(primaryText: "schön", secondaryText: "جميل"),
+    LearningCard(primaryText: "direkt", secondaryText: "مباشرة"),
+    LearningCard(primaryText: "erst", secondaryText: "فقط / ليس إلا (بحسب السياق)"),
+    LearningCard(primaryText: "erst am Abend", secondaryText: "لم يلاحظ إلا في المساء"),
+    LearningCard(primaryText: "tatsächlich", secondaryText: "في الواقع / فعلًا"),
+    LearningCard(primaryText: "ab dem Moment", secondaryText: "ابتداءً من تلك اللحظة"),
+    LearningCard(primaryText: "in der Zeit", secondaryText: "خلال ذلك الوقت"),
+    LearningCard(primaryText: "am Ende", secondaryText: "في النهاية"),
+
+    // F. Reiseziele in Deutschland – وجهات السفر في ألمانيا
+    LearningCard(primaryText: "die Ostsee", secondaryText: "بحر البلطيق"),
+    LearningCard(primaryText: "die Nordsee", secondaryText: "بحر الشمال"),
+    LearningCard(primaryText: "das Meer", secondaryText: "البحر"),
+    LearningCard(primaryText: "die Insel", secondaryText: "الجزيرة"),
+    LearningCard(primaryText: "der Norden", secondaryText: "الشمال"),
+    LearningCard(primaryText: "die Stadt", secondaryText: "المدينة"),
+    LearningCard(primaryText: "die Hauptstadt", secondaryText: "العاصمة"),
+    LearningCard(primaryText: "die Kultur", secondaryText: "الثقافة"),
+    LearningCard(primaryText: "das Angebot", secondaryText: "العرض / الأنشطة المتاحة"),
+    LearningCard(primaryText: "die Natur", secondaryText: "الطبيعة"),
+    LearningCard(primaryText: "der Strand", secondaryText: "الشاطئ"),
+    LearningCard(primaryText: "die Landschaft", secondaryText: "المناظر الطبيعية"),
+    LearningCard(primaryText: "die Berge", secondaryText: "الجبال"),
+    LearningCard(primaryText: "die Bewegung", secondaryText: "الحركة / النشاط البدني"),
+    LearningCard(primaryText: "das Essen", secondaryText: "الطعام"),
+    LearningCard(primaryText: "Berlin", secondaryText: "برلين"),
+    LearningCard(primaryText: "Hamburg", secondaryText: "هامبورغ"),
+    LearningCard(primaryText: "München", secondaryText: "ميونخ"),
+    LearningCard(primaryText: "Dresden", secondaryText: "دريسدن"),
+    LearningCard(primaryText: "Köln", secondaryText: "كولونيا"),
+    LearningCard(primaryText: "Lübeck", secondaryText: "لوبيك"),
+    LearningCard(primaryText: "Salzburg", secondaryText: "سالزبورغ"),
+    LearningCard(primaryText: "Garmisch-Partenkirchen", secondaryText: "جارميش-بارتنكيرشن"),
+    LearningCard(primaryText: "Berchtesgaden", secondaryText: "بيرشتسغادن"),
+    LearningCard(primaryText: "die Städtereise", secondaryText: "رحلة المدن"),
+    LearningCard(primaryText: "der Urlaub am Meer", secondaryText: "إجازة على البحر"),
+    LearningCard(primaryText: "der Skiurlaub", secondaryText: "إجازة التزلج"),
+
+    // G. Aussprache – النطق
+    LearningCard(primaryText: "der Laut", secondaryText: "الصوت"),
+    LearningCard(primaryText: "die Stimme", secondaryText: "الصوت البشري"),
+    LearningCard(primaryText: "das Geräusch", secondaryText: "الضوضاء / الصوت"),
+    LearningCard(primaryText: "das Papier", secondaryText: "الورق"),
+    LearningCard(primaryText: "sich bewegen", secondaryText: "يتحرك"),
+    LearningCard(primaryText: "das V", secondaryText: "حرف V"),
+    LearningCard(primaryText: "das F", secondaryText: "حرف F"),
+    LearningCard(primaryText: "das W", secondaryText: "حرف W"),
+    LearningCard(primaryText: "voll", secondaryText: "ممتلئ"),
+    LearningCard(primaryText: "der Flug", secondaryText: "الرحلة الجوية"),
+    LearningCard(primaryText: "das Wetter", secondaryText: "الطقس"),
+    LearningCard(primaryText: "der November", secondaryText: "نوفمبر"),
+    LearningCard(primaryText: "langweilig", secondaryText: "ممل"),
+    LearningCard(primaryText: "der Fotograf", secondaryText: "المصور"),
+    LearningCard(primaryText: "vergessen", secondaryText: "ينسى"),
+    LearningCard(primaryText: "verkaufen", secondaryText: "يبيع"),
+    LearningCard(primaryText: "der Februar", secondaryText: "فبراير"),
+    LearningCard(primaryText: "der Freitag", secondaryText: "يوم الجمعة"),
+    LearningCard(primaryText: "das Frühstück", secondaryText: "الإفطار"),
+    LearningCard(primaryText: "der Film", secondaryText: "الفيلم"),
+    LearningCard(primaryText: "vor", secondaryText: "أمام / قبل (بحسب السياق)"),
+    LearningCard(primaryText: "vorstellen", secondaryText: "يقدّم / يتخيل (بحسب السياق)"),
+    LearningCard(primaryText: "wir", secondaryText: "نحن"),
+    LearningCard(primaryText: "Finnland", secondaryText: "فنلندا"),
+    LearningCard(primaryText: "Wien", secondaryText: "فيينا"),
+    LearningCard(primaryText: "der Chor", secondaryText: "الجوقة الغنائية"),
+    LearningCard(primaryText: "die Ferien", secondaryText: "العطلة"),
+    LearningCard(primaryText: "voll", secondaryText: "ممتلئ"),
+    LearningCard(primaryText: "der Winter", secondaryText: "الشتاء"),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: "Kapitel 12 – Modul 2: Reisen",
+      cards: cards,
+    );
+  }
+}
+
+// ============================================================
+// 2) SÄTZE UND DIALOGE – الجمل والنصوص والمحادثات
+// ============================================================
+class Kapitel12Modul2SentencesScreen extends StatelessWidget {
+  Kapitel12Modul2SentencesScreen({super.key});
+
+  final List<ItemCard> sentences = [
+    // A. Reisebericht 1 – München
+    ItemCard(english: "Meine Freundin Tina und ich waren im August in München.", arabic: "أنا وصديقتي تينا كنا في ميونخ في شهر أغسطس."),
+    ItemCard(english: "In München gibt es schöne Geschäfte und viele Sehenswürdigkeiten.", arabic: "يوجد في ميونخ متاجر جميلة والكثير من المعالم السياحية."),
+    ItemCard(english: "Man kann dort viel sehen.", arabic: "يمكن للمرء أن يرى أشياء كثيرة هناك."),
+    ItemCard(english: "Wir hatten ein Zimmer in einer Jugendherberge etwas außerhalb.", arabic: "كان لدينا غرفة في نُزل للشباب خارج مركز المدينة قليلًا."),
+    ItemCard(english: "Die Jugendherberge war sauber und günstig.", arabic: "كان نُزل الشباب نظيفًا ورخيصًا."),
+    ItemCard(english: "Die Unterkunft kostet nicht so viel.", arabic: "الإقامة لا تكلف كثيرًا."),
+    ItemCard(english: "Wir waren seit dem Frühstück in der Stadt unterwegs.", arabic: "كنا نتنقل في المدينة منذ وقت الإفطار."),
+    ItemCard(english: "Am Abend waren wir echt KO.", arabic: "في المساء كنا مرهقين جدًا."),
+    ItemCard(english: "Wir waren sehr müde und kaputt.", arabic: "كنا متعبين ومنهكين جدًا."),
+    ItemCard(english: "Wir haben den Weg zur Jugendherberge nicht mehr gefunden.", arabic: "لم نعد نستطع العثور على الطريق إلى نُزل الشباب."),
+    ItemCard(english: "Unsere Handyakkus waren leer.", arabic: "كانت بطاريات هواتفنا فارغة."),
+    ItemCard(english: "Wir hatten kein Internet und die Adresse hatten wir auch nicht.", arabic: "لم يكن لدينا إنترنت، ولم يكن العنوان معنا أيضًا."),
+    ItemCard(english: "Zuerst war das noch lustig.", arabic: "في البداية كان الأمر ما زال مضحكًا."),
+    ItemCard(english: "Aber nach einer Stunde war es nicht mehr lustig.", arabic: "لكن بعد ساعة لم يعد الأمر مضحكًا."),
+    ItemCard(english: "In der Nacht haben wir einen Taxifahrer gefragt.", arabic: "في الليل سألنا سائق سيارة أجرة."),
+    ItemCard(english: "Er hat uns geholfen und Auskunft gegeben.", arabic: "لقد ساعدنا وأعطانا المعلومات والإرشادات."),
+    ItemCard(english: "Am Ende waren wir sehr froh.", arabic: "في النهاية كنا سعداء جدًا."),
+
+    // B. Reisebericht 2 – Ostsee und Lübeck
+    ItemCard(english: "Im Herbst waren vier Freunde und ich eine Woche an der Ostsee.", arabic: "في الخريف قضيت أنا وأربعة أصدقاء أسبوعًا عند بحر البلطيق."),
+    ItemCard(english: "Wir sind 300 Kilometer mit dem Fahrrad bis nach Lübeck gefahren.", arabic: "قطعنا 300 كيلومتر بالدراجة حتى لوبيك."),
+    ItemCard(english: "Wir haben in Pensionen übernachtet.", arabic: "أقمنا في فنادق صغيرة."),
+    ItemCard(english: "Wir sind immer direkt nach dem Frühstück losgefahren.", arabic: "كنا ننطلق دائمًا مباشرة بعد الإفطار."),
+    ItemCard(english: "Die Tour war total schön, aber auch anstrengend.", arabic: "كانت الرحلة جميلة جدًا، لكنها كانت مرهقة أيضًا."),
+    ItemCard(english: "Nach einer Woche sind wir mit dem Zug wieder nach Hause gefahren.", arabic: "بعد أسبوع عدنا إلى المنزل بالقطار."),
+    ItemCard(english: "Wir waren alle total müde.", arabic: "كنا جميعًا متعبين جدًا."),
+    ItemCard(english: "Wir haben geschlafen und dann tatsächlich unseren Bahnhof verpasst.", arabic: "نمنا، ثم فوّتنا بالفعل محطة القطار الخاصة بنا."),
+    ItemCard(english: "Erst vor der Ankunft in Kassel hat uns der Schaffner geweckt.", arabic: "قبل الوصول إلى كاسل بقليل أيقظنا مراقب القطار."),
+    ItemCard(english: "Wir haben in Kassel kurz Bekannte besucht.", arabic: "زرنا معارف لفترة قصيرة في كاسل."),
+    ItemCard(english: "Danach sind wir 150 Kilometer zurückgefahren.", arabic: "بعد ذلك عدنا مسافة 150 كيلومترًا."),
+    ItemCard(english: "Natürlich sind wir mit dem Zug zurückgefahren.", arabic: "وبالطبع عدنا بالقطار."),
+
+    // C. Reisebericht 3 – Salzburg und der falsche Koffer
+    ItemCard(english: "Im Winter bin ich mit meiner Freundin zum Skifahren nach Salzburg geflogen.", arabic: "في الشتاء سافرت بالطائرة مع صديقتي إلى سالزبورغ لممارسة التزلج."),
+    ItemCard(english: "Am Flughafen habe ich den falschen Koffer genommen.", arabic: "في المطار أخذت حقيبة السفر الخطأ."),
+    ItemCard(english: "Mein Koffer ist schwarz wie viele andere Koffer.", arabic: "حقيبتي سوداء مثل حقائب كثيرة أخرى."),
+    ItemCard(english: "Ich habe das erst am Abend im Hotel gemerkt.", arabic: "لم ألاحظ ذلك إلا في المساء في الفندق."),
+    ItemCard(english: "Ich habe den Koffer aufgemacht.", arabic: "فتحت حقيبة السفر."),
+    ItemCard(english: "Aber die Sachen darin haben mir nicht gehört.", arabic: "لكن الأشياء الموجودة بداخلها لم تكن تخصني."),
+    ItemCard(english: "Da waren nur T-Shirts und Badehosen.", arabic: "لم يكن بداخلها سوى قمصان تي شيرت وملابس سباحة."),
+    ItemCard(english: "Ich habe auf meinen Koffer gewartet.", arabic: "انتظرت حقيبتي."),
+    ItemCard(english: "Ab dem Moment war ich total faul.", arabic: "منذ تلك اللحظة كنت كسولًا / لم أفعل شيئًا."),
+    ItemCard(english: "In der Zeit habe ich einfach im Zimmer gechillt.", arabic: "خلال ذلك الوقت استرخيت في الغرفة."),
+    ItemCard(english: "Ich habe Filme und Videos geschaut.", arabic: "شاهدت أفلامًا ومقاطع فيديو."),
+    ItemCard(english: "Nach zwei Tagen war mein Koffer da.", arabic: "بعد يومين وصلت حقيبتي."),
+    ItemCard(english: "Das Wetter war wunderbar und ich bin viel Ski gefahren.", arabic: "كان الطقس رائعًا ومارست التزلج كثيرًا."),
+    ItemCard(english: "Seit vier Wochen sind wir wieder zu Hause.", arabic: "نحن في المنزل مرة أخرى منذ أربعة أسابيع."),
+    ItemCard(english: "Vor der nächsten Reise kaufe ich einen grünen Koffer.", arabic: "قبل الرحلة القادمة سأشتري حقيبة سفر خضراء."),
+    ItemCard(english: "Grün ist meine Lieblingsfarbe.", arabic: "الأخضر هو لوني المفضل."),
+
+    // D. Zusammenfassungen – ملخصات النصوص كما وردت في الدرس
+    ItemCard(english: "Laura und ihre Freundin Tina waren im August in München.", arabic: "كانت لورا وصديقتها تينا في ميونخ في أغسطس."),
+    ItemCard(english: "Sie hatten ein Zimmer in einer Jugendherberge.", arabic: "كان لديهما غرفة في نُزل للشباب."),
+    ItemCard(english: "Am Abend haben sie den Weg nicht gefunden, weil ihr Handy leer war.", arabic: "في المساء لم تجدا الطريق لأن بطارية هاتفهما نفدت."),
+    ItemCard(english: "Ein Taxifahrer hat ihnen geholfen.", arabic: "ساعدهما سائق سيارة أجرة."),
+    ItemCard(english: "Am Ende waren sie sehr froh.", arabic: "في النهاية كانتا سعيدتين جدًا."),
+    ItemCard(english: "Die Freunde waren im Herbst an der Ostsee.", arabic: "كان الأصدقاء عند بحر البلطيق في الخريف."),
+    ItemCard(english: "Sie sind mit dem Fahrrad nach Lübeck gefahren.", arabic: "ذهبوا بالدراجة إلى لوبيك."),
+    ItemCard(english: "Die Reise war schön, aber anstrengend.", arabic: "كانت الرحلة جميلة لكنها مرهقة."),
+    ItemCard(english: "Auf dem Rückweg haben sie den Bahnhof verpasst.", arabic: "في طريق العودة فوّتوا محطة القطار."),
+    ItemCard(english: "Sie mussten über Kassel fahren.", arabic: "اضطروا إلى المرور عبر كاسل."),
+    ItemCard(english: "Der Reisende hat am Flughafen einen falschen Koffer genommen.", arabic: "أخذ المسافر حقيبة سفر خاطئة في المطار."),
+    ItemCard(english: "Im Hotel hat er bemerkt, dass der Koffer nicht ihm gehört.", arabic: "لاحظ في الفندق أن الحقيبة لا تخصه."),
+    ItemCard(english: "Nach zwei Tagen hat er seinen Koffer bekommen.", arabic: "حصل على حقيبته بعد يومين."),
+
+    // E. Fragen und Antworten zu Text A – أسئلة وإجابات النص الأول
+    ItemCard(english: "Wo hat Laura Urlaub gemacht? – In München.", arabic: "أين قضت لورا الإجازة؟ – في ميونخ."),
+    ItemCard(english: "Wann war sie dort? – Im August.", arabic: "متى كانت هناك؟ – في أغسطس."),
+    ItemCard(english: "Mit wem ist Laura in den Urlaub gefahren? – Mit ihrer Freundin Tina.", arabic: "مع من سافرت لورا؟ – مع صديقتها تينا."),
+    ItemCard(english: "Wie war die Jugendherberge? – Sauber und günstig.", arabic: "كيف كان نُزل الشباب؟ – نظيف ورخيص."),
+    ItemCard(english: "Warum haben sie den Weg nicht gefunden? – Weil ihre Handyakkus leer waren und sie kein Internet hatten.", arabic: "لماذا لم تجدا الطريق؟ – لأن بطاريتي الهاتف كانتا فارغتين ولم يكن لديهما إنترنت."),
+    ItemCard(english: "Wer hat ihnen geholfen? – Ein Taxifahrer.", arabic: "من ساعدهما؟ – سائق سيارة أجرة."),
+
+    // F. Fragen und Antworten zu Text C – أسئلة وإجابات النص الثالث
+    ItemCard(english: "Wohin ist der Reisende geflogen? – Nach Salzburg.", arabic: "إلى أين سافر بالطائرة؟ – إلى سالزبورغ."),
+    ItemCard(english: "Was ist am Flughafen passiert? – Er hat den falschen Koffer genommen.", arabic: "ماذا حدث في المطار؟ – أخذ حقيبة السفر الخطأ."),
+    ItemCard(english: "Wann hat er den Fehler bemerkt? – Am Abend im Hotel.", arabic: "متى لاحظ الخطأ؟ – في المساء في الفندق."),
+    ItemCard(english: "Was war im Koffer? – T-Shirts und Badehosen.", arabic: "ماذا كان في الحقيبة؟ – قمصان تي شيرت وملابس سباحة."),
+    ItemCard(english: "Was hat er im Hotel gemacht? – Er hat gechillt und Filme und Videos geschaut.", arabic: "ماذا فعل في الفندق؟ – استرخى وشاهد أفلامًا وفيديوهات."),
+    ItemCard(english: "Wann hat er seinen Koffer bekommen? – Nach zwei Tagen.", arabic: "متى حصل على حقيبته؟ – بعد يومين."),
+    ItemCard(english: "Was hat er danach gemacht? – Er ist viel Ski gefahren.", arabic: "ماذا فعل بعد ذلك؟ – مارس التزلج كثيرًا."),
+    ItemCard(english: "Was kauft er vor der nächsten Reise? – Einen grünen Koffer.", arabic: "ماذا سيشتري قبل الرحلة القادمة؟ – حقيبة سفر خضراء."),
+
+    // G. Deutschland-Reisen – السفر داخل ألمانيا
+    ItemCard(english: "Die Deutschen fahren gern in den Norden von Deutschland.", arabic: "يحب الألمان السفر إلى شمال ألمانيا."),
+    ItemCard(english: "Sie machen Urlaub am Meer oder auf einer Insel.", arabic: "يقضون الإجازة عند البحر أو على جزيرة."),
+    ItemCard(english: "Dort kann man schwimmen, Sport machen und den Urlaub genießen.", arabic: "هناك يمكن للمرء السباحة وممارسة الرياضة والاستمتاع بالإجازة."),
+    ItemCard(english: "Es ist nicht so warm wie im Süden.", arabic: "الطقس ليس دافئًا مثل الجنوب."),
+    ItemCard(english: "Die Landschaft und die Strände sind wunderschön.", arabic: "المناظر الطبيعية والشواطئ جميلة جدًا."),
+    ItemCard(english: "Städtereisen sind bei den Deutschen sehr beliebt.", arabic: "رحلات المدن محبوبة جدًا لدى الألمان."),
+    ItemCard(english: "Berlin ist die Hauptstadt von Deutschland.", arabic: "برلين هي عاصمة ألمانيا."),
+    ItemCard(english: "Auch Hamburg, München, Dresden und Köln sind populär.", arabic: "هامبورغ وميونخ ودريسدن وكولونيا مشهورة أيضًا."),
+    ItemCard(english: "In den Städten gibt es viele Angebote für Kultur.", arabic: "توجد في المدن أنشطة ثقافية كثيرة."),
+    ItemCard(english: "Es gibt aber auch viel Natur in den Parks.", arabic: "لكن توجد أيضًا طبيعة كثيرة في الحدائق."),
+    ItemCard(english: "Die Berge in Deutschland sind vielleicht nicht so hoch.", arabic: "ربما ليست الجبال في ألمانيا مرتفعة جدًا."),
+    ItemCard(english: "Zum Wandern, Skifahren und Naturgenießen sind sie perfekt.", arabic: "لكنها مثالية للمشي الجبلي والتزلج والاستمتاع بالطبيعة."),
+    ItemCard(english: "Bewegung, schöne Dörfer und gutes Essen – ein Traum!", arabic: "النشاط والحركة والقرى الجميلة والطعام الجيد – حلم!"),
+    ItemCard(english: "Wohin fahren die Deutschen gern? – An die Nordsee oder Ostsee, in Städte und in die Berge.", arabic: "إلى أين يحب الألمان السفر؟ – إلى بحر الشمال أو البلطيق، وإلى المدن والجبال."),
+    ItemCard(english: "Was machen sie gern? – Sie schwimmen, machen Sport, wandern, fahren Ski und genießen die Natur.", arabic: "ماذا يحبون أن يفعلوا؟ – يسبحون ويمارسون الرياضة ويتنزهون ويتزلجون ويستمتعون بالطبيعة."),
+
+    // H. Persönliche Fragen – أسئلة شخصية للتدريب
+    ItemCard(english: "Wohin fahren Sie gern?", arabic: "إلى أين تحب أن تسافر؟"),
+    ItemCard(english: "Was machen Sie gern im Urlaub?", arabic: "ماذا تحب أن تفعل في الإجازة؟"),
+    ItemCard(english: "Ich fahre gern ans Meer.", arabic: "أحب السفر إلى البحر."),
+    ItemCard(english: "Ich mache gern Städtereisen.", arabic: "أحب القيام برحلات إلى المدن."),
+    ItemCard(english: "Ich wandere gern in den Bergen.", arabic: "أحب التنزه سيرًا في الجبال."),
+    ItemCard(english: "Ich fahre gern Fahrrad.", arabic: "أحب ركوب الدراجة."),
+
+    // I. Dialog im Video – حوار الاستعداد للسفر إلى فنلندا
+    ItemCard(english: "Wir fliegen nach Finnland.", arabic: "سنسافر بالطائرة إلى فنلندا."),
+    ItemCard(english: "Oh je, das wird viel. Der Koffer wird voll.", arabic: "يا إلهي، ستكون هناك أشياء كثيرة. ستمتلئ حقيبة السفر."),
+    ItemCard(english: "Hallo Franzi! Wo warst du? – In Wien.", arabic: "مرحبًا فرانزي! أين كنتِ؟ – في فيينا."),
+    ItemCard(english: "Wirklich? Wunderbar!", arabic: "حقًا؟ رائع!"),
+    ItemCard(english: "Wir fahren am Freitag in die Ferien.", arabic: "سنذهب في إجازة يوم الجمعة."),
+    ItemCard(english: "Ja, nach Finnland.", arabic: "نعم، إلى فنلندا."),
+    ItemCard(english: "Wir sehen uns beim Chor. Bis dann! Tschüss!", arabic: "سنلتقي في الجوقة الغنائية. أراك لاحقًا! وداعًا!"),
+    ItemCard(english: "Auf Wiedersehen und viel Spaß in den Ferien!", arabic: "إلى اللقاء، واستمتعوا كثيرًا في الإجازة!"),
+    ItemCard(english: "Was ist der Unterschied? Hier hörst du nur ein Geräusch.", arabic: "ما الفرق؟ هنا تسمع مجرد صوت / ضوضاء."),
+    ItemCard(english: "Und hier hörst du auch die Stimme.", arabic: "وهنا تسمع الصوت البشري أيضًا."),
+    ItemCard(english: "Das Papier bewegt sich.", arabic: "الورقة تتحرك."),
+    ItemCard(english: "Und jetzt bewegt sich das Papier nicht.", arabic: "والآن الورقة لا تتحرك."),
+    ItemCard(english: "Was hörst du: F oder W?", arabic: "ماذا تسمع: صوت F أم W؟"),
+
+    // I. Aussprache F, V und W – أمثلة النطق من الفيديو
+    ItemCard(english: "F – voll", arabic: "تدريب صوت F – كلمة voll (ممتلئ)."),
+    ItemCard(english: "F – der Fotograf", arabic: "تدريب صوت F – المصور."),
+    ItemCard(english: "F – fahren", arabic: "تدريب صوت F – يقود / يسافر."),
+    ItemCard(english: "W – das Wetter", arabic: "تدريب صوت W – الطقس."),
+    ItemCard(english: "W – der Winter", arabic: "تدريب صوت W – الشتاء."),
+    ItemCard(english: "W – wollen", arabic: "تدريب صوت W – يريد."),
+    ItemCard(english: "V – das Video", arabic: "تدريب حرف V – فيديو."),
+    ItemCard(english: "V – vier", arabic: "تدريب حرف V – أربعة."),
+    ItemCard(english: "V – viele", arabic: "تدريب حرف V – كثيرون / كثير."),
+    ItemCard(english: "Der Fotograf fährt nach Frankfurt.", arabic: "المصور يسافر إلى فرانكفورت."),
+    ItemCard(english: "Wir wollen im Winter wandern.", arabic: "نريد التنزه سيرًا في الشتاء."),
+    ItemCard(english: "Volker vergisst immer das Verb verkaufen auf Spanisch.", arabic: "فولكر ينسى دائمًا فعل يبيع باللغة الإسبانية."),
+    ItemCard(english: "Wollen wir vier vielleicht im Februar nach Wien fahren?", arabic: "هل نذهب نحن الأربعة ربما إلى فيينا في فبراير؟"),
+
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return GenericListScreenDwa(
+      title: "Kapitel 12 – Modul 2: Reiseberichte",
+      items: sentences,
+      primaryColor: ColorManager.celestial2,
+      secondaryColor: const Color(0xFF203A43),
+    );
+  }
+}
+
+// ============================================================
+// 3) GRAMMATIK – القواعد والشرح
+// ============================================================
+class GrammatikKapitel12Modul2Screen extends StatelessWidget {
+  GrammatikKapitel12Modul2Screen({super.key});
+
+  final List<LearningItem> words = [
+    // 1. W-Fragen – أدوات الاستفهام في أسئلة فهم النص
+    LearningItem(primaryText: "➤ 1. W-Fragen – أدوات السؤال في الألمانية", secondaryText: "نستخدم أدوات السؤال للحصول على معلومة محددة، وتأتي أداة السؤال غالبًا في بداية الجملة، ثم يأتي الفعل المصرف في المركز الثاني، ثم الفاعل وبقية الجملة. في هذا الدرس استُخدمت الأسئلة لمعرفة تفاصيل تقارير الرحلات: المكان والزمان والشخص والسبب والمدة والاتجاه."),
+    LearningItem(primaryText: "Wer? – مَن؟", secondaryText: "للسؤال عن الشخص الذي يقوم بالفعل، ويكون غالبًا في حالة Nominativ. مثال: Wer hat Laura geholfen? – Ein Taxifahrer hat Laura geholfen. = من ساعد لورا؟ سائق تاكسي."),
+    LearningItem(primaryText: "Was? – ماذا؟", secondaryText: "للسؤال عن الشيء أو الحدث أو الفعل. مثال: Was ist am Flughafen passiert? – Er hat den falschen Koffer genommen. = ماذا حدث في المطار؟ أخذ الحقيبة الخطأ."),
+    LearningItem(primaryText: "Wo? – أين؟", secondaryText: "للسؤال عن المكان الذي يوجد فيه الشخص أو حدث فيه الشيء، دون التركيز على اتجاه الحركة. مثال: Wo hat Laura Urlaub gemacht? – In München. = أين قضت لورا الإجازة؟ في ميونخ."),
+    LearningItem(primaryText: "Wohin? – إلى أين؟", secondaryText: "للسؤال عن الوجهة أو اتجاه الحركة. مثال: Wohin ist er geflogen? – Nach Salzburg. = إلى أين سافر بالطائرة؟ إلى سالزبورغ."),
+    LearningItem(primaryText: "Wann? – متى؟", secondaryText: "للسؤال عن الزمن أو التاريخ. مثال: Wann war Laura in München? – Im August. = متى كانت لورا في ميونخ؟ في أغسطس."),
+    LearningItem(primaryText: "Mit wem? – مع مَن؟", secondaryText: "للسؤال عن الشخص المصاحب، ونستخدم wem لأن حرف الجر mit يأخذ Dativ دائمًا. مثال: Mit wem ist Laura gefahren? – Mit ihrer Freundin Tina. = مع من سافرت لورا؟ مع صديقتها تينا."),
+    LearningItem(primaryText: "Wie lange? – لمدة كم؟", secondaryText: "للسؤال عن مدة زمنية. مثال: Wie lange waren die Freunde an der Ostsee? – Eine Woche. = كم المدة التي قضاها الأصدقاء عند بحر البلطيق؟ أسبوع واحد."),
+    LearningItem(primaryText: "Warum? – لماذا؟", secondaryText: "للسؤال عن السبب. مثال: Warum haben sie den Weg nicht gefunden? – Weil ihre Handyakkus leer waren. = لماذا لم يجدوا الطريق؟ لأن بطاريات هواتفهم كانت فارغة."),
+    LearningItem(primaryText: "Wie? – كيف؟", secondaryText: "للسؤال عن الحالة أو الكيفية أو الوصف. مثال: Wie war die Jugendherberge? – Sauber und günstig. = كيف كان نُزل الشباب؟ نظيف ورخيص."),
+    LearningItem(primaryText: "Wen? – مَن؟ (في حالة Akkusativ)", secondaryText: "نستخدم Wen للسؤال عن الشخص الذي يقع عليه الفعل مباشرة، أي المفعول به في حالة Akkusativ. مثال الدرس: Ich besuche meinen Freund. – Wen besuchst du? – Meinen Freund. = أنا أزور صديقي. من تزور؟ صديقي."),
+    LearningItem(primaryText: "Wem? – لِمَن؟ / مَن؟ (في حالة Dativ)", secondaryText: "نستخدم Wem عندما يكون الشخص في حالة Dativ، مثلًا بعد mit أو مع فعل يأخذ Dativ. مثال: Wem hat der Taxifahrer geholfen? – Laura und Tina. = من ساعد سائق التاكسي؟ لورا وتينا."),
+
+    // 2. Wen oder wem – الفرق بين Akkusativ و Dativ في السؤال عن الأشخاص
+    LearningItem(primaryText: "➤ 2. الفرق بين Wen و Wem", secondaryText: "Wen هو سؤال Akkusativ عن الشخص الذي يقع عليه الفعل مباشرة، أما Wem فيُستخدم للسؤال عن شخص في Dativ. لا نختار بينهما عشوائيًا؛ ننظر إلى الفعل أو حرف الجر في الجملة."),
+    LearningItem(primaryText: "Wen besuchst du? – مَن تزور؟", secondaryText: "الفعل besuchen يأخذ Akkusativ: Ich besuche meinen Freund. لذلك نسأل: Wen besuchst du? – Meinen Freund. الضمير أو الاسم بعد الفعل هنا مفعول به مباشر."),
+    LearningItem(primaryText: "Wem hilfst du? – مَن تساعد؟", secondaryText: "الفعل helfen يأخذ Dativ: Ich helfe meinem Freund. لذلك نسأل: Wem hilfst du? – Meinem Freund. لاحظ أن helfen يأخذ Dativ وليس Akkusativ."),
+    LearningItem(primaryText: "Mit wem fährst du? – مع مَن تسافر؟", secondaryText: "حرف الجر mit يأخذ Dativ دائمًا؛ لذلك نقول mit wem وليس mit wen. مثال: Ich fahre mit meiner Freundin."),
+
+    // 3. Perfekt – الماضي المركب في تقارير الرحلات
+    LearningItem(primaryText: "➤ 3. Perfekt – الماضي المركب في سرد الرحلات", secondaryText: "استُخدم Perfekt في تقارير الرحلات لوصف أحداث انتهت في الماضي. يتكون غالبًا من فعل مساعد haben أو sein في المركز الثاني، ثم Partizip II في نهاية الجملة. مثال: Wir haben in einer Pension übernachtet. = أقمنا في فندق صغير."),
+    LearningItem(primaryText: "Perfekt مع haben", secondaryText: "نستخدم haben مع كثير من الأفعال، خصوصًا الأفعال التي تأخذ مفعولًا به أو لا تدل على انتقال من مكان إلى آخر. أمثلة من النص: Wir haben den Weg nicht gefunden. / Ich habe den falschen Koffer genommen. / Ich habe Filme geschaut."),
+    LearningItem(primaryText: "Perfekt مع sein", secondaryText: "نستخدم sein مع أفعال الحركة أو الانتقال من مكان إلى آخر، وكذلك بعض أفعال التغير. أمثلة من النص: Wir sind nach Lübeck gefahren. / Ich bin nach Salzburg geflogen. / Wir sind nach Hause gefahren."),
+    LearningItem(primaryText: "Partizip II – الأفعال المنتظمة", secondaryText: "الأفعال المنتظمة غالبًا تأخذ ge- في البداية و -t في النهاية. أمثلة مرتبطة بالدرس: fragen → gefragt، helfen (غير منتظم) → geholfen، öffnen → geöffnet، merken → gemerkt، schauen → geschaut، warten → gewartet."),
+    LearningItem(primaryText: "Partizip II – الأفعال غير المنتظمة", secondaryText: "الأفعال غير المنتظمة يتغير شكلها، ويجب حفظ التصريف الثالث. أمثلة من النص: fahren → gefahren، fliegen → geflogen، nehmen → genommen، finden → gefunden، schlafen → geschlafen، sehen → gesehen، geben → gegeben، kommen → gekommen."),
+    LearningItem(primaryText: "أمثلة Perfekt من تقرير الرحلة الأول", secondaryText: "Wir haben den Weg nicht gefunden. = لم نجد الطريق. / Wir haben einen Taxifahrer gefragt. = سألنا سائق تاكسي. / Er hat uns geholfen. = لقد ساعدنا."),
+    LearningItem(primaryText: "أمثلة Perfekt من تقرير الرحلة الثاني", secondaryText: "Wir sind mit dem Fahrrad gefahren. = سافرنا بالدراجة. / Wir haben in Pensionen übernachtet. = أقمنا في فنادق صغيرة. / Wir haben unseren Bahnhof verpasst. = فوّتنا محطتنا."),
+    LearningItem(primaryText: "أمثلة Perfekt من تقرير الرحلة الثالث", secondaryText: "Ich bin nach Salzburg geflogen. = سافرت إلى سالزبورغ بالطائرة. / Ich habe den falschen Koffer genommen. = أخذت الحقيبة الخطأ. / Ich habe auf meinen Koffer gewartet. = انتظرت حقيبتي."),
+
+    // 4. Präteritum von sein – war / waren
+    LearningItem(primaryText: "➤ 4. Präteritum von sein: war / waren", secondaryText: "في وصف الحالة أو المكان في الماضي استُخدم الفعل sein بصيغة الماضي البسيط Präteritum. المفرد: ich war, du warst, er/sie/es war. الجمع: wir waren, ihr wart, sie/Sie waren. أمثلة: Wir waren in München. / Die Tour war schön."),
+    LearningItem(primaryText: "war – كنتَ / كان", secondaryText: "مثال: Das Wetter war wunderbar. = كان الطقس رائعًا. / Die Jugendherberge war sauber. = كان نُزل الشباب نظيفًا."),
+    LearningItem(primaryText: "waren – كنا / كانوا", secondaryText: "مثال: Wir waren sehr müde. = كنا متعبين جدًا. / Die Freunde waren an der Ostsee. = كان الأصدقاء عند بحر البلطيق."),
+
+    // 5. Präteritum von haben – hatte / hatten
+    LearningItem(primaryText: "➤ 5. Präteritum von haben: hatte / hatten", secondaryText: "يُستخدم hatte / hatten للتعبير عن الملكية أو الحالة في الماضي. ich hatte، du hattest، er/sie/es hatte، wir hatten، ihr hattet، sie/Sie hatten. مثال من الملخص: Sie hatten ein Zimmer in einer Jugendherberge. = كان لديهما غرفة في نُزل للشباب."),
+    LearningItem(primaryText: "hatte / hatten – كان لديه / كان لديهم", secondaryText: "مثال: Wir hatten kein Internet. = لم يكن لدينا إنترنت. / Sie hatten die Adresse nicht. = لم يكن العنوان معهما."),
+
+    // 6. Aussprache F / V / W – التمييز في النطق
+    LearningItem(primaryText: "➤ 6. Aussprache: F, V und W – نطق الحروف", secondaryText: "في الفيديو تدربتم على التمييز السمعي بين F وV وW. في الألمانية يُنطق F عادةً مثل ف، ويُنطق W مثل ڤ/ v الإنجليزية، أما V فيختلف نطقه بحسب الكلمة: في كثير من الكلمات الألمانية الأصل يُنطق ف، وفي كلمات أخرى دخيلة يُنطق ڤ. لذلك نتعلم النطق مع كل كلمة ونستمع إلى الصوت."),
+    LearningItem(primaryText: "F – fahren, Fotograf, voll", secondaryText: "أمثلة على صوت F: fahren = يسافر/يقود، Fotograf = مصور، voll = ممتلئ. استمع إلى صوت ف في بداية الكلمات."),
+    LearningItem(primaryText: "W – Wetter, Winter, wollen", secondaryText: "أمثلة على حرف W: Wetter = الطقس، Winter = الشتاء، wollen = يريد. يُنطق W الألماني قريبًا من صوت ڤ."),
+    LearningItem(primaryText: "V – Video, vier, viele", secondaryText: "أمثلة التدريب في الدرس: Video = فيديو، vier = أربعة، viele = كثير. لاحظ أن نطق V ليس واحدًا في كل الكلمات الألمانية؛ احفظ نطق الكلمة كما تسمعها."),
+    LearningItem(primaryText: "Hören und unterscheiden – استمع وميّز", secondaryText: "في التدريب يطلب المدرس الاستماع إلى الكلمات وتحديد الحرف أو الصوت، مع ملاحظة الفرق بين مجرد سماع صوت وبين سماع صوت بشري، وملاحظة حركة الورقة في تمرين إخراج الهواء. الهدف هو التمييز والنطق الصحيح، وليس حفظ شكل الحرف فقط."),
+
+    // 7. مفردات مركبة وأفعال قابلة للانفصال/تعبيرات ثابتة من النص
+    LearningItem(primaryText: "➤ 7. الأفعال والتعبيرات المهمة في تقارير السفر", secondaryText: "احفظ الفعل مع حرف الجر أو التعبير الذي يأتي معه؛ لأن المعنى قد يتغير عند إضافة حرف جر أو جزء منفصل. أمثلة هذا الدرس: warten auf + Akkusativ، Auskunft geben، unterwegs sein، Ski fahren، losfahren، zurückfahren، sich verfahren."),
+    LearningItem(primaryText: "warten auf + Akkusativ", secondaryText: "تعني ينتظر. حرف الجر auf في هذا التعبير يأخذ Akkusativ. مثال: Ich warte auf meinen Koffer. = أنتظر حقيبتي. السؤال: Worauf wartest du? = ماذا تنتظر؟"),
+    LearningItem(primaryText: "helfen + Dativ", secondaryText: "الفعل helfen يأخذ Dativ للشخص الذي نساعده. مثال: Der Taxifahrer hat uns geholfen. = ساعدنا سائق التاكسي. نقول: Er hilft mir / dir / ihm."),
+    LearningItem(primaryText: "Auskunft geben", secondaryText: "تعبير معناه يعطي معلومات أو إرشادات. مثال: Der Taxifahrer hat uns Auskunft gegeben. = أعطانا سائق التاكسي معلومات."),
+    LearningItem(primaryText: "verpassen", secondaryText: "يعني يفوّت شيئًا أو لا يلحق به. مثال: Wir haben den Bahnhof verpasst. = فوّتنا محطة القطار. ويأتي بعده الشيء في Akkusativ."),
+    LearningItem(primaryText: "sich verfahren", secondaryText: "يعني يضل الطريق أثناء السير بمركبة. يختلف عن den Weg nicht finden، التي تعني لا يجد الطريق. مثال: Wir haben uns verfahren. = ضللنا الطريق."),
+    LearningItem(primaryText: "losfahren", secondaryText: "فعل قابل للانفصال: ينطلق أو يبدأ الرحلة. في Präsens: Wir fahren nach dem Frühstück los. وفي Perfekt: Wir sind losgefahren."),
+    LearningItem(primaryText: "zurückfahren", secondaryText: "يعني يعود بوسيلة مواصلات. مثال: Wir sind mit dem Zug nach Hause zurückgefahren. = عدنا إلى المنزل بالقطار."),
+    LearningItem(primaryText: "übernachten", secondaryText: "يعني يبيت أو يقضي الليل في مكان. مثال: Wir haben in Pensionen übernachtet. = أقمنا في فنادق صغيرة."),
+
+
+  ];
+
+  final List<LearningItem> sentences = [
+    LearningItem(primaryText: "➤ أسئلة مراجعة تقرير الرحلة A – München", secondaryText: "Wo hat Laura Urlaub gemacht? – In München. / Wann war sie dort? – Im August. / Mit wem ist sie gefahren? – Mit ihrer Freundin Tina. / Wie war die Jugendherberge? – Sauber und günstig. / Warum haben sie den Weg nicht gefunden? – Weil ihre Handyakkus leer waren und sie kein Internet hatten. / Wer hat ihnen geholfen? – Ein Taxifahrer."),
+    LearningItem(primaryText: "➤ أسئلة مراجعة تقرير الرحلة B – Ostsee", secondaryText: "Wo waren die Freunde im Herbst? – An der Ostsee. / Wie lange waren sie unterwegs? – Eine Woche. / Wie sind sie nach Lübeck gefahren? – Mit dem Fahrrad. / Wie war die Tour? – Schön, aber anstrengend. / Was haben sie auf dem Rückweg verpasst? – Ihren Bahnhof. / Wer hat sie geweckt? – Der Schaffner. / Wo haben sie Bekannte besucht? – In Kassel."),
+    LearningItem(primaryText: "➤ أسئلة مراجعة تقرير الرحلة C – Salzburg", secondaryText: "Wohin ist er geflogen? – Nach Salzburg. / Was ist am Flughafen passiert? – Er hat den falschen Koffer genommen. / Wann hat er den Fehler bemerkt? – Am Abend im Hotel. / Was war im Koffer? – T-Shirts und Badehosen. / Worauf hat er gewartet? – Auf seinen Koffer. / Was hat er im Zimmer gemacht? – Er hat gechillt und Filme und Videos geschaut. / Wann hat er den Koffer bekommen? – Nach zwei Tagen. / Was kauft er vor der nächsten Reise? – Einen grünen Koffer."),
+    LearningItem(primaryText: "➤ تدريب تكوين الأسئلة من الإجابات", secondaryText: "Ich heiße Khaled Nabil. → Wie heißt du? / Ich wohne in Kairo. → Wo wohnst du? / Am Wochenende besuche ich meine Oma. → Was machst du am Wochenende? / Ich fahre nach Berlin. → Wohin fährst du? / Ich besuche meinen Freund. → Wen besuchst du?"),
+    LearningItem(primaryText: "➤ التعبير عن وجهة السفر والنشاط المفضل", secondaryText: "Wohin fahren Sie gern? – Ich fahre gern an die Ostsee. / Was machen Sie gern? – Ich schwimme gern und mache Sport. / Ich wandere gern in den Bergen. / Ich mache gern Städtereisen."),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return CombinedLearningWidget(
+      categoryTitle: "Kapitel 12 – Modul 2: Grammatik",
+      words: words,
+      sentences: sentences,
+    );
+  }
+}
+
+
+
+
