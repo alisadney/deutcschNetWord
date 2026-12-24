@@ -22,7 +22,7 @@ import 'package:flutter/material.dart';
 
 class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
 
-  final List<LearningCard> cards = const [
+  final List<LearningCard> cards =  [
     // Begrüßung - التحية
     LearningCard('Guten Morgen', 'صباح الخير (6-10)'),
     LearningCard('Guten Tag', 'نهارك سعيد (10-18)'),
