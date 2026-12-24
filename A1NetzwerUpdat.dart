@@ -2,7 +2,6 @@
 
 
 class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
-  NetzwerkNeuA1Kapitel_1CardsScreenDwa({super.key});
 
   final List<LearningCard> cards = const [
     // Begrüßung - التحية
@@ -200,7 +199,6 @@ class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
 // ============================================================
 
 class NetzwerkNeuA1Kapitel_1SintinceScreenDwa extends StatelessWidget {
-  NetzwerkNeuA1Kapitel_1SintinceScreenDwa({super.key});
 
   final List<LearningItem> sentences = const [
     // Begrüßung - التحية
