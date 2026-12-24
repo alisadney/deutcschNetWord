@@ -20,7 +20,6 @@ import 'package:flutter/material.dart';
 // import 'package:your_app/presentation/widgets/generic_list_screen_dwa.dart';
 // import 'package:your_app/presentation/widgets/combined_learning_widget.dart';
 
-
 class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
 
   final List<LearningCard> cards = const [
