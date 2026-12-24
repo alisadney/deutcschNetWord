@@ -1,6 +1,26 @@
 
 
 
+
+import 'package:flutter/material.dart';
+import 'package:zamerkn_englisch/ZA/wideget/suport_button_icon.dart';
+import 'package:zamerkn_englisch/dwa/list_worter_satze/wedigt_gramitk/grammtek.dart';
+import 'package:zamerkn_englisch/telak/Talek_China/recources/color_managr.dart';
+
+
+// ============================================================================
+// Netzwerk neu A1.1 - Kapitel 1 Modul 1
+// المفردات الأساسية - التحيات، التعارف، الأبجدية، الأرقام
+// ============================================================================
+
+import 'package:flutter/material.dart';
+// تأكد من استيراد المسارات الصحيحة للمكتبات الخاصة بك
+// import 'package:your_app/core/manager/color_manager.dart';
+// import 'package:your_app/presentation/widgets/learning_cards_screen_dwa.dart';
+// import 'package:your_app/presentation/widgets/generic_list_screen_dwa.dart';
+// import 'package:your_app/presentation/widgets/combined_learning_widget.dart';
+
+
 class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
 
   final List<LearningCard> cards = const [
@@ -620,7 +640,6 @@ class NetzwerkNeuA1Kapitel_1GrammatikScreenDwa extends StatelessWidget {
 // 1) KARTEN - الكلمات المفردة
 // ============================================================
 class NetzwerkNeuA1Kapitel_2CardsScreenDwa extends StatelessWidget {
-  NetzwerkNeuA1Kapitel_2CardsScreenDwa({super.key});
 
   final List<LearningCard> cards = const [
     // Hobbys - الهوايات
