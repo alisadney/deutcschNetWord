@@ -3,7 +3,198 @@ import 'package:zamerkn_englisch/ZA/recources/color_managr.dart';
 import 'package:zamerkn_englisch/ZA/wideget/suport_button_icon.dart';
 
 import 'package:zamerkn_englisch/dwa/list_worter_satze/wedigt_gramitk/grammtek.dart';
+class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
 
+  final List<LearningCard> cards =  [
+    // Begrüßung - التحية
+    LearningCard('Guten Morgen', 'صباح الخير (6-10)'),
+    LearningCard('Guten Tag', 'نهارك سعيد (10-18)'),
+    LearningCard('Guten Abend', 'مساء الخير (18-22)'),
+    LearningCard('Gute Nacht', 'تصبح على خير'),
+    LearningCard('Tschüss', 'سلام / باي'),
+    LearningCard('Auf Wiedersehen', 'إلى اللقاء'),
+    LearningCard('Hallo', 'أهلاً'),
+
+    // Name - الاسم
+    LearningCard('der Name', 'الاسم'),
+    LearningCard('der Vorname', 'الاسم الأول'),
+    LearningCard('der Familienname', 'اسم العائلة'),
+    LearningCard('der Nachname', 'اسم العائلة'),
+    LearningCard('Herr', 'السيد'),
+    LearningCard('Frau', 'السيدة'),
+    LearningCard('heißen', 'يُسمى / اسمه'),
+    LearningCard('buchstabieren', 'يتهجّى'),
+    LearningCard('schreiben', 'يكتب'),
+    LearningCard('lesen', 'يقرأ'),
+    LearningCard('vorlesen', 'يقرأ بصوت عالٍ'),
+
+    // Herkunft - الأصل
+    LearningCard('die Herkunft', 'الأصل / المنشأ'),
+    LearningCard('kommen aus', 'يأتي من'),
+    LearningCard('das Land', 'البلد'),
+    LearningCard('Ägypten', 'مصر'),
+    LearningCard('Palästina', 'فلسطين'),
+    LearningCard('Deutschland', 'ألمانيا'),
+    LearningCard('England', 'إنجلترا'),
+    LearningCard('Russland', 'روسيا'),
+    LearningCard('Kolumbien', 'كولومبيا'),
+    LearningCard('Japan', 'اليابان'),
+    LearningCard('Österreich', 'النمسا'),
+    LearningCard('die Türkei', 'تركيا'),
+    LearningCard('die Schweiz', 'سويسرا'),
+    LearningCard('Polen', 'بولندا'),
+    LearningCard('Tansania', 'تنزانيا'),
+    LearningCard('Frankreich', 'فرنسا'),
+    LearningCard('die USA', 'الولايات المتحدة'),
+
+    // Wohnort - السكن
+    LearningCard('wohnen', 'يسكن'),
+    LearningCard('der Wohnort', 'مكان السكن'),
+    LearningCard('die Stadt', 'المدينة'),
+    LearningCard('Kairo', 'القاهرة'),
+    LearningCard('Berlin', 'برلين'),
+    LearningCard('München', 'ميونخ'),
+    LearningCard('Frankfurt', 'فرانكفورت'),
+    LearningCard('die Straße', 'الشارع'),
+    LearningCard('die Hausnummer', 'رقم المنزل'),
+    LearningCard('die Postleitzahl', 'الرمز البريدي'),
+    LearningCard('die Vorwahl', 'مفتاح الدولة/المدينة'),
+
+    // Befinden - الحال
+    LearningCard('Wie geht\'s?', 'كيف الحال؟'),
+    LearningCard('sehr gut', 'جيد جدًا'),
+    LearningCard('gut', 'جيد'),
+    LearningCard('Es geht', 'لا بأس'),
+    LearningCard('nicht so gut', 'ليس جيدًا جدًا'),
+    LearningCard('danke', 'شكرًا'),
+    LearningCard('bitte', 'من فضلك / عفوًا'),
+    LearningCard('Alles gut?', 'كل شيء بخير؟'),
+    LearningCard('Ja', 'نعم'),
+    LearningCard('Nein', 'لا'),
+    LearningCard('Ich verstehe nicht', 'أنا لا أفهم'),
+    LearningCard('Noch einmal bitte', 'مرة أخرى من فضلك'),
+    LearningCard('Was bedeutet das?', 'ماذا يعني هذا؟'),
+    LearningCard('Hat jemand eine Frage?', 'هل لدى أحد سؤال؟'),
+    LearningCard('Ich habe eine Frage', 'لدي سؤال'),
+    LearningCard('keine Fragen', 'لا أسئلة'),
+
+    // Sprache - اللغة
+    LearningCard('die Sprache', 'اللغة'),
+    LearningCard('die Muttersprache', 'اللغة الأم'),
+    LearningCard('sprechen', 'يتحدث'),
+    LearningCard('Arabisch', 'العربية'),
+    LearningCard('Deutsch', 'الألمانية'),
+    LearningCard('Englisch', 'الإنجليزية'),
+    LearningCard('Italienisch', 'الإيطالية'),
+    LearningCard('ein bisschen', 'قليلًا'),
+    LearningCard('lernen', 'يتعلم'),
+    LearningCard('verstehen', 'يفهم'),
+
+    // Telefon - الهاتف
+    LearningCard('die Telefonnummer', 'رقم الهاتف'),
+    LearningCard('die Handynummer', 'رقم المحمول'),
+    LearningCard('die Nummer', 'الرقم'),
+    LearningCard('lauten', 'يكون نصه / يُقرأ'),
+
+    // Personalpronomen - الضمائر
+    LearningCard('ich', 'أنا'),
+    LearningCard('du', 'أنت'),
+    LearningCard('er', 'هو'),
+    LearningCard('sie', 'هي'),
+    LearningCard('es', 'هو/هي (محايد)'),
+    LearningCard('wir', 'نحن'),
+    LearningCard('ihr', 'أنتم'),
+    LearningCard('sie (Plural)', 'هم'),
+    LearningCard('Sie (formell)', 'حضرتك/حضرتكم'),
+
+    // Verben - الأفعال
+    LearningCard('sein', 'يكون'),
+    LearningCard('haben', 'يملك / لديه'),
+    LearningCard('gehen', 'يذهب'),
+    LearningCard('machen', 'يفعل / يصنع'),
+    LearningCard('spielen', 'يلعب'),
+    LearningCard('arbeiten', 'يعمل'),
+    LearningCard('bleiben', 'يبقى'),
+    LearningCard('essen', 'يأكل'),
+    LearningCard('trinken', 'يشرب'),
+    LearningCard('singen', 'يغني'),
+    LearningCard('fliegen', 'يطير'),
+    LearningCard('fahren', 'يقود / يسافر'),
+    LearningCard('regnen', 'تمطر'),
+    LearningCard('der Beruf', 'المهنة'),
+    LearningCard('der Kursleiter', 'مدير الدورة'),
+    LearningCard('die Schule', 'المدرسة'),
+    LearningCard('das Wochenende', 'عطلة نهاية الأسبوع'),
+    LearningCard('die Geschwister', 'الأخوة والأخوات'),
+    LearningCard('die Uhr', 'الساعة'),
+    LearningCard('die Hausaufgaben', 'الواجب المنزلي'),
+    LearningCard('der Brief', 'الرسالة'),
+    LearningCard('der Apfel', 'التفاحة'),
+    LearningCard('das Wasser', 'الماء'),
+    LearningCard('das Auto', 'السيارة'),
+    LearningCard('die Katze', 'القطة'),
+    LearningCard('die Tasche', 'الحقيبة'),
+    LearningCard('das Restaurant', 'المطعم'),
+    LearningCard('der Flughafen', 'المطار'),
+    LearningCard('das Alphabet', 'الأبجدية'),
+    LearningCard('der Buchstabe', 'الحرف'),
+    LearningCard('die Pause', 'الاستراحة'),
+    LearningCard('die Frage', 'السؤال'),
+    LearningCard('die Antwort', 'الإجابة'),
+    LearningCard('das Beispiel', 'المثال'),
+    LearningCard('die Übung', 'التمرين'),
+    LearningCard('der Satz', 'الجملة'),
+    LearningCard('das Verb', 'الفعل'),
+    LearningCard('der Verbstamm', 'جذر الفعل'),
+    LearningCard('die Endung', 'النهاية / اللاحقة'),
+    LearningCard('der Infinitiv', 'المصدر'),
+    LearningCard('die Position', 'الموضع'),
+    LearningCard('das Subjekt', 'الفاعل'),
+    LearningCard('das Objekt', 'المفعول به'),
+
+    // Zahlen - الأرقام
+    LearningCard('null', 'صفر'),
+    LearningCard('eins', 'واحد'),
+    LearningCard('zwei', 'اثنان'),
+    LearningCard('drei', 'ثلاثة'),
+    LearningCard('vier', 'أربعة'),
+    LearningCard('fünf', 'خمسة'),
+    LearningCard('sechs', 'ستة'),
+    LearningCard('sieben', 'سبعة'),
+    LearningCard('acht', 'ثمانية'),
+    LearningCard('neun', 'تسعة'),
+    LearningCard('zehn', 'عشرة'),
+
+    // Hilfswörter - كلمات مساعدة
+    LearningCard('und', 'و'),
+    LearningCard('aber', 'لكن'),
+    LearningCard('oder', 'أو'),
+    LearningCard('auch', 'أيضًا'),
+    LearningCard('sehr', 'جدًا'),
+    LearningCard('nicht', 'ليس'),
+    LearningCard('leider', 'للأسف'),
+    LearningCard('deshalb', 'لذلك'),
+    LearningCard('heute', 'اليوم'),
+    LearningCard('hier', 'هنا'),
+    LearningCard('dort', 'هناك'),
+    LearningCard('wie', 'كيف'),
+    LearningCard('wo', 'أين'),
+    LearningCard('woher', 'من أين'),
+    LearningCard('wer', 'من'),
+    LearningCard('was', 'ماذا'),
+    LearningCard('welche', 'أي'),
+    LearningCard('wie viele', 'كم عدد'),
+    LearningCard('wie spät', 'كم الساعة'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LearningCardsScreenDwa(
+      categoryTitle: 'Netzwerk Neu A1 - Kapitel 1 Modul 1',
+      cards: cards,
+    );
+  }
+}
 
 
 class Lektion1A1_1CardsScreenDwa extends StatelessWidget {
