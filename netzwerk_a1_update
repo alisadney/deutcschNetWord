@@ -1,6 +1,22 @@
 
 
 
+
+
+import 'package:flutter/material.dart';
+import 'package:zamerkn_englisch/ZA/wideget/suport_button_icon.dart';
+import 'package:zamerkn_englisch/dwa/list_worter_satze/wedigt_gramitk/grammtek.dart';
+import 'package:zamerkn_englisch/telak/Talek_China/recources/color_managr.dart';
+
+
+// ============================================================================
+// Netzwerk neu A1.1 - Kapitel 1 Modul 1
+// المفردات الأساسية - التحيات، التعارف، الأبجدية، الأرقام
+// ============================================================================
+
+import 'package:flutter/material.dart';
+
+
 class NetzwerkNeuA1Kapitel_1CardsScreenDwa extends StatelessWidget {
 
   final List<LearningCard> cards =  [
